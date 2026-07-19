@@ -1,0 +1,2 @@
+"Study_ID","Title","DOI","In_targeted_49","In_reproduced_targeted_results","In_broad_recent100","Recall_result","Scope_note"
+"ACM_FT01","Optimising Multi-Layer Neural Networks for Single-Cell Data Modelling Using Gaussian Processes","10.1145/3717934.3718015","Yes","Yes; visible as result 3","Yes; rank 42","Recalled","This is the only included study with an ACM DOI or ACM as the primary source; known-item recall is therefore 1/1 but has a very small denominator."

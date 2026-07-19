@@ -1,0 +1,284 @@
+\documentclass[unnumsec,webpdf,contemporary,large,numbered]{oup-authoring-template}
+
+\graphicspath{{Fig/}}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{threeparttable}
+\usepackage{adjustbox}
+\usepackage{float}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\providecommand{\societylogo}{}
+\input{submission_metadata.tex}
+
+\begin{document}
+
+\journaltitle{Briefings in Bioinformatics}
+\DOI{DOI added during production}
+\copyrightyear{2026}
+\pubyear{2026}
+\vol{XX}
+\issue{x}
+\access{Published: Date added during production}
+\appnotes{Supplementary Material}
+\firstpage{1}
+
+\title[Supplementary material]{Supplementary material: Reported generalization in single-cell perturbation response prediction depends on evaluation design}
+
+\SubmissionAuthors
+
+\abstract{This supplement reports detailed eligibility and search methods, protocol and analysis provenance, direction-coding sensitivity, reviewer agreement and adjudication, dataset-dependency analyses, the five-domain decision matrix, the publication-year audit and the data manifest. No overall credibility rating is used.}
+
+\maketitle
+
+\section{Supplementary Methods}
+
+\subsection{Detailed inclusion criteria}
+
+Studies were eligible when all of the following conditions were met:
+
+\begin{enumerate}[1.]
+\item The input or target data included single-cell transcriptomic measurements.
+\item The intervention was genetic, chemical, pharmacological, cytokine, stimulation, environmental, dose, time or a combination of these.
+\item The model predicted an experimentally observed post-perturbation expression state, expression change relative to control, or distribution of cells.
+\item At least one quantitatively evaluated test set was independent of model fitting at the level claimed by the study.
+\item Sufficient quantitative information was available to characterize the evaluation design and at least one performance outcome.
+\end{enumerate}
+
+Studies were excluded when they performed perturbation identification, cell-type classification, viability or IC50 prediction without a qualifying transcriptomic target, bulk-only expression forecasting, network inference without post-perturbation state prediction, reconstruction using the already-observed outcome cell, or target-outcome calibration without a subsequent independent test. Reviews, comments and perspectives were used for background and citation tracking but did not enter the study-level evidence set.
+
+\subsection{Protocol development and analysis provenance}
+
+The review was not prospectively registered. To make the sequence of methodological decisions auditable, Table~\ref{tab:protocol-timeline} reports the dates supported by the retained internal workbooks, written methods freeze and revision-stage audit files. The 13 July document is described as the earliest dated internal analysis plan rather than as a prospectively registered protocol. The Strict/Contextual framework and 75\% rule were fixed before the final search and evidence freeze, but after preliminary scoping and eligibility work had begun. The analyses added on 17 July were explicitly post hoc and were designed to assess reviewer-raised concerns rather than to redefine the primary evidence set.
+
+\begin{table*}[!t]
+\caption{Dated provenance of the review protocol, synthesis rules and revision-stage analyses.\label{tab:protocol-timeline}}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.13\textwidth}p{0.20\textwidth}p{0.47\textwidth}p{0.14\textwidth}@{}}
+\toprule
+Date & Milestone & Retained evidence and methodological consequence & Status relative to final analysis \\
+\midrule
+13 July 2026 & Earliest dated internal analysis plan and extraction workbook & Defined one independent Study ID per study/version, study-level clustering, identical-test-object checks, metric orientation, variance-source extraction and an initial pathway to multilevel meta-analysis if at least five sufficiently harmonized independent paired studies with defensible contrast variance became available. & Initial internal plan; not prospectively registered \\
+15 July 2026 & Written SWiM methods freeze and protocol amendment & Fixed the study-by-mechanism-by-metric-family synthesis unit, separate Strict and Contextual panels, the 75\% concordance rule with a material-subgroup heterogeneity guard, and the stopping rule against pooled meta-analysis when comparable Strict evidence was insufficient. & Fixed before final synthesis; informed by preliminary eligibility audit \\
+16 July 2026 & Final search and evidence-set freeze & Completed database and supplementary searches, adjudicated the 151-study research-level set and froze the 35-study SWiM set used for the principal manuscript results. & Primary evidence freeze \\
+17 July 2026 & Revision-stage robustness and reproducibility audits & Added the direction-threshold and author-conclusion sensitivity analysis, second-reviewer agreement and pre/post-adjudication analysis, ACM query reproducibility and recall validation, dataset normalization and dependency sensitivity, publication-year audit and bibliographic audit. These analyses evaluated robustness and documentation; they did not alter eligibility criteria or introduce a pooled effect estimate. & Post hoc revision analyses \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\subsection{Core search structure and date coverage}
+
+The main concept blocks were:
+
+\begin{quote}\ttfamily\footnotesize\raggedright
+("single-cell" OR "single cell" OR scRNA-seq)\par
+AND\par
+(perturbation OR intervention OR CRISPR OR knockout OR knockdown OR drug OR stimulation OR cytokine OR treatment)\par
+AND\par
+(predict* OR counterfactual OR generative OR transport OR "domain adaptation" OR extrapolat* OR transfer)\par
+AND\par
+("out-of-distribution" OR OOD OR "out-of-sample" OR generalization OR holdout OR "held-out" OR "leave-one-out" OR "cross-dataset" OR "unseen cell type" OR "unseen patient" OR "unseen donor" OR "unseen perturbation" OR "external validation")
+\end{quote}
+
+The metric block was run separately where supported:
+
+\begin{quote}\ttfamily\footnotesize\raggedright
+(R2 OR "R-squared" OR correlation OR Pearson OR MMD OR "mean squared error" OR RMSE OR "differential expression")
+\end{quote}
+
+Database syntax, field restrictions and export formats were adapted to each platform. Searches were completed on 16 July 2026. Recent bioRxiv and arXiv searches specifically covered 1 January 2024 to 15 July 2026; bibliographic-database searches and citation tracking were not restricted to these years. Embase was not searched because institutional authentication did not provide access to the Embase product.
+
+\subsection{ACM Digital Library search audit}
+
+The broad ACM Full-Text Collection query executed on 15 July 2026 was:
+
+\begin{quote}\ttfamily\footnotesize\raggedright
+("single-cell" OR "single cell" OR scRNA-seq OR "single-cell RNA sequencing")\par
+AND\par
+(perturbation OR intervention OR CRISPR OR knockout OR knockdown OR drug OR stimulation OR cytokine OR treatment)\par
+AND\par
+(predict* OR counterfactual OR generative OR transport OR "domain adaptation" OR extrapolat* OR transfer)\par
+AND\par
+("out-of-distribution" OR OOD OR "out-of-sample" OR generalization OR generalisation OR holdout OR "held-out" OR "leave-one-out" OR "cross-dataset" OR "external validation" OR "unseen cell type" OR "unseen patient" OR "unseen donor" OR "unseen perturbation" OR "unseen condition" OR "zero-shot")
+\end{quote}
+
+It returned 2,446 results but was not exported or screened at record level. After observing the poor specificity and export limitation, the targeted query used on 16 July was:
+
+\begin{quote}\ttfamily\footnotesize\raggedright
+("single-cell perturbation" OR "single-cell perturbation response" OR "post-perturbation")\par
+AND\par
+(predict* OR model* OR benchmark*)\par
+AND\par
+(generalization OR OOD OR holdout OR "held-out" OR unseen OR "out-of-distribution" OR "zero-shot")
+\end{quote}
+
+All 49 targeted results were captured and screened and were the ACM records entered into PRISMA. This narrowing was a search-process deviation and is not represented as prospectively prespecified. On 17 July, revision-stage post hoc validation reproduced the targeted count of 49 and the broad count of 2,447. The targeted results recalled the only ACM-sourced included study (ACM\_FT01; 1/1 known-item recall). The first five default-ranked broad-query pages were screened (100 records, of which 99 were not in the targeted set); no new eligible study was identified. Two near-relevant records concerned cell-fate trajectory planning without an independently observed post-perturbation target and remained ineligible. ACM displays at most the first 2,000 relevance-ranked results, so this sample cannot demonstrate complete recall. Exact URLs, source files and row-level sample decisions are in Supplementary Table S9.
+
+\subsection{SWiM direction codebook}
+
+\begin{table*}[!t]
+\caption{Operational direction-coding rules.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lp{0.78\textwidth}@{}}
+\toprule
+Code & Operational definition \\
+\midrule
+$\downarrow$ Worse & Performance was lower under the higher-independence, harder or lower-support design, supported by an explicit source conclusion or the applicable concordance threshold without a material subgroup reversal. \\
+$\uparrow$ Better & Performance was higher under the higher-independence, harder or lower-support design under the symmetric rule. \\
+$\updownarrow$ Mixed & Material conflicts occurred across models, datasets, batches, tasks or metric families. A material subgroup was a named stratum with at least two recoverable comparisons in the opposite direction or an explicitly highlighted source-level discordance. \\
+? Unclear & Comparable values, test identity, metric definitions or sufficient full-text evidence were unavailable. \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+The analysis unit was the study by independence mechanism by metric family. A study could contribute more than one mechanism or metric family, but models, splits, seeds, bootstraps, drugs, perturbations, donors, cells, doses and time points did not contribute separate rows. Strict comparisons required the same model, dataset, metric definition and test objects, with independence as the principal design difference. Contextual comparisons permitted test objects, support, task composition, preprocessing or model configuration to change. Direction rows were retained as qualitative audit records and were not interpreted as exchangeable votes or a frequency estimate.
+
+\subsection{Direction-threshold and author-conclusion sensitivity}
+
+Only 18 of 50 metric-family rows contained recoverable numerator and denominator counts. These rows were recoded at 60\%, 70\%, 75\%, 80\% and unanimous-only concordance; 32 qualitative rows were held fixed in full-map analyses. The 75\% threshold-only result differs from the primary 75\% codebook because it deliberately omits the material-subgroup heterogeneity guard.
+
+\begin{table*}[!t]
+\caption{Direction-coding sensitivity in the full evidence map. Counts are descriptive classifications, not estimates of frequency.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+Setting & \multicolumn{4}{c}{Metric-family rows} & \multicolumn{4}{c}{Mechanism rows} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & Worse & Better & Mixed & Unclear & Worse & Better & Mixed & Unclear \\
+\midrule
+Primary coding with heterogeneity guard & 31 & 1 & 9 & 9 & 21 & 1 & 6 & 9 \\
+60\% & 35 & 1 & 5 & 9 & 23 & 1 & 4 & 9 \\
+70\% & 33 & 1 & 7 & 9 & 22 & 1 & 5 & 9 \\
+75\% threshold only & 32 & 1 & 8 & 9 & 22 & 1 & 5 & 9 \\
+80\% & 31 & 1 & 9 & 9 & 21 & 1 & 6 & 9 \\
+Unanimous only & 25 & 1 & 15 & 9 & 17 & 1 & 10 & 9 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+The restricted explicit-author-conclusion-only subset contained 12 metric rows from nine mechanisms, all classified as worse. This is a selectively reported subset and cannot be used as a denominator. Treating all five direction disagreements as unclear yielded 17 worse, one better, six mixed and 13 unclear mechanism rows. Full inputs and reaggregation rules are in Supplementary Tables S7 and S8.
+
+\subsection{Domain-level evaluation-design and reporting decision matrix}
+
+The revised manuscript reports five domains separately and does not calculate an overall credibility rating. The labels describe documented safeguards or information within each domain; they are not a validated risk-of-bias assessment. Code and source-data availability affect transparency only. Possible or unclear pretraining overlap is not equated with confirmed contamination.
+
+\begin{table*}[!t]
+\caption{Decision matrix for the five separate review-specific domains. Complete operational notes and study-level assignments are in Supplementary Tables S1 and S13.}
+\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.13\textwidth}p{0.20\textwidth}p{0.20\textwidth}p{0.20\textwidth}p{0.20\textwidth}@{}}
+\toprule
+Domain & Higher & Moderate & Low & Very low/insufficiently documented \\
+\midrule
+Training--test independence & Explicit target-unit separation with leakage audit, identical-target contrast or external validation & Holdout reported but residual similarity, support or target exposure incompletely audited; contextual test change & Random/partly random only, ambiguous target exposure or target-outcome use that weakens the claim & Reserved for no interpretable independent evaluation; not assigned because an independent quantitative test was required for inclusion \\
+Metric validity & Perturbation-specific effect, DEG, distribution or biological metrics with explicit level and safeguards & Multiple relevant metrics but incomplete sanity checks, gene-set detail or reference independence & Raw-state-dominated or weakly perturbation-specific metrics; important definition or aggregation ambiguity & Metric definition/calculation level too poorly documented to support the intended construct \\
+Uncertainty & Repeated seeds/splits/bootstrap with relevant dispersion or interval and target-level information & Some repeats or dispersion, but paired design-level uncertainty incomplete & Point estimates, unclear repeats or inappropriate substitution of cell-level variability & Reserved; not separately assigned in the frozen coding \\
+Transparency & Full report with auditable code/results/source data and locators & Sufficient report with partial code, supplement or data availability & Essential results, split details, code or source data unavailable or unconfirmed & Reserved; not separately assigned in the frozen coding \\
+Control/pretraining safeguards & Independent controls or explicit shared-control audit; no applicable response-model pretraining or documented overlap assessment & Partial control/pretraining assessment or mitigation with residual uncertainty & Shared-control issue unassessed, possible/unclear pretraining overlap or target-information dependence & Reserved; not separately assigned in the frozen coding \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\section{Independent quality-control review}
+
+The second reviewer assessed all 35 direction-synthesis studies, all 50 metric-family direction rows, all nine Strict numeric rows, bibliographic information for 151 studies and six fields in a random sample of 45 research-level-only studies. The random sample was generated by sorting SHA-256 hashes of \texttt{20260716|Study\_ID} and selecting the first 45 among 116 eligible research-level-only identifiers.
+
+\begin{table*}[!t]
+\caption{Selected field-specific agreement statistics.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrl@{}}
+\toprule
+Field & $n$ & Agreement & Cohen's $\kappa$ & Note \\
+\midrule
+Direction eligibility & 35 & 35/35 & Not estimable & No category variation \\
+Strict versus Contextual & 35 & 35/35 & 1.000 & Nominal unweighted $\kappa$ \\
+Metric-family direction & 50 & 45/50 & 0.827 & Four-category coding \\
+Strict numeric direction & 9 & 8/9 & 0.727 & Direction rather than exact count agreement \\
+Random split & 45 & 44/45 & 0.957 & Yes/No/Unclear \\
+Perturbation holdout & 45 & 45/45 & 1.000 & Yes/No/Unclear \\
+Donor holdout & 45 & 43/45 & 0.906 & Yes/No/Unclear \\
+Cell-context holdout & 45 & 44/45 & 0.962 & Yes/No/Unclear \\
+External validation & 45 & 44/45 & 0.962 & Yes/No/Unclear \\
+Simple baseline & 45 & 45/45 & 1.000 & Yes/No/Unclear \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+Fourteen definite disagreements were identified: five direction codes, one Strict numerical reconstruction, five design fields in four of the 45 sampled studies and three bibliographic fields; eligibility did not differ. All 14 final decisions accepted the second reviewer's coding because the adjudicated source showed fuller numerical results, explicit design text or definitive metadata. Before adjudication, the Strict map was four worse; after adjudication it was three worse and one mixed. The Contextual map changed from 14 worse, one better, five mixed and 13 unclear to 18 worse, one better, five mixed and nine unclear. These changes are reported to expose rather than conceal the effect of quality control. Supplementary Tables S5 and S8 retain original coding, reviewer coding, evidence, adjudication and the conservative disputed-as-unclear analysis.
+
+\section{Publication-year audit}
+
+\begin{table*}[!t]
+\caption{Included studies by publication year and status. The 2026 row covers 1 January--16 July only.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Year & Peer-reviewed journal/conference & Preprint/posted content & Total \\
+\midrule
+2019 & 1 & 0 & 1 \\
+2020 & 1 & 0 & 1 \\
+2021 & 0 & 0 & 0 \\
+2022 & 1 & 0 & 1 \\
+2023 & 4 & 0 & 4 \\
+2024 & 12 & 13 & 25 \\
+2025 & 25 & 25 & 50 \\
+2026 through 16 July & 12 & 57 & 69 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+The seven included studies from 2019--2023 were scGen, trVAE, scPreGAN, the dose-dependent chemical perturbation model of Kana et al., CPA, CellOT and GEARS. The early methods therefore were not absent from retrieval. The small early count reflects the narrower eligible outcome: prediction had to be evaluated against an independently observed post-perturbation transcriptomic target. For example, scAlign was excluded as joint data integration rather than prediction of an unobserved perturbation condition. Preprint-specific searches beginning in 2024 could nevertheless undercapture older unpublished preprints, which is retained as a limitation.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.88\textwidth]{FigS1_Publication_years.png}
+\caption{Publication year and status of the 151 included studies. Peer-reviewed journal and conference publications are combined. The 2026 bar includes records available through 16 July and represents a partial calendar year; it should not be interpreted as a full-year growth rate.}
+\label{fig:supp-years}
+\figalttext[Publication year and status]{Stacked bars show one included study in 2019, one in 2020, none in 2021, one in 2022, four in 2023, 25 in 2024, 50 in 2025 and 69 through 16 July 2026. Most 2026 records are preprints or posted content.}
+\end{figure*}
+
+\section{Dataset normalization and dependency sensitivity}
+
+Canonical normalization merged spelling and version variants for recurrent public resources. STATE was classified as a corpus-level dependency; residual named datasets and unresolved descriptions were retained rather than forced into a family. Across 151 studies, Norman occurred in 27, sci-Plex/Srivatsan in 23, Replogle in 22, Kang PBMC interferon in 19, Tahoe-100M in seven and LINCS/L1000 in six; 43 studies had no resolved dataset family. Among SWiM studies, the corresponding study/mechanism counts were 10/10, 9/11, 6/6, 5/5, 2/2 and 1/1.
+
+The primary any-use sensitivity removed every mechanism row that used the named family. Removing Norman excluded 10 rows and left 27; removing sci-Plex/Srivatsan excluded 11 and left 26; removing Replogle excluded six; Kang five; Tahoe-100M two; and LINCS/L1000 one. The only better-classified mechanism used sci-Plex3 and disappeared in the sci-Plex removal. No family removal converted the evidence map into a set of comparable paired effects, and the analysis was not recounted by dataset family. Exclusive-family removal results and row identifiers are provided in Supplementary Table S12.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.98\textwidth]{FigS2_Dataset_dependency.png}
+\caption{Dataset reuse and dependency in the review. (A) Frequency of recurrent dataset or corpus families across 151 included studies. STATE is labeled as a corpus-level dependency. (B) Study--dataset incidence map for the six recurrent families among the 35 SWiM studies; a study may connect to more than one family and blank cells do not imply absence of other datasets. (C) Descriptive leave-one-family-out mechanism classifications using any-use removal. These bars show sensitivity of the qualitative inventory and do not treat dataset families as independent votes.}
+\label{fig:supp-datasets}
+\figalttext[Dataset dependency summary]{Norman, sci-Plex, Replogle and Kang are repeatedly reused across included and SWiM studies. Removing one recurrent family changes the number and composition of direction rows, especially for Norman and sci-Plex, but does not create comparable paired evidence.}
+\end{figure*}
+
+\clearpage
+\onecolumn
+\section{Supplementary-data manifest}
+
+\begin{table}[H]
+\caption{Contents of \texttt{Supplementary\_Tables\_S1-S14.xlsx}.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lp{0.76\textwidth}@{}}
+\toprule
+Table & Contents \\
+\midrule
+S1 & Study-level coding for 151 independent studies; the revised workbook reports the five domains separately and omits an overall credibility field. \\
+S2 & Fifty study-by-mechanism-by-metric-family direction records. \\
+S3 & Thirty-seven study-by-mechanism results used in the qualitative map. \\
+S4 & Fifteen full-text exclusions and reasons. \\
+S5 & Complete disagreement-resolution and adjudication log. \\
+S6 & Database-specific search strategies, exact ACM targeted and broad-query treatment, counts and access status. \\
+S7 & Direction-threshold inputs, full-map sensitivity and explicit-author-conclusion subset. \\
+S8 & Second-reviewer agreement by field, pre/post-adjudication impact and disputed-as-unclear sensitivity. \\
+S9 & ACM query log, known-item recall and 100-record broad-query sample. \\
+S10 & Dataset-name normalization rules and study-level edges. \\
+S11 & SWiM study/mechanism dataset edges and family frequencies. \\
+S12 & Any-use and exclusive-family leave-one-family-out sensitivity. \\
+S13 & Explicit decision matrix for the five separate domain-level assessments. \\
+S14 & Publication year/status counts and the seven 2019--2023 included studies. \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Additional machine-readable files in the \texttt{supplementary\_data} directory report the record-level bibliographic audit, the manually reviewed metadata decisions, the complete author/year/identifier correction log and the corresponding manual resolution notes. These files document DOI and title verification, author-name restoration, version deduplication, publication-year decisions and manuscript--bibliography key matching.
+
+\section{Artificial intelligence-assisted tools}
+
+\SubmissionAIDisclosureSupplement
+
+\end{document}

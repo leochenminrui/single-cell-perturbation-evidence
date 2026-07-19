@@ -1,0 +1,6 @@
+"Phase","Date","Component","Result_count","Interpretation"
+"Frozen","2026-07-15","Broad main search","2446","Executed but not exported or screened"
+"Frozen","2026-07-16","Targeted search","49","Fully captured and screened"
+"Post hoc validation","2026-07-17","Broad query reproduction","2447","+1 temporal drift"
+"Post hoc validation","2026-07-17","Targeted query reproduction","49","Count reproduced; ACM_FT01 recalled"
+"Post hoc validation","2026-07-17","Broad recent-result sample","100","99 broad-only; no new eligible study"

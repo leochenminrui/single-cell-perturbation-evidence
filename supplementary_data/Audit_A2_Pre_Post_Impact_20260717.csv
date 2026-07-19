@@ -1,0 +1,9 @@
+﻿stage,panel,worse,better,mixed,unclear
+Pre-adjudication,Strict,4,0,0,0
+Post-adjudication,Strict,3,0,1,0
+Pre-adjudication,Contextual,14,1,5,13
+Post-adjudication,Contextual,18,1,5,9
+Pre-adjudication,Metric-family total,28,1,8,13
+Post-adjudication,Metric-family total,31,1,9,9
+Pre-adjudication,Mechanism total,18,1,5,13
+Post-adjudication,Mechanism total,21,1,6,9

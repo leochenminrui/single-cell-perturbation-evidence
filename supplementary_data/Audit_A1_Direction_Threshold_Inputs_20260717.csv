@@ -1,0 +1,19 @@
+﻿Direction_ID,Study_ID,Panel,Raw_n,Worse_n,Better_n,Worse_proportion,Better_proportion,Original_code,Heterogeneity_guard_note,code_60,code_70,code_75,code_80,code_100
+DIR-B6-CONTEXT-MMD,B6,Strict,14,12,2,0.8571428571428571,0.14285714285714285,↓,14个context方向汇总；140个配对bootstrap单位／280条两侧原始结果。bootstrap单位不作为独立研究投票。,↓,↓,↓,↓,↕
+DIR-B6-CONTEXT-L2,B6,Strict,11,10,1,0.9090909090909091,0.09090909090909091,↓,11个context方向汇总；110个配对bootstrap单位／220条两侧原始结果。bootstrap单位不作为独立研究投票。,↓,↓,↓,↓,↕
+DIR-B6-CONTEXT-PEARSON,B6,Strict,11,10,1,0.9090909090909091,0.09090909090909091,↓,11个context方向汇总；110个配对bootstrap单位／220条两侧原始结果。bootstrap单位不作为独立研究投票。,↓,↓,↓,↓,↕
+DIR-B9-BLOCK-MSE,B9,Strict,1728,1150,578,0.6655092592592593,0.33449074074074076,↕,"完整Source Data保留scGen/scPreGAN基线的1,728个配对单元（within-/across-batch与simulation setting）；1,150更差、578更好。配对单元仅用于审计，不作为独立研究投票。",↓,↕,↕,↕,↕
+DIR-B9-BLOCK-PEARSON,B9,Strict,1728,1270,458,0.7349537037037037,0.2650462962962963,↕,"完整Source Data的Strict基线子集共1,728个配对单元；1,270更差、458更好。存在模型/场景异质性，研究×机制×指标家族标记混合。",↓,↓,↕,↕,↕
+DIR-B9-BLOCK-R2,B9,Strict,1728,1150,578,0.6655092592592593,0.33449074074074076,↕,"完整Source Data的Strict基线子集共1,728个配对单元；1,150更差、578更好。存在模型/场景异质性，研究×机制×指标家族标记混合。",↓,↕,↕,↕,↕
+DIR-B12-LEAK-R2DEG,B12,Strict,10,10,0,1.0,0.0,↓,"每指标家族10个模型×split单元；1,000个配对药物单位／2,000条两侧结果行。药物与split属于研究内依赖结果，不作为独立研究投票。",↓,↓,↓,↓,↓
+DIR-B12-LEAK-R2ALL,B12,Strict,10,9,1,0.9,0.1,↓,"每指标家族10个模型×split单元；1,000个配对药物单位／2,000条两侧结果行。药物与split属于研究内依赖结果，不作为独立研究投票。",↓,↓,↓,↓,↕
+DIR-A8-CONTROL-CORR,A8,Strict,20,18,2,0.9,0.1,↓,20个dataset×method比较中18个下降、2个上升；最终只计A8一篇研究。,↓,↓,↓,↓,↕
+DIR-B8-COMBO-NMSE,B8,Contextual,2,2,0,1.0,0.0,↓,biolord 0.20→0.50；GEARS 0.28→0.53；两模型同向后汇总为B8一篇。,↓,↓,↓,↓,↓
+DIR-N23-DRUG-R2,N23,Contextual,2,0,2,0.0,1.0,↑,unseen compounds与unseen pathways两项点估计均高于random；仅作为研究级方向。,↑,↑,↑,↑,↑
+DIR-N26-DOSE-R2,N26,Contextual,4,3,1,0.75,0.25,↓,4个剂量中3个下降、1个上升；low均值0.9165、high均值0.8000。,↓,↓,↓,↕,↕
+DIR-C05-COVERAGE-RMSE,C05,Contextual,12,12,0,1.0,0.0,↓,12/12 model×task比较下降；最终只计C05一篇。,↓,↓,↓,↓,↓
+DIR-C05-COVERAGE-COS,C05,Contextual,12,10,2,0.8333333333333334,0.16666666666666666,↕,10/12下降、2/12改善；因模型/任务方向不完全一致，保守标记混合（以更差为主）。,↓,↓,↓,↓,↕
+DIR-C05-COVERAGE-AUROC,C05,Contextual,12,12,0,1.0,0.0,↓,12/12下降；研究层汇总。,↓,↓,↓,↓,↓
+DIR-C05-COVERAGE-RECALL,C05,Contextual,12,12,0,1.0,0.0,↓,12/12下降；研究层汇总。,↓,↓,↓,↓,↓
+DIR-C12-CELLLINE-R2,C12,Contextual,1,1,0,1.0,0.0,↓,研究报告约0.88→0.82；研究层一项。,↓,↓,↓,↓,↓
+DIR-RAFT066-SUPPORT-COMPOSITE,RAFT066,Contextual,2,2,0,1.0,0.0,↓,同一测试集各指标先协调方向；10个resampling seed缺少配对协方差，不按seed投票。,↓,↓,↓,↓,↓

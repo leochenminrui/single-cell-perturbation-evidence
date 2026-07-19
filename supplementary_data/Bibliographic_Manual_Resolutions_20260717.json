@@ -1,0 +1,14 @@
+{
+  "lotfollahi2019scgen": "Removed as an exact duplicate of included studyB1 (same DOI and title); the Introduction citation was redirected to studyB1.",
+  "studyB1": "Retained as the canonical scGen study record because it is the included-study identifier used in the review dataset.",
+  "studyACMFT01": "Accepted 2024 from the ACM/Crossref proceedings record; the source workbook year 2025 was corrected.",
+  "studyN14": "Retained 2024 as the first online-publication year after checking the Elsevier record; Crossref exposes only the 2025 issue date.",
+  "studyN15": "Retained 2025 as the first online-publication year after checking the Elsevier record; Crossref exposes only the 2026 issue date.",
+  "studyRAFT005": "Accepted 2025 from the arXiv first-publication date and identifier 2508.02276.",
+  "studyRAFT010": "Accepted 2025 from the arXiv first-publication date and identifier 2506.21107.",
+  "studyRAFT012": "Accepted 2025 from the arXiv first-publication date and identifier 2510.13018.",
+  "studyRAFT024": "Accepted 2026 from the Springer online-publication date; the assigned print-volume year is 2027.",
+  "studyRAFT034": "Accepted 2025 from the arXiv first-publication date and identifier 2512.00306.",
+  "studyRAFT064": "Accepted 2025 from the arXiv first-publication date and identifier 2505.18150.",
+  "studyRAFT085": "Accepted 2024 from the bioRxiv DOI date; the source workbook year 2025 was corrected."
+}

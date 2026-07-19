@@ -1,0 +1,14 @@
+﻿Setting,Family,Exclusion_rule,Removed_mechanism_rows,Remaining_mechanism_rows,Total_worse,Total_better,Total_mixed,Total_unclear,Strict_worse,Strict_better,Strict_mixed,Strict_unclear,Contextual_worse,Contextual_better,Contextual_mixed,Contextual_unclear,Removed_rows
+All mechanism rows,None,None,0,37,21,1,6,9,3,0,1,0,18,1,5,9,
+Remove Norman 2019 combinatorial Perturb-seq,Norman 2019 combinatorial Perturb-seq,Any-use removal,10,27,13,1,5,8,2,0,1,0,11,1,4,8,A8|指标参照独立性／共享control偏倚; A4|组合扰动新颖度; A11|未见干预／扰动身份; B8|组合扰动新颖度; N1|训练支持覆盖度; N18|组合成分可见性; B7|组合扰动新颖度; N19|组合扰动新颖度; C10|低监督支持量; RAFT073|组合扰动成分可见性
+Remove Norman 2019 combinatorial Perturb-seq,Norman 2019 combinatorial Perturb-seq,Exclusive-family removal,6,31,16,1,6,8,3,0,1,0,13,1,5,8,A4|组合扰动新颖度; B8|组合扰动新颖度; N18|组合成分可见性; B7|组合扰动新颖度; N19|组合扰动新颖度; RAFT073|组合扰动成分可见性
+Remove Replogle Perturb-seq,Replogle Perturb-seq,Any-use removal,6,31,18,1,4,8,2,0,1,0,16,1,3,8,A8|指标参照独立性／共享control偏倚; A11|未见干预／扰动身份; C05|训练支持覆盖度; N21|分布外outlier split; N29|跨细胞类型泛化; SCOPUS_FT05|扰动身份留出／目标结果校准
+Remove Replogle Perturb-seq,Replogle Perturb-seq,Exclusive-family removal,2,35,20,1,5,9,3,0,1,0,17,1,4,9,N21|分布外outlier split; SCOPUS_FT05|扰动身份留出／目标结果校准
+Remove Kang PBMC IFN,Kang PBMC IFN,Any-use removal,5,32,18,1,4,9,2,0,1,0,16,1,3,9,B6|供体／物种／细胞环境留出; A3|未见细胞环境; A9|目标域暴露; N4|目标cell-type control暴露; N11/C07|context分布留出
+Remove Kang PBMC IFN,Kang PBMC IFN,Exclusive-family removal,1,36,21,1,5,9,3,0,1,0,18,1,4,9,N4|目标cell-type control暴露
+Remove sci-Plex / Srivatsan,sci-Plex / Srivatsan,Any-use removal,11,26,17,0,4,5,3,0,1,0,14,0,3,5,A3|未见细胞环境; A9|目标域暴露; B13|未见细胞类型; N1|训练支持覆盖度; N23|未见药物／通路; N26|剂量condition留出; C12|未见cell line／目标域暴露; B5|未见药物; B5|未见剂量／时间; B5|未见细胞环境／物种; N22|目标cell type zero-shot
+Remove sci-Plex / Srivatsan,sci-Plex / Srivatsan,Exclusive-family removal,6,31,18,0,6,7,3,0,1,0,15,0,5,7,B13|未见细胞类型; N23|未见药物／通路; N26|剂量condition留出; C12|未见cell line／目标域暴露; B5|未见药物; B5|未见剂量／时间
+Remove LINCS / L1000,LINCS / L1000,Any-use removal,1,36,20,1,6,9,2,0,1,0,18,1,5,9,B12|化学近重复／立体异构体泄漏
+Remove LINCS / L1000,LINCS / L1000,Exclusive-family removal,1,36,20,1,6,9,2,0,1,0,18,1,5,9,B12|化学近重复／立体异构体泄漏
+Remove Tahoe-100M,Tahoe-100M,Any-use removal,2,35,19,1,6,9,3,0,1,0,16,1,5,9,C13|OOD难度梯度; N33|目标域适配／训练context覆盖
+Remove Tahoe-100M,Tahoe-100M,Exclusive-family removal,1,36,20,1,6,9,3,0,1,0,17,1,5,9,N33|目标域适配／训练context覆盖

@@ -1,0 +1,14 @@
+﻿field,n,agreement_n,agreement_pct,cohen_kappa,note
+Direction-synthesis eligibility,35,35,1.0,,All 35 were eligible in both reviews; kappa is not estimable because there is no category variation.
+Strict versus Contextual panel,35,35,1.0,1.0,Scope qualifications for B9 and A8 did not change the panel category.
+Metric-family direction code,50,45,0.9,0.8266296809986131,Nominal four-category kappa; five disagreements among 50 rows.
+Strict numeric-row direction,9,8,0.8888888888888888,0.7272727272727272,"Agreement refers to the direction code, not exact agreement on source-row labels or comparison counts."
+Random_split,45,44,0.9777777777777777,0.9572243346007603,"Nominal three-category coding: Yes, No, Unclear."
+Perturbation_holdout,45,45,1.0,1.0,"Nominal three-category coding: Yes, No, Unclear."
+Donor_holdout,45,43,0.9555555555555556,0.9056603773584907,"Nominal three-category coding: Yes, No, Unclear."
+Cell_context_holdout,45,44,0.9777777777777777,0.9624060150375939,"Nominal three-category coding: Yes, No, Unclear."
+External_validation,45,44,0.9777777777777777,0.962025316455696,"Nominal three-category coding: Yes, No, Unclear."
+Simple_baseline,45,45,1.0,1.0,"Nominal three-category coding: Yes, No, Unclear."
+First author,151,149,0.9867549668874173,,String-normalized agreement; corrections were RAFT047 and RAFT086.
+Publication year,151,150,0.9933774834437086,,One formal-version year correction (N17). Kappa is not useful because years are identifiers rather than repeated nominal ratings.
+DOI/URL,151,151,1.0,,All DOI/URL records were confirmed; kappa not estimable/useful because no alternative reviewer category was present.
