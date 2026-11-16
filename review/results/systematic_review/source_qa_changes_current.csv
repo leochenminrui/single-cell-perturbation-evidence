@@ -1,0 +1,57 @@
+Direction_ID,Field,Baseline_value,Corrected_value,QA_source
+REV8-B5-DIRECT_SINGLE_SUPPORT-r2de,Model_scope,chemCPA,chemCPA with fixed RDKit molecular fingerprints and learned perturbation network; not CPA categorical-dictionary model,core_evidence_qa.json
+REV8-B5-DIRECT_SINGLE_SUPPORT-r2de,Available_support,Other single-drug/combination measurements and chemical structure embeddings remain; all Panobinostat combinations excluded in both arms,Other measured drug responses and RDKit chemical fingerprints retained. Nine Panobinostat combinations held out in both arms; direct single-drug Panobinostat responses retained versus removed.,core_evidence_qa.json
+REV8-B5-DIRECT_SINGLE_SUPPORT-r2de,Evidence_locator,"PMC Results Fig4G, numberedP33–35","Original VOR Fig4E/G/H, Results chemCPA extension, Methods chemCPA andR2score; Fig4Gpixels independently inspected2026-10-09",core_evidence_qa.json
+REV8-B5-DIRECT_SINGLE_SUPPORT-r2de,Metric_name_or_level,DEG expression R²,Median coefficient of determination on DEG mean-expression profiles,core_evidence_qa.json
+REV8-B5-DIRECT_SINGLE_SUPPORT-r2de,Target_response_exposure,Not independently resolved beyond stated support/limitations,No test-combination responses in fitting as stated; retained chemical descriptors represent Panobinostat despite absence of direct response measurements. Feature-selection leakage was not independently excluded by this figure contrast.,core_evidence_qa.json
+REV8-B5-DIRECT_SINGLE_SUPPORT-r2de,Uncertainty_unit,Median across nine test combinations; no CI specified.,Median across nine combination test conditions within one A549screen; no paired uncertainty for the difference supplied,core_evidence_qa.json
+REV8-B5-DIRECT_SINGLE_SUPPORT-r2de,Direction_basis,Median .85 with direct-single support versus .38 without.,"Fig4GchemCPA median DEG R2 .85 with directsingle-drugsupport versus .38 without; same testcombinations and structuralpriors. CPAwithsupport is .81, not .85.",core_evidence_qa.json
+DIR-B5-DOSE-UNCLEAR,Model_scope,CPA/chemCPA,CPA for Fig2E dose/contextsplit grid; chemCPA only for separately identified Fig4D source-reused drug-exposure example,core_evidence_qa.json
+DIR-B5-DOSE-UNCLEAR,Available_support,Dose interpolation/extrapolation and held-out cell-line numbers change jointly in28splits.,"Fig2ECPA trains on remaining doses and cell-line conditions; doseheldout across one,two orthreecelllines. Fig4DchemCPA retainschemicalfingerprints; its publishedno-drug arm reuses Hetzel2022results.",core_evidence_qa.json
+DIR-B5-DOSE-UNCLEAR,Direction_basis,Retain one study-by-mechanism-by-metric-family record; missing figure rows and task counts are not separate votes. Intermediate vs highest-dose tests change targets. Fig4D prose on low-dose inclusion is ambiguous; numeric direction remains Unclear without original paired dose arms. Appendix access failed.,Dose/cell-line partitions change supported and tested conditions. Thecomplete28splitnumericgrid wasnotrecovered; Fig4Duses partlysecondaryresults. Do not pool this as a fixedtargetdirectcomponentbenefit.,core_evidence_qa.json
+DIR-B5-CONTEXT-UNCLEAR,Model_scope,CPA/chemCPA,CPA (notchemCPA) in Fig2E,core_evidence_qa.json
+DIR-B5-CONTEXT-UNCLEAR,Available_support,Inherited arm description: Seen cell context versus Unseen cell context/species. Additional training exposure not independently reverified.,CPAtrainedondrug-dose observations inothercelllines/doses; targetdrug-dose populationsvary across28splits.,core_evidence_qa.json
+DIR-B5-CONTEXT-UNCLEAR,Direction_basis,Retain one study-by-mechanism-by-metric-family record; missing figure rows and task counts are not separate votes. One/two/three held-out cell lines jointly change support and target context/dose; not a fixed-target information intervention. Source groups not pooled as one causal effect.,"Fig2Ecompares one,two orthreeheldoutcelllines/doseconditions; identities anddifficultyofevaluatedconditionschangetogether. No commonpairedcontextcausal effect recovered.",core_evidence_qa.json
+REV8-A2-CELLCYCLE-PCC,Available_support,Same prediction framework; different target-cell sample and reference alignment,"Models are trained and evaluated on original ReplogleRPE1 versus a downsampled dataset matching perturbed/controlcell-cycle proportions; same353testperturbationidentities, alteredcells andrefittedmodels.",core_evidence_qa.json
+REV8-A2-CELLCYCLE-PCC,Low_independence_design,Original Replogle RPE1 perturbed-cell sample,Train/evaluate on originalReplogleRPE1 cells,core_evidence_qa.json
+REV8-A2-CELLCYCLE-PCC,High_independence_design,Perturbed cells subsampled to approximate control phase proportions,Retrain/evaluate aftercell-cycle-matchedperturbedcellsubsampling,core_evidence_qa.json
+REV8-A2-CELLCYCLE-PCC,Evidence_locator,Results p1055; Supplementary Figs25-26,"Original SupplementaryFig26caption explicitlystatesmodelstrainedandevaluatedontwo datasetversions;same353targets,onerun",core_evidence_qa.json
+REV8-A2-CELLCYCLE-PCC20,Available_support,Same prediction framework; different target-cell sample and reference alignment,"Models are trained and evaluated on original ReplogleRPE1 versus a downsampled dataset matching perturbed/controlcell-cycle proportions; same353testperturbationidentities, alteredcells andrefittedmodels.",core_evidence_qa.json
+REV8-A2-CELLCYCLE-PCC20,Low_independence_design,Original Replogle RPE1 perturbed-cell sample,Train/evaluate on originalReplogleRPE1 cells,core_evidence_qa.json
+REV8-A2-CELLCYCLE-PCC20,High_independence_design,Perturbed cells subsampled to approximate control phase proportions,Retrain/evaluate aftercell-cycle-matchedperturbedcellsubsampling,core_evidence_qa.json
+REV8-A2-CELLCYCLE-PCC20,Evidence_locator,Results p1055; Supplementary Figs25-26,"Original SupplementaryFig26caption explicitlystatesmodelstrainedandevaluatedontwo datasetversions;same353targets,onerun",core_evidence_qa.json
+REV8-RAFT034-HOPS-deacc,Evidence_locator,Table4,Appendix B6.2 Table9; Methods3.4 and Results4.5 conditional prediction accuracy,noncore_evidence_qa.json
+REV8-RAFT034-HOPS-deacc,Report_version,arXiv2512.00306v1 (2025-12),"arXiv2512.00306v1,2025-11-29",noncore_evidence_qa.json
+REV8-RAFT034-HOPS-deacc,Design_class,Fixed targets; information changed,"Representation, endpoint, gene set or other conditions changed",noncore_evidence_qa.json
+REV8-RAFT034-HOPS-deacc,Design_class_basis,Original report and listed supplement/source data,"Queried identities fixed, but accuracy is conditional on answered queries and abstention can alter evaluated target set; not fixed evaluation observations",noncore_evidence_qa.json
+REV8-RAFT034-HOPS-deacc,Test_objects_identical,"Yes, within the stated original protocol",Queries fixed; answered/evaluated target subset not established identical,noncore_evidence_qa.json
+REV8-RAFT034-HOPS-deacc,Actual_read_utc,,2026-10-08T19:05:38.766990+00:00,noncore_evidence_qa.json
+REV8-RAFT034-HOPS-deacc,Reader_type,,AI,noncore_evidence_qa.json
+REV8-RAFT034-HOPS-deacc,Source_SHA256,,{},noncore_evidence_qa.json
+REV8-RAFT034-EXAMPLES-deacc,Evidence_locator,Table5,Appendix B8 Table10: Response Rate On Retrieval-set Size Experiment,noncore_evidence_qa.json
+REV8-RAFT034-EXAMPLES-deacc,Report_version,arXiv2512.00306v1 (2025-12),"arXiv2512.00306v1,2025-11-29",noncore_evidence_qa.json
+REV8-RAFT034-EXAMPLES-deacc,Actual_read_utc,,2026-10-08T19:05:38.766992+00:00,noncore_evidence_qa.json
+REV8-RAFT034-EXAMPLES-deacc,Reader_type,,AI,noncore_evidence_qa.json
+REV8-RAFT034-EXAMPLES-deacc,Source_SHA256,,{},noncore_evidence_qa.json
+REV8-RAFT034-AUC-ranking,Evidence_locator,Tables6–7; Results4,Main Table3; Results4.4; AppendixB1.3 AUROC/AUPRC definitions,noncore_evidence_qa.json
+REV8-RAFT034-AUC-ranking,Report_version,arXiv2512.00306v1 (2025-12),"arXiv2512.00306v1,2025-11-29",noncore_evidence_qa.json
+REV8-RAFT034-AUC-ranking,Actual_read_utc,,2026-10-08T19:05:38.766995+00:00,noncore_evidence_qa.json
+REV8-RAFT034-AUC-ranking,Reader_type,,AI,noncore_evidence_qa.json
+REV8-RAFT034-AUC-ranking,Source_SHA256,,{},noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-deacc,Evidence_locator,Tables1/3/8; Methods3,Main Tables1/2; AppendixB4 Table8; Methods3.4,noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-deacc,Report_version,arXiv2512.00306v1 (2025-12),"arXiv2512.00306v1,2025-11-29",noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-deacc,Actual_read_utc,,2026-10-08T19:05:38.766997+00:00,noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-deacc,Reader_type,,AI,noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-deacc,Source_SHA256,,{},noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-diracc,Evidence_locator,Tables1/3/8; Methods3,Main Tables1/2; AppendixB4 Table8; Methods3.4,noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-diracc,Report_version,arXiv2512.00306v1 (2025-12),"arXiv2512.00306v1,2025-11-29",noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-diracc,Actual_read_utc,,2026-10-08T19:05:38.766998+00:00,noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-diracc,Reader_type,,AI,noncore_evidence_qa.json
+REV8-RAFT034-BIOCONTEXT-diracc,Source_SHA256,,{},noncore_evidence_qa.json
+CUR-SUP0391-10,Evidence_locator,Methods; 490 shared genes in RPE1/K562 transfer,Original unseen-cell-type transfer Results and Fig3;490 shared perturbations and3144 overlapping expression genes in K562→RPE1,noncore_evidence_qa.json
+CUR-SUP0391-10,Actual_read_utc,,2026-10-08T19:06:50.762839+00:00,noncore_evidence_qa.json
+CUR-SUP0391-10,Reader_type,,AI,noncore_evidence_qa.json
+CUR-SUP0391-10,Source_SHA256,,{},noncore_evidence_qa.json
+REV8-SUP0005-ORACLE-DEGPREC,Dataset_scope,"Identical five-fold held-out perturbations; RPE1 267, K562 159, HCT116 199 curated strong knockdowns; separate GRN-scPerturbSim replicate1 synthetic benchmark","Identical five-fold held-out perturbations within each experimental dataset: RPE1 267, K562 159, HCT116 199 curated strong knockdowns",comparison_source_context.json
+REV8-SUP0005-ORACLE-DEGPREC,Direction_basis,Results state Complete Graph models achieve high accuracy when true test predictor means are supplied but fail under propagation in all three real datasets; same pattern in simulation. Full curves of both frameworks and both DEG signs were not available to classify every declared subgroup.,Results state Complete Graph models achieve high accuracy when true test predictor means are supplied but fail under propagation in all three real datasets. Full curves of both frameworks and both DEG signs were not available to classify every declared subgroup.,comparison_source_context.json
+REV8-SUP0005-ORACLE-DEGPREC,Simulation_context,,The source separately reports an analogous GRN-scPerturbSim replicate 1 synthetic benchmark; retained as methodological context and excluded from the experimental-source count.,comparison_source_context.json

@@ -1,0 +1,27 @@
+{
+  "dataset": "tian",
+  "started_utc": "2026-10-09T04:54:52.530778+00:00",
+  "completed_utc": "2026-10-09T04:55:05.078163+00:00",
+  "plan_sha256": "7c216566204c873269c7e58ecf3a78ca4ca14f31b098dc5ca0c4a33084c534e3",
+  "script_sha256": "572c09ef6c234176edbcd15a3cc80a51276a97b0fec923cfaa171dcfd715f072",
+  "original_observation_max_error": 8.881784197001252e-15,
+  "raw_source_sha256": "0f9f8845a77861025175242a8f4e67ff3c3b40ac997a9955ff5accb309e6760f",
+  "fixed_prediction_sha256": "a71f6a23573722d0099f5f2a77a5bf7295ded84e78ed97d12be7e8f3c36f6f93",
+  "inputs": {
+    "selected_cells": 4431,
+    "training_controls": 108,
+    "target_cells": 4323,
+    "genes": 2000
+  },
+  "source_roles": "Only test-target cells and frozen training controls were loaded. Original model predictions, genes and training choices are not changed.",
+  "outputs": {
+    "summary.csv": "6bfb0dfaeec95f0b53ee7f4eac7cf261349e9c104227090dfadf8f4e6aa7b224",
+    "input_identity_arrays.npz": "025dc4d84540012c51a7e1f6ebec6ff2cfdc74f902827e2f9d2ab356ca16c160",
+    "target_results.csv": "8af1bce8e2f11fee5d7b740a53ad4341ab85e79af2b5759f4a6cc5be04af2168",
+    "reciprocal_averaged_draws.csv": "62100864efcc3a8b2c3a281259267f170e7c5fb9e647b8ef6b57adec852543df",
+    "sampling_indices.npz": "6a8965065ff2f1a906b4a5e6cc77ab94d52bd1659d9d066e3947616e768f1a5f",
+    "contrasts.csv": "079ff44c1ad7707c09923b804c64165fffb8f394572cb0b10817e40ab46099ec",
+    "draw_results.csv": "b8d2fa68f80dd797322ce84ff161ededc67ae745cab9e340c344dc1b8b85afec",
+    "normalized_selected_panel.npz": "64e1d5d8269d5a9953adfb352e2eabba74fb379f16f050abbecbfb3a0940c9de"
+  }
+}

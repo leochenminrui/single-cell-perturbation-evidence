@@ -1,0 +1,35 @@
+{
+  "targets": [
+    "ZC3HAV1_CEBPE",
+    "MAP2K3_ELMSAN1",
+    "ETS2_CNN1",
+    "JUN_CEBPB",
+    "FOXA3_FOXA1",
+    "BCL2L11_BAK1",
+    "ETS2_MAP7D1",
+    "CDKN1C_CDKN1A",
+    "SET_KLF1",
+    "RHOXF2_SET",
+    "FOXA1_HOXB9",
+    "SAMD1_ZBTB1",
+    "AHR_FEV",
+    "CBL_UBASH3B",
+    "CEBPB_CEBPA",
+    "DUSP9_IGDCC3",
+    "PTPN12_UBASH3A",
+    "ZBTB10_ELMSAN1",
+    "ETS2_IGDCC3",
+    "SET_CEBPE",
+    "KLF1_FOXA1",
+    "FOXA3_HOXB9",
+    "FOXF1_FOXL2"
+  ],
+  "excluded": [
+    "C3orf72_FOXL2",
+    "SGK1_S1PR2",
+    "KIF18B_KIF2C",
+    "TMSB4X_BAK1"
+  ],
+  "criterion": "Both components occur in at least one retained training double perturbation; no performance-dependent selection.",
+  "scope_amendment_sha256": "b5e1d8ddd172ce775f1118eb3df3fe8021bb634dc74c37ed0dda4fd0a65d14f2"
+}

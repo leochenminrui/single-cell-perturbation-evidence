@@ -1,0 +1,1362 @@
+{
+  "2": {
+    "decision": "Include",
+    "reason": "Independent genetic transcriptome forecasting from preperturbation input",
+    "source_locator": "P14; Methods genetic task",
+    "evaluation_families": "Norman 2019 combinatorial Perturb-seq",
+    "task": "Unseen combinations",
+    "comparison_note": "Seen-component categories; eligible contextual comparison, direction not numerically recovered",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "5": {
+    "decision": "Include",
+    "reason": "CausalGRN predicts measured held-out knockdown responses, beyond edge inference",
+    "source_locator": "Fig.4; P11,P31; Methods",
+    "evaluation_families": "Replogle Perturb-seq",
+    "task": "Unseen perturbation identities",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "6": {
+    "decision": "Exclude",
+    "reason": "Boolean gene-activity and qualitative phenotype/trajectory agreement; no quantitative independent genome-wide intervention-response test located",
+    "source_locator": "IGNITE results Figs2–7; P80,P92",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "34": {
+    "decision": "Include",
+    "reason": "Held-out condition/cell-type counterfactual expression tests",
+    "source_locator": "CellDISECT counterfactual Results/Methods",
+    "evaluation_families": "Kang PBMC IFN",
+    "task": "Cell context transfer",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "44": {
+    "decision": "Unresolved eligibility",
+    "reason": "IDEA time-series evaluation is described separately from single-cell pretraining; resolution of the experimental response assay requires confirmation",
+    "source_locator": "P48,P62–64",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "45": {
+    "decision": "Exclude",
+    "reason": "Latent interpolation and reprogramming master-regulator analysis; no independently evaluated post-intervention forecast located",
+    "source_locator": "scVAEDer Results P12,P20",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "53": {
+    "decision": "Include",
+    "reason": "Control-to-treated distribution prediction on held-out contexts and donors",
+    "source_locator": "DELPHAI Results P5-P6, Methods P9-P11",
+    "evaluation_families": "Kang PBMC IFN; OpenProblems PBMC drug screen; multiple scPerturBench families",
+    "task": "Cell context / donor transfer",
+    "comparison_note": "i.i.d. versus OOD arm available; pooled direction requires metric-specific extraction",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "62": {
+    "decision": "Exclude",
+    "reason": "Counterfactual demonstration swaps organism embeddings in observed atlases; no experimental intervention-response prediction test",
+    "source_locator": "scPRINT-2 Fig.4E-F; P59,P62",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "67": {
+    "decision": "Include",
+    "reason": "Held-out timepoint expression prediction in TGF-beta-induced EMT experiment",
+    "source_locator": "ARTEMIS Table1; Methods P26",
+    "evaluation_families": "Cook EMT TGF-beta",
+    "task": "Dose / time",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "69": {
+    "decision": "Include",
+    "reason": "Held-out genetic effect prediction under pretraining ablations",
+    "source_locator": "Fig.2; P9-P11",
+    "evaluation_families": "Adamson Perturb-seq; Norman 2019 combinatorial Perturb-seq",
+    "task": "Unseen perturbation identities",
+    "comparison_note": "Pretraining scale intervention; source reports weak/inconsistent benefit, not counted as target-support contrast",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "79": {
+    "decision": "Exclude",
+    "reason": "Forecasting developmental timepoints without an experimentally evaluated intervention response; virtual perturbations are not independently tested",
+    "source_locator": "scNODE Table1 and Results; P23-P25",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "91": {
+    "decision": "Exclude",
+    "reason": "Temporal fate/velocity and GRN modeling; held-out developmental expression is not independent intervention-response validation",
+    "source_locator": "GRNvelo Results pancreatic differentiation and virtual perturbation sections",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "97": {
+    "decision": "Include",
+    "reason": "Single-cell-derived pseudobulk with held-out cell-type perturbation effect validation",
+    "source_locator": "BuDDI Results pseudobulk counterfactual tests",
+    "evaluation_families": "Kang PBMC IFN",
+    "task": "Cell context transfer",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "110": {
+    "decision": "Unresolved eligibility",
+    "reason": "Experimental DEG response ranking from external/control networks is present, but alpha selected against evaluated AUROCs and separate final test are not established",
+    "source_locator": "P25–28; restart-weight analysis",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "10": {
+    "decision": "Include",
+    "reason": "Transcriptomic perturbation test on independent GEARS-style splits, six runs",
+    "source_locator": "Fig.5/P36-P38",
+    "evaluation_families": "Adamson Perturb-seq; Norman 2019 combinatorial Perturb-seq",
+    "task": "Genetic perturbation forecasting",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "126": {
+    "decision": "Include",
+    "reason": "Zero-shot KO response validated against independent mouse embryonic KO scRNA-seq; DEG precision evaluated",
+    "source_locator": "Fig.4/P28,P32",
+    "evaluation_families": "Mouse embryo six-genotype KO screen",
+    "task": "Unseen genetic perturbations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "129": {
+    "decision": "Exclude",
+    "reason": "Experimental perturbation output is chromatin accessibility, not transcriptomic response",
+    "source_locator": "P28",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "144": {
+    "decision": "Include",
+    "reason": "Decoded gene-expression perturbation effects tested against independent human CRISPR HSPC experiment",
+    "source_locator": "Fig.3; P18; Methods P65",
+    "evaluation_families": "Human HSPC CRISPR erythroid differentiation",
+    "task": "Genetic perturbations across trajectories",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "147": {
+    "decision": "Include",
+    "reason": "Unperturbed query cells plus treated/control prompts predict independent donor-specific expression response",
+    "source_locator": "Fig.6D; Methods ICL; P53",
+    "evaluation_families": "DiseasePert-3M; PBMC10M Human Cytokine Dictionary",
+    "task": "Cell context / donor transfer",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "149": {
+    "decision": "Include",
+    "reason": "Held-out genes evaluated for transcriptomic log-fold-change forecast from gene/context embeddings",
+    "source_locator": "Results genetic task; P6,P12,P32",
+    "evaluation_families": "Replogle Perturb-seq",
+    "task": "Unseen genetic perturbations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "151": {
+    "decision": "Exclude",
+    "reason": "Age classifier and virtual editing; no independent experimental intervention-response test",
+    "source_locator": "Methods age classification; P22-P25",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "158": {
+    "decision": "Exclude",
+    "reason": "Graph divergence scores and functional enrichment/edge inference, not evaluated expression forecast",
+    "source_locator": "GenKI workflow P6-P7, Methods P17",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "163": {
+    "decision": "Include",
+    "reason": "Expression at a held-out trametinib treatment timepoint compared with measured single cells",
+    "source_locator": "Fig.4e; P32,P36",
+    "evaluation_families": "Trametinib time-course screen",
+    "task": "Dose / time",
+    "comparison_note": "Selected interpolation timestep manually; uncertainty and selection independence limited",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "178": {
+    "decision": "Include",
+    "reason": "kNN response profiles predict held-out perturbations using learned multimodal neighborhoods",
+    "source_locator": "Fig.3/P17",
+    "evaluation_families": "Experimental sources require family-level confirmation",
+    "task": "Unseen perturbation identities",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "181": {
+    "decision": "Exclude",
+    "reason": "Virtual perturbation effect prioritization without a quantitative independent experimental transcriptomic prediction test located",
+    "source_locator": "Perturbation analyses; P45",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "186": {
+    "decision": "Include",
+    "reason": "GEARS predicts independent held-out genetic response; supplied perturbation strength and feature selection require qualification",
+    "source_locator": "P24–25; Fig6",
+    "evaluation_families": "Norman; Replogle",
+    "task": "Unseen perturbations; combinations",
+    "comparison_note": "Test subset changes with perturbation-strength filter; interpretation qualified",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "188": {
+    "decision": "Exclude",
+    "reason": "Challenge outcome is cell-state composition rather than post-intervention expression",
+    "source_locator": "Challenges1–3; P19-P20,P31",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "196": {
+    "decision": "Exclude",
+    "reason": "RL reward and developmental gene enrichment evaluations; no independent experimental perturbation transcriptome test",
+    "source_locator": "DiRL Results P16-P24",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "203": {
+    "decision": "Exclude",
+    "reason": "Virtual perturbations interpreted through literature and state transitions, without quantitative independent response test",
+    "source_locator": "sc4D Fig.7/P23-P24",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "218": {
+    "decision": "Include",
+    "reason": "Held-out single/double perturbation expression tested over five splits",
+    "source_locator": "Fig.2h-i/P25-P26",
+    "evaluation_families": "Adamson Perturb-seq; Replogle Perturb-seq; Norman 2019 combinatorial Perturb-seq",
+    "task": "Unseen genetic perturbations/combinations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "220": {
+    "decision": "Exclude",
+    "reason": "Developmental fluorescence atlas/velocity reconstruction, not independent transcriptomic perturbation forecast",
+    "source_locator": "Data/Methods P7,P13",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "223": {
+    "decision": "Include",
+    "reason": "Control-cell conditional prediction on unseen gene and cell-type splits",
+    "source_locator": "Fig.2/P10-P11",
+    "evaluation_families": "Replogle Perturb-seq; H1; Nadig",
+    "task": "Unseen identities and context transfer",
+    "comparison_note": "Additional target-support and combination comparisons require extraction",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "226": {
+    "decision": "Include",
+    "reason": "Predicts DEG identities and directions of measured transcriptomic change for unseen interventions; outcome is not a cell-class label",
+    "source_locator": "P20,P39; Fig4c",
+    "evaluation_families": "Perturbase; experimental accessions unresolved",
+    "task": "Unseen identities; combinations; contexts",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "228": {
+    "decision": "Exclude",
+    "reason": "scATAC-seq response prediction; no transcriptomic prediction endpoint located",
+    "source_locator": "EpiAgent methods and scope",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "230": {
+    "decision": "Include",
+    "reason": "Held-out perturbation expression forecasting, beyond the three-way gene-label task",
+    "source_locator": "P31; Fig5",
+    "evaluation_families": "Norman",
+    "task": "Unseen combinations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "255": {
+    "decision": "Include",
+    "reason": "Independent held-out T-cell combinations and context forecasts",
+    "source_locator": "Fig.3A-D; P14,P25,P31",
+    "evaluation_families": "gxe T-cell CRISPR singles/combination screens",
+    "task": "Unseen combinations and contexts",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "259": {
+    "decision": "Exclude",
+    "reason": "Evaluates regulatory link AUC; virtual response analyses lack independent expression prediction test",
+    "source_locator": "DynPerturb Methods P82; Fig.2",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "294": {
+    "decision": "Include",
+    "reason": "Independent held-out treatment distributions are predicted from controls and intervention context",
+    "source_locator": "P27; Methods; Extended Data",
+    "evaluation_families": "Norman; sci-Plex; PBMC10M; organoid cytokine experiments",
+    "task": "Unseen combinations; contexts",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "309": {
+    "decision": "Include",
+    "reason": "GEARS downstream expression prediction using interpretable input embeddings",
+    "source_locator": "Results iGEARS; P42",
+    "evaluation_families": "Norman",
+    "task": "Unseen perturbations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "364": {
+    "decision": "Include",
+    "reason": "Quantitative held-out experimental expression forecasting on calibrated metrics",
+    "source_locator": "Results comparison; Methods",
+    "evaluation_families": "Norman; Replogle; other Perturb-seq studies",
+    "task": "Unseen perturbations; metric comparison",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "372": {
+    "decision": "Include",
+    "reason": "Gradient-aware genetic response prediction evaluated on experimental Perturb-seq",
+    "source_locator": "Results GARM comparisons",
+    "evaluation_families": "Perturb-seq; exact accessions unresolved",
+    "task": "Unseen perturbations; contexts",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "391": {
+    "decision": "Include",
+    "reason": "Independent perturbation and cross-cell-line response tests across experimental datasets",
+    "source_locator": "Methods; 490 shared genes in RPE1/K562 transfer",
+    "evaluation_families": "Replogle; scPerturb collection",
+    "task": "Unseen perturbations; contexts",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "433": {
+    "decision": "Include",
+    "reason": "Forecasting from controls with 90:10 unique-intervention split stratified across contexts; separate tuning independence incompletely documented",
+    "source_locator": "P11,P13; Methods",
+    "evaluation_families": "scPerturb collection; individual evaluation accessions unresolved",
+    "task": "Unseen perturbations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "528": {
+    "decision": "Include",
+    "reason": "Independent single-gene intervention holdout, predicted post-perturbation expression and change correlations",
+    "source_locator": "P35–36",
+    "evaluation_families": "Adamson",
+    "task": "Unseen perturbations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "577": {
+    "decision": "Include",
+    "reason": "Predicts withheld treated cell types from controls; adversarial target exposure needs qualification",
+    "source_locator": "P5,P18,P23",
+    "evaluation_families": "Kang; Haber; LPS dendritic cells",
+    "task": "Unseen cell contexts",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "736": {
+    "decision": "Include",
+    "reason": "Paired baseline-to-cytokine-response forecasting with held-out donor/cytokine tasks",
+    "source_locator": "P33; Fig5",
+    "evaluation_families": "PBMC10M",
+    "task": "Unseen donors; cytokines; combinations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "753": {
+    "decision": "Include",
+    "reason": "Conditional expression generation for withheld stimulated PBMC cell types",
+    "source_locator": "Counterfactual PBMC experiment",
+    "evaluation_families": "Kang",
+    "task": "Unseen cell contexts",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "757": {
+    "decision": "Include",
+    "reason": "Predicts held-out combination distributions from controls using conditional transport",
+    "source_locator": "P58; Methods splits",
+    "evaluation_families": "Norman",
+    "task": "Unseen combinations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "760": {
+    "decision": "Include",
+    "reason": "Generative response model tested on held-out cells and combinations",
+    "source_locator": "P47,P56",
+    "evaluation_families": "Replogle; Norman",
+    "task": "Unseen combinations; support amount",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "761": {
+    "decision": "Include",
+    "reason": "Single-cell novel-drug expression prediction using sci-Plex3 experimental outcomes",
+    "source_locator": "P46; Fig6",
+    "evaluation_families": "sci-Plex",
+    "task": "Unseen compounds",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "763": {
+    "decision": "Include",
+    "reason": "Context embeddings from unperturbed input replace GEARS input for held-out genetic responses",
+    "source_locator": "P53; Fig4A; Appendix8.2",
+    "evaluation_families": "Norman",
+    "task": "Unseen combinations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "775": {
+    "decision": "Include",
+    "reason": "Predicts post-intervention expression using unperturbed input and genetic identity",
+    "source_locator": "P39",
+    "evaluation_families": "Adamson; Norman; Dixit",
+    "task": "Unseen perturbations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "800": {
+    "decision": "Include",
+    "reason": "Held-out temporal transcriptomic distributions under experimental EMT induction, alongside developmental datasets",
+    "source_locator": "P69,P71; Appendix C.4",
+    "evaluation_families": "EMT; other time-series datasets",
+    "task": "Unseen response times",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "817": {
+    "decision": "Include",
+    "reason": "Independent genetic intervention forecasting; single and double-gene test categories",
+    "source_locator": "P22; Fig3",
+    "evaluation_families": "Adamson; Norman; in-house Perturb-seq",
+    "task": "Unseen combinations",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "988": {
+    "decision": "Include",
+    "reason": "Predicts held-out experimental drug/genetic responses; training-source ablation evaluated on Adamson",
+    "source_locator": "P28,P39–40",
+    "evaluation_families": "sci-Plex; Adamson; Norman; Replogle training",
+    "task": "Unseen perturbations; contexts; training support",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "936": {
+    "decision": "Include",
+    "reason": "Predicts expression for unseen drugs and cross-context responses with separate sci-Plex test evaluation",
+    "source_locator": "PDF Table1–2; experimental protocol",
+    "evaluation_families": "sci-Plex",
+    "task": "Unseen compounds; contexts",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "332": {
+    "decision": "Exclude",
+    "reason": "Inverse target recommendation from a requested state transition, not forward transcriptomic response prediction",
+    "source_locator": "P1; TwinBench definition",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "344": {
+    "decision": "Exclude",
+    "reason": "Perturbation validation concerns cell-fate proportions; measured expression tests are developmental interpolation",
+    "source_locator": "Intervention Results; fate validation",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "347": {
+    "decision": "Exclude",
+    "reason": "Tests perturbation embeddings and similarities, not forecast transcriptomic outcomes",
+    "source_locator": "P20",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "381": {
+    "decision": "Exclude",
+    "reason": "Therapy response and dependency endpoints; no independent transcriptomic response prediction",
+    "source_locator": "Response task definitions",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "384": {
+    "decision": "Exclude",
+    "reason": "Genetic perturbation tests evaluate fate/distribution in learned dynamics; independent expression test is developmental",
+    "source_locator": "Perturbation validation",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "389": {
+    "decision": "Exclude",
+    "reason": "Predicts perturbation identity from observed expression",
+    "source_locator": "Model target definition",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "483": {
+    "decision": "Exclude",
+    "reason": "Representation learning, annotation and integration without experimental response forecasting",
+    "source_locator": "P27–40",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "488": {
+    "decision": "Exclude",
+    "reason": "Ranks candidate genes by pathway activation/GSEA against observed DEG set, not predicted transcriptomic responses",
+    "source_locator": "P49–55",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "489": {
+    "decision": "Exclude",
+    "reason": "Ranks target genes using fitted/reconstructed outcomes; no separate intervention transcriptomic test located",
+    "source_locator": "P61–63",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "519": {
+    "decision": "Exclude",
+    "reason": "Developmental interpolation and gene perturbation simulation without independent experimental perturbation-expression test",
+    "source_locator": "P20–21; virtual perturbation section",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "551": {
+    "decision": "Exclude",
+    "reason": "Predicts latent collective variables using measured outcome expression in gene groups; no independent transcriptome generation test",
+    "source_locator": "P11–12,P18",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "587": {
+    "decision": "Exclude",
+    "reason": "Cell-state transition/drug target and classification outcomes; quantitative transcriptomic forecasting not demonstrated",
+    "source_locator": "State transition results; Extended figures",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "645": {
+    "decision": "Exclude",
+    "reason": "Experimental KO validation concerns fate proportions and GRN targets rather than a quantitative independent transcriptome prediction test",
+    "source_locator": "P43; Fig7",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "758": {
+    "decision": "Exclude",
+    "reason": "I-MAE evaluates f(x)-x using observed held-out outcome x; response-independent generation not separated from reconstruction",
+    "source_locator": "P68",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "759": {
+    "decision": "Exclude",
+    "reason": "Predicts one expression variable from other observed outcome genes under interventions; not an independent outcome-cell transcriptomic forecast",
+    "source_locator": "Real-data task; Fig8",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "762": {
+    "decision": "Exclude",
+    "reason": "Experimental transcriptomic response prediction not present; benchmark applications are image translation",
+    "source_locator": "Experiments and Appendix",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "766": {
+    "decision": "Exclude",
+    "reason": "Predicts a second modality from the already observed perturbed outcome in the first modality",
+    "source_locator": "P26,P29",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "777": {
+    "decision": "Exclude",
+    "reason": "Theoretical extrapolation guarantees and synthetic demonstrations; no quantitative experimental transcriptomic prediction test",
+    "source_locator": "Experimental section; synthetic CPA",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "797": {
+    "decision": "Exclude",
+    "reason": "Cross-cell-type distribution regression in observational donors without an experimental intervention outcome",
+    "source_locator": "Real-data section",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "808": {
+    "decision": "Exclude",
+    "reason": "Clinical response, endotype and representation outcomes; no independent transcriptomic perturbation forecasting test",
+    "source_locator": "Task table and benchmark definitions",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "815": {
+    "decision": "Exclude",
+    "reason": "Organoid species/time transfer explicitly has no treatment; perturbations are synthetic",
+    "source_locator": "P192",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "819": {
+    "decision": "Exclude",
+    "reason": "Perturbation embedding separability/probing rather than predicted transcriptomic response",
+    "source_locator": "Evaluation definitions",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "842": {
+    "decision": "Exclude",
+    "reason": "Quantification of measured perturbation effects, not held-out response forecasting",
+    "source_locator": "Method and applications",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "846": {
+    "decision": "Exclude",
+    "reason": "Estimates treatment effects from measured treated and control samples without a separate response-prediction test",
+    "source_locator": "P45,P68–69",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "979": {
+    "decision": "Exclude",
+    "reason": "Classifies/retrieves intervention identity from observed held-out outcome cells; no forecast response",
+    "source_locator": "P33,P40",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "986": {
+    "decision": "Exclude",
+    "reason": "Embedding interpretation and perturbation signatures, no independent transcriptomic response forecast",
+    "source_locator": "Applications and evaluation",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "1025": {
+    "decision": "Exclude",
+    "reason": "Tutorial applying D-SPIN to observed cytokine responses; no additional independent forecasting experiment",
+    "source_locator": "Case study and tutorial code",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "292": {
+    "decision": "Unresolved eligibility",
+    "reason": "Drug-response validation uses test-response DEG markers to define inputs/features; a separate test after that selection is not established",
+    "source_locator": "UNAGI Fig8o; P61",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "314": {
+    "decision": "Unresolved eligibility",
+    "reason": "Latent dimensions are chosen for cell-state manipulations; target-outcome involvement and independent final test cannot be separated from available protocol",
+    "source_locator": "OOD latent manipulation experiment",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "320": {
+    "decision": "Unresolved eligibility",
+    "reason": "CIPHER infers perturbation coefficients using observed response; unclear whether independent forecast results separate this calibration from testing",
+    "source_locator": "Bayesian coefficient inference and experimental Results",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "349": {
+    "decision": "Unresolved eligibility",
+    "reason": "sci-Plex task predicts drug dose from observed expression; Kaggle gene-expression task input provenance needs confirmation",
+    "source_locator": "P52–53; OpenProblems regression",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "362": {
+    "decision": "Unresolved eligibility",
+    "reason": "Bulk perturbation forecasting and single-cell generation coexist; single-cell experimental perturbation-specific test is not separable from available reporting",
+    "source_locator": "GEM-1 task definitions",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "380": {
+    "decision": "Unresolved eligibility",
+    "reason": "Hyperparameters selected by correlation on held-out temporal samples; no separate final test after selection is established",
+    "source_locator": "P13; Methods",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "396": {
+    "decision": "Unresolved eligibility",
+    "reason": "Dose-combination predictions evaluated primarily as myeloid-state assignment; independence of a quantitative transcriptomic prediction endpoint needs adjudication",
+    "source_locator": "P80; Fig7I",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "400": {
+    "decision": "Unresolved eligibility",
+    "reason": "Prediction evaluation emphasizes cell-state separation and gene retrieval; whether GEARS transcriptomic predictions form an eligible endpoint requires adjudication",
+    "source_locator": "P15,P48–49",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "403": {
+    "decision": "Unresolved eligibility",
+    "reason": "Benchmark includes perturbation modeling but source body does not identify a separately auditable transcriptomic result and test capsule",
+    "source_locator": "BioML-bench task definitions",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "408": {
+    "decision": "Unresolved eligibility",
+    "reason": "Time interpolation and regulatory effects coexist; forecast outcome independent of observed outcome cells is unclear for experimental perturbations",
+    "source_locator": "Temporal interpolation results",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "446": {
+    "decision": "Unresolved eligibility",
+    "reason": "Counterfactual expression generation uses held-out covariate combinations; whether outcome cells are used as encoder inputs is not resolved",
+    "source_locator": "Fig5 and OOD methodology",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "504": {
+    "decision": "Unresolved eligibility",
+    "reason": "RNA perturbation prediction is reported, but held-out outcome-cell encoder exposure is not separated from counterfactual generation",
+    "source_locator": "Fig4; test split description",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "765": {
+    "decision": "Unresolved eligibility",
+    "reason": "Unseen-intervention NLL is reported, but independent generative response prediction versus outcome-conditional likelihood evaluation needs adjudication",
+    "source_locator": "P97,P101",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "828": {
+    "decision": "Unresolved eligibility",
+    "reason": "Agent benchmark contains perturbation tasks; exact original experimental sources and outcome inputs need capsule-level adjudication",
+    "source_locator": "Task collection and perturbation dynamics",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "1006": {
+    "decision": "Unresolved eligibility",
+    "reason": "RPE1/K562 evaluation is quantitative but perturbation identity overlap and outcome-cell exposure across pretraining and cyclic tasks are unclear",
+    "source_locator": "PDF pp5–9",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "414": {
+    "decision": "Exclude",
+    "reason": "Research briefing/summary of CellOT rather than an original research report; adjacent Nature DOI differs from the original CellOT DOI",
+    "source_locator": "Nature page 10.1038/s41592-023-01968-y; original study B6 01969-x",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "826": {
+    "decision": "Linked existing",
+    "reason": "Same CellScientist workflow/report family as RAFT006; title expanded between versions",
+    "source_locator": "Model, author and task identity",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "RAFT006",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "390": {
+    "decision": "Linked candidate",
+    "reason": "CIPHER revised report of candidate SUP0320; same authors and framework",
+    "source_locator": "Author lists; CIPHER experiments",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "SUP0320",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "401": {
+    "decision": "Include",
+    "reason": "Independent intervention transcriptome forecasting verified in linked preprint; published page alone provides metadata/captions",
+    "source_locator": "SUP0464 P16; Online Methods4.5",
+    "evaluation_families": "Adamson; Norman",
+    "task": "Unseen combinations",
+    "comparison_note": "Seen-component categories, direction not aligned numerically",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "754": {
+    "decision": "Include",
+    "reason": "Controls-to-expression response prediction for novel drugs, with bulk pretraining ablation",
+    "source_locator": "P27; main experiments",
+    "evaluation_families": "sci-Plex; LINCS training",
+    "task": "Unseen compounds; pretraining support",
+    "comparison_note": "Bulk pretraining versus no pretraining; partial target support",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "868": {
+    "decision": "Exclude",
+    "reason": "Review article; no original eligible test",
+    "source_locator": "Publisher abstract",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "999": {
+    "decision": "Exclude",
+    "reason": "Predicts cell type/state labels and metabolic signatures rather than transcriptomic responses",
+    "source_locator": "Publisher abstract",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "326": {
+    "decision": "Awaiting source",
+    "reason": "Nature page contains metadata and data/figure material, not a complete Methods/Results body; relationship to xTrimoGene requires author/version confirmation",
+    "source_locator": "Retrieved Nature HTML; SUP0763 related model",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "3": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0003/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "82": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0082/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "96": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0096/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "187": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0187/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "206": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0206/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "219": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0219/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "240": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0240/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "250": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0250/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "260": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0260/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "270": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0270/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "275": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0275/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "557": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0557/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "631": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0631/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "897": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0897/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "916": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0916/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "946": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0946/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "964": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0964/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "965": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0965/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "966": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0966/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "970": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0970/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "972": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0972/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "982": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0982/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "984": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0984/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "997": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0997/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "998": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP0998/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "1004": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP1004/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "1009": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP1009/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "1014": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP1014/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "1020": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP1020/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  },
+  "1073": {
+    "decision": "Awaiting source",
+    "reason": "No readable complete primary Methods/Results obtained after DOI, Europe PMC and lawful open-access-location attempts; metadata/abstract does not establish fine-grained eligibility",
+    "source_locator": "sources/SUP1073/manifest.json",
+    "evaluation_families": "",
+    "task": "",
+    "comparison_note": "No eligible within-study design contrast extracted",
+    "adjudicator": "Codex-assisted source review; independent human review pending",
+    "date": "2026-09-30"
+  }
+}

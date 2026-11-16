@@ -1,0 +1,49 @@
+{
+  "checked_utc": "2026-10-09T07:36:53.877671+00:00",
+  "status": "passed",
+  "scope": "Read-only integration audit, no model fit, no prior S3 audit or legacy evidence rebuild",
+  "counts": {
+    "C4": 1031,
+    "C3": 481,
+    "threshold": 237,
+    "new_metric_IDs": 79
+  },
+  "own_new_metrics_checked": 39,
+  "own_existing_record_updates_checked": 8,
+  "own_complete_threshold_blocks_checked": 19,
+  "threshold_semantics_verified": "Primary Guarded_code preserves all opposing source-defined strata as Mixed. code_60..code_100 intentionally remove the guard and apply count-only thresholds. S1 sections/direction_rules.tex explicitly states both changes.",
+  "own_finite_candidate_locations": 62,
+  "Nicol_scope_unresolved_preserved": true,
+  "No_whole_report_certification": true,
+  "C33": {
+    "all_original_means_preserved": true,
+    "rows": 40,
+    "methods": 5,
+    "positive_budgets": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      80
+    ],
+    "zero_reference_unrecovered": true,
+    "no_common_cross_model_target_claim": true,
+    "original_red_rows_excluded": 20
+  },
+  "errors": [],
+  "C11_count_sync_needed": [],
+  "C16_metric_specific_missingness_labels_needed": [],
+  "exact_normalized_duplicate_comparisons": [],
+  "other_proposal_review": "Read all40 other new C4 rows for task/metric/arm/direction semantics; no exact metric/arm duplicate. IterPert acquisition opposite-direction fraction Lower differs from other Higher endpoints and is retained; whole source evidence was not reread in this integration audit.",
+  "file_hashes": {
+    "comparisons_current.csv": "009b53b71f468fe7cb4c5cf61323c09381e4fe442f884438e170da4208e49742",
+    "mechanisms_current.csv": "7a3016ffc40685b765981c84b0569a6080ef9089026c6f481a0c23281cabbbe4",
+    "threshold_inputs_current.csv": "06d46b1ae2acd8fc400b157880204f6d686b8d3fff83afbea25c9606a96103c4",
+    "comparison_extraction_status_current.csv": "a0fdbabd8c528b74c34060e5e8938f8da5eaf1f30e6eded30ec119c9c1052a33",
+    "scoped_source_location_dispositions_current.csv": "5c96a6173c06dfc807e10fd5080fc9530f755e6512e503085d12237e366ceeba",
+    "cellflow_fixed_target_positive_budget_means.csv": "5f69fc72ba1c8d05e6d03b4a692ff75dff2bd3d13fe582e0aef05105968fbb7b"
+  }
+}

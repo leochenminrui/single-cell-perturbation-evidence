@@ -1,0 +1,5 @@
+Recovery_class,Records,Current_evidence,Interpretive_limit
+Original item-level decisions retained,152 historically retained report records; 16 report-level eligibility exclusions,S20 report-to-study/version map and S4 exclusion ledger,Does not recover every earlier duplicate or title/abstract exclusion.
+Mapping reconstructed from retained records,152 retained reports mapped to 151 candidate studies,S20 plus dated A12 and C14/RAFT070 adjudication records,Current revision classification is 150 confirmed eligible studies and one awaiting classification.
+Revision-stage re-evaluation,37-record targeted OpenAlex set; N6 and N34 source checks,S6/S9/S22 and Revision_Eligibility_Status_151.csv,Re-evaluation is not presented as recovery of original screening decisions.
+Not recoverable at item level,"702 duplicate/version removals; 2,095 title/abstract exclusions",Aggregate counts and surviving logs only,Individual decisions and the associated false-negative risk cannot be fully replayed.

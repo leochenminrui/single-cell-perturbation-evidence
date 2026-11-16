@@ -1,0 +1,1896 @@
+{
+  "actual_utc": "2026-10-09T06:55:16.429127+00:00",
+  "source": "results/systematic_review/comparisons_current.csv",
+  "fields": [
+    "Title",
+    "Independence_mechanism",
+    "Metric_family",
+    "Evidence_locator",
+    "Rationale",
+    "Available_support"
+  ],
+  "rules": {
+    "acquisition": "acquisit|active learning|experimental design|support.?composition|budget.?allocation|farthest.?point|selection.*(?:response|perturbation)",
+    "composition": "(?:combination|dose).*(?:support|training|response|predict)|cell.?state proportion",
+    "downstream": "downstream|drug.?sensitiv|phenocopy|phenotyp.*(?:retriev|predict)"
+  },
+  "purpose": "Candidate finding only; not a substitute for source reading or proof of complete library coverage",
+  "hits": [
+    {
+      "question": "composition",
+      "study_id": "A4",
+      "comparison_id": "DIR-A4-COMBO-MULTI",
+      "title": "A Systematic Comparison of Single-Cell Perturbation Response Prediction Models",
+      "source_locator": "v2 Results Task 2, Fig. 3a-b; passages P25-P28; Methods P56"
+    },
+    {
+      "question": "composition",
+      "study_id": "B8",
+      "comparison_id": "DIR-B8-COMBO-NMSE",
+      "title": "Disentanglement of single-cell data with biolord",
+      "source_locator": "PMC ResultsP11; ExtendedData2; Supplementary Note3"
+    },
+    {
+      "question": "composition",
+      "study_id": "N26",
+      "comparison_id": "DIR-N26-DOSE-R2",
+      "title": "Conditional Monge Gap enables generalizable single-cell perturbation modelling",
+      "source_locator": "Nature Machine Intelligence Table1; Results Dose generalization P21; Methods IS/OOS P51; primary_0.html and table1.html with request/hash manifests"
+    },
+    {
+      "question": "downstream",
+      "study_id": "C05",
+      "comparison_id": "DIR-C05-COVERAGE-RMSE",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv; evidence/verification/statistical_checks/C05_supportset_ablation_agg.csv; royerlab/tfm-perturbation commit 3e04fcfd064f2483539bdea3fae4401d680662e8; eligible report v2 Appendix G.1, Table 11; evidence/literature/source_retrieval/passages/C05.txt P159-P165"
+    },
+    {
+      "question": "downstream",
+      "study_id": "C05",
+      "comparison_id": "DIR-C05-COVERAGE-COS",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv; evidence/verification/statistical_checks/C05_supportset_ablation_agg.csv; royerlab/tfm-perturbation commit 3e04fcfd064f2483539bdea3fae4401d680662e8; eligible report v2 Appendix G.1, Table 11; evidence/literature/source_retrieval/passages/C05.txt P159-P165"
+    },
+    {
+      "question": "downstream",
+      "study_id": "C05",
+      "comparison_id": "DIR-C05-COVERAGE-AUROC",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv; evidence/verification/statistical_checks/C05_supportset_ablation_agg.csv; royerlab/tfm-perturbation commit 3e04fcfd064f2483539bdea3fae4401d680662e8; eligible report v2 Appendix G.1, Table 11; evidence/literature/source_retrieval/passages/C05.txt P159-P165"
+    },
+    {
+      "question": "downstream",
+      "study_id": "C05",
+      "comparison_id": "DIR-C05-COVERAGE-RECALL",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv; evidence/verification/statistical_checks/C05_supportset_ablation_agg.csv; royerlab/tfm-perturbation commit 3e04fcfd064f2483539bdea3fae4401d680662e8; eligible report v2 Appendix G.1, Table 11; evidence/literature/source_retrieval/passages/C05.txt P159-P165"
+    },
+    {
+      "question": "composition",
+      "study_id": "B7",
+      "comparison_id": "DIR-B7-COMBO-UNCLEAR",
+      "title": "Predicting transcriptional outcomes of novel multigene perturbations with GEARS",
+      "source_locator": "GEARS Methods; Fig.3; Stanford-hosted accepted/source PDF"
+    },
+    {
+      "question": "composition",
+      "study_id": "N19",
+      "comparison_id": "DIR-N19-COMBO-UNCLEAR",
+      "title": "BioDSNN: a dual-stream neural network with hybrid biological knowledge integration for multi-gene perturbation response prediction",
+      "source_locator": "Table2;MethodsExperiments;Fig3a;Results Predictingperturbationtrends"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "DIR-N34-SEED-UNCLEAR",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "HyperMap Fig. 2d-e; P5-P12"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SUP0223",
+      "comparison_id": "CUR-SUP0223-07",
+      "title": "Decoding Single-Cell Omics of Perturbation Responses Using DeSCOPE",
+      "source_locator": "Fig.2/P10-P11"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0760",
+      "comparison_id": "CUR-SUP0760-11",
+      "title": "Modelling Cellular Perturbations with the Sparse Additive Mechanism Shift Variational Autoencoder",
+      "source_locator": "Methods3.1\u20133.2;Results4.2;Figure4leftnativeimage"
+    },
+    {
+      "question": "composition",
+      "study_id": "A2",
+      "comparison_id": "REV8-A2-COMPONENTS-PCC",
+      "title": "Systema: a framework for evaluating genetic perturbation response prediction beyond systematic variation",
+      "source_locator": "Fig1d; Methods Evaluation and nonparametric baselines; Supplementary Figs4d-f/5"
+    },
+    {
+      "question": "composition",
+      "study_id": "A2",
+      "comparison_id": "REV8-A2-COMPONENTS-PCC20",
+      "title": "Systema: a framework for evaluating genetic perturbation response prediction beyond systematic variation",
+      "source_locator": "Fig1d; Methods Evaluation and nonparametric baselines; Supplementary Figs4d-f/5"
+    },
+    {
+      "question": "composition",
+      "study_id": "A2",
+      "comparison_id": "REV8-A2-COMPONENTS-RMSE",
+      "title": "Systema: a framework for evaluating genetic perturbation response prediction beyond systematic variation",
+      "source_locator": "Fig1d; Methods Evaluation and nonparametric baselines; Supplementary Figs4d-f/5"
+    },
+    {
+      "question": "composition",
+      "study_id": "A2",
+      "comparison_id": "REV8-A2-COMPONENTS-RMSE20",
+      "title": "Systema: a framework for evaluating genetic perturbation response prediction beyond systematic variation",
+      "source_locator": "Fig1d; Methods Evaluation and nonparametric baselines; Supplementary Figs4d-f/5"
+    },
+    {
+      "question": "composition",
+      "study_id": "A2",
+      "comparison_id": "REV8-A2-COMPONENTS-JACCARD",
+      "title": "Systema: a framework for evaluating genetic perturbation response prediction beyond systematic variation",
+      "source_locator": "Fig1d; Methods Evaluation and nonparametric baselines; Supplementary Figs4d-f/5"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A6",
+      "comparison_id": "REV8-A6-GENEPANEL-PCC",
+      "title": "Benchmarking foundation cell models for post-perturbation RNA-seq prediction",
+      "source_locator": "Results Benchmarking; Methods Model evaluation; SupplementaryTable2"
+    },
+    {
+      "question": "composition",
+      "study_id": "OCT1968",
+      "comparison_id": "REV8-OCT1968-COMPONENTS-MSE20",
+      "title": "AttentionPert: accurately modeling multiplexed genetic perturbations with multi-scale effects",
+      "source_locator": "evidence/screening/search_records/pending_sources/UPD-1968/reading_xml_paragraphs.txt; Results3.1\u20133.2 Table1; reading_xml P46\u201355"
+    },
+    {
+      "question": "composition",
+      "study_id": "OCT1968",
+      "comparison_id": "REV8-OCT1968-COMPONENTS-RMSE20",
+      "title": "AttentionPert: accurately modeling multiplexed genetic perturbations with multi-scale effects",
+      "source_locator": "evidence/screening/search_records/pending_sources/UPD-1968/reading_xml_paragraphs.txt; Results3.1\u20133.2 Table1; reading_xml P46\u201355"
+    },
+    {
+      "question": "composition",
+      "study_id": "OCT1968",
+      "comparison_id": "REV8-OCT1968-COMPONENTS-PD",
+      "title": "AttentionPert: accurately modeling multiplexed genetic perturbations with multi-scale effects",
+      "source_locator": "evidence/screening/search_records/pending_sources/UPD-1968/reading_xml_paragraphs.txt; Results3.1\u20133.2 Table1; reading_xml P46\u201355"
+    },
+    {
+      "question": "composition",
+      "study_id": "OCT0900",
+      "comparison_id": "REV8-OCT0900-ENDPOINT-MULTI",
+      "title": "Drug Response Prediction Provides a Biologically Relevant Benchmark for Perturbation Response Models",
+      "source_locator": "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt; Resultsparagraphs11\u201324; Fig1d,Fig2e; Methods37\u201356; ExtendedDataFig3\u20136"
+    },
+    {
+      "question": "downstream",
+      "study_id": "OCT0900",
+      "comparison_id": "REV8-OCT0900-ENDPOINT-MULTI",
+      "title": "Drug Response Prediction Provides a Biologically Relevant Benchmark for Perturbation Response Models",
+      "source_locator": "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt; Resultsparagraphs11\u201324; Fig1d,Fig2e; Methods37\u201356; ExtendedDataFig3\u20136"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "B1",
+      "comparison_id": "REV8-B1-SUPPORTCELLTYPES-R2",
+      "title": "scGen predicts single-cell perturbation responses",
+      "source_locator": "Supplementary Fig7a-c and caption; full original supplement; rendered figure7"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "B1",
+      "comparison_id": "REV8-B1-SUPPORTCELLTYPES-R2DE",
+      "title": "scGen predicts single-cell perturbation responses",
+      "source_locator": "Supplementary Fig7a-c and caption; full original supplement; rendered figure7"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-R2",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-R2",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-DEOver",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-DEOver",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-DEPrec",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-DEPrec",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-ES",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-ES",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-DirAgr",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-DirAgr",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-LFCSpear",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-LFCSpear",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-AUPRC",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-AUPRC",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-AUROC",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-AUROC",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-PDCorr",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-PDCorr",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-MSE",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-MSE",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-MAE",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-MAE",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-PDS_L1",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-PDS_L1",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-PDS_L2",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-PDS_L2",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-PDS_cos",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-PRETRAIN-PDS_cos",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Methods4.6; Results5.2\u20135.3; AppendixA.2\u2013A.3,C.1,C.3 Table4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT023",
+      "comparison_id": "REV8-RAFT023-LABELLEDCELLS-MULTI",
+      "title": "PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling",
+      "source_locator": "evidence/verification/targeted_source_checks/sources/RAFT023/primary_0.html;Results5.3 Figure8; AppendixC.6 Figure19"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-PD",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-PDDE",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-ACC",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-ACCDE",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-DES",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-PDS",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-L2",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-MSE",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT003",
+      "comparison_id": "REV8-RAFT003-COMBINATIONSPLIT-MAE",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "source_locator": "Tables1/2;Methods3.2/3.3;Supplement split table;complete native table extraction scbig_paired_effects.csv"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SUP0936",
+      "comparison_id": "REV8-SUP0936-GENEPANEL-R2",
+      "title": "Learning Cross-Domain Representations for Transferable Drug Perturbations on Single-Cell Transcriptional Responses",
+      "source_locator": "Methods Cross-domain representation; Table4 and Predicting combination genetic perturbations"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0936",
+      "comparison_id": "REV8-SUP0936-GENEPANEL-R2",
+      "title": "Learning Cross-Domain Representations for Transferable Drug Perturbations on Single-Cell Transcriptional Responses",
+      "source_locator": "Methods Cross-domain representation; Table4 and Predicting combination genetic perturbations"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SUP0936",
+      "comparison_id": "REV8-SUP0936-GENEPANEL-EV",
+      "title": "Learning Cross-Domain Representations for Transferable Drug Perturbations on Single-Cell Transcriptional Responses",
+      "source_locator": "Methods Cross-domain representation; Table4 and Predicting combination genetic perturbations"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0936",
+      "comparison_id": "REV8-SUP0936-GENEPANEL-EV",
+      "title": "Learning Cross-Domain Representations for Transferable Drug Perturbations on Single-Cell Transcriptional Responses",
+      "source_locator": "Methods Cross-domain representation; Table4 and Predicting combination genetic perturbations"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SUP0936",
+      "comparison_id": "REV8-SUP0936-GENEPANEL-PCC",
+      "title": "Learning Cross-Domain Representations for Transferable Drug Perturbations on Single-Cell Transcriptional Responses",
+      "source_locator": "Methods Cross-domain representation; Table4 and Predicting combination genetic perturbations"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0936",
+      "comparison_id": "REV8-SUP0936-GENEPANEL-PCC",
+      "title": "Learning Cross-Domain Representations for Transferable Drug Perturbations on Single-Cell Transcriptional Responses",
+      "source_locator": "Methods Cross-domain representation; Table4 and Predicting combination genetic perturbations"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0230",
+      "comparison_id": "REV8-SUP0230-PRETRAIN-MSE20",
+      "title": "Cell-GraphCompass: modeling single cells with graph structure foundation model.",
+      "source_locator": "Supplement FigS10b,d; main perturbation Results; supplement MethodsS3-S5"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0230",
+      "comparison_id": "REV8-SUP0230-PRETRAIN-PCC",
+      "title": "Cell-GraphCompass: modeling single cells with graph structure foundation model.",
+      "source_locator": "Supplement FigS10b,d; main perturbation Results; supplement MethodsS3-S5"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0230",
+      "comparison_id": "REV8-SUP0230-PRETRAIN-PCCDELTA",
+      "title": "Cell-GraphCompass: modeling single cells with graph structure foundation model.",
+      "source_locator": "Supplement FigS10b,d; main perturbation Results; supplement MethodsS3-S5"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0230",
+      "comparison_id": "REV8-SUP0230-PRIORS-MSE",
+      "title": "Cell-GraphCompass: modeling single cells with graph structure foundation model.",
+      "source_locator": "TablesS44/S45; supplement MethodsS1; full transcription in sup_cgcompass_feature_values.csv"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0230",
+      "comparison_id": "REV8-SUP0230-PRIORS-PCC",
+      "title": "Cell-GraphCompass: modeling single cells with graph structure foundation model.",
+      "source_locator": "TablesS44/S45; supplement MethodsS1; full transcription in sup_cgcompass_feature_values.csv"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0230",
+      "comparison_id": "REV8-SUP0230-PRIORS-PCCDELTA",
+      "title": "Cell-GraphCompass: modeling single cells with graph structure foundation model.",
+      "source_locator": "TablesS44/S45; supplement MethodsS1; full transcription in sup_cgcompass_feature_values.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0757",
+      "comparison_id": "REV8-SUP0757-COMBINATIONCOVERAGE-WASS",
+      "title": "Supervised Training of Conditional Monge Maps",
+      "source_locator": "Fig6b-c visuallyread;Results5.3.3;AppendixD.2 splits/E.2metrics"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0757",
+      "comparison_id": "REV8-SUP0757-COMBINATIONCOVERAGE-MMD",
+      "title": "Supervised Training of Conditional Monge Maps",
+      "source_locator": "Fig6b-c visuallyread;Results5.3.3;AppendixD.2 splits/E.2metrics"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0757",
+      "comparison_id": "REV8-SUP0757-DOSEHOLDOUT-MMD",
+      "title": "Supervised Training of Conditional Monge Maps",
+      "source_locator": "Table1 PDFp7;Fig4a;Results5.1;AppendixC.2,D.1,E.2"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0757",
+      "comparison_id": "REV8-SUP0757-DOSEHOLDOUT-L2PS",
+      "title": "Supervised Training of Conditional Monge Maps",
+      "source_locator": "Table1 PDFp7;Fig4a;Results5.1;AppendixC.2,D.1,E.2"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0757",
+      "comparison_id": "REV8-SUP0757-DOSEHOLDOUT-WASS",
+      "title": "Supervised Training of Conditional Monge Maps",
+      "source_locator": "Table1 PDFp7;Fig4a;Results5.1;AppendixC.2,D.1,E.2"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0433",
+      "comparison_id": "REV8-SUP0433-CANDIDATES-RANK",
+      "title": "OmniPert: A Deep Learning Foundation Model for Predicting Responses to Genetic and Chemical Perturbations in Single Cancer Cells",
+      "source_locator": "Results OmniPert can recommend perturbations, Fig5a-c; Methods Counterfactual Generation and Evaluation / Normalized Ranking"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0433",
+      "comparison_id": "REV8-SUP0433-SINGLEMULTI-PEARSON",
+      "title": "OmniPert: A Deep Learning Foundation Model for Predicting Responses to Genetic and Chemical Perturbations in Single Cancer Cells",
+      "source_locator": "Main validation Results and Fig2d; Methods validation split"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N31",
+      "comparison_id": "REV8-N31-QCSELECTION-ATEPCC",
+      "title": "CRADLE-VAE: Enhancing Single-Cell Gene Perturbation Modeling with Counterfactual Reasoning-based Artifact Disentanglement",
+      "source_locator": "Main Table2 + QC Criteria and Experiment Settings; Table3 excluded architectural ablations"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N31",
+      "comparison_id": "REV8-N31-QCSELECTION-ATER2",
+      "title": "CRADLE-VAE: Enhancing Single-Cell Gene Perturbation Modeling with Counterfactual Reasoning-based Artifact Disentanglement",
+      "source_locator": "Main Table2 + QC Criteria and Experiment Settings; Table3 excluded architectural ablations"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N31",
+      "comparison_id": "REV8-N31-QCSELECTION-JACCARD",
+      "title": "CRADLE-VAE: Enhancing Single-Cell Gene Perturbation Modeling with Counterfactual Reasoning-based Artifact Disentanglement",
+      "source_locator": "Main Table2 + QC Criteria and Experiment Settings; Table3 excluded architectural ablations"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N31",
+      "comparison_id": "REV8-N31-QCSELECTION-QCPR",
+      "title": "CRADLE-VAE: Enhancing Single-Cell Gene Perturbation Modeling with Counterfactual Reasoning-based Artifact Disentanglement",
+      "source_locator": "Main Table2 + QC Criteria and Experiment Settings; Table3 excluded architectural ablations"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N8",
+      "comparison_id": "REV8-N8-MODALITY-L2",
+      "title": "Foundation Models Improve Perturbation Response Prediction",
+      "source_locator": "Results2.1,2.4,2.5 Figures1\u20133,5; Methods4.3,4.5\u20134.7,4.9"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT009",
+      "comparison_id": "REV8-RAFT009-GENEPANEL-PCC",
+      "title": "CLM-X: A multimodal single-cell foundation model with flexible multi-way Transformer for unified scRNA-seq and scATAC-seq analysis",
+      "source_locator": "Results2.6/Fig6/TableS6;Methods perturbation prediction"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-LFCP",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-LFCS",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-LFCPDE",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-LFCSDE",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-DELTAP",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-DELTAS",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-DELTAPDE",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-DELTASDE",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-DEACC200",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-DEACC1000",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-EVMED",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-TASKDIFFICULTY-EVMEDDE",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "\u00a74.2/Tables1/2,AppendixH"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT050",
+      "comparison_id": "REV8-RAFT050-CONDITIONING-REPORTED",
+      "title": "scPPDM: A Diffusion Model for Single-Cell Drug-Response Prediction",
+      "source_locator": "AppendixF1/Fig4"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-PRETRAINING-EFFECTSIZE",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3 final paragraph; Fig. S8A\u2013B; Methods 4.2.2 and 4.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-PRETRAINING-PDS",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3 final paragraph; Fig. S8A\u2013B; Methods 4.2.2 and 4.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-PRETRAINING-DPC",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3 final paragraph; Fig. S8A\u2013B; Methods 4.2.2 and 4.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-PRETRAINING-AUPRC",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3 final paragraph; Fig. S8A\u2013B; Methods 4.2.2 and 4.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-PRETRAINING-LFC",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3 final paragraph; Fig. S8A\u2013B; Methods 4.2.2 and 4.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-PRETRAINING-DE",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3 final paragraph; Fig. S8A\u2013B; Methods 4.2.2 and 4.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-REPRESENTATION-EFFECTSIZE",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3; Fig. 3G\u2013H, S2B and S7; Methods 4.3\u20134.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-REPRESENTATION-PDS",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3; Fig. 3G\u2013H, S2B and S7; Methods 4.3\u20134.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-REPRESENTATION-DPC",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3; Fig. 3G\u2013H, S2B and S7; Methods 4.3\u20134.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-REPRESENTATION-AUPRC",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3; Fig. 3G\u2013H, S2B and S7; Methods 4.3\u20134.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-REPRESENTATION-LFC",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3; Fig. 3G\u2013H, S2B and S7; Methods 4.3\u20134.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-REPRESENTATION-DE",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.3; Fig. 3G\u2013H, S2B and S7; Methods 4.3\u20134.6"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-ENDPOINT-RANKING",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Results 2.2; Fig. 2D\u2013K and S4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT079",
+      "comparison_id": "REV8-RAFT079-DISTANCE-DIST",
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "source_locator": "Fig. S10; Methods Cell-Eval metrics"
+    },
+    {
+      "question": "composition",
+      "study_id": "B15",
+      "comparison_id": "REV8-B15-CELLS-R2",
+      "title": "scOTM: A Deep Learning Framework for Predicting Single-Cell Perturbation Responses with Large Language Models",
+      "source_locator": "Results3.5/Table1"
+    },
+    {
+      "question": "composition",
+      "study_id": "B15",
+      "comparison_id": "REV8-B15-CELLS-DEG",
+      "title": "scOTM: A Deep Learning Framework for Predicting Single-Cell Perturbation Responses with Large Language Models",
+      "source_locator": "Results3.5/Table1"
+    },
+    {
+      "question": "composition",
+      "study_id": "B15",
+      "comparison_id": "REV8-B15-LLMPRIOR-R2MEAN",
+      "title": "scOTM: A Deep Learning Framework for Predicting Single-Cell Perturbation Responses with Large Language Models",
+      "source_locator": "Results3.6.2/Table3; Methods2.2"
+    },
+    {
+      "question": "composition",
+      "study_id": "B15",
+      "comparison_id": "REV8-B15-LLMPRIOR-R2VAR",
+      "title": "scOTM: A Deep Learning Framework for Predicting Single-Cell Perturbation Responses with Large Language Models",
+      "source_locator": "Results3.6.2/Table3; Methods2.2"
+    },
+    {
+      "question": "composition",
+      "study_id": "B15",
+      "comparison_id": "REV8-B15-LLMPRIOR-DEG",
+      "title": "scOTM: A Deep Learning Framework for Predicting Single-Cell Perturbation Responses with Large Language Models",
+      "source_locator": "Results3.6.2/Table3; Methods2.2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N7",
+      "comparison_id": "REV8-N7-GENEPANEL-PEARSON",
+      "title": "A Metric-Calibrated Replay Framework for Single-Cell Genetic Perturbation Prediction",
+      "source_locator": "MainFigs3\u20135; AppendixD/TableA3; companionmanifest seed-specific officialrows"
+    },
+    {
+      "question": "composition",
+      "study_id": "N30",
+      "comparison_id": "REV8-N30-KNOWLEDGESOURCE-PERFORMANCE",
+      "title": "scGenePT: Is language all you need for modeling single-cell perturbations?",
+      "source_locator": "Results5.1\u20135.2/Tables3\u201311; Methods2.2\u20132.3"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N30",
+      "comparison_id": "REV8-N30-KNOWLEDGESOURCE-PERFORMANCE",
+      "title": "scGenePT: Is language all you need for modeling single-cell perturbations?",
+      "source_locator": "Results5.1\u20135.2/Tables3\u201311; Methods2.2\u20132.3"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N30",
+      "comparison_id": "REV8-N30-BIOPRETRAIN-MSE",
+      "title": "scGenePT: Is language all you need for modeling single-cell perturbations?",
+      "source_locator": "Results5.3/Tables12/14; AppendixA.6Tables27/29"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N30",
+      "comparison_id": "REV8-N30-BIOPRETRAIN-DELTA",
+      "title": "scGenePT: Is language all you need for modeling single-cell perturbations?",
+      "source_locator": "Results5.3/Tables12/14; AppendixA.6Tables27/29"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N30",
+      "comparison_id": "REV8-N30-COMPSUPPORT-MSEDE",
+      "title": "scGenePT: Is language all you need for modeling single-cell perturbations?",
+      "source_locator": "Results5.1/5.4;Tables5/17"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N30",
+      "comparison_id": "REV8-N30-COMPSUPPORT-DELTADE",
+      "title": "scGenePT: Is language all you need for modeling single-cell perturbations?",
+      "source_locator": "Results5.1/5.4;Tables5/17"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N30",
+      "comparison_id": "REV8-N30-GENEPANEL-MSE",
+      "title": "scGenePT: Is language all you need for modeling single-cell perturbations?",
+      "source_locator": "Evaluation4.2/DiscussionMetricsandLimitations;Tables3\u201320"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N30",
+      "comparison_id": "REV8-N30-GENEPANEL-DELTA",
+      "title": "scGenePT: Is language all you need for modeling single-cell perturbations?",
+      "source_locator": "Evaluation4.2/DiscussionMetricsandLimitations;Tables3\u201320"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT019",
+      "comparison_id": "REV8-RAFT019-PRETRAIN-M0",
+      "title": "Modeling Cell-Cycle-Aware Single-Cell Drug Perturbation Responses",
+      "source_locator": "Table 1 and Appendix A; Methods preprocessing and molecule-leakage audit"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT019",
+      "comparison_id": "REV8-RAFT019-PRETRAIN-M1",
+      "title": "Modeling Cell-Cycle-Aware Single-Cell Drug Perturbation Responses",
+      "source_locator": "Table 1 and Appendix A; Methods preprocessing and molecule-leakage audit"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT019",
+      "comparison_id": "REV8-RAFT019-PRETRAIN-M2",
+      "title": "Modeling Cell-Cycle-Aware Single-Cell Drug Perturbation Responses",
+      "source_locator": "Table 1 and Appendix A; Methods preprocessing and molecule-leakage audit"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT019",
+      "comparison_id": "REV8-RAFT019-PRETRAIN-M3",
+      "title": "Modeling Cell-Cycle-Aware Single-Cell Drug Perturbation Responses",
+      "source_locator": "Table 1 and Appendix A; Methods preprocessing and molecule-leakage audit"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT019",
+      "comparison_id": "REV8-RAFT019-PRETRAIN-M4",
+      "title": "Modeling Cell-Cycle-Aware Single-Cell Drug Perturbation Responses",
+      "source_locator": "Table 1 and Appendix A; Methods preprocessing and molecule-leakage audit"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT019",
+      "comparison_id": "REV8-RAFT019-GENEPANEL-MEAN",
+      "title": "Modeling Cell-Cycle-Aware Single-Cell Drug Perturbation Responses",
+      "source_locator": "Table 1 and Appendix A; Methods preprocessing and molecule-leakage audit"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT019",
+      "comparison_id": "REV8-RAFT019-GENEPANEL-MEDIAN",
+      "title": "Modeling Cell-Cycle-Aware Single-Cell Drug Perturbation Responses",
+      "source_locator": "Table 1 and Appendix A; Methods preprocessing and molecule-leakage audit"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT049",
+      "comparison_id": "REV8-RAFT049-GENEPRIOR-PCC",
+      "title": "scMomer: A modality-aware pretraining framework for single-cell multi-omics modeling under missing modality conditions",
+      "source_locator": "Perturbation Results; Supplementary Table 5 and Methods perturbation prediction"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT061",
+      "comparison_id": "REV8-RAFT061-PRETRAINEDREP-0",
+      "title": "Chreode: A Cell World Model for One-Step Temporal Dynamics and Perturbation Prediction",
+      "source_locator": "\u00a75.4 Table 4; Appendix A.4 and B/C"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT061",
+      "comparison_id": "REV8-RAFT061-PRETRAINEDREP-1",
+      "title": "Chreode: A Cell World Model for One-Step Temporal Dynamics and Perturbation Prediction",
+      "source_locator": "\u00a75.4 Table 4; Appendix A.4 and B/C"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT061",
+      "comparison_id": "REV8-RAFT061-PRETRAINEDREP-2",
+      "title": "Chreode: A Cell World Model for One-Step Temporal Dynamics and Perturbation Prediction",
+      "source_locator": "\u00a75.4 Table 4; Appendix A.4 and B/C"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT080",
+      "comparison_id": "REV8-RAFT080-INPUTGENES-MRRMSE",
+      "title": "ScAPE: A lightweight multitask learning baseline method to predict transcriptomic responses to perturbations",
+      "source_locator": "Results feature selection; Table 1A caption; Methods"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0149",
+      "comparison_id": "REV8-SUP0149-GENEEMBED-PCC",
+      "title": "OCellus: A Language-Model Framework for Single-Cell, Spatial, and Perturbation Biology with Natural-Language Reasoning",
+      "source_locator": "Perturbation Results; Methods GNN evaluation"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT074",
+      "comparison_id": "REV8-RAFT074-GENEEMBED-MSE",
+      "title": "CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells",
+      "source_locator": "Results perturbation prediction Fig3b/c; source workbook S4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT074",
+      "comparison_id": "REV8-RAFT074-GENEEMBED-PCC",
+      "title": "CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells",
+      "source_locator": "Results perturbation prediction Fig3b/c; source workbook S4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT074",
+      "comparison_id": "REV8-RAFT074-GENEEMBED-R2",
+      "title": "CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells",
+      "source_locator": "Results perturbation prediction Fig3b/c; source workbook S4"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT074",
+      "comparison_id": "REV8-RAFT074-CELLEMBED-PCC",
+      "title": "CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells",
+      "source_locator": "Main chemical Results24; Supplementary source S9b"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT074",
+      "comparison_id": "REV8-RAFT074-CELLEMBED-L2",
+      "title": "CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells",
+      "source_locator": "Main chemical Results24; Supplementary source S9b"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT074",
+      "comparison_id": "REV8-RAFT074-DATASCALE-MSE",
+      "title": "CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells",
+      "source_locator": "Main reference to SupplementaryNote4; source workbook S20a"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT074",
+      "comparison_id": "REV8-RAFT074-TOPK-HIT",
+      "title": "CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells",
+      "source_locator": "Main reverse perturbation Results26\u201327; Fig3f; source S7a/b and S8"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SCOPUS_FT06",
+      "comparison_id": "REV8-SCOPUS_FT06-BUDGET-focal",
+      "title": "Sequential Optimal Experimental Design of Perturbation Screens Guided by Multi-modal Priors",
+      "source_locator": "Methods3.1; Figs3a/4; public author numeric archive"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SCOPUS_FT06",
+      "comparison_id": "REV8-SCOPUS_FT06-BUDGET-mse20",
+      "title": "Sequential Optimal Experimental Design of Perturbation Screens Guided by Multi-modal Priors",
+      "source_locator": "Methods3.1; Figs3a/4; public author numeric archive"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SCOPUS_FT06",
+      "comparison_id": "REV8-SCOPUS_FT06-BUDGET-pdelta",
+      "title": "Sequential Optimal Experimental Design of Perturbation Screens Guided by Multi-modal Priors",
+      "source_locator": "Methods3.1; Figs3a/4; public author numeric archive"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SCOPUS_FT06",
+      "comparison_id": "REV8-SCOPUS_FT06-PRIORS-focal",
+      "title": "Sequential Optimal Experimental Design of Perturbation Screens Guided by Multi-modal Priors",
+      "source_locator": "Methods3.3; Results prior ablations; Fig3c/AppendixFig9"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SCOPUS_FT06",
+      "comparison_id": "REV8-SCOPUS_FT06-LANES-focal",
+      "title": "Sequential Optimal Experimental Design of Perturbation Screens Guided by Multi-modal Priors",
+      "source_locator": "Results Accounting for batch effects; Fig6 comparedFig3a"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "B4",
+      "comparison_id": "REV8-B4-GENEPANEL-R2",
+      "title": "Generative modeling of single-cell gene expression for dose-dependent chemical perturbations",
+      "source_locator": "Results single-dose section;Fig2C,D;FigS3C,D quoted in main Results"
+    },
+    {
+      "question": "composition",
+      "study_id": "B4",
+      "comparison_id": "REV8-B4-GENEPANEL-R2",
+      "title": "Generative modeling of single-cell gene expression for dose-dependent chemical perturbations",
+      "source_locator": "Results single-dose section;Fig2C,D;FigS3C,D quoted in main Results"
+    },
+    {
+      "question": "composition",
+      "study_id": "B4",
+      "comparison_id": "REV8-B4-DOSETARGETS-R2",
+      "title": "Generative modeling of single-cell gene expression for dose-dependent chemical perturbations",
+      "source_locator": "Fig3B\u2013D;FigS4B\u2013E;Results multiple-dose section"
+    },
+    {
+      "question": "composition",
+      "study_id": "B4",
+      "comparison_id": "REV8-B4-DOSETARGETS-SINKHORN",
+      "title": "Generative modeling of single-cell gene expression for dose-dependent chemical perturbations",
+      "source_locator": "Fig3B\u2013D;FigS4B\u2013E;Results multiple-dose section"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "B14",
+      "comparison_id": "REV8-B14-SOURCESPECIES-R2",
+      "title": "CoupleVAE: coupled variational autoencoders for predicting perturbational single-cell RNA sequencing data",
+      "source_locator": "Fig4e\u2013h;Methods experimental design;Results cross-species"
+    },
+    {
+      "question": "composition",
+      "study_id": "B4",
+      "comparison_id": "REV8-B4-SOURCECELLTYPES-R2",
+      "title": "Generative modeling of single-cell gene expression for dose-dependent chemical perturbations",
+      "source_locator": "Supplementary Figs S3C and S7B; main single-dose Results"
+    },
+    {
+      "question": "composition",
+      "study_id": "B4",
+      "comparison_id": "REV8-B4-SOURCECELLTYPES-R2DE",
+      "title": "Generative modeling of single-cell gene expression for dose-dependent chemical perturbations",
+      "source_locator": "Supplementary Figs S3C and S7B; main single-dose Results"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SCOPUS_FT05",
+      "comparison_id": "REV8-SCOPUS_FT05-SELECTION-MSE",
+      "title": "Learning genetic perturbation effects with variational causal inference",
+      "source_locator": "MainTable1 versus S1TextC.7/TableC"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SCOPUS_FT05",
+      "comparison_id": "REV8-SCOPUS_FT05-SELECTION-PCC",
+      "title": "Learning genetic perturbation effects with variational causal inference",
+      "source_locator": "MainTable1 versus S1TextC.7/TableC"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SCOPUS_FT05",
+      "comparison_id": "REV8-SCOPUS_FT05-SELECTION-RANK",
+      "title": "Learning genetic perturbation effects with variational causal inference",
+      "source_locator": "MainTable1 versus S1TextC.7/TableC"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT018",
+      "comparison_id": "REV8-RAFT018-GENEPANEL-PCC",
+      "title": "MAP: A Knowledge-driven Framework for Predicting Single-cell Responses for Unprofiled Drugs",
+      "source_locator": "Methods4.5.2; AppendixA.3; Figures2/3 and TablesS1\u2013S9"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT018",
+      "comparison_id": "REV8-RAFT018-GENEPANEL-DIR",
+      "title": "MAP: A Knowledge-driven Framework for Predicting Single-cell Responses for Unprofiled Drugs",
+      "source_locator": "Methods4.5.2; AppendixA.3; Figures2/3 and TablesS1\u2013S9"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT060",
+      "comparison_id": "REV8-RAFT060-REPRESENTATION-DE",
+      "title": "CellOS: Learning a World Model of Cellular State through Joint Embedding Prediction",
+      "source_locator": "Results4.3 Table1/Fig4;SupplementNote3"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT060",
+      "comparison_id": "REV8-RAFT060-REPRESENTATION-PDIST",
+      "title": "CellOS: Learning a World Model of Cellular State through Joint Embedding Prediction",
+      "source_locator": "Results4.3 Table1/Fig4;SupplementNote3"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT060",
+      "comparison_id": "REV8-RAFT060-REPRESENTATION-CLUSTER",
+      "title": "CellOS: Learning a World Model of Cellular State through Joint Embedding Prediction",
+      "source_locator": "Results4.3 Table1/Fig4;SupplementNote3"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT060",
+      "comparison_id": "REV8-RAFT060-REPRESENTATION-DIR",
+      "title": "CellOS: Learning a World Model of Cellular State through Joint Embedding Prediction",
+      "source_locator": "Results4.3 Table1/Fig4;SupplementNote3"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT010",
+      "comparison_id": "REV8-RAFT010-DOSEDRUG-energy",
+      "title": "Doloris: Dual Conditional Diffusion Implicit Bridges with Sparsity Masking Strategy for Unpaired Single-Cell Perturbation Estimation",
+      "source_locator": "Tables1\u20132; Results4; split Methods"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT010",
+      "comparison_id": "REV8-RAFT010-DOSEDRUG-emd",
+      "title": "Doloris: Dual Conditional Diffusion Implicit Bridges with Sparsity Masking Strategy for Unpaired Single-Cell Perturbation Estimation",
+      "source_locator": "Tables1\u20132; Results4; split Methods"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT046",
+      "comparison_id": "REV8-RAFT046-REPRESENTATION-pearson",
+      "title": "PRESCRIBE: Predicting Single-Cell Responses with Bayesian Estimation",
+      "source_locator": "Table2; AppendixI"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT046",
+      "comparison_id": "REV8-RAFT046-REPRESENTATION-depearson",
+      "title": "PRESCRIBE: Predicting Single-Cell Responses with Bayesian Estimation",
+      "source_locator": "Table2; AppendixI"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT046",
+      "comparison_id": "REV8-RAFT046-REPRESENTATION-direction",
+      "title": "PRESCRIBE: Predicting Single-Cell Responses with Bayesian Estimation",
+      "source_locator": "Table2; AppendixI"
+    },
+    {
+      "question": "downstream",
+      "study_id": "RAFT046",
+      "comparison_id": "REV8-RAFT046-REPRESENTATION-dedirection",
+      "title": "PRESCRIBE: Predicting Single-Cell Responses with Bayesian Estimation",
+      "source_locator": "Table2; AppendixI"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT064",
+      "comparison_id": "REV8-RAFT064-DISTRIBUTION-r2",
+      "title": "Generative Distribution Embeddings: Lifting autoencoders to the space of distributions for multiscale representation learning",
+      "source_locator": "Results6.3; AppendixB3; real perturbation result table"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT064",
+      "comparison_id": "REV8-RAFT064-DISTRIBUTION-mse",
+      "title": "Generative Distribution Embeddings: Lifting autoencoders to the space of distributions for multiscale representation learning",
+      "source_locator": "Results6.3; AppendixB3; real perturbation result table"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-mmd",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-w2",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-kld",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-is",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-ammd",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-r2",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-r2de",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-pearson",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-pearsonde",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-spearman",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT084",
+      "comparison_id": "REV8-RAFT084-PRETRAIN-spearmande",
+      "title": "CaLMFlow: Volterra Flow Matching using Causal Language Models",
+      "source_locator": "Tables1/5/6; Methods3/4 and AppendixA"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "SUP0126",
+      "comparison_id": "REV8-SUP0126-TRUTHTHRESHOLD-auroc",
+      "title": "Generative Modeling of Mouse Embryogenesis for Fate and Disease Prediction",
+      "source_locator": "MainFig5k; SupplementFig20"
+    },
+    {
+      "question": "composition",
+      "study_id": "RAFT047",
+      "comparison_id": "REV8-RAFT047-SUPPORTTIERS-distribution",
+      "title": "Scaling Large Language Models for Next-Generation Single-Cell Analysis",
+      "source_locator": "Methods4.7.9; Fig6B; Results2.7"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT085",
+      "comparison_id": "REV8-RAFT085-MOTIF-f1",
+      "title": "Multimodal foundation model predicts zero-shot functional perturbations and cell fate dynamics",
+      "source_locator": "Methods TF-KI; Fig3F; SupplementFigS5"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "RAFT085",
+      "comparison_id": "REV8-RAFT085-MOTIF-pdelta",
+      "title": "Multimodal foundation model predicts zero-shot functional perturbations and cell fate dynamics",
+      "source_locator": "Methods TF-KI; Fig3F; SupplementFigS5"
+    },
+    {
+      "question": "downstream",
+      "study_id": "C05",
+      "comparison_id": "REV8-C05-REFERENCEEXPRESSION-AUROC",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "Results4.2.1; AppendixD.4; Figs6\u20137/Tables8\u20139"
+    },
+    {
+      "question": "downstream",
+      "study_id": "C05",
+      "comparison_id": "REV8-C05-REFERENCEEXPRESSION-RECALL",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "Results4.2.1; AppendixD.4; Figs6\u20137/Tables8\u20139"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "C05",
+      "comparison_id": "REV8-C05-SUPPORTCOMPOSITION-RMSE",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "AppendixG.1/Fig12/Table11; author CSV commit3e04fcfd064f2483539bdea3fae4401d680662e8; new fps_same_budget_effects.csv"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "C05",
+      "comparison_id": "REV8-C05-SUPPORTCOMPOSITION-COS",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "AppendixG.1/Fig12/Table11; author CSV commit3e04fcfd064f2483539bdea3fae4401d680662e8; new fps_same_budget_effects.csv"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "C05",
+      "comparison_id": "REV8-C05-SUPPORTCOMPOSITION-AUROC",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "AppendixG.1/Fig12/Table11; author CSV commit3e04fcfd064f2483539bdea3fae4401d680662e8; new fps_same_budget_effects.csv"
+    },
+    {
+      "question": "downstream",
+      "study_id": "C05",
+      "comparison_id": "REV8-C05-SUPPORTCOMPOSITION-AUROC",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "AppendixG.1/Fig12/Table11; author CSV commit3e04fcfd064f2483539bdea3fae4401d680662e8; new fps_same_budget_effects.csv"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "C05",
+      "comparison_id": "REV8-C05-SUPPORTCOMPOSITION-RECALL",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "AppendixG.1/Fig12/Table11; author CSV commit3e04fcfd064f2483539bdea3fae4401d680662e8; new fps_same_budget_effects.csv"
+    },
+    {
+      "question": "downstream",
+      "study_id": "C05",
+      "comparison_id": "REV8-C05-SUPPORTCOMPOSITION-RECALL",
+      "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+      "source_locator": "AppendixG.1/Fig12/Table11; author CSV commit3e04fcfd064f2483539bdea3fae4401d680662e8; new fps_same_budget_effects.csv"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0760",
+      "comparison_id": "REV8-SUP0760-CELLSUPPORT-IWELBO",
+      "title": "Modelling Cellular Perturbations with the Sparse Additive Mechanism Shift Variational Autoencoder",
+      "source_locator": "Sec4.2 norman-data-efficiency;Figure4right"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0760",
+      "comparison_id": "REV8-SUP0760-CELLSUPPORT-ATEPCC",
+      "title": "Modelling Cellular Perturbations with the Sparse Additive Mechanism Shift Variational Autoencoder",
+      "source_locator": "Sec4.2 norman-data-efficiency;Figure4right"
+    },
+    {
+      "question": "downstream",
+      "study_id": "N4",
+      "comparison_id": "REV8-N4-PRETRAINREPRESENTATION-PCCDELTA",
+      "title": "PertDiffBench: Benchmarking Diffusion Models for Single-Cell Perturbation Response Prediction",
+      "source_locator": "Fig2D,Fig5A/E;SuppFig1E;MethodsRepresentation"
+    },
+    {
+      "question": "composition",
+      "study_id": "N26",
+      "comparison_id": "REV8-N26-CONTEXTINPUT-R2",
+      "title": "Conditional Monge Gap enables generalizable single-cell perturbation modelling",
+      "source_locator": "MainTable1; Results Conditional information improves...; MethodsEvaluation"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A11",
+      "comparison_id": "REV8-A11-GRNPRIOR-MAE",
+      "title": "A comparison of computational methods for expression forecasting",
+      "source_locator": "ResultsRegression...; Fig2center; SupS2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A11",
+      "comparison_id": "REV8-A11-GRNPRIOR-MSE",
+      "title": "A comparison of computational methods for expression forecasting",
+      "source_locator": "ResultsRegression...; Fig2center; SupS2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A11",
+      "comparison_id": "REV8-A11-GRNPRIOR-DIR",
+      "title": "A comparison of computational methods for expression forecasting",
+      "source_locator": "ResultsRegression...; Fig2center; SupS2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A11",
+      "comparison_id": "REV8-A11-GRNPRIOR-SPEAR",
+      "title": "A comparison of computational methods for expression forecasting",
+      "source_locator": "ResultsRegression...; Fig2center; SupS2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A11",
+      "comparison_id": "REV8-A11-GRNPRIOR-MSE100",
+      "title": "A comparison of computational methods for expression forecasting",
+      "source_locator": "ResultsRegression...; Fig2center; SupS2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A11",
+      "comparison_id": "REV8-A11-GRNPRIOR-PCC100",
+      "title": "A comparison of computational methods for expression forecasting",
+      "source_locator": "ResultsRegression...; Fig2center; SupS2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A11",
+      "comparison_id": "REV8-A11-GRNPRIOR-OVERLAP",
+      "title": "A comparison of computational methods for expression forecasting",
+      "source_locator": "ResultsRegression...; Fig2center; SupS2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "A11",
+      "comparison_id": "REV8-A11-GRNPRIOR-CELL",
+      "title": "A comparison of computational methods for expression forecasting",
+      "source_locator": "ResultsRegression...; Fig2center; SupS2"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "REV8-N34-SEEDTYPE-PCC",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "Fig4e; Methods Number of seed perturbations and seed perturbation type"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "REV8-N34-GENEPRIOR-PCC",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "ExtendedFig3a\u2013c; Methods perturbation encoding"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "REV8-N34-GENEPRIOR-RECALL",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "ExtendedFig3a\u2013c; Methods perturbation encoding"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "REV8-N34-GENEPRIOR-MSE",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "ExtendedFig3a\u2013c; Methods perturbation encoding"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "REV8-N34-NOVELGENES-PCC",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "Results unobserved perturbations;Fig4a/b;Methods iPSC extension"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "REV8-N34-BASELINEINPUT-PCC",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "ExtendedFig3e\u2013g;Methods cell encoder"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "REV8-N34-BASELINEINPUT-RECALL",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "ExtendedFig3e\u2013g;Methods cell encoder"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N34",
+      "comparison_id": "REV8-N34-BASELINEINPUT-MSE",
+      "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+      "source_locator": "ExtendedFig3e\u2013g;Methods cell encoder"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N21",
+      "comparison_id": "REV8-N21-ACQUISITION-MMD",
+      "title": "MORPH Predicts the Single-Cell Outcome of Genetic Perturbations Across Conditions and Data Modalities",
+      "source_locator": "Fig4b\u2013e; Results optimal design; Methods active acquisition"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N21",
+      "comparison_id": "REV8-N21-ACQUISITION-RMSE",
+      "title": "MORPH Predicts the Single-Cell Outcome of Genetic Perturbations Across Conditions and Data Modalities",
+      "source_locator": "Fig4b\u2013e; Results optimal design; Methods active acquisition"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N21",
+      "comparison_id": "REV8-N21-ACQUISITION-PREC25",
+      "title": "MORPH Predicts the Single-Cell Outcome of Genetic Perturbations Across Conditions and Data Modalities",
+      "source_locator": "Fig4b\u2013e; Results optimal design; Methods active acquisition"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N21",
+      "comparison_id": "REV8-N21-ACQUISITION-PREC35",
+      "title": "MORPH Predicts the Single-Cell Outcome of Genetic Perturbations Across Conditions and Data Modalities",
+      "source_locator": "Fig4b\u2013e; Results optimal design; Methods active acquisition"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N21",
+      "comparison_id": "REV8-N21-BUDGETALLOCATION-MMD",
+      "title": "MORPH Predicts the Single-Cell Outcome of Genetic Perturbations Across Conditions and Data Modalities",
+      "source_locator": "Fig4f/g; Main fixed-budget allocation Results"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N21",
+      "comparison_id": "REV8-N21-BUDGETALLOCATION-PRECISION",
+      "title": "MORPH Predicts the Single-Cell Outcome of Genetic Perturbations Across Conditions and Data Modalities",
+      "source_locator": "Fig4f/g; Main fixed-budget allocation Results"
+    },
+    {
+      "question": "composition",
+      "study_id": "B5",
+      "comparison_id": "REV8-B5-DIRECT_SINGLE_SUPPORT-r2de",
+      "title": "Predicting cellular responses to complex perturbations in high\u2010throughput screens",
+      "source_locator": "Original VOR Fig4E/G/H, Results chemCPA extension, Methods chemCPA andR2score; Fig4Gpixels independently inspected2026-10-09"
+    },
+    {
+      "question": "composition",
+      "study_id": "B5",
+      "comparison_id": "REV8-B5-COMBINATION_TRAINING-r2",
+      "title": "Predicting cellular responses to complex perturbations in high\u2010throughput screens",
+      "source_locator": "PMC Fig5F; ResultsP40"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "B8",
+      "comparison_id": "REV8-B8-INFERENCE_REFERENCE-r2",
+      "title": "Disentanglement of single-cell data with biolord",
+      "source_locator": "Supplementary Note3/Table8"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N18",
+      "comparison_id": "REV8-N18-COMPONENTS-pd",
+      "title": "Modeling and predicting single-cell multi-gene perturbation responses with scLAMBDA",
+      "source_locator": "MainFig5c\u2013f; ResultsP33; Methods69; SuppFig5"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N18",
+      "comparison_id": "REV8-N18-COMPONENTS-w2",
+      "title": "Modeling and predicting single-cell multi-gene perturbation responses with scLAMBDA",
+      "source_locator": "MainFig5c\u2013f; ResultsP33; Methods69; SuppFig5"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N22",
+      "comparison_id": "REV8-N22-GENE_ENDPOINT-pearson",
+      "title": "Predicting drug responses of unseen cell types through transfer learning with foundation models",
+      "source_locator": "SupplementaryFigs7\u20138"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N22",
+      "comparison_id": "REV8-N22-GENE_ENDPOINT-spearman",
+      "title": "Predicting drug responses of unseen cell types through transfer learning with foundation models",
+      "source_locator": "SupplementaryFigs7\u20138"
+    },
+    {
+      "question": "composition",
+      "study_id": "N29",
+      "comparison_id": "REV8-N29-AGGREGATION-pcc",
+      "title": "scRGP: Prediction of Single-cell Genetic Perturbation Transcriptional Responses based on Rank in Multiple Scenarios",
+      "source_locator": "Fig3D\u2013F pixels; ResultsP25"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N29",
+      "comparison_id": "REV8-N29-GENE_PANEL-pcc",
+      "title": "scRGP: Prediction of Single-cell Genetic Perturbation Transcriptional Responses based on Rank in Multiple Scenarios",
+      "source_locator": "MainFigs2C/3C/4D\u2013E; SupplementFig1"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N29",
+      "comparison_id": "REV8-N29-GENE_PANEL-acc",
+      "title": "scRGP: Prediction of Single-cell Genetic Perturbation Transcriptional Responses based on Rank in Multiple Scenarios",
+      "source_locator": "MainFigs2C/3C/4D\u2013E; SupplementFig1"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N35",
+      "comparison_id": "REV8-N35-PRIOR_RANDOMIZATION-centroid",
+      "title": "X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models",
+      "source_locator": "Fig3D pixels; Methods4.1.10"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N35",
+      "comparison_id": "REV8-N35-PRIOR_RANDOMIZATION-overlap",
+      "title": "X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models",
+      "source_locator": "Fig3D pixels; Methods4.1.10"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N35",
+      "comparison_id": "REV8-N35-PRIOR_RANDOMIZATION-pd",
+      "title": "X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models",
+      "source_locator": "Fig3D pixels; Methods4.1.10"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N35",
+      "comparison_id": "REV8-N35-PRIOR_RANDOMIZATION-mae",
+      "title": "X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models",
+      "source_locator": "Fig3D pixels; Methods4.1.10"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N35",
+      "comparison_id": "REV8-N35-PRIOR_RANDOMIZATION-direction",
+      "title": "X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models",
+      "source_locator": "Fig3D pixels; Methods4.1.10"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "N35",
+      "comparison_id": "REV8-N35-PRIOR_RANDOMIZATION-rank",
+      "title": "X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models",
+      "source_locator": "Fig3D pixels; Methods4.1.10"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0294",
+      "comparison_id": "REV8-SUP0294-LATENT_RECONSTRUCTION-r2",
+      "title": "CellFlow enables generative single-cell phenotype modeling with flow matching",
+      "source_locator": "SupplementaryFig5E; MethodsP251"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0294",
+      "comparison_id": "REV8-SUP0294-LATENT_RECONSTRUCTION-energy",
+      "title": "CellFlow enables generative single-cell phenotype modeling with flow matching",
+      "source_locator": "SupplementaryFig5E; MethodsP251"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0294",
+      "comparison_id": "REV8-SUP0294-RESPONSE_PROGRAMS-corr",
+      "title": "CellFlow enables generative single-cell phenotype modeling with flow matching",
+      "source_locator": "SupplementaryFig7E; MethodsP285\u2013300"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0294",
+      "comparison_id": "REV8-SUP0294-ORGANOID_TRANSFER-energy",
+      "title": "CellFlow enables generative single-cell phenotype modeling with flow matching",
+      "source_locator": "Organoid Results/MethodsP307\u2013355"
+    },
+    {
+      "question": "downstream",
+      "study_id": "SUP0294",
+      "comparison_id": "REV8-SUP0294-ORGANOID_TRANSFER-energy",
+      "title": "CellFlow enables generative single-cell phenotype modeling with flow matching",
+      "source_locator": "Organoid Results/MethodsP307\u2013355"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0396",
+      "comparison_id": "REV8-SUP0396-COMBINATION_SUPPORT-cos",
+      "title": "D-SPIN constructs regulatory network models from scRNA-seq that reveal organizing principles of perturbation response",
+      "source_locator": "bioRxivv6Fig7F\u2013I/ResultsP94\u201397; STARMethods2.17; FigS7E"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0396",
+      "comparison_id": "REV8-SUP0396-COMBINATION_SUPPORT-mean",
+      "title": "D-SPIN constructs regulatory network models from scRNA-seq that reveal organizing principles of perturbation response",
+      "source_locator": "bioRxivv6Fig7F\u2013I/ResultsP94\u201397; STARMethods2.17; FigS7E"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0396",
+      "comparison_id": "REV8-SUP0396-COMBINATION_SUPPORT-cross",
+      "title": "D-SPIN constructs regulatory network models from scRNA-seq that reveal organizing principles of perturbation response",
+      "source_locator": "bioRxivv6Fig7F\u2013I/ResultsP94\u201397; STARMethods2.17; FigS7E"
+    },
+    {
+      "question": "composition",
+      "study_id": "SUP0396",
+      "comparison_id": "REV8-SUP0396-COMBINATION_SUPPORT-ot",
+      "title": "D-SPIN constructs regulatory network models from scRNA-seq that reveal organizing principles of perturbation response",
+      "source_locator": "bioRxivv6Fig7F\u2013I/ResultsP94\u201397; STARMethods2.17; FigS7E"
+    },
+    {
+      "question": "acquisition",
+      "study_id": "E09-SCR0504",
+      "comparison_id": "REV9-E09-SCR0504-PROTEIN_INFORMATION-r2",
+      "title": "MultiCPA: Multimodal Compositional Perturbation Autoencoder",
+      "source_locator": "Results3.1 Fig2b/c; Methods2.1\u20132.3"
+    },
+    {
+      "question": "downstream",
+      "study_id": "E09-SCR0326",
+      "comparison_id": "REV9-E09-SCR0326-PRETRAINED_CONTEXT-mse",
+      "title": "Large-scale foundation model on single-cell transcriptomics",
+      "source_locator": "June15,2023 preprint Results perturbation prediction pp10\u201313; Fig5B\u2013F and FigS4 reference"
+    },
+    {
+      "question": "downstream",
+      "study_id": "E09-SCR0326",
+      "comparison_id": "REV9-E09-SCR0326-PRETRAINED_CONTEXT-mean_interval",
+      "title": "Large-scale foundation model on single-cell transcriptomics",
+      "source_locator": "June15,2023 preprint Results perturbation prediction pp10\u201313; Fig5B\u2013F and FigS4 reference"
+    },
+    {
+      "question": "downstream",
+      "study_id": "E09-SCR0326",
+      "comparison_id": "REV9-E09-SCR0326-PRETRAINED_CONTEXT-gi_magnitude",
+      "title": "Large-scale foundation model on single-cell transcriptomics",
+      "source_locator": "June15,2023 preprint Results perturbation prediction pp10\u201313; Fig5B\u2013F and FigS4 reference"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-SCR0326",
+      "comparison_id": "REV9-E09-SCR0326-COMPONENT_EXPOSURE-mse",
+      "title": "Large-scale foundation model on single-cell transcriptomics",
+      "source_locator": "June15,2023 preprint Results perturbation prediction pp10\u201313; Fig5B\u2013F and FigS4 reference"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-UPD0601",
+      "comparison_id": "REV9-E09-UPD0601-PANEL_SIZE-delta_pcc",
+      "title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "source_locator": "Results performance scales with panel size; Fig3 left"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-UPD0601",
+      "comparison_id": "REV9-E09-UPD0601-PANEL_SIZE-discrimination",
+      "title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "source_locator": "Results performance scales with panel size; Fig3 left"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-UPD0601",
+      "comparison_id": "REV9-E09-UPD0601-PANEL_SIZE-prauc",
+      "title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "source_locator": "Results performance scales with panel size; Fig3 left"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-UPD0601",
+      "comparison_id": "REV9-E09-UPD0601-PANEL_SIZE-lfc_spearman",
+      "title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "source_locator": "Results performance scales with panel size; Fig3 left"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-UPD0601",
+      "comparison_id": "REV9-E09-UPD0601-PANEL_SIZE-de_overlap",
+      "title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "source_locator": "Results performance scales with panel size; Fig3 left"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-UPD0601",
+      "comparison_id": "REV9-E09-UPD0601-PANEL_SIZE-effect_size",
+      "title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "source_locator": "Results performance scales with panel size; Fig3 left"
+    },
+    {
+      "question": "downstream",
+      "study_id": "E09-UPD0634",
+      "comparison_id": "REV9-E09-UPD0634-SCORING_REFERENCE-pcc",
+      "title": "MVCBench: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes",
+      "source_locator": "Fig2b; Methods Evaluation metrics"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-UPD4758",
+      "comparison_id": "REV9-E09-UPD4758-DOSETARGET-MEANW1",
+      "title": "Correlational Lagrangian Schr\u00f6dinger Bridge: Learning Dynamics with Population-Level Regularization",
+      "source_locator": "arXiv2402.10227v1 Section4.2/Table2"
+    },
+    {
+      "question": "composition",
+      "study_id": "E09-UPD4758",
+      "comparison_id": "REV9-E09-UPD4758-DOSETARGET-MEDIANW1",
+      "title": "Correlational Lagrangian Schr\u00f6dinger Bridge: Learning Dynamics with Population-Level Regularization",
+      "source_locator": "arXiv2402.10227v1 Section4.2/Table2"
+    },
+    {
+      "question": "downstream",
+      "study_id": "E09-UPD0886",
+      "comparison_id": "REV9-E09-UPD0886-EMBEDDING-PCORR",
+      "title": "GenePT Revisited: Do Better Text Embeddings Make Better Gene Embeddings?",
+      "source_locator": "Methods2; Results3.4/Table2; AppendixC"
+    },
+    {
+      "question": "downstream",
+      "study_id": "E09-UPD0886",
+      "comparison_id": "REV9-E09-UPD0886-EMBEDDING-RMAE",
+      "title": "GenePT Revisited: Do Better Text Embeddings Make Better Gene Embeddings?",
+      "source_locator": "Methods2; Results3.4/Table2; AppendixC"
+    }
+  ]
+}

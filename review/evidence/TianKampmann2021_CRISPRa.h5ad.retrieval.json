@@ -1,0 +1,11 @@
+{
+  "name": "TianKampmann2021_CRISPRa.h5ad",
+  "url": "https://zenodo.org/api/records/13350497/files/TianKampmann2021_CRISPRa.h5ad/content",
+  "expected_bytes": 154788473,
+  "expected_checksum": "md5:67a9b324ce46b74a8ca09370de45ded6",
+  "started_utc": "2026-09-29T03:00:51.251907+00:00",
+  "status": "verified",
+  "bytes": 154788473,
+  "sha256": "0f9f8845a77861025175242a8f4e67ff3c3b40ac997a9955ff5accb309e6760f",
+  "finished_utc": "2026-09-29T03:02:13.636290+00:00"
+}

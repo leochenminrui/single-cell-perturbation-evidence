@@ -1,0 +1,1882 @@
+{
+  "actor": "Codex AI subagent presentation_audit",
+  "actual_completed_utc": "2026-10-09T07:09:29.872383+00:00",
+  "eligibility_cutoff": "2026-07-16",
+  "status": "Finite scopes assessed with explicit local source and pipeline gaps; not a whole-review audit",
+  "plan_path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_plan.json",
+  "scopes": [
+    {
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "version": "bioRxiv v1, 2023-12-13",
+      "declared_locations": "Methods 2–3.3 and Results 4; numbered text [12–77], Figures 3–6; official fig4_5 notebook cells0–7 and all named archived curves",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "scope_status": "complete_finite_candidate_inventory",
+      "remaining_gap": "Exact arrays for genome-scale and lane arms not recovered; no biological replicate uncertainty. Main curves available. Random archived runs=5 versus caption10; single-prior archive5 versus notebook selection of3.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true,
+      "targets": "Same205 held-out K562 essential-gene perturbations at each round, except explicitly genome-scale/lane variants.",
+      "visuals_actually_viewed": [
+        "figure3.jpg",
+        "figure4.jpg",
+        "figure6.jpg",
+        "figure9.jpg"
+      ]
+    },
+    {
+      "scope_id": "AF_ITERPERT_APPENDIX",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "version": "bioRxiv v1, 2023-12-13",
+      "declared_locations": "AppendixA–D [99–123], Fig7–10 full captions and fusion/validation methods; Fig9 image inspected",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb"
+      ],
+      "scope_status": "complete_finite_candidate_inventory",
+      "remaining_gap": "Fig. 7/10 pixels and exact arrays not recovered; full captions and adjacent text enumerate candidate methods and metrics. No claim of numeric closure.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true
+    },
+    {
+      "scope_id": "AF_MORPH_MAIN_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "version": "bioRxiv v2, 2026-07-01",
+      "declared_locations": "Results adaptive experimental design [114–119], complete Fig4 caption [81], Methods [192–205]",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "scope_status": "complete_finite_candidate_inventory",
+      "remaining_gap": "Main Figure4 image retrieval blocked; complete caption plus full Results/Methods identifies all main panels and named arms. Exact effect arrays unavailable.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true,
+      "targets": "Fixed204 K562-EG test perturbations; five seed repeats"
+    },
+    {
+      "scope_id": "AF_MORPH_SUPPLEMENT_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "version": "bioRxiv v2, 2026-07-01",
+      "declared_locations": "Supplementary Fig12a–d acquisition uncertainty/coverage policies cited in main Results[116]",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "scope_status": "unresolved_source_scope",
+      "remaining_gap": "Eligible v2 supplementary panels unavailable (official429/403; alternative retrieval logged). Earlier v1 PMC supplement is not substituted. Main text identifies uncertainty/coverage families, but unseen panels may contain additional contrasts.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true,
+      "blocked_source_urls": [
+        "https://www.biorxiv.org/content/10.1101/2025.06.27.661992v2.supplementary-material",
+        "https://www.biorxiv.org/content/biorxiv/early/2026/07/01/2025.06.27.661992/F4.large.jpg"
+      ]
+    },
+    {
+      "scope_id": "AF_DSPIN_COMBINATION",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "SUP0396",
+      "version": "bioRxiv v6, 2025-12-23",
+      "declared_locations": "Full nonlinear combination Results[P91–97]; Fig7 all panels and FigS7 complete caption; Methods2.14[P368–376],2.17[P387–388],2.18[P390–392]",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+        "evidence/verification/claim_sources/sources/dspin_S7.gif"
+      ],
+      "scope_status": "complete_finite_candidate_inventory",
+      "remaining_gap": "Exact per-dose/per-support arrays unavailable. S7 saved graphic corroborates panel inventory, with source-version attribution limited to original saved artifact; v6 HTML full caption is authoritative.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true,
+      "targets": "30 observed dasatinib×halcinonide dose pairs in stimulated human PBMC data; additional one/three/all phase-diagram calibration"
+    },
+    {
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "version": "bioRxiv v1, 2025-12-11",
+      "declared_locations": "Complete report paragraphsP1–78, including ResultsP8–26, MethodsP29–56, main/ExtendedData full captionsP57–78",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "scope_status": "complete_finite_candidate_inventory",
+      "remaining_gap": "Generated-profile result arrays not supplied locally; complete narrative/captions identify all relevant pipeline/endpoint/model arms. Native main-figure pixels inaccessible; official saved eligible notebook panels corroborate named arms.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true,
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct."
+    },
+    {
+      "scope_id": "AF_BROUWER_CODE_EXTENSION",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "version": "Author repository commit b855563fbcec79ab8fc5c0323df8a7c39f665758, 2026-06-22T15:23:31+02:00; within cutoff, separate from reportv1",
+      "declared_locations": "Downstream notebook cells0–23; expression notebook cells0–17 including outputs; response_prediction.py lines1174–1535; prediction_utils.py lines533–573; process_mcfarland cells9–14; Systema scoring helper full reference functions and scipy call sites",
+      "source_paths": [
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/03_evaluate_predicted_profiles/create_figures.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/response_prediction.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/prediction_utils.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/02_process_predicted_profiles/process_mcfarland.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/evaluate_predictions_sciplex_systema.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/systema_reference.py"
+      ],
+      "scope_status": "unresolved_source_pipeline_scope",
+      "remaining_gap": "Saved images exist and were viewed, but underlying McFarland CV prediction CSV and upstream fold/input matrices absent. Cannot resolve identity overlap, held-out generation status, matched model test sets, or exact outcome arrays. Top10% plot has percentage scaling versus narrow y-axis crop. These are source-extension candidates, not silently excluded or clean independent confirmation.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true,
+      "source_unit": "eligible dated code extension of same study; not automatically a new publication report",
+      "targets": "SciPlex3 and McFarland saved outputs; McFarland incoming predefined fold labels, not verified novel-drug/cell-line splits"
+    },
+    {
+      "scope_id": "AF_CMONGE_DOSE",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "N26",
+      "version": "Nature Machine Intelligence journal article, 2026-06-01; DOI10.1038/s42256-026-01242-8",
+      "declared_locations": "Primary ResultsP16–27, MethodsP42–55 and complete Table1; corresponding supplement full captions/tablesS1–S8 read, with S3/S4 page3 visually inspected",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/N26.txt",
+        "evidence/literature/source_retrieval/sources/N26/table1.html",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.txt",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.pdf"
+      ],
+      "scope_status": "complete_finite_candidate_inventory",
+      "remaining_gap": "Dose Table1 native means/SD complete. Per-drug raw predictions absent; supplement model/context comparisons are not independent experiments.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true,
+      "targets": "SciPlex3 same nine drugs at10/100/1000/10000nM for dose holdout; other drug-pool settings explicitly separate",
+      "plan_resolution": "Plan provisional Study_ID CMonge resolved to current Study_ID N26; original plan preserved."
+    },
+    {
+      "scope_id": "AF_C05_ACQUISITION_CROSSREF",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "C05",
+      "version": "Eligible reportv2 (source version inherited from current library)",
+      "declared_locations": "G.1 paragraphsP158–166, Table11, Fig12 caption; main support-selection paragraphP33",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/C05.txt"
+      ],
+      "scope_status": "complete_finite_cross_reference",
+      "remaining_gap": "The detailed source inventory is listed under CORE_WEIGHTING; this entry links to that inventory and is not counted as a separate task.",
+      "actual_read_utc": "2026-10-09T07:09:29.872383+00:00",
+      "reader_type": "AI source reading and code/figure inspection",
+      "whole_report_status": "not certified",
+      "numeric_completeness_separate": true,
+      "targets": "NadigHepG2/NadigJurkat/ReplogleRPE1; TabICL andTabPFN; fixed perturbation folds"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "AF_IT_BUDGET",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[22–24,62–69], Figs3–4; all-prior curve rounds0–5",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [
+        "REV8-SCOPUS_FT06-BUDGET-focal",
+        "REV8-SCOPUS_FT06-BUDGET-focal20",
+        "REV8-SCOPUS_FT06-BUDGET-mse20",
+        "REV8-SCOPUS_FT06-BUDGET-mseall",
+        "REV8-SCOPUS_FT06-BUDGET-opposite",
+        "REV8-SCOPUS_FT06-BUDGET-pdelta",
+        "REV8-SCOPUS_FT06-BUDGET-pdelta20"
+      ],
+      "task_id": "BUDGET: 100initial observed single-gene perturbations (round0) versus Five additional rounds of100perturbations,600observed total (round5)",
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Same205 held-out K562 essential-gene perturbations at each round, except explicitly genome-scale/lane variants.",
+      "changed_information": "100 initial measurements plus five batches of100; target outcomes remain held out; auxiliary response/image priors available",
+      "metric": "Fourth-power focal loss; MSE top20 DE; Pearson delta; archive also all-gene/non-dropout and opposite-direction metrics",
+      "direction": "Positive for named primary expression metrics; retain all seven metrics and rounds",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "All seven metric curves and run SD recovered in iterpert_all_named_curves.csv",
+      "conclusion_effect": "Supports increasing measured training support under this policy; not the causal benefit of a particular measurement or universal budget rule.",
+      "comparable_for_claim": true,
+      "uncertainty_unit": "training/acquisition runs; not independent experimental sources"
+    },
+    {
+      "candidate_id": "AF_IT_POLICY_RANDOM",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[59,62–66], Figs3a-b/4; author named curves",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [
+        "CORE09-SCOPUS_FT06-ACQUISITION-focal",
+        "CORE09-SCOPUS_FT06-ACQUISITION-focal20",
+        "CORE09-SCOPUS_FT06-ACQUISITION-mse20",
+        "CORE09-SCOPUS_FT06-ACQUISITION-mseall",
+        "CORE09-SCOPUS_FT06-ACQUISITION-opposite",
+        "CORE09-SCOPUS_FT06-ACQUISITION-pdelta",
+        "CORE09-SCOPUS_FT06-ACQUISITION-pdelta20"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Same205 held-out K562 essential-gene perturbations at each round, except explicitly genome-scale/lane variants.",
+      "changed_information": "Same acquisition budget: random versus all-prior IterPert; different selected genes, fixed held-out targets",
+      "metric": "All seven archived metrics",
+      "direction": "Mixed across endpoints: round5 top20 MSE0.0926603585→0.0850726262, Pearson delta0.2563992043→0.2718608218, but wrong-direction fraction0.3270833333→0.3313020833",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Complete archived mean/SD/run IDs; derived all-policy-vs-random table saved alongside ledger",
+      "conclusion_effect": "Selection can improve specified expression endpoints, but does not improve every biological response-direction endpoint.",
+      "comparable_for_claim": true,
+      "available_support": "RPE1 response priors for corresponding genes plus OPS, atlas, protein, network and text kernels; these genes are not unmeasured in all experimental information"
+    },
+    {
+      "candidate_id": "AF_IT_POLICY_BASELINES",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[59,62–66], Fig3b and Fig4; TypiClust archived curves",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [
+        "CORE09-SCOPUS_FT06-ACQUISITION-focal",
+        "CORE09-SCOPUS_FT06-ACQUISITION-focal20",
+        "CORE09-SCOPUS_FT06-ACQUISITION-mse20",
+        "CORE09-SCOPUS_FT06-ACQUISITION-mseall",
+        "CORE09-SCOPUS_FT06-ACQUISITION-opposite",
+        "CORE09-SCOPUS_FT06-ACQUISITION-pdelta",
+        "CORE09-SCOPUS_FT06-ACQUISITION-pdelta20"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Same205 held-out K562 essential-gene perturbations at each round, except explicitly genome-scale/lane variants.",
+      "changed_information": "Equal-budget active selection policies and random, same base predictor and fixed test targets",
+      "metric": "Focal loss; top20 MSE; Pearson delta; seven metrics for archived named subset",
+      "direction": "Mixed by policy, metric and round; TypiClust Pearson delta0.2788789407 exceeds all-prior0.2718608218 at round5",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Random/TypiClust/all-prior full archive; other Fig3b policy arrays not recovered",
+      "conclusion_effect": "No uniformly superior acquisition strategy across metrics and budget.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_IT_PRIOR_TYPES",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[44–55,67–69], Fig3c/Fig9",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [
+        "REV8-SCOPUS_FT06-PRIORS-focal",
+        "REV8-SCOPUS_FT06-PRIORS-focal20",
+        "REV8-SCOPUS_FT06-PRIORS-mse20",
+        "REV8-SCOPUS_FT06-PRIORS-mseall",
+        "REV8-SCOPUS_FT06-PRIORS-opposite",
+        "REV8-SCOPUS_FT06-PRIORS-pdelta",
+        "REV8-SCOPUS_FT06-PRIORS-pdelta20"
+      ],
+      "task_id": "PRIORS: Each individual prior: RPE1Perturb-seq; OPS A549/HeLa DMEM/HeLa HPLM; scRNAatlas; ESM2; PPI; BioGPT versus All eight prior kernels fused with the model kernel",
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Same205 held-out K562 essential-gene perturbations at each round, except explicitly genome-scale/lane variants.",
+      "changed_information": "Each single prior versus fusion of eight prior kernels with model kernel; equal training budget",
+      "metric": "Focal loss plus seven archived metrics",
+      "direction": "Mixed: late RPE1 and OPS HPLM can outperform fusion",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "All named single-prior/fusion curves recovered",
+      "conclusion_effect": "Prior type and compatibility matter; fusion is not a monotone amount-of-information intervention.",
+      "comparable_for_claim": true,
+      "information_order": "unordered replacement/fusion; not included as an ordered support-dose success rate"
+    },
+    {
+      "candidate_id": "AF_IT_PRIOR_ONLY",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[67–69], Fig4",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [
+        "REV8-SCOPUS_FT06-PRIORS-focal"
+      ],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Same available measurements and priors, only selection-kernel representation changes; contextual within PRIORS, no new support-information task.",
+      "targets": "Same205 held-out K562 essential-gene perturbations at each round, except explicitly genome-scale/lane variants.",
+      "changed_information": "Prior-only acquisition kernel versus same priors fused with model-prediction kernel",
+      "metric": "Focal loss, MSE, Pearson delta and other archived metrics",
+      "direction": "Mixed across rounds; prior-only better late: MSE0.0844742924 versus fused0.0850726262; Pearson delta0.2886129066 versus0.2718608218",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Complete seven-metric curves",
+      "conclusion_effect": "Adding a learned model kernel need not improve later acquisitions.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_IT_ORACLE",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[33–39]; author ground_truth_delta curve",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Candidate outcome information is unavailable before acquisition; cannot support an executable response-free policy.",
+      "targets": "Same205 held-out K562 essential-gene perturbations at each round, except explicitly genome-scale/lane variants.",
+      "changed_information": "Measured candidate outcomes used to construct oracle response kernel",
+      "metric": "Kernel alignment and archived prediction metrics",
+      "direction": "Oracle/context diagnostic",
+      "critical_exposure_issue": "critical: oracle uses candidate experimental responses",
+      "numeric_status": "Oracle curve retained separately in full archive/derived table; flagged not deployable",
+      "conclusion_effect": "Upper-reference diagnostic only; never a prospective acquisition arm.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_IT_KERNEL_ALIGNMENT",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[33–39], Fig1c",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Alignment diagnostic is not prediction of an unmeasured expression response.",
+      "targets": "Same205 held-out K562 essential-gene perturbations at each round, except explicitly genome-scale/lane variants.",
+      "changed_information": "More training data or different priors versus model kernel, fixed last-round candidate pool",
+      "metric": "Kernel alignment with ground-truth outcome kernel",
+      "direction": "Improves with training; priors stronger early",
+      "critical_exposure_issue": "ground truth used only as diagnostic reference, not treated as deployable acquisition",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Mechanistic motivation, not additional eligible outcome effect.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_IT_GENOME",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[71–73,99], Figs5/10",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [
+        "CORE09-SCOPUS_FT06-GENOME-focal"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Genome-scale9748-gene setting, distinct from essential205 held-out panel",
+      "changed_information": "Active policy versus baselines within genome-scale setting; batch300 for3 rounds; omit unavailable RPE1 prior",
+      "metric": "Held-out focal loss",
+      "direction": "Author reports IterPert advantage; exact arrays unavailable",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Full text and full captions identify arms; plot arrays not recovered",
+      "conclusion_effect": "Within-setting policy comparison; essential versus genome-scale difference is not a causal support gain.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_IT_LANES",
+      "scope_id": "AF_ITERPERT_MAIN",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[75–77], Fig6",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "results/literature_synthesis/core_claims/iterpert_all_named_curves.csv"
+      ],
+      "comparison_ids": [
+        "REV8-SCOPUS_FT06-LANES-focal"
+      ],
+      "task_id": "LANES: Each acquisition round may use cells from all48experimental lanes versus Restrict each round to a separate8lane subset",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Same essential-screen holdout protocol; exact cell-level test membership unavailable",
+      "changed_information": "All48 lanes versus8 distinct lanes per acquisition round; simultaneously sixfold fewer cells",
+      "metric": "Held-out focal loss",
+      "direction": "Lower under restricted lane/cell availability; IterPert retains relative advantage",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Full figure viewed, no exact arrays",
+      "conclusion_effect": "Batch and cell quantity are entangled; does not isolate independent-repeat support.",
+      "comparable_for_claim": false
+    },
+    {
+      "candidate_id": "AF_IT_FUSION_RULES",
+      "scope_id": "AF_ITERPERT_APPENDIX",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[106–112], Fig7",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Algorithmic representation/fusion changes without distinct experimental measurement support.",
+      "targets": "specified in source_location",
+      "changed_information": "Mean/max/product or validation-weighted kernel fusion; same available priors",
+      "metric": "Validation/prediction loss",
+      "direction": "Mean strongest reported; nonlinear weighting overfits",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Text/caption only; exact arm arrays unavailable",
+      "conclusion_effect": "Explains heterogeneous prior utility; not an information-dose effect.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_IT_REPEATED",
+      "scope_id": "AF_ITERPERT_APPENDIX",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "SCOPUS_FT06",
+      "source_location": "[114–122], Figs8–10",
+      "source_paths": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "redundant",
+      "reason": "Repeated presentation; link AF_IT_POLICY_RANDOM/BASELINES/PRIOR_TYPES/GENOME, not new evidence.",
+      "targets": "specified in source_location",
+      "changed_information": "Repeated displays of main policy/single-prior/genome curves with uncertainty",
+      "metric": "Same focal-loss outcomes",
+      "direction": "Same underlying experiments",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Prevents counting appendix displays as independent experiments.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_MORPH_LOSS_POLICY",
+      "scope_id": "AF_MORPH_MAIN_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "source_location": "[81,114–118,192–205], Fig4b–e",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "comparison_ids": [
+        "REV8-N21-ACQUISITION-MMD",
+        "REV8-N21-ACQUISITION-RMSE",
+        "REV8-N21-ACQUISITION-PREC25",
+        "REV8-N21-ACQUISITION-PREC35"
+      ],
+      "task_id": "ACQUISITION: Randomly acquired perturbations at each measurement budget versus Perturbations acquired by predicted loss in the learned MORPH representation",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Fixed204 K562-EG test perturbations; five seed repeats",
+      "changed_information": "Random acquisition versus loss predictor from learned representation, equal budgets",
+      "metric": "Top50DE MMD, mean RMSE; precision top25/top35 highest-impact perturbations",
+      "direction": "Positive reported for learned-loss selection",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "An executable loss-prediction policy can help specified response and ranking endpoints; candidate outcomes not used at choice.",
+      "comparable_for_claim": true,
+      "uncertainty_unit": "5 random seeds, mean±SD; not biological repeats",
+      "available_support": "DepMap viability prior plus labels from already measured training perturbations; h is trained on observed acquired-pool losses"
+    },
+    {
+      "candidate_id": "AF_MORPH_REP_POLICY",
+      "scope_id": "AF_MORPH_MAIN_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "source_location": "[117,192–205], Fig4b–e",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "comparison_ids": [
+        "REV8-N21-ACQUISITION-MMD",
+        "REV8-N21-ACQUISITION-PREC25",
+        "REV8-N21-ACQUISITION-PREC35",
+        "REV8-N21-ACQUISITION-RMSE"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Fixed204 K562-EG test perturbations; five seed repeats",
+      "changed_information": "Loss predictor using fixed prior embedding versus learned model representation",
+      "metric": "MMD/RMSE and precision25/35",
+      "direction": "Learned representation policy better reported",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Supports representation-specific policy effectiveness, not a new measurement type.",
+      "comparable_for_claim": true,
+      "information_order": "replacement of selection representation"
+    },
+    {
+      "candidate_id": "AF_MORPH_ARCHITECTURE",
+      "scope_id": "AF_MORPH_MAIN_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "source_location": "[117], Fig4b–e",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Model/prior/predictor change is not an isolated acquisition-information comparison.",
+      "targets": "Fixed204 K562-EG test perturbations; five seed repeats",
+      "changed_information": "GEARS versus MORPH under random/adaptive acquisition",
+      "metric": "Same four expression/precision outcomes",
+      "direction": "Model gap reportedly exceeds within-MORPH acquisition gap",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Prevents attributing the full model-performance gap to acquisition.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_MORPH_ALLOCATION",
+      "scope_id": "AF_MORPH_MAIN_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "source_location": "[119], Fig4f–g",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "comparison_ids": [
+        "REV8-N21-BUDGETALLOCATION-MMD",
+        "REV8-N21-BUDGETALLOCATION-PRECISION"
+      ],
+      "task_id": "BUDGETALLOCATION: Front-load all500 perturbations without active acquisition, or start with300 versus Start with100 perturbations and allocate the remaining400 to later acquisition rounds",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Fixed204 K562-EG test perturbations; five seed repeats",
+      "changed_information": "Fixed total500: all initial, initial300, or initial100 plus later acquisition",
+      "metric": "MMD; high-impact precision",
+      "direction": "Later allocation improves reported results",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Allocation among rounds matters at fixed total perturbation budget; not a measured wall-clock/cell-cost optimum.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_MORPH_ROUNDS",
+      "scope_id": "AF_MORPH_MAIN_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "source_location": "[119], Fig4f–g",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "comparison_ids": [
+        "REV8-N21-BUDGETALLOCATION-MMD",
+        "REV8-N21-BUDGETALLOCATION-PRECISION"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Fixed204 K562-EG test perturbations; five seed repeats",
+      "changed_information": "2 versus3 versus5 acquisition rounds within the fixed500-measurement allocation",
+      "metric": "MMD and high-impact precision",
+      "direction": "No important MMD improvement beyond2 rounds; precision improves from2to3 and marginally3to5",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Retains flattening returns and endpoint dependence; no universal more-rounds recommendation.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_MORPH_UNCERTAINTY",
+      "scope_id": "AF_MORPH_SUPPLEMENT_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "source_location": "Main[116], Methods[195–198]; cited SupplementaryFig12a–d",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "unresolved",
+      "reason": "Contrast identified; eligible supplementary panels and complete per-panel arms/numbers unavailable.",
+      "targets": "specified in source_location",
+      "changed_information": "Uncertainty by latent-prediction change across training epochs versus random",
+      "metric": "MMD/RMSE/precision family; exact per-panel correspondence unresolved",
+      "direction": "No improvement/similar to random in main text",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Negative result must remain; supplemental scope cannot be certified complete.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_MORPH_COVERAGE",
+      "scope_id": "AF_MORPH_SUPPLEMENT_ACQUISITION",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "N21",
+      "source_location": "Main[116], Methods[192–205]; cited SupplementaryFig12a–d",
+      "source_paths": [
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "unresolved",
+      "reason": "Contrast families identified but original eligible supplement unavailable.",
+      "targets": "specified in source_location",
+      "changed_information": "Coverage/diversity selection using learned or static-prior embedding versus random",
+      "metric": "Prediction/acquisition evaluation; exact panels unresolved",
+      "direction": "No improvement/similar to random in main text",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Coverage is not generally advantageous; source gap is local, not an assertion of field-wide insufficiency.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_DSPIN_ZERO_ONE",
+      "scope_id": "AF_DSPIN_COMBINATION",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "SUP0396",
+      "source_location": "[P94–97], Fig7f–h; Methods2.17",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+        "evidence/verification/claim_sources/sources/dspin_S7.gif"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0396-COMBINATION_SUPPORT-cos",
+        "REV8-SUP0396-COMBINATION_SUPPORT-mean",
+        "REV8-SUP0396-COMBINATION_SUPPORT-cross",
+        "REV8-SUP0396-COMBINATION_SUPPORT-ot"
+      ],
+      "task_id": "COMBINATION_SUPPORT: One measured dasatinib–halcinonide dose combination plus all singles versus No measured dose combination; interaction coefficient constrained to0",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "30 observed dasatinib×halcinonide dose pairs in stimulated human PBMC data; additional one/three/all phase-diagram calibration",
+      "changed_information": "All single-dose measurements plus0 versus1 saturated combination; gamma fixed0 versus learned and J retrained",
+      "metric": "Cell-state proportion cosine similarity; mean/cross-correlation/OT errors",
+      "direction": "Cosine mean0.72→0.84 with one combination; other metrics improve qualitatively",
+      "critical_exposure_issue": "critical for prospective state discovery: sampled states projected to nearest observed combination experimental cells; state templates/representation informed by observed joint responses; J retrained and interaction gamma unlocked with support",
+      "numeric_status": "Two cosine means directly reported; remaining condition arrays unavailable",
+      "conclusion_effect": "Supports joint-response calibration within an observed state map; does not establish prospective discovery or a pure causal value of one measurement.",
+      "comparable_for_claim": false,
+      "uncertainty_unit": "Dose conditions/support-subset sampling; not new independent PBMC experiments"
+    },
+    {
+      "candidate_id": "AF_DSPIN_MORE",
+      "scope_id": "AF_DSPIN_COMBINATION",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "SUP0396",
+      "source_location": "Fig7h and S7e; [P96]",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+        "evidence/verification/claim_sources/sources/dspin_S7.gif"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0396-COMBINATION_SUPPORT-cos",
+        "REV8-SUP0396-COMBINATION_SUPPORT-cross",
+        "REV8-SUP0396-COMBINATION_SUPPORT-mean",
+        "REV8-SUP0396-COMBINATION_SUPPORT-ot"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "30 observed dasatinib×halcinonide dose pairs in stimulated human PBMC data; additional one/three/all phase-diagram calibration",
+      "changed_information": "Support counts1,2,3,5,7,10,14,21,30 joint conditions, all singles retained",
+      "metric": "Cosine similarity, Euclidean mean error, Frobenius cross-correlation error, Sinkhorn OT",
+      "direction": "Diminishing average gains; individual-condition variation remains",
+      "critical_exposure_issue": "critical for prospective state discovery: sampled states projected to nearest observed combination experimental cells; state templates/representation informed by observed joint responses; J retrained and interaction gamma unlocked with support",
+      "numeric_status": "Complete support-arm count inventory from inspected figure; exact arrays unavailable",
+      "conclusion_effect": "Later measured combinations give modest refinement, not uniform targetwise gain.",
+      "comparable_for_claim": false
+    },
+    {
+      "candidate_id": "AF_DSPIN_PHASE",
+      "scope_id": "AF_DSPIN_COMBINATION",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "SUP0396",
+      "source_location": "Fig7i, S7f; [P97], Methods2.18",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+        "evidence/verification/claim_sources/sources/dspin_S7.gif"
+      ],
+      "comparison_ids": [
+        "CORE09-SUP0396-COMBINATION_SUPPORT-phase"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "30 observed dasatinib×halcinonide dose pairs in stimulated human PBMC data; additional one/three/all phase-diagram calibration",
+      "changed_information": "0 versus1 versus3 versusall joint measurements",
+      "metric": "Qualitative phase boundaries/subtype proportions",
+      "direction": "0 misses hyper-inhibited M2;1 recovers state qualitatively;3 refines boundaries",
+      "critical_exposure_issue": "critical for prospective state discovery: sampled states projected to nearest observed combination experimental cells; state templates/representation informed by observed joint responses; J retrained and interaction gamma unlocked with support",
+      "numeric_status": "Qualitative maps; no scalar effect supplied",
+      "conclusion_effect": "State-composition calibration differs from predicting novel gene interactions.",
+      "comparable_for_claim": false
+    },
+    {
+      "candidate_id": "AF_DSPIN_NULLS",
+      "scope_id": "AF_DSPIN_COMBINATION",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "SUP0396",
+      "source_location": "Fig7h, S7e complete captions",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+        "evidence/verification/claim_sources/sources/dspin_S7.gif"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Model/reference benchmark, not measurement-support intervention.",
+      "targets": "30 observed dasatinib×halcinonide dose pairs in stimulated human PBMC data; additional one/three/all phase-diagram calibration",
+      "changed_information": "Uniform-null and pooled-observation references versus structured model",
+      "metric": "Cosine and three distribution/summary errors",
+      "direction": "Structured model improves relative to nulls, not every target quantified",
+      "critical_exposure_issue": "critical for prospective state discovery: sampled states projected to nearest observed combination experimental cells; state templates/representation informed by observed joint responses; J retrained and interaction gamma unlocked with support",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Simple baselines contextualize calibration performance.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_DSPIN_FULL_UNCONSTRAINED",
+      "scope_id": "AF_DSPIN_COMBINATION",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "SUP0396",
+      "source_location": "S7e green reference",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+        "evidence/verification/claim_sources/sources/dspin_S7.gif"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Changes model structure and available measurements together; no pure support contrast.",
+      "targets": "30 observed dasatinib×halcinonide dose pairs in stimulated human PBMC data; additional one/three/all phase-diagram calibration",
+      "changed_information": "All condition-specific models fit separately versus constrained sigmoid shared-response model",
+      "metric": "Mean, covariance, OT errors",
+      "direction": "Full unconstrained fit is reference; exact ordering not numerically recovered",
+      "critical_exposure_issue": "critical for prospective state discovery: sampled states projected to nearest observed combination experimental cells; state templates/representation informed by observed joint responses; J retrained and interaction gamma unlocked with support",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Cannot label all-condition performance difference as information alone.",
+      "comparable_for_claim": false
+    },
+    {
+      "candidate_id": "AF_DSPIN_PROGRAMS",
+      "scope_id": "AF_DSPIN_COMBINATION",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "SUP0396",
+      "source_location": "Fig7f–g/S7c–d; [P91–95]",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+        "evidence/verification/claim_sources/sources/dspin_S7.gif"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "redundant",
+      "reason": "Support examples nested in AF_DSPIN_ZERO_ONE/MORE; observed interaction characterization is not an independent prediction-accuracy endpoint.",
+      "targets": "30 observed dasatinib×halcinonide dose pairs in stimulated human PBMC data; additional one/three/all phase-diagram calibration",
+      "changed_information": "Observed additive/sub-additive/nonlinear programs; selected predicted examples using1 versusall combinations",
+      "metric": "Program-response surfaces and observed departure from additivity",
+      "direction": "Heterogeneous by program; selected examples not separate independent validations",
+      "critical_exposure_issue": "critical for prospective state discovery: sampled states projected to nearest observed combination experimental cells; state templates/representation informed by observed joint responses; J retrained and interaction gamma unlocked with support",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Do not count selected biological illustrations as additional support studies.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_DSPIN_OBSERVED_MAPS",
+      "scope_id": "AF_DSPIN_COMBINATION",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "SUP0396",
+      "source_location": "Fig7a–e, S7a–b; Methods2.14",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+        "evidence/verification/claim_sources/sources/dspin_S7.gif"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Descriptive observed maps and reconstruction of cells from measured conditions are outside the fixed-unmeasured-response contrast.",
+      "targets": "30 observed dasatinib×halcinonide dose pairs in stimulated human PBMC data; additional one/three/all phase-diagram calibration",
+      "changed_information": "Observed drug pairs, observed dose UMAPs, train-half/test-half reconstruction",
+      "metric": "Observed state/response descriptions",
+      "direction": "Not an unmeasured-condition prediction contrast",
+      "critical_exposure_issue": "Observed targets by design",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Distinguishes observed-state reconstruction from held-out-condition generalization.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_MEASURED_PROFILES",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P9–10; MethodsP34–36; Fig1",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Report-v1 McFarland result uses measured expression, not validation of generated response profiles.",
+      "targets": "McFarland170 cell lines/14 tissues/9 drugs; measured profiles",
+      "changed_information": "Measured pretreatment versus posttreatment versus log-fold change; T1pair/T2cell/T3drug/T4both holdout",
+      "metric": "AUDRC prediction Pearson r",
+      "direction": "Posttreatment/LFC improve measured-profile prediction; unseen drugs harder than unseen cell lines",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Motivates phenotype endpoint; not a second report-v1 generated-profile validation.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_EXPRESSION_ENDPOINT",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P11–15, P49, Fig2/ExtendedData; MethodsP38–39",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0900-ENDPOINT-MULTI"
+      ],
+      "task_id": "ENDPOINT: Expression reconstruction MSE/Pearson versus Drug-sensitivity prediction using reconstructed profiles and an additional supervised learner",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Same generated profiles scored by expression fit versus downstream sensitivity learner",
+      "metric": "MSE/Pearson all19264 genes and top20DE; downstream Pearson r",
+      "direction": "Expression fit near simple baselines does not fix downstream ordering",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Report/captions and saved notebook visuals; native arrays unavailable",
+      "conclusion_effect": "Expression and phenotype endpoints probe different retained information; their numerical scales are not comparable.",
+      "comparable_for_claim": true,
+      "available_support": "CPA pooled cell lines; GEARS/scFoundation each cell line. Additional supervised drug-response labels/learner required; equal model information is not assumed."
+    },
+    {
+      "candidate_id": "AF_BR_GENERATED_TEST",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P15–16, P51–52; ExtendedData6/7",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "CORE09-OCT0900-PROFILE_INPUT-mse",
+        "CORE09-OCT0900-PROFILE_INPUT-p"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Drug-response predictor trained on measured profiles, tested on generated profiles from CPA/GEARS/scFoundation/no-effect/average-effect",
+      "metric": "Drug-response Pearson r; MSE and sensitivity-ranking variants",
+      "direction": "CPA/GEARS outperform baselines; scFoundation weaker; measured profiles remain better",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Direction narrative and official saved panels; exact response-array estimates unrecovered",
+      "conclusion_effect": "Some generated profiles retain useful downstream signal; not guaranteed by expression reconstruction accuracy.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_SELFTRAINED",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P16–17, P51–52; ExtendedData6/7; official notebook cell9",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "CORE09-OCT0900-DOWNSTREAM_TRAINING-mse",
+        "CORE09-OCT0900-DOWNSTREAM_TRAINING-p"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Train and test phenotype learner on generated profiles versus train on measured/test generated, separately by model",
+      "metric": "Drug-response Pearson r; MSE",
+      "direction": "Mixed: CPA improves with generated-profile training, GEARS worsens; scFoundation weak",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Changing downstream training distribution can reverse apparent profile usefulness; preserve negative GEARS arm.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_GEARS_OPT",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P17; ExtendedData4/P65",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Model-loss tuning without distinct experimental information; retained as no-improvement context.",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Weaker expression regularization in GEARS versus standard GEARS, evaluated downstream",
+      "metric": "Drug-response prediction",
+      "direction": "No material improvement reported",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Simple expression optimization is not sufficient evidence for downstream gains.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_ENDTOEND",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P18; MethodsP52; Fig2/ExtendedData",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0900-ENDPOINT-MULTI"
+      ],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Changes architecture/output representation without an isolated support or fixed-prediction scoring intervention; retained as an equivalent-performance counterexample, not a separate eligible comparison.",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Explicit generated expression plus phenotype learner versus GEARS direct phenotype prediction",
+      "metric": "Drug-response Pearson r/MSE",
+      "direction": "Equivalent/similar performance reported",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Does not establish that explicit expression generation improves direct phenotype prediction.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_ENDPOINT_VARIANTS",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P18; ExtendedData8/P69",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0900-ENDPOINT-MULTI"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Same predictions assessed by response Pearson, MSE and recovery of top10% most sensitive pairs",
+      "metric": "Pearson r, MSE, top10% overlap",
+      "direction": "Reported broad trends similar, numerical equivalence not established",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Top10% sensitive-pair recovery is a fraction-based ranking endpoint, not top10 exact perturbation identities.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_GENE_PANELS",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P14–15; P49; ExtendedData5/P66",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "CORE09-OCT0900-GENE_PANEL-mse",
+        "CORE09-OCT0900-GENE_PANEL-p"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Same predictions all genes versus observed-response top20 DE genes; phenotype feature-panel changes",
+      "metric": "Expression MSE/Pearson and downstream Pearson",
+      "direction": "Endpoint/panel-dependent; no single global direction",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Gene-set choice is an evaluation and feature intervention, not additional measured support.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_CORRELATION_STRUCTURE",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P19–23; ExtendedData9/P70",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0900-ENDPOINT-MULTI"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Across-cell-line versus within-cell-line covariance; model/baseline preservation of gene-response-to-sensitivity correlations",
+      "metric": "Gene-gene correlations; cosine between gene-sensitivity correlation vectors",
+      "direction": "CPA0.94; GEARS0.51/0.58; scFoundation0.20; no/average baselines0.46/0.40",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "Six source-reported cosine values recovered; not phenotype-prediction Pearson coefficients",
+      "conclusion_effect": "Supports model-specific retention of response programs; does not establish exact drug identity recovery.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_PATHWAYS",
+      "scope_id": "AF_BROUWER_REPORT_V1",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "P22–23; ExtendedData10/P71",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0900-ENDPOINT-MULTI"
+      ],
+      "task_id": [],
+      "canonical_mapping": "Existing or proposed C4 metric group; proposed IDs supplied in acquisition_function_additions.json, pending parent integration.",
+      "disposition": "include",
+      "reason": "",
+      "targets": "Generated-profile evaluation: sciPlex3 highest-dose known-target compounds in three cell lines; held-out cell-line–drug pairs. Measured-profile McFarland comparison distinct.",
+      "changed_information": "Observed versus generated gene-sensitivity enrichment, positive and negative pathways",
+      "metric": "GSEA response-program enrichment",
+      "direction": "CPA retains negative cell-cycle signal but misses positive stress pathways; other models less informative",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Biological program recovery is partial, not uniformly positive. Full pathway families in declared captions retained.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_CODE_MCFARLAND",
+      "scope_id": "AF_BROUWER_CODE_EXTENSION",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "Downstream notebook cells18–21, saved outputs20/21; response_prediction.py1174–1535",
+      "source_paths": [
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/03_evaluate_predicted_profiles/create_figures.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/response_prediction.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/prediction_utils.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/02_process_predicted_profiles/process_mcfarland.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/evaluate_predictions_sciplex_systema.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/systema_reference.py"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "unresolved",
+      "reason": "Real saved generated-profile outcomes present, but split/exposure comparability and original arrays not established.",
+      "targets": "SciPlex3 and McFarland saved outputs; McFarland incoming predefined fold labels, not verified novel-drug/cell-line splits",
+      "changed_information": "Generated McFarland CPA/GEARS/scFoundation profiles and measured/no/average/end-to-end references; train/test same profile type",
+      "metric": "Drug-response Pearson r and MSE",
+      "direction": "Mixed: CPA positive Pearson, GEARS/scFoundation/end-to-end near0; scFoundation MSE can overlap strong arms despite near0 Pearson",
+      "critical_exposure_issue": "unresolved critical boundary: incoming fold labels and generated-profile eligibility not verified against missing matrices; observed profiles expanded over CPA folds may repeat pair identities; feature genes selected from all observed pretreatment profiles",
+      "numeric_status": "Qualitative saved plots viewed; no digitized fabricated values",
+      "conclusion_effect": "Correct blanket claim that McFarland only has measured profiles: that is true for reportv1, not eligible author-code extension. Extension is not yet clean independent validation.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_CODE_TOPDECILE",
+      "scope_id": "AF_BROUWER_CODE_EXTENSION",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "Downstream cells13/22–23",
+      "source_paths": [
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/03_evaluate_predicted_profiles/create_figures.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/response_prediction.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/prediction_utils.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/02_process_predicted_profiles/process_mcfarland.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/evaluate_predictions_sciplex_systema.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/systema_reference.py"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "unresolved",
+      "reason": "Saved y-axis−0.2..0.8 incompatible with percentage values; CSV missing. Do not infer a null or positive result from clipping.",
+      "targets": "SciPlex3 and McFarland saved outputs; McFarland incoming predefined fold labels, not verified novel-drug/cell-line splits",
+      "changed_information": "Top10% most sensitive predicted/observed pairs for both datasets",
+      "metric": "100×top-decile overlap fraction, ceil(0.1*n)",
+      "direction": "Unresolved from saved cropped plot",
+      "critical_exposure_issue": "unresolved critical boundary: incoming fold labels and generated-profile eligibility not verified against missing matrices; observed profiles expanded over CPA folds may repeat pair identities; feature genes selected from all observed pretreatment profiles",
+      "numeric_status": "Implementation definition recovered; effect values not recoverable from cropped output",
+      "conclusion_effect": "Endpoint definition is known even when result magnitude is unavailable.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_CODE_RECONSTRUCTION",
+      "scope_id": "AF_BROUWER_CODE_EXTENSION",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "Expression cells9–10, saved four outputs; cell17",
+      "source_paths": [
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/03_evaluate_predicted_profiles/create_figures.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/response_prediction.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/prediction_utils.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/02_process_predicted_profiles/process_mcfarland.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/evaluate_predictions_sciplex_systema.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/systema_reference.py"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "unresolved",
+      "reason": "Whole plotted arm inventory identified but original profile/result arrays and fold membership unavailable.",
+      "targets": "SciPlex3 and McFarland saved outputs; McFarland incoming predefined fold labels, not verified novel-drug/cell-line splits",
+      "changed_information": "Generated profiles versus no-effect/average-effect; all genes versus top20DE across both datasets",
+      "metric": "Expression MSE and Pearson r",
+      "direction": "Baseline-competitive or better-than-model fits depend on dataset/metric; no universal model superiority",
+      "critical_exposure_issue": "unresolved critical boundary: incoming fold labels and generated-profile eligibility not verified against missing matrices; observed profiles expanded over CPA folds may repeat pair identities; feature genes selected from all observed pretreatment profiles",
+      "numeric_status": "All four saved panels viewed; exact arrays absent",
+      "conclusion_effect": "Retains McFarland negative/baseline counterexamples alongside positive CPA downstream result.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_CODE_REFERENCE",
+      "scope_id": "AF_BROUWER_CODE_EXTENSION",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "Expression cells11–14 and outputs; evaluate_predictions_sciplex_systema.py62–145,183–205; systema_reference.py52–117",
+      "source_paths": [
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/03_evaluate_predicted_profiles/create_figures.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/response_prediction.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/prediction_utils.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/02_process_predicted_profiles/process_mcfarland.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/evaluate_predictions_sciplex_systema.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/systema_reference.py"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "unresolved",
+      "reason": "Eligible code-only extension; full arm definitions viewed but missing input rows preclude verifying executed fallback/ref split and exact numerical comparisons.",
+      "targets": "SciPlex3 and McFarland saved outputs; McFarland incoming predefined fold labels, not verified novel-drug/cell-line splits",
+      "changed_information": "Fixed predictions and observations: raw Pearson versus shared mean-reference or cell-line mean-reference centering, with all/top20DE gene panels",
+      "metric": "Pearson correlation after reference subtraction",
+      "direction": "Large changes; McFarland average-effect remains strongest in shown reference-centered scores; SciPlex CPA exceeds baselines on shown centered variants",
+      "critical_exposure_issue": "unresolved score reference construction: leave-one-split means if fold exists, otherwise all observed noncontrol fallback including target populations",
+      "numeric_status": "Saved outputs all viewed, no exact arrays recovered; code explains reference variants",
+      "conclusion_effect": "Does not make downstream utility redundant with centered expression correlation; shared reference choice is a distinct endpoint test.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_BR_CODE_SCIPLEX_REPEAT",
+      "scope_id": "AF_BROUWER_CODE_EXTENSION",
+      "claim_ids": [
+        "CORE_DOWNSTREAM"
+      ],
+      "study_id": "OCT0900",
+      "source_location": "Downstream cells7–12; saved outputs9/12; expression cell10",
+      "source_paths": [
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/03_evaluate_predicted_profiles/create_figures.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/response_prediction.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/prediction_utils.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/02_process_predicted_profiles/process_mcfarland.ipynb",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/evaluate_predictions_sciplex_systema.py",
+        "evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/systema_reference.py"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "redundant",
+      "reason": "Eligible author visualization corroborates report-v1 arms, not new independent experimental validation.",
+      "targets": "SciPlex3 and McFarland saved outputs; McFarland incoming predefined fold labels, not verified novel-drug/cell-line splits",
+      "changed_information": "Repeated sciPlex panels and train/test cross-pipeline plots",
+      "metric": "Same expression/drug-response metrics",
+      "direction": "Same reported positive/negative model-specific pattern",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Version trace retained without multiplying experimental-source count.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_CM_DOSE_HOLDOUT",
+      "scope_id": "AF_CMONGE_DOSE",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "N26",
+      "source_location": "Table1; ResultsP21 and MethodsP45–46/P54",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/N26.txt",
+        "evidence/literature/source_retrieval/sources/N26/table1.html",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.txt",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.pdf"
+      ],
+      "comparison_ids": [
+        "DIR-N26-DOSE-R2"
+      ],
+      "task_id": "Dose-condition holdout",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "SciPlex3 same nine drugs at10/100/1000/10000nM for dose holdout; other drug-pool settings explicitly separate",
+      "changed_information": "Condition included in transport training (80/20 cell split) versus leave-dose-condition-out; same drug/dose target strata but exact evaluation-cell matching not established",
+      "metric": "R² feature means (top50 panel; DEG versus variable-gene terminology conflict)",
+      "direction": "Mixed: CMonge IS→OOS at10:0.882→0.864;100:0.905→0.931;1000:0.905→0.878;10000:0.974→0.527",
+      "critical_exposure_issue": "critical for strict prospective claim: autoencoder pretrained once on a batch from every condition before OOS transport fitting; target-condition representation exposure",
+      "numeric_status": "All Table1 arm means/SD saved to n26_dose_table1_native.csv",
+      "conclusion_effect": "High-dose extrapolation can be much harder; one dose improves. No universal monotone support effect and no pure leakage-free information-value estimate.",
+      "comparable_for_claim": false,
+      "uncertainty_unit": "Reported SD across nine drug conditions, not nine biological repeats"
+    },
+    {
+      "candidate_id": "AF_CM_DOSE_CONTEXT",
+      "scope_id": "AF_CMONGE_DOSE",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "N26",
+      "source_location": "Table1, ResultsP21; supplementS1/S2 counterparts",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/N26.txt",
+        "evidence/literature/source_retrieval/sources/N26/table1.html",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.txt",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.pdf"
+      ],
+      "comparison_ids": [
+        "REV8-N26-CONTEXTINPUT-R2"
+      ],
+      "task_id": "CONTEXTINPUT: Condition-unaware Monge fitted acrossdose conditions versus CMonge with explicit scalar dose",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "SciPlex3 same nine drugs at10/100/1000/10000nM for dose holdout; other drug-pool settings explicitly separate",
+      "changed_information": "Condition-unaware Monge-dose versus scalar-dose-conditional CMonge, within IS and OOS settings",
+      "metric": "R² mean features; supplement Wasserstein",
+      "direction": "Positive mean R² at every dose for both IS and OOS; heterogeneous drug/dose spread",
+      "critical_exposure_issue": "critical for strict prospective claim: autoencoder pretrained once on a batch from every condition before OOS transport fitting; target-condition representation exposure",
+      "numeric_status": "All R² means/SD native Table1; Wasserstein exact values missing",
+      "conclusion_effect": "Dose context is useful in this architecture/representation; not additional physical measurement quantity.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_CM_BASELINES",
+      "scope_id": "AF_CMONGE_DOSE",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "N26",
+      "source_location": "Table1; S1/S2/S4, TablesS1/S2",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/N26.txt",
+        "evidence/literature/source_retrieval/sources/N26/table1.html",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.txt",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.pdf"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Algorithm/in-sample-reference benchmarks; do not isolate support or dose measurement changes.",
+      "targets": "SciPlex3 same nine drugs at10/100/1000/10000nM for dose holdout; other drug-pool settings explicitly separate",
+      "changed_information": "Identity, within-condition data split, per-condition Monge/scGen/ICNN versus conditional predictions",
+      "metric": "R²/Wasserstein/MMD/Sinkhorn and signature metrics",
+      "direction": "Identity worsens at high dose; measured within-condition reference high; model-dependent differences",
+      "critical_exposure_issue": "critical for strict prospective claim: autoencoder pretrained once on a batch from every condition before OOS transport fitting; target-condition representation exposure",
+      "numeric_status": "Table1 exact; supplementalTablesS1/S2 full values readable",
+      "conclusion_effect": "Measured-condition reconstruction is a different claim from held-out-dose generalization.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_CM_RESPONSE_CONTEXT",
+      "scope_id": "AF_CMONGE_DOSE",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "N26",
+      "source_location": "PrimaryP23–24/P53; S3/S6 and TablesS3/S7/S8",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/N26.txt",
+        "evidence/literature/source_retrieval/sources/N26/table1.html",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.txt",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.pdf"
+      ],
+      "comparison_ids": [
+        "REV8-N26-RESPONSEEMBED-R2",
+        "REV8-N26-RESPONSEEMBED-W2"
+      ],
+      "task_id": "RESPONSEEMBED: RDKit molecular fingerprint context versus MoA embedding from pairwise Wasserstein distances between measured target populations",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "SciPlex3 same nine drugs at10/100/1000/10000nM for dose holdout; other drug-pool settings explicitly separate",
+      "changed_information": "RDKit molecular context versus response-derived MoA distances, same stated model setting",
+      "metric": "R²/Wasserstein; distance-to-training versus R²/MMD association",
+      "direction": "MoA stronger overall; distance association is observational",
+      "critical_exposure_issue": "critical for strict prospective claim: autoencoder pretrained once on a batch from every condition before OOS transport fitting; target-condition representation exposure; MoA embeddings derived from measured target response distributions",
+      "numeric_status": "SupplementS3/S7/S8 native values available; all raw drugwise arrays absent",
+      "conclusion_effect": "Response-derived context is an information oracle for unseen response prediction, not a free structural prior.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_CM_SCALE",
+      "scope_id": "AF_CMONGE_DOSE",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "N26",
+      "source_location": "PrimaryP16/P24, TablesS7/S8 and model Methods",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/N26.txt",
+        "evidence/literature/source_retrieval/sources/N26/table1.html",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.txt",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.pdf"
+      ],
+      "comparison_ids": [
+        "REV8-N26-TRAININGSCALE-R2"
+      ],
+      "task_id": "TRAININGSCALE: 9drugs /36conditions, small23kparameter model versus 187drugs /748conditions,560–580kparameter model",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "include",
+      "reason": "",
+      "targets": "SciPlex3 same nine drugs at10/100/1000/10000nM for dose holdout; other drug-pool settings explicitly separate",
+      "changed_information": "9 drugs/36conditions and small model versus187drugs/748conditions and larger model",
+      "metric": "R²/Wasserstein",
+      "direction": "Not isolated; support/model/target pools jointly change",
+      "critical_exposure_issue": "critical for strict prospective claim: autoencoder pretrained once on a batch from every condition before OOS transport fitting; target-condition representation exposure",
+      "numeric_status": "Reported aggregate arrays; no same-target/same-capacity estimate",
+      "conclusion_effect": "Cannot attribute all improvement to adding measured drugs.",
+      "comparable_for_claim": false
+    },
+    {
+      "candidate_id": "AF_CM_ADJACENT",
+      "scope_id": "AF_CMONGE_DOSE",
+      "claim_ids": [
+        "CORE_COMPOSITION"
+      ],
+      "study_id": "N26",
+      "source_location": "SupplementS5 and TablesS4–S6/S9; primary4i transfer remarks",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/N26.txt",
+        "evidence/literature/source_retrieval/sources/N26/table1.html",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.txt",
+        "evidence/literature/source_extraction/inherited_readings/N26/supplement.pdf"
+      ],
+      "comparison_ids": [],
+      "task_id": [],
+      "canonical_mapping": "no exact current comparison ID; candidate disposition only",
+      "disposition": "exclude",
+      "reason": "Outside finite single-cell RNA dose/support claim: solver/runtime/architecture-only comparisons and different-modality target sets.",
+      "targets": "SciPlex3 same nine drugs at10/100/1000/10000nM for dose holdout; other drug-pool settings explicitly separate",
+      "changed_information": "OT solver, runtime/model size, attention pooling and distinct4i protein-imaging tasks",
+      "metric": "Prediction and computation metrics",
+      "direction": "Mixed/algorithm-dependent",
+      "critical_exposure_issue": "none identified within declared source scope",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Adjacent source material indexed but not counted as dose-support confirmation.",
+      "comparable_for_claim": true
+    },
+    {
+      "candidate_id": "AF_C05_RESPONSE_FPS",
+      "scope_id": "AF_C05_ACQUISITION_CROSSREF",
+      "claim_ids": [
+        "CORE_ACQUISITION"
+      ],
+      "study_id": "C05",
+      "source_location": "G.1P158–166, Table11/Fig12",
+      "source_paths": [
+        "evidence/literature/source_retrieval/passages/C05.txt"
+      ],
+      "comparison_ids": [
+        "REV8-C05-SUPPORTCOMPOSITION-RMSE",
+        "REV8-C05-SUPPORTCOMPOSITION-COS",
+        "REV8-C05-SUPPORTCOMPOSITION-AUROC",
+        "REV8-C05-SUPPORTCOMPOSITION-RECALL"
+      ],
+      "task_id": "SUPPORTCOMPOSITION: Random subset of25%,50%,75% training perturbations versus Equal-sized FPS subset of same measured training pool",
+      "canonical_mapping": "existing metric/task linkage",
+      "disposition": "redundant",
+      "reason": "Cross-link CORE_WEIGHTING inventory for same support-composition task; no duplicate task addition.",
+      "targets": "NadigHepG2/NadigJurkat/ReplogleRPE1; TabICL andTabPFN; fixed perturbation folds",
+      "changed_information": "Random versus FPS of already measured response vectors at25/50/75% support; 16PC fitted on complete measured training-response pool",
+      "metric": "Four reported expression/phenocopy metrics; all measured support-array metrics handled by weighting scope",
+      "direction": "Mixed: strongRPE1, modestJurkat, absent/slightlynegativeHepG2; convergence by75% forHepG2/Jurkat",
+      "critical_exposure_issue": "critical for prospective acquisition only: FPS needs experimental response vectors of every candidate; valid retrospective curation of measured support",
+      "numeric_status": "figure/text direction; exact arrays unavailable",
+      "conclusion_effect": "Support composition matters, but this is not a rule for choosing previously unmeasured experiments.",
+      "comparable_for_claim": true,
+      "source_conflict": "Fig12 caption says random/FPS overlap across fractions, whereas P164/Table11 reports clearRPE1 differences; numerical results and narrative retained, caption conflict explicit.",
+      "cross_reference_scope_id": "REFID-C05",
+      "cross_reference_path": "evidence/literature_synthesis/source_scope/reference_identity_results.json"
+    }
+  ],
+  "claim_sensitivity": [
+    {
+      "claim_id": "CORE_ACQUISITION",
+      "criteria": "Finite candidate inventory complete for retained source unit; same held-out targets and matched acquisition budget for policy contrasts; selection does not use unseen candidate response, although named auxiliary response priors are permitted and disclosed.",
+      "retainedcandidateIDs": [
+        "AF_IT_POLICY_RANDOM",
+        "AF_IT_POLICY_BASELINES",
+        "AF_IT_PRIOR_TYPES",
+        "AF_IT_BUDGET",
+        "AF_MORPH_LOSS_POLICY",
+        "AF_MORPH_REP_POLICY",
+        "AF_MORPH_ALLOCATION",
+        "AF_MORPH_ROUNDS"
+      ],
+      "retained_named_evaluation_source_families": [
+        "Replogle K562 essential screen"
+      ],
+      "retained_studies": [
+        "SCOPUS_FT06",
+        "N21"
+      ],
+      "retained_family_count": 1,
+      "source_scope_exclusions": [
+        "AF_MORPH_UNCERTAINTY",
+        "AF_MORPH_COVERAGE"
+      ],
+      "exposure_exclusions": [
+        "AF_IT_ORACLE",
+        "AF_C05_RESPONSE_FPS (for prospective acquisition interpretation)"
+      ],
+      "design_exclusions": [
+        "AF_IT_LANES",
+        "AF_IT_FUSION_RULES",
+        "AF_MORPH_ARCHITECTURE"
+      ],
+      "restrictedconclusion": "Fixed-budget, fixed-target acquisition comparisons support gains for particular selection rules and endpoints in Replogle K562; prior-only/single-prior late wins, wrong-direction fractions, and MORPH marginal-round returns rule out a universal advantage. Main MORPH scope is closed at candidate-identification level while supplementary policy scope is open.",
+      "more_conservative_source_restriction": "If a source unit must include the unavailable MORPH supplementary comparison inventory, exclude all MORPH acquisition candidates: IterPert still supports policy-specific MSE/Pearson gains but not all endpoints. Removing Replogle K562 removes direct support from these named core acquisition examples.",
+      "conclusion_change": "Specific actionable policy comparisons survive; universality across policies, endpoints, or independent experiments does not.",
+      "genome_extension_note": "AF_IT_GENOME is separately registered as within-genome acquisition evidence; the restricted primary numeric comparison refers to205 essential-gene targets. These target subsets are not automatically independent experimental replications."
+    },
+    {
+      "claim_id": "CORE_COMPOSITION",
+      "criteria": "Finite source inventory complete; same held-out target/evaluation pipeline and fixed representation; no target-response-derived state map or representation exposed to the withheld outcomes.",
+      "retainedcandidateIDs": [],
+      "retained_named_evaluation_source_families": [],
+      "retained_family_count": 0,
+      "source_scope_exclusions": [],
+      "exposure_exclusions": [
+        "AF_DSPIN_ZERO_ONE",
+        "AF_DSPIN_MORE",
+        "AF_DSPIN_PHASE",
+        "AF_CM_DOSE_HOLDOUT",
+        "AF_CM_DOSE_CONTEXT",
+        "AF_CM_RESPONSE_CONTEXT"
+      ],
+      "design_exclusions": [
+        "AF_CM_SCALE",
+        "AF_DSPIN_FULL_UNCONSTRAINED"
+      ],
+      "restrictedconclusion": "The named D-SPIN and CMonge examples illustrate joint-response calibration and dose-specific generalization within response-informed representations. Neither supplies a clean prospective marginal measurement effect under the strict restriction; D-SPIN cosine 0.72→0.84 remains a valid reported calibration result, not proof of novel-state discovery.",
+      "conclusion_change": "The strong causal/prospective measurement-value interpretation is removed; descriptive dose/state-calibration lesson retained with its concrete representation boundary."
+    },
+    {
+      "claim_id": "CORE_DOWNSTREAM",
+      "criteria": "Finite report candidate inventory complete; held-out generated profiles paired with downstream outcomes; preserve added phenotype supervision and unequal model input contexts; no claim that model ranking isolates architecture.",
+      "retainedcandidateIDs": [
+        "AF_BR_EXPRESSION_ENDPOINT",
+        "AF_BR_GENERATED_TEST",
+        "AF_BR_SELFTRAINED",
+        "AF_BR_ENDPOINT_VARIANTS",
+        "AF_BR_GENE_PANELS",
+        "AF_BR_CORRELATION_STRUCTURE",
+        "AF_BR_PATHWAYS"
+      ],
+      "retained_named_evaluation_source_families": [
+        "sciPlex3"
+      ],
+      "retained_studies": [
+        "OCT0900"
+      ],
+      "retained_family_count": 1,
+      "source_scope_exclusions": [
+        "AF_BR_CODE_MCFARLAND",
+        "AF_BR_CODE_TOPDECILE",
+        "AF_BR_CODE_RECONSTRUCTION",
+        "AF_BR_CODE_REFERENCE"
+      ],
+      "exposure_exclusions": [
+        "McFarland eligible code extension pending upstream fold and result-matrix verification",
+        "AF_BR_GENERATED_TEST/AF_BR_SELFTRAINED are report-level endpoint demonstrations; strict nested-pipeline independence not established without missing split matrices."
+      ],
+      "design_exclusions": [
+        "AF_BR_MEASURED_PROFILES as generated-profile validation",
+        "AF_BR_GEARS_OPT as measurement contrast"
+      ],
+      "restrictedconclusion": "In report-v1 sciPlex3, generated profiles can retain downstream drug-response information despite baseline-competitive expression scores, but that value is model- and learner-dependent: GEARS can worsen with generated-profile training, end-to-end prediction is comparable, and pathway recovery is partial. The eligible June2026 notebook displays McFarland generated-profile results; its unresolved pipeline/arrays prevent counting it as clean independent confirmation.",
+      "more_conservative_source_restriction": "Removing sciPlex3 leaves no scope-closed generated-profile validation in this bounded core group; McFarland remains an unresolved eligible source extension, not absent evidence.",
+      "conclusion_change": "Endpoint distinction survives as a task-specific demonstration. Independent generated-profile validation cannot be claimed from the incompletely verified code extension.",
+      "strict_independently_verified_pipeline_count": 0,
+      "restriction_interpretation": "Scope-complete endpoint/ranking demonstration remains; a fully nested leakage-excluded prospective phenotype-prediction estimate does not. These are separate conclusions.",
+      "descriptive_endpoint_candidateIDs": [
+        "AF_BR_EXPRESSION_ENDPOINT",
+        "AF_BR_GENERATED_TEST",
+        "AF_BR_SELFTRAINED",
+        "AF_BR_ENDPOINT_VARIANTS",
+        "AF_BR_GENE_PANELS",
+        "AF_BR_CORRELATION_STRUCTURE",
+        "AF_BR_PATHWAYS"
+      ],
+      "descriptive_source_families": [
+        "sciPlex3"
+      ],
+      "strict_pipeline_retainedcandidateIDs": [],
+      "strict_pipeline_family_count": 0,
+      "strict_pipeline_restrictedconclusion": "No complete nested-pipeline, exposure-excluded quantitative effect is established by the recovered source materials in this bounded core group. Report-v1 sciPlex3 still provides a conditional endpoint demonstration; the eligible McFarland code extension remains unresolved.",
+      "retained_criterion_scope": "retainedcandidateIDs refers only to the conditional endpoint demonstration; strict pipeline subset is separately empty and must not be merged with it."
+    }
+  ],
+  "source_manifest": [
+    {
+      "key": "it",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+      "sha256": "d06359c610a7c7f34d73f1c1a4d57aba9caedf9e2a7d886883826fc0c4a1f858",
+      "bytes": 52605
+    },
+    {
+      "key": "it_nb",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+      "sha256": "73196b190458be60ace5769f54e1b4c274d4bcebf0ad99ac288903c760b752e5",
+      "bytes": 396962
+    },
+    {
+      "key": "it_num",
+      "path": "source-records/reanalysis/review_tables/review/results/literature_synthesis/core_claims/iterpert_all_named_curves.csv",
+      "sha256": "e581d4e54768d15c65a164a3aba69eb400f2caad26e00d484fa4ea88a3babe9c",
+      "bytes": 348305
+    },
+    {
+      "key": "morph",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt",
+      "sha256": "2b0d2be46ffaaa72e43bb6a8816df504071bc4680265a8946880b6e220d6f7ea",
+      "bytes": 131242
+    },
+    {
+      "key": "morph_html",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_retrieval/sources/N21/primary_0.html",
+      "sha256": "107e1558f45a0e057d5dbf346a485778608054392d2d57897340791dda108e12",
+      "bytes": 478747
+    },
+    {
+      "key": "dspin",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+      "sha256": "e6e3fb6fcb91ba75f04d6b086df8d97829dc3e41c6786515e98cb6a625b62758",
+      "bytes": 231334
+    },
+    {
+      "key": "dspin_html",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_retrieval/sources/SUP0396/primary_0.html",
+      "sha256": "13a4fb45922dfe92c1878d69c796d807b8573239e65a65a9288329b8c2d1514e",
+      "bytes": 988624
+    },
+    {
+      "key": "dspin_fig",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_extraction/search_remaining_readings/SUP0396/figure_F7_1.jpg",
+      "sha256": "6036738d826c1decf2d146fe600d13a770f647048ebe15ff47b239dedcce9fac",
+      "bytes": 273818
+    },
+    {
+      "key": "dspin_s7",
+      "path": "source-records/reanalysis/review_tables/review/evidence/verification/claim_sources/sources/dspin_S7.gif",
+      "sha256": "924c402a0881785d85789024e74184d71beaa3d3608dfdfaafb70040d8465624",
+      "bytes": 68667
+    },
+    {
+      "key": "brouwer",
+      "path": "source-records/reanalysis/review_tables/review/evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt",
+      "sha256": "003a2c83d1e875ca40c148f0764d85927fcf8283d3f1fb614f83ee7b9c209cc3",
+      "bytes": 25991
+    },
+    {
+      "key": "brouwer_down",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb",
+      "sha256": "c3c0ecbde944375ca99c9bb12f8755edae4bcae1dcecca919a70549771314498",
+      "bytes": 3441890
+    },
+    {
+      "key": "brouwer_expr",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/03_evaluate_predicted_profiles/create_figures.ipynb",
+      "sha256": "deff1b1c644f978af9d5a759e103346d73df17211a35505bb01c408cf4751908",
+      "bytes": 3455672
+    },
+    {
+      "key": "brouwer_cv",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/response_prediction.py",
+      "sha256": "143cdebb829ef013331ffb07f295c53eae554863e176120c283ffb1fa2841a98",
+      "bytes": 97062
+    },
+    {
+      "key": "brouwer_utils",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/04_predict_drug_response/prediction_utils.py",
+      "sha256": "25d4161cb5dca772ffbdb01835877601600143342ff521e15b08773912e67d31",
+      "bytes": 40342
+    },
+    {
+      "key": "brouwer_process",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/02_process_predicted_profiles/process_mcfarland.ipynb",
+      "sha256": "d5f10874ccde909f0fa20dfb552312e7169be08301a81dec9cf40646426cc326",
+      "bytes": 28104
+    },
+    {
+      "key": "brouwer_score",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/evaluate_predictions_sciplex_systema.py",
+      "sha256": "e116782420fbb41fe031515cb0bbedf04aa33584c5cddec65a983d7e11aaa03b",
+      "bytes": 15795
+    },
+    {
+      "key": "brouwer_ref",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/Brouwer_code/scripts/03_evaluate_predicted_profiles/systema_reference.py",
+      "sha256": "a74363a292916533f651f2390614a537a8a6b5e0bdf260b1248c6dc1219cf08d",
+      "bytes": 5621
+    },
+    {
+      "key": "n26",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_retrieval/passages/N26.txt",
+      "sha256": "3878e95e0a3bb84a2e968bbead8720caf50c32fc4cee84c8b21d66544c98e0c3",
+      "bytes": 69189
+    },
+    {
+      "key": "n26_table",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_retrieval/sources/N26/table1.html",
+      "sha256": "eab70f840914d3903f095c4914f9b9271824942590eaad03a2673ff5b5e8ede4",
+      "bytes": 170796
+    },
+    {
+      "key": "n26_supp",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_extraction/inherited_readings/N26/supplement.txt",
+      "sha256": "8269a7d6c26e9784b94eda4aa272f783b89bf9dd46b1333e3e7ed39cee27f588",
+      "bytes": 12367
+    },
+    {
+      "key": "n26_pdf",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_extraction/inherited_readings/N26/supplement.pdf",
+      "sha256": "b7bac57393a1d20c9c3617ae8661ba51d0699ceca67e22bcb084f6a8449d29a7",
+      "bytes": 1225249
+    },
+    {
+      "key": "c05",
+      "path": "source-records/reanalysis/review_tables/review/evidence/literature/source_retrieval/passages/C05.txt",
+      "sha256": "33db0a25bead42f55355fc9f8df2aad491f4416f9d80b3c90abb8d468dc51cf1",
+      "bytes": 81715
+    }
+  ],
+  "visual_outputs_actually_viewed": [
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerDown_cell9_out0.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/N26_supp_page3.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell14_out4.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell14_out3.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell14_out2.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell14_out1.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerDown_cell23_out3.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell10_out4.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell10_out1.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell10_out3.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell10_out2.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerDown_cell12_out2.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerDown_cell21_out2.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerExpr_cell17_out0.png",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_sources/BrouwerDown_cell20_out3.png"
+  ],
+  "discovery_log": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_library_search.json",
+  "discovery_rule_note": "Neutral full-library string search generated candidate leads only; no title/keyword search was treated as full-text absence evidence. Detailed source scope limited to six named source families chosen before reading; C05 linked to other agent inventory.",
+  "new_numeric_tables": [
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/iterpert_all_policy_random_native_contrasts.csv",
+    "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/n26_dose_table1_native.csv"
+  ],
+  "unit_notes": [
+    "Candidate families may contain multiple arms/metrics; family count is not a study/task/metric denominator.",
+    "Named experimental source families are not independent biological replications.",
+    "All current canonical comparison IDs are validated against D/comparisons_current.csv; absent IDs indicate candidate dispositions, not silently added canonical evidence.",
+    "Direction descriptions use native outcomes; no 75% vote or p-value inference is applied in this source inventory."
+  ],
+  "recommended_c32_wording": {
+    "CORE_ACQUISITION": "Fixed-budget acquisition can improve specified expression endpoints, but gains depend on selection rule, prior and metric; the two core studies reuse Replogle K562.",
+    "CORE_COMPOSITION": "A measured combination can calibrate a response-informed state model (D-SPIN cosine0.72→0.84); this does not isolate prospective discovery of unobserved biological states.",
+    "CORE_DOWNSTREAM": "The report-v1 sciPlex3 results show model-dependent downstream signal and negative/equivalent arms. Eligible author code also displays McFarland generated-profile evaluation, whose incomplete fold and numeric provenance precludes clean independent confirmation."
+  },
+  "no_canonical_edits": true,
+  "no_model_fits": true,
+  "canonical_additions_path": "source-records/reanalysis/review_tables/review/evidence/literature_synthesis/source_scope/acquisition_function_additions.json",
+  "canonical_integration_status": "Proposed, not yet canonical",
+  "actual_reconciled_utc": "2026-10-09T07:14:03.920388+00:00"
+}

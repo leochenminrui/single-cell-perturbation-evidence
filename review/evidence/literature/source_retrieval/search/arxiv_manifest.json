@@ -1,0 +1,24 @@
+{
+  "query": "(ti:\"single cell\" OR ti:\"single-cell\" OR ti:\"scRNA-seq\" OR abs:\"single cell\" OR abs:\"single-cell\" OR abs:\"scRNA-seq\") AND (ti:perturbation OR abs:perturbation OR ti:counterfactual OR abs:counterfactual) AND (ti:prediction OR abs:prediction OR ti:predicting OR abs:predicting) AND submittedDate:[199101010000 TO 202607162359]",
+  "total": 109,
+  "exported": 109,
+  "complete": true,
+  "requests": [
+    {
+      "url": "https://export.arxiv.org/api/query",
+      "params": {
+        "search_query": "(ti:\"single cell\" OR ti:\"single-cell\" OR ti:\"scRNA-seq\" OR abs:\"single cell\" OR abs:\"single-cell\" OR abs:\"scRNA-seq\") AND (ti:perturbation OR abs:perturbation OR ti:counterfactual OR abs:counterfactual) AND (ti:prediction OR abs:prediction OR ti:predicting OR abs:predicting) AND submittedDate:[199101010000 TO 202607162359]",
+        "start": 0,
+        "max_results": 500,
+        "sortBy": "submittedDate",
+        "sortOrder": "ascending"
+      },
+      "utc": "2026-09-30T07:30:44.718684+00:00",
+      "status": 200,
+      "resolved_url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22single+cell%22+OR+ti%3A%22single-cell%22+OR+ti%3A%22scRNA-seq%22+OR+abs%3A%22single+cell%22+OR+abs%3A%22single-cell%22+OR+abs%3A%22scRNA-seq%22%29+AND+%28ti%3Aperturbation+OR+abs%3Aperturbation+OR+ti%3Acounterfactual+OR+abs%3Acounterfactual%29+AND+%28ti%3Aprediction+OR+abs%3Aprediction+OR+ti%3Apredicting+OR+abs%3Apredicting%29+AND+submittedDate%3A%5B199101010000+TO+202607162359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+      "bytes": 279472,
+      "path": "evidence/literature/source_retrieval/search/arxiv_0.xml",
+      "sha256": "17843d6e07ff4049182fb7946ea2c3393e59d6d0c09f8f785cc48e0e5aafa43c"
+    }
+  ]
+}

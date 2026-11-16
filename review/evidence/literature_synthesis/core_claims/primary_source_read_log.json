@@ -1,0 +1,150 @@
+[
+  {
+    "claim_id": "CORE_COMPONENT",
+    "reader_type": "AI assistant",
+    "actual_recorded_utc": "2026-10-09T05:05:20.885797+00:00",
+    "scope": "Systema Fig1d/Methods combinatorial prediction; CPA/chemCPA Fig4G,Results combination prediction,Methods training and evaluation",
+    "source_files": [
+      {
+        "path": "evidence/literature/source_extraction/systema/article_layout.txt",
+        "sha256": "b7656a1545e5912c2cde5542cbe7d7bc21b32b9a4cc332e06c9434c73499f44b"
+      },
+      {
+        "path": "evidence/literature/source_extraction/inherited_search_readings/B5.txt",
+        "sha256": "0d7e59dcb82d1054caeab2577c83c354abfe9d4e6734c2f4c41055f5fc10465b"
+      }
+    ],
+    "whole_report_extraction_certified": false,
+    "verification_boundary": "Scoped original text, figure-caption/Methods and preserved author numerical output review. Does not certify all report results or independently reproduce model predictions.",
+    "missing_results": "Individual nine chemCPA paired values and Systema full component-stratum arrays remain unavailable; retain reported median and source-defined direction limits."
+  },
+  {
+    "claim_id": "CORE_DONOR",
+    "reader_type": "AI assistant",
+    "actual_recorded_utc": "2026-10-09T05:05:20.886153+00:00",
+    "scope": "CellFlow reportv1 Fig2F\u2013H,Methods PBMC experiment;official fit_scaling_law.ipynb Cells2/3/11",
+    "source_files": [
+      {
+        "path": "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt",
+        "sha256": "e1973217f6dc67b3cebb7bb7a91eafe396da392b2185ceb6d7e6bc88c7b390e8"
+      },
+      {
+        "path": "evidence/literature_synthesis/core_claims/sources/CellFlow/exported/fig_2/downstream_analysis/pbmc/new_donor/fit_scaling_law.ipynb",
+        "sha256": "4575d28abaad178be00c0d8ba8d18e5a5133a656a33f2c7e00269c9c4e92081a"
+      }
+    ],
+    "whole_report_extraction_certified": false,
+    "verification_boundary": "Scoped original text, figure-caption/Methods and preserved author numerical output review. Does not certify all report results or independently reproduce model predictions.",
+    "missing_results": "Zero-budget E-distance was filtered out of the saved scaling table; do not present1\u219280 as recovered0\u219280. Exact per-target curves/cluster-aware uncertainty are not in saved table. Author code snapshot2025-10-14 postdates reportv1."
+  },
+  {
+    "claim_id": "CORE_REFERENCE",
+    "reader_type": "AI assistant",
+    "actual_recorded_utc": "2026-10-09T05:05:20.886310+00:00",
+    "scope": "Systema Fig1c/4c and Methods evaluation;Nicolv1 full Results/Methods/derivation;official single-split Cell2 and multifold Cells2\u20134",
+    "source_files": [
+      {
+        "path": "evidence/literature/source_extraction/systema/article_layout.txt",
+        "sha256": "b7656a1545e5912c2cde5542cbe7d7bc21b32b9a4cc332e06c9434c73499f44b"
+      },
+      {
+        "path": "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "sha256": "dd81ae38e202e83e505d174e913c3ce2da6dd49c867cb30d5808f625aab156ea"
+      },
+      {
+        "path": "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "sha256": "6e8189a20b52dae78662d097a671c2405e65b89dc2197176a8767d904b72ba93"
+      },
+      {
+        "path": "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb",
+        "sha256": "6248f870527506bce364f6941ae6761cab62cd758e8dc791095008f0f3954471"
+      }
+    ],
+    "whole_report_extraction_certified": false,
+    "verification_boundary": "Scoped original text, figure-caption/Methods and preserved author numerical output review. Does not certify all report results or independently reproduce model predictions.",
+    "missing_results": "Printed Systema values rounded0.01; no per-arm heatmap uncertainty. Nicol multifold table is separately qualified and does not replace reportv1 score definitions."
+  },
+  {
+    "claim_id": "CORE_WEIGHTING",
+    "reader_type": "AI assistant",
+    "actual_recorded_utc": "2026-10-09T05:05:20.886492+00:00",
+    "scope": "SBBv1 Results paragraph21/Fig3d,Methods calibration/DEG weighting",
+    "source_files": [
+      {
+        "path": "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "sha256": "ce5f8b791f05384e44e2ce3e36eb71220a0e96da5c9a319379a813ee2b43e2aa"
+      }
+    ],
+    "whole_report_extraction_certified": false,
+    "verification_boundary": "Scoped original text, figure-caption/Methods and preserved author numerical output review. Does not certify all report results or independently reproduce model predictions.",
+    "missing_results": "Complete per-target calibrated tables and allweighted/unweighted arm values not recovered from archived v1 prose; selected exact values are explicitly source-selected examples."
+  },
+  {
+    "claim_id": "CORE_DISCRIMINATION",
+    "reader_type": "AI assistant",
+    "actual_recorded_utc": "2026-10-09T05:05:20.886558+00:00",
+    "scope": "SBBv1 Results24\u201325/Fig4,Methods technicalduplicates/BDS/PDS",
+    "source_files": [
+      {
+        "path": "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "sha256": "ce5f8b791f05384e44e2ce3e36eb71220a0e96da5c9a319379a813ee2b43e2aa"
+      }
+    ],
+    "whole_report_extraction_certified": false,
+    "verification_boundary": "Scoped original text, figure-caption/Methods and preserved author numerical output review. Does not certify all report results or independently reproduce model predictions.",
+    "missing_results": "Source prose provides three PDS values and three BDS values plus a seven-dataset weighted range, not complete paired weighted arrays. No identity-top1 numerical substitution is justified."
+  },
+  {
+    "claim_id": "CORE_ACQUISITION",
+    "reader_type": "AI assistant",
+    "actual_recorded_utc": "2026-10-09T05:05:20.886613+00:00",
+    "scope": "IterPertv1\u00a73.3/\u00a74,Fig3/4/6,AppendixA\u2013D;official archive preprint-preceding commit;MORPHv2Fig4,Methods[116\u2013125]",
+    "source_files": [
+      {
+        "path": "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "sha256": "d06359c610a7c7f34d73f1c1a4d57aba9caedf9e2a7d886883826fc0c4a1f858"
+      },
+      {
+        "path": "evidence/literature/source_extraction/inherited_root_reading/N21/readable.txt",
+        "sha256": "57c6fb2463c2eb62d198fbc537396244cb1dc881572b224f75bfaf6d818ca626"
+      }
+    ],
+    "whole_report_extraction_certified": false,
+    "verification_boundary": "Scoped original text, figure-caption/Methods and preserved author numerical output review. Does not certify all report results or independently reproduce model predictions.",
+    "missing_results": "Random hasfive matched archived runs despite source-captionten;individual prior notebookplotsfirstthree while archivefive. SD over these runs is not biological replication or the source\u2019s95%CI. Some MORPH curve arrays unavailable."
+  },
+  {
+    "claim_id": "CORE_COMPOSITION",
+    "reader_type": "AI assistant",
+    "actual_recorded_utc": "2026-10-09T05:05:20.886738+00:00",
+    "scope": "D-SPINv6 ResultsFig7,Methods2.14/2.17;source paragraphs[91\u2013107],[368\u2013388]",
+    "source_files": [
+      {
+        "path": "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt",
+        "sha256": "e6e3fb6fcb91ba75f04d6b086df8d97829dc3e41c6786515e98cb6a625b62758"
+      }
+    ],
+    "whole_report_extraction_certified": false,
+    "verification_boundary": "Scoped original text, figure-caption/Methods and preserved author numerical output review. Does not certify all report results or independently reproduce model predictions.",
+    "missing_results": "Complete support-set curves and three transcriptomic/distributional metric arrays unavailable; no additional precision inferred from .72/.84 prose."
+  },
+  {
+    "claim_id": "CORE_DOWNSTREAM",
+    "reader_type": "AI assistant",
+    "actual_recorded_utc": "2026-10-09T05:05:20.886879+00:00",
+    "scope": "Brouwerv1 Results[15\u201326],Methods[45\u201378];official create_figures_predictions notebook;SURFarchive fullmemberinventory",
+    "source_files": [
+      {
+        "path": "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt",
+        "sha256": "003a2c83d1e875ca40c148f0764d85927fcf8283d3f1fb614f83ee7b9c209cc3"
+      },
+      {
+        "path": "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb",
+        "sha256": "c3c0ecbde944375ca99c9bb12f8755edae4bcae1dcecca919a70549771314498"
+      }
+    ],
+    "whole_report_extraction_certified": false,
+    "verification_boundary": "Scoped original text, figure-caption/Methods and preserved author numerical output review. Does not certify all report results or independently reproduce model predictions.",
+    "missing_results": "Complete downstream regression arm arrays not printed in reportv1. Officialprecutoffrepo references two resultsCSV absent fromrepo and132-member publicDATA-v2.zip centraldirectory; available input profiles do not constitute recovered result values. No model retraining performed."
+  }
+]

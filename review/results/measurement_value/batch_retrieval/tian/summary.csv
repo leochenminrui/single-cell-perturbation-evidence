@@ -1,0 +1,13 @@
+dataset,condition,model,n_targets,cells_per_half,draws,accuracy_mean,accuracy_q025,accuracy_q975,random_label_mean,chance,direction_aggregation
+tian,target_specific_matched_budget,observed_split,20,41,200,0.2805,0.15,0.45,0.04928075,0.05,Half0 to half1
+tian,target_specific_matched_budget,ridge,20,41,200,0.052000000000000005,0.0,0.1,0.04997125,0.05,Half0 to half1
+tian,target_specific_matched_budget,knn,20,41,200,0.051500000000000004,0.0,0.1,0.050002250000000005,0.05,Half0 to half1
+tian,common_batch_composition,observed_split,20,41,200,0.28475,0.15,0.45,0.049128000000000005,0.05,Half0 to half1
+tian,common_batch_composition,ridge,20,41,200,0.052250000000000005,0.0,0.1,0.04994100000000001,0.05,Half0 to half1
+tian,common_batch_composition,knn,20,41,200,0.05125,0.0,0.1,0.049990750000000014,0.05,Half0 to half1
+tian,cross_batch_groups,observed_split,20,41,200,0.1925,0.1,0.3,0.049690250000000005,0.05,Average of reciprocal technical group directions
+tian,cross_batch_groups,ridge,20,41,200,0.04975,0.025,0.07500000000000001,0.04996625000000002,0.05,Average of reciprocal technical group directions
+tian,cross_batch_groups,knn,20,41,200,0.052125000000000005,0.025,0.07500000000000001,0.04981000000000001,0.05,Average of reciprocal technical group directions
+tian,original_saved_budget,observed_split,20,49,200,0.3097499999999999,0.15,0.45,0.04994625,0.05,Original half0 to half1; preserved
+tian,original_saved_budget,ridge,20,49,200,0.053,0.0,0.1,0.0501575,0.05,Original half0 to half1; preserved
+tian,original_saved_budget,knn,20,49,200,0.053,0.0,0.1,0.0496965,0.05,Original half0 to half1; preserved

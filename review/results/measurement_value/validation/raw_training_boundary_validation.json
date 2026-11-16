@@ -1,0 +1,13 @@
+{
+  "source_sha256": "efde6f5301fe256725dce1d980f37bd96a13481a9a16135515897368e631affc",
+  "all_original_raw_cells_visited": 111445,
+  "feature_cells": 57841,
+  "feature_panel_recovered_exactly": true,
+  "no_test_or_removed_component_singleton_in_feature_selection": true,
+  "training_and_test_response_rows_recovered": 236,
+  "response_max_absolute_error": 1.021405182655144e-14,
+  "measured_stratum_matched_additive_max_absolute_error": 3.5388358909926865e-15,
+  "output_basis": "No PCA or learned output projection; 2000 normalized-log expression coordinates",
+  "penalty_choice": "Fixed before sensitivity results; no test-response alpha selection",
+  "normalized_from_raw_counts": true
+}

@@ -1,0 +1,6 @@
+{
+  "query": "(TITLE_ABS:perturb* OR TITLE_ABS:CRISPR OR TITLE_ABS:stimulat* OR TITLE_ABS:chemical* OR TITLE_ABS:drug*) AND (TITLE_ABS:predict* OR TITLE_ABS:forecast* OR TITLE_ABS:counterfactual) AND (TITLE_ABS:transcriptional OR TITLE_ABS:transcriptomic) AND TITLE_ABS:respons* AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+  "reported_count": 4322,
+  "exported_count": 4322,
+  "complete": true
+}

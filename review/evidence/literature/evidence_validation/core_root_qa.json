@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "completed_utc": "2026-10-08T18:47:48.265529+00:00",
+    "reader_type": "AI",
+    "verification_type": "Actual return to original reports and primary numeric artifacts; separate from prior derived labels; not independent human review"
+  },
+  "reviews": [
+    {
+      "Study_ID": "C05",
+      "Status": "Core quantitative tradeoff independently verified from original report and freshly retrieved author run table",
+      "Read_scope": "Original eligible v2 Methods, Results and Appendix G.1/Table 11 (including all selection definitions); complete RPE1 arm values freshly retrieved from author commit and independently aggregated across five folds. Other supplementary experiments not newly reviewed.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.txt",
+        "evidence/literature/evidence_validation/root_source_qa/C05_author_raw.csv"
+      ],
+      "Source_version": "bioRxiv 10.64898/2026.06.28.735106v2, 2026-07-02; author code commit 3e04fcfd064f2483539bdea3fae4401d680662e8",
+      "Scientific_scope": "Same five perturbation-disjoint folds; fixed model weights and test targets. Support is selected retrospectively from already measured training-effect vectors, not before experiment. FPS uses PCA16 fitted to all available training effects; 25% and full support differ in amount and composition.",
+      "Native_result": "RPE1 TabICL/TabPFN: FPS quarter cosine .630421/.610848 versus random .503350/.415915 and full .582722/.569691. Relative MSE FPS .414477/.436141 versus full .377120/.382268. Phenocopy Recall@10 FPS .376837/.373572 versus full .459696/.461304.",
+      "Metric": "Cosine on top20 genes by observed absolute effect; relative MSE and phenocopy retrieval have different endpoints. Values newly grouped from raw author CSV, not copied from inherited aggregate.",
+      "Uncertainty": "Five perturbation-disjoint folds; group sample SD newly retained; these are not independent biological experiments.",
+      "Completion": "Named support-selection comparison scope verified; whole-report extraction not certified.",
+      "Actual_read_utc": "2026-10-08T18:47:48.265529+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/C05/primary_0.txt": "2c776eb7f8c2a9e4174b186a973a66fd7f7f1143dae0fb232a4a418aca07084a",
+        "evidence/literature/evidence_validation/root_source_qa/C05_author_raw.csv": "f77e594f6fad18b994573098a85d7c15c961f686e2533444cb289477181c82a9"
+      }
+    },
+    {
+      "Study_ID": "N1",
+      "Status": "Core qualitative effects verified; training coverage and imbalance designs distinguished",
+      "Read_scope": "Original arXiv v1 Sections 5.3/5.4, Appendix D.2/E.4/E.5 and complete original Fig2/Fig3 image pixels fetched anew; no numeric digitization or all-paper completion claim.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/N1/primary_0.txt",
+        "evidence/literature/evidence_validation/root_source_qa/N1_scaling_cosine.png",
+        "evidence/literature/evidence_validation/root_source_qa/N1_scaling_rank.png",
+        "evidence/literature/evidence_validation/root_source_qa/N1_imbalance_vs_cosine_logfc.png",
+        "evidence/literature/evidence_validation/root_source_qa/N1_imbalance_vs_cosine_rank_logfc.png"
+      ],
+      "Source_version": "arXiv 2408.10609v1, 2024-08-20",
+      "Scientific_scope": "Coverage experiment uses nested McFalineFigueroa23 training contexts and the same validation/test sets. Holdout contexts a172/nintedanib, t98g/lapatinib, u87mg/control; 70% perturbations withheld within these contexts; small/medium/full contexts 6/9/15. Imbalance experiment first downsamples Srivatsan20 and then regenerates cross-cell-type splits, so support and target conditions change jointly.",
+      "Native_result": "Fig2: with more contexts, three models improve cosine rank while CPA rank worsens; DecoderOnly cosine declines small-to-full despite better rank. Fig3: imbalance generally lowers cosine and worsens rank, with nonmonotone model-specific trajectories. Native Table5 condition counts:188/188/188;188/50/117;188/81/30;188/33/33.",
+      "Metric": "Cosine similarity of log fold changes; cosine rank is lower-better. Absolute similarity and identity ordering are not interchangeable.",
+      "Uncertainty": "Five training seeds depicted as points; means are lines, not biological uncertainty. CPA and SAMS-VAE are reimplementations marked with source asterisk.",
+      "Completion": "Named coverage/imbalance experimental scope verified; whole-report extraction not certified.",
+      "Actual_read_utc": "2026-10-08T18:47:48.265529+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/N1/primary_0.txt": "a46e2957270dd208ff754f402d7a6e63a1220c07bf1a79b09d8b5c48384d110d",
+        "evidence/literature/evidence_validation/root_source_qa/N1_scaling_cosine.png": "8d42ee11f52d8b693a14cfe2637d098c07d9b7fa830fd87775907d93ae8ecbc0",
+        "evidence/literature/evidence_validation/root_source_qa/N1_scaling_rank.png": "887c78165ac0547baef7db59acd1d971ee24bcdd82f3cb0c962a6b70ced1e18f",
+        "evidence/literature/evidence_validation/root_source_qa/N1_imbalance_vs_cosine_logfc.png": "470a9ea696be15fa695f85ea9a1e95e4f5cb5f87d77909614421aade2f99a60c",
+        "evidence/literature/evidence_validation/root_source_qa/N1_imbalance_vs_cosine_rank_logfc.png": "aa2c63f8d15cfd27adbd93766ab229b0e22ffde4207095652eaa8921e2448e1b"
+      }
+    },
+    {
+      "Study_ID": "SCOPUS_FT06",
+      "Status": "Fixed-target acquisition claim independently verified; source archive run-count discrepancy retained",
+      "Read_scope": "Original preprint v1 Sections 2\u20134, Fig3/4/6 captions and Appendices A/B; author figure notebook code and original wandb_metrics.pkl independently parsed with restricted unpickler; numerical run summaries recomputed.",
+      "Original_sources": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/wandb_metrics.pkl"
+      ],
+      "Source_version": "bioRxiv 10.1101/2023.12.12.571389v1, 2023-12-13; raw author archive commit 8751f8fca81fa27ca5a5a8c70fc3acafa7e2d8a6 from 2023-10-03",
+      "Scientific_scope": "GEARS acquisition on Replogle K562 essential screen; 205 held-out perturbations fixed across rounds,100 initial training plus5\u00d7100 acquisitions. Pool is an existing experimentally measured screen; this is retrospective active-learning evaluation. Auxiliary RPE1 and optical pooled screens provide real perturbation-derived priors. Same experimental family as MORPH acquisition, not an independent new K562 source.",
+      "Native_result": "Ten IterPert runs: top20-DE MSE .115269985 at100 to .085072626 at600; Pearson delta .111788498 to .271860822. Native final focal loss: all priors .001454(10runs), RPE1-only .001409(5), HeLa-HPLM-only .001387(5), so all priors are not uniformly superior to each single source in this archive. Random and TypiClust improve across acquisition rounds.",
+      "Metric": "MSE top20 DE non-dropout; unsquared Pearson correlation of control-centered expression changes; focal training loss differs from squared error.",
+      "Uncertainty": "Stochastic acquisition/training runs, not biological repeats. Source captions say10runs main/5 single-prior; archive has10 IterPert and TypiClust but5 named Random runs; notebook single-prior plot uses3 while5 are saved. All original source discrepancies preserved, no invented missing runs or CIs.",
+      "Completion": "Named core acquisition experiment verified; all unrelated supplement results not newly extracted.",
+      "Actual_read_utc": "2026-10-08T18:47:48.265529+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt": "d06359c610a7c7f34d73f1c1a4d57aba9caedf9e2a7d886883826fc0c4a1f858",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/fig4_5.ipynb": "73196b190458be60ace5769f54e1b4c274d4bcebf0ad99ac288903c760b752e5",
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/wandb_metrics.pkl": "954b4a9d7ffacc6b4117a9293b80b33400be901923b3d69f4aaf260ee62272f3"
+      }
+    },
+    {
+      "Study_ID": "N21",
+      "Status": "Fixed-target MORPH acquisition design and endpoint interpretation verified in eligible source",
+      "Read_scope": "Original v2 main Results on prior ablations, combination prediction and acquisition; Fig4 complete caption; Methods adaptive design and evaluation, gene-interaction definition and transfer procedure. No new claim to all supplement pages or recovered numeric curves.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html",
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt"
+      ],
+      "Source_version": "bioRxiv 10.1101/2025.06.27.661992v2, 2026-07-01",
+      "Scientific_scope": "Replogle K562-EG acquisition keeps204 held-out perturbations across rounds; compares random/learned-loss/prior-space selection, and fixed500 budget allocation. Auxiliary loss predictor is trained from acquired measured response errors; unobserved-pool ranking uses predicted errors. Same underlying Replogle screen family as IterPert. Imaging/Ebola phenotypic tasks do not count as independent transcriptomic validation.",
+      "Native_result": "Source Fig4/Results report learned-representation acquisition better than random/prior-space for MMD and RMSE; more later-round allocation improves fixed-budget evaluation, with little further improvement beyond two rounds for profile prediction and marginal three-to-five-round retrieval benefit. No exact curve coordinates claimed.",
+      "Metric": "Top50-DE MMD and RMSE on fixed test responses; top25/35 largest-effect retrieval is a separate endpoint. Gene-interaction classification in Fig3 requires its separate fitted-score definitions and fivefold heldout double-gene design.",
+      "Uncertainty": "Five random seeds, shaded \u00b11 SD; not five biological experiments.",
+      "Completion": "Named acquisition and interpretation scope verified; supplements and whole-report extraction not certified.",
+      "Actual_read_utc": "2026-10-08T18:47:48.265529+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/N21/primary_0.html": "107e1558f45a0e057d5dbf346a485778608054392d2d57897340791dda108e12",
+        "evidence/literature/evidence_validation/root_source_qa/MORPH_full_reading.txt": "2b0d2be46ffaaa72e43bb6a8816df504071bc4680265a8946880b6e220d6f7ea"
+      }
+    },
+    {
+      "Study_ID": "N27",
+      "Status": "Opposing dataset-specific training-coverage effects verified directly in original supplement",
+      "Read_scope": "Original PMC article Methods2.4, learning-curve Results; original supplementary Sections A/B/K, TablesS10/S11 and definitions of five-split uncertainty. Numerical endpoints transcribed anew from TableS11.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/N27/PMC13341120.xml",
+        "evidence/literature/source_extraction/root_remaining_reading/N27/supplements/btag307_supplementary_data.pdf"
+      ],
+      "Source_version": "Bioinformatics btag307 version of record and official supplement, within eligible cutoff",
+      "Scientific_scope": "Original25% perturbations held for test, remaining75% training/validation; supplement varies effective training ratio40/50/60/75 within original setup. Preserves original test partition as stated, but exact per-split identifiers not recovered. Frozen foundation backbone plus adapted modules; no claim all heldout-gene pretraining exposure excluded.",
+      "Native_result": "75%\u219240% Adamson Pearson GEARS .795\u2192.877, scFoundation .806\u2192.886, PertAdapt .904\u2192.908; MSE1.028\u2192.965,.792\u2192.735,.324\u2192.526. Dixit Pearson .896\u2192.865,.913\u2192.856,.992\u2192.887; MSE.271\u2192.410,.243\u2192.402,.021\u2192.371. These source-defined dataset strata oppose each other; retain Mixed. GO-density Fig/TableS10 also has nonmonotone individual strata, not a universal monotone statement.",
+      "Metric": "Pseudobulk MSE and Pearson; TableS11 says overall test conditions/top20DE. Overall denotes target aggregation, not an inferred all-gene endpoint.",
+      "Uncertainty": "Mean\u00b195%CI across5 perturbation splits, not biological replicates; exact target-level effects cannot be reconstructed from summary CI.",
+      "Completion": "Core learning-curve and metric-definition scope verified; whole-report comparison extraction not certified.",
+      "Actual_read_utc": "2026-10-08T18:47:48.265529+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/N27/PMC13341120.xml": "8671301bcb7facc1c9f465c89cf7b246602feb691039542dc9d0be1fe6373053",
+        "evidence/literature/source_extraction/root_remaining_reading/N27/supplements/btag307_supplementary_data.pdf": "0024ade4ef328301fb3f083a1e4bec987f9c16f1aeec7c1d43da1806f44577a8"
+      }
+    },
+    {
+      "Study_ID": "OCT0900",
+      "Status": "Downstream-phenotype claim verified with model-specific negative result retained",
+      "Read_scope": "Full original main Results P10\u201326, Methods P27\u201356, Fig1/2 and cited extended-figure captions as present in original report text; no new numeric effect sizes inferred from prose.",
+      "Original_sources": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt"
+      ],
+      "Source_version": "Original eligible Brouwer preprint stored with report/version retrieval manifest",
+      "Scientific_scope": "Expression forecasts use sciPlex3 drugs with known targets at highest tested doses;5fold split80/20 cell-line\u00d7drug pairs. CPA jointly uses cell lines; GEARS/scFoundation trained separately by cell line. Downstream classifier+ElasticNet fitted to measured or predicted profiles; this changes endpoint and adds fitted model, not merely rescores a fixed vector. No prospective clinical validation.",
+      "Native_result": "Predicted CPA/GEARS profiles support better phenotype predictions than no-effect/average-effect baselines despite similar expression MSE/PCC; scFoundation profiles consistently poor. Training drug model on CPA predictions further improves, whereas GEARS training on its own predictions worsens relative to measured training. Source reports gene-response correlation-vector cosine .94 CPA,.51/.58 GEARS,.20 scFoundation,.46/.40 baselines.",
+      "Metric": "Drug sensitivity1\u2212AUDRC, logistic threshold.02, ElasticNet tuned with innerCV; phenotype Pearson/MSE/top10 retrieval distinct from expression MSE/PCC. Expression means averaged in normalized ln1p space; top20DEs selected from observed treatment data.",
+      "Uncertainty": "Folds/pair groups and downstream-model procedure, not independent therapeutic efficacy experiments. Not generalized to unseen drugs/contexts without the appropriate held-out task.",
+      "Completion": "Core downstream utility claim verified; no assertion of full supplementary numerical extraction.",
+      "Actual_read_utc": "2026-10-08T18:47:48.265529+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt": "003a2c83d1e875ca40c148f0764d85927fcf8283d3f1fb614f83ee7b9c209cc3"
+      }
+    }
+  ]
+}

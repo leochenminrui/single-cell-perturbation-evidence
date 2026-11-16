@@ -1,0 +1,60 @@
+{
+  "actual_built_at_utc": "2026-10-09T08:29:46.424656+00:00",
+  "actor": "AI assistant; no human independent screening or extraction asserted",
+  "synthesis_type": "Post-result descriptive theme synthesis; not prospective registration",
+  "inclusion_cutoff": "2026-07-16",
+  "counts": {
+    "fixed_target_tasks": 79,
+    "ordered_tasks": 66,
+    "non_nested_tasks": 13,
+    "directions": {
+      "Mixed": 16,
+      "Higher": 32,
+      "Not applicable": 13,
+      "Unclear": 16,
+      "Lower": 2
+    },
+    "fixed_target_metric_records": 251,
+    "native_effect_rows": 1646,
+    "native_numeric_pair_rows": 1533,
+    "metric_records_with_effect_rows": 199,
+    "explicit_missing_pair_placeholders": 52,
+    "tasks_with_numeric_pairs": 23,
+    "tasks_with_no_numeric_pairs": 56,
+    "mixed_task_count": 16,
+    "full_review_metric_rows_in_scope_crossreference": 1031,
+    "full_review_tasks_in_scope_crossreference": 481,
+    "native_pair_arithmetic_checks": 1533
+  },
+  "rules": [
+    "All79 current fixed-target tasks assigned exactly one primary theme",
+    "13 non-nested support replacements excluded from ordered66",
+    "All16 Mixed tasks retain explicit source-stratum explanation",
+    "Every fixed metric maps to native effect rows or explicit missing-pair placeholder",
+    "Complete native arm values and uncertainties retained without common-scale pooling",
+    "Catalogue sensitivity removes entire task if authoritative severe flag or explicit additional claim restriction applies; it does not apply the stricter C17/C32 declared-source completion filter",
+    "Source-family counts are descriptive source origins, not independent replications",
+    "Unresolved/synthetic/training-only labels never counted as named validation origins"
+  ],
+  "inputs": {
+    "fixed_target_scientific_directions_current.csv": "55fb136008d149746a444898eaae755a90b97f16153fdcd5d132d903ae4305d8",
+    "core_restriction_flags_current.csv": "fc2bf1febd15c9d91e9e8ff56bd31462137f359e12100016f5092c4d39156c6c",
+    "mechanisms_current.csv": "f053a05392ffc2ce2e6f2798680291905162674c2e8dbad3f9202c5d87ccaa8e",
+    "excluded_comparisons_current.csv": "5788b067db470766f7c2dca8cc424e0cfeb2ae93b0c7c7afcd9b295931d93ad0",
+    "recovered_effects_current.csv": "63dca51a950632bb62d9f167664d2b04ae5be121289b805005d4ab4355801408",
+    "studies_current.csv": "bdebe62e6c3c6b1f6a4e120e52d7caecb29c72bec54eb29b415c82e3f6550b8a",
+    "comparison_experiments_current.csv": "dd54c8c460fbc847b2cfdf43b92efa03adbf6520bed32f38340e9f0c559849cd",
+    "comparisons_current.csv": "7a8a4a2a0dba90bf8611b11926d9274b8d7bd3af697bdd5d2d314093db4ccf34"
+  },
+  "outputs": {
+    "task_theme_scope.csv": "8e246b4cf0017796d1cc8ff8a38a46ba4de8efbeea39b0fbeb40bade2d375b72",
+    "comparison_source_family_links.csv": "219b6b5501368667a53c2d901b684b47ab7bde9236a59d3a492c71307cca8b6a",
+    "acquisition_scope_dispositions.csv": "9dbe41072ceb37be6cd0ceee3992c389be772f7c614d4439e5e05e6b013605c6",
+    "native_effects_complete.csv": "e9189a5cdc4c11bb64e57b652711d8d38e817c7318194c7dfd21f845777020b4",
+    "theme_summary.csv": "760d6a0e95010635318b628aad447e50d947907932da97323154cc5e0f384cb4",
+    "mixed_heterogeneity.csv": "e6412e9bec130d97a5288b83952b75b8020f3dc4f1d6eb6fb36907562f8b0643",
+    "fixed_target_metric_records.csv": "3ff911857033e6f11da804cb189d87f9a24acca29e0435c116e4ce67109da623",
+    "excluded_scope_records.csv": "5788b067db470766f7c2dca8cc424e0cfeb2ae93b0c7c7afcd9b295931d93ad0",
+    "scope_crossreference_all_comparisons.csv": "7bb43a5f5e7667a2298759c0c13202b10ac37c3c9980b75d6cf0c6646856868d"
+  }
+}

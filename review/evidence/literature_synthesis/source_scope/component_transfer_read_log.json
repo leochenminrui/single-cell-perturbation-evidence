@@ -1,0 +1,451 @@
+{
+  "recorded_utc": "2026-10-09T07:21:45.177536+00:00",
+  "reader_type": "AI",
+  "scopes": [
+    {
+      "scope_id": "CT-B5",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "B5",
+      "version": "VOR DOI10.15252/msb.202211517,2023-05-08;PMC10258562",
+      "declared_locations": "Results paragraphs28–41;Methods52–102;Fig3 captions/protocol and Fig4A–H original pixels;chemCPA fingerprint/training definitionP89",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt",
+        "evidence/literature/evidence_validation/source_checks/B5/Fig4.jpg"
+      ],
+      "scope_status": "Partial: Relevant appendix inaccessible; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Appendix cached downloads are HTML challenges/empty archive; raw nine-target pairs absent. Main Fig4 median table complete.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt": "0d7e59dcb82d1054caeab2577c83c354abfe9d4e6734c2f4c41055f5fc10465b",
+        "evidence/literature/evidence_validation/source_checks/B5/Fig4.jpg": "86028d725e1f0d72a3354ffe22090f2b5c22d32d12eb05bc0112f077d7995d92"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-A2",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "A2",
+      "version": "VOR DOI10.1038/s41587-025-02777-8;online2025-08-25;June2026 issue",
+      "declared_locations": "Results lines60–85;Fig1 caption223–247;Methods combination/baseline definitions879–965 (targeted scientific passages);Fig1d pixels;SupplementaryFigs4d–f/5 and captions pixels",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/figure1_page.png",
+        "evidence/literature/source_extraction/systema/supp_fig4.png",
+        "evidence/literature/source_extraction/systema/supp_fig5.png"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/systema/article_layout.txt": "b7656a1545e5912c2cde5542cbe7d7bc21b32b9a4cc332e06c9434c73499f44b",
+        "evidence/literature/source_extraction/systema/figure1_page.png": "61f8f53b5d4f3faf106e98918e190be240c47f6aea7e5ae25c554583faabaff0",
+        "evidence/literature/source_extraction/systema/supp_fig4.png": "7231625710c47cfa517fb9568ece64e8ca88fb8a9f0846741517af21dcc028c8",
+        "evidence/literature/source_extraction/systema/supp_fig5.png": "26a4b86788dcfc6a800b3b0ffe2c453143e9210f9cc48234333469bdbf722242"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-SUP0760",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "SUP0760",
+      "version": "Archived cutoff-eligible SAMS-VAE report and integrated AppendixA3/Fig4; explicit saved-source hash supplied",
+      "declared_locations": "Fig4 two support experiments, actual pixels;Results80–86;AppendixA3 paragraphs114–118 and124–126",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0760/body.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0760/body.txt": "1d9e7a459943e9083ed27c24f036b819ac3f41c1ceb56f95052c0d1921de1115"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "version": "bioRxiv10.1101/2025.04.11.648220v1 posted2025-04-17; associated later code snapshot2025-10-14 b93f5d4e1c46b52166d025257cce4782359c362b",
+      "declared_locations": "ResultsP17–23;Fig2A–L caption;SupplementaryFigS1–S3 captionsP67–69;MethodsP209–231;all scientific target/allocation/aggregation cells of pinned new_donor/new_cytokine analysis notebooks and baseline allocation/identity scripts",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt",
+        "evidence/literature_synthesis/source_scope/CellFlow/final_code_read_manifest.json",
+        "evidence/literature_synthesis/source_scope/CellFlow/new_donor_additional_contact.png",
+        "evidence/literature_synthesis/source_scope/CellFlow/new_cytokine_additional_contact.png"
+      ],
+      "scope_status": "Partial: Original supplementary raster/code linkage and baseline matching unresolved; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Original zero-budget native means and target-level CSV absent; v1 supplementary raster requestsF7/F9 HTTP429 on2026-10-09; later notebook saved plots available but exact v1-output linkage unproven. Identity target mismatch and baseline score-based deduplication explicitly retained.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt": "e1973217f6dc67b3cebb7bb7a91eafe396da392b2185ceb6d7e6bc88c7b390e8",
+        "evidence/literature_synthesis/source_scope/CellFlow/final_code_read_manifest.json": "993d94dd90e6e35d252c71e3ff41c2812126ca11132d771f6aa25aa2ae8933c5",
+        "evidence/literature_synthesis/source_scope/CellFlow/new_donor_additional_contact.png": "e4709ecd115bc081f7ec69f520b3c9eaebd46c7eb3c12c054b9380c9bc91e50f",
+        "evidence/literature_synthesis/source_scope/CellFlow/new_cytokine_additional_contact.png": "32e534dc2d245b71b62867356debb6c49e674396f503e58012dba118d89f027d"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-B4",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B4",
+      "version": "scVIDR VOR and full supplementary mmc1; source-version relationship retained in study/report map",
+      "declared_locations": "Relevant IFN Results/MethodsP13–17,56–75;all nine supplementary figure captions;S3C/D andS7B/C actual pixels",
+      "source_paths": [
+        "evidence/literature/source_extraction/root_remaining_reading/B4/readable.txt",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/supplements/mmc1.txt",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/rendered/p-04.png",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/rendered/p-11.png"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/root_remaining_reading/B4/readable.txt": "a4ba755dd1b238ea9e2190eb536efb9d1196f279c95f9d554296c98217006517",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/supplements/mmc1.txt": "d5e647c864411cb77abdebe4a2cc10d2b944e139163b173d9d08fa1e0a29af6c",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/rendered/p-04.png": "5b79e2cc160176be44b595a40ee05dea9bf41998144e80e4684f5f82718b9051",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/rendered/p-11.png": "c26a40731d8fca520652f66c1e844c073bbeb4ea86a3a586d2d9d7b2e112a26e"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-B6",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B6",
+      "version": "CellOT VOR DOI10.1038/s41592-023-01969-x",
+      "declared_locations": "ResultsP34–43;Fig4a–k/ExtendedData4/6 captions;previous source-located Methods setup/evaluation retained, not newly reread in full;natural differentiationP44–46 inspected for exclusion",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/B6/body.txt"
+      ],
+      "scope_status": "Partial: Relevant supplement and legacy numerical panel linkage unavailable; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Supplement PDF retrieval failed; legacy pooled14/11-context numerical units not mapped to intervention-only panels in this finite pass. Cannot certify those pooled arrays; main relevant experiments are identified.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/B6/body.txt": "1bb14f83e38f11940e3369a582287d2c93a90696f789bfcb7ace1a76379d9565"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-N4",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N4",
+      "version": "bioRxiv10.64898/2026.06.13.732013v1,2026-06-13",
+      "declared_locations": "ResultsP25–27;Fig3A/B caption;DiscussionP47;MethodsP61–70;original numerical figure grid unavailable",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N4/body.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Complete model×cell-type×control-fraction native values not available from saved source; direction remains source-qualified.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/N4/body.txt": "d2309ba392d11be732721a042113a815010d9532f9c875292a854f8368f169df"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-B1",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B1",
+      "version": "scGen original VOR supplement, including Notes9/Figs7,9,13",
+      "declared_locations": "Full supplementary Notes9 andFigs7,9,13 captions covering source-cell-type support, species reference and balancing",
+      "source_paths": [
+        "evidence/literature/source_extraction/access_followup/B1/supplement.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Supplementary support-panel native paired arrays not newly recovered; this pass verifies design and candidate coverage, not all numbers.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/access_followup/B1/supplement.txt": "1b1f9cb8d2feca05bb0ca1e8c4692f1617be628648bac7ae3975684cf6682cd4"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-B9",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B9",
+      "version": "scDisInFact original VOR; saved full Results and Methods",
+      "declared_locations": "ResultsP36–42;GBM control-source comparison and source-defined target;previous Methods97 retained",
+      "source_paths": [
+        "evidence/literature/source_extraction/remaining_reading/B9/body.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/remaining_reading/B9/body.txt": "42668dec9b4a2cf1d49c0a0b5856ca8ec05fb4f45b2623ce53f9a856a80d9531"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-N17",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N17",
+      "version": "PrePR-CT original report full supplement,Note1/FigS7",
+      "declared_locations": "SupplementNote1 pages3–7 (source lines1–192);target-control Cases1/2 and baseline definition;FigS7 caption",
+      "source_paths": [
+        "evidence/literature/source_extraction/remaining_analyses_sources/N17/supplement.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "FigS7 complete per-target arm values not recovered; top5000genes jointly ranked over PBMC/Tahoe and baseline uses other test-cell-type treated measurements.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/remaining_analyses_sources/N17/supplement.txt": "0566a62a6aee2e5a2c9788347b26f94d32a232a3f220ffd168340e58cb71f879"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-N21",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N21",
+      "version": "MORPH cutoff-eligible archived report; saved Methods/Results paragraph numbering",
+      "declared_locations": "ResultsP34–40;control-gene embedding MethodsP95–102;target fine-tuning paragraph and Figure3 reference",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_root_reading/N21/readable.txt"
+      ],
+      "scope_status": "Partial: Target adaptation/test alignment unresolved; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Target-list alignment between zero-perturbation and100-perturbation adaptation not recoverable from available supplement; do not promote to fixed-target inference.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_root_reading/N21/readable.txt": "57c6fb2463c2eb62d198fbc537396244cb1dc881572b224f75bfaf6d818ca626"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-SUP0223",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0223",
+      "version": "DeSCOPE bioRxiv10.64898/2026.04.13.718147v1,2026-04-15",
+      "declared_locations": "Results lines263–329;relevant Methods unseen-context definitions;Fig3/ExtendedData descriptions",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0223/primary_0.txt"
+      ],
+      "scope_status": "Partial: Relevant supplementary numerical/target boundary material unavailable; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Fig3/ExtendedData native values not recovered; mixed implementation notation and feature-selection boundary remain.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_retrieval/sources/SUP0223/primary_0.txt": "feff4e707966271a9af49a8966f8d838535274380c4fae1a0f3b25471452b0ff"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-SUP0631",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0631",
+      "version": "NTNet conference report2020-10-20;PMC8456777 author copy2021-09-22",
+      "declared_locations": "Full relevant Results/MethodsP15–41,49–89;Table3 native values and out-of-sample training definitionP61",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/SUP0631/reading_paragraphs.txt"
+      ],
+      "scope_status": "Partial: Other three Table3assay columns unresolved in thisRNA scope; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/screening/search_records/pending_sources/SUP0631/reading_paragraphs.txt": "63e959661787aa0709315a4aaaae0eef6d09c6a5b89152e19031951a67a2a75b"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-RAFT021",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "RAFT021",
+      "version": "OCOO-T v1,2026-06-11",
+      "declared_locations": "Relevant MethodsP55–64;ResultsP100–104;Fig6 original pixelsS1–S7 and nine endpoints",
+      "source_paths": [
+        "evidence/literature/source_extraction/raft_readings/RAFT021.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/raft_readings/RAFT021.txt": "eafff598b57340061ca5c265049cac264f35255365eea565af0f6f29c99827d4"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-N33",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N33",
+      "version": "C3TL arXiv2603.13051v1,2026-03-13",
+      "declared_locations": "Sections4/5 paragraphs71–106;Figure3 pixels and caption;five fixed held-out contexts and nested source/adaptation split definitions",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/body.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/Figure3.png"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "No complete native model×context×budget array; figure visual direction available. Adaptation-fraction comparison changes the test set.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/body.txt": "2f1008f61cc9b2b9a4bbcb1cbe9db718b55dd2e7788505d5beac62d4f7d87122",
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/Figure3.png": "bf88c5cb36f8b2b1ad8650ee134721b05cf6585944214129745030909ca9e195"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-C05",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "C05",
+      "version": "bioRxiv10.64898/2026.06.28.735106v2,2026-07-02; cutoff-laterv3excluded",
+      "declared_locations": "Results4.1P49–52;AppendixA5P138–166;AppendixD3–4P238–245, actually reread scientific protocol and source-response feature definitions",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native cell-count sweep array unavailable; source2k/5kHVG inconsistency retained. Named input-response contrasts are already registered.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt": "51e24509f2a45a4ef2a78d0bbf14e2346acdc08bdffef569a103ab6ca1d79fb9"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-NEIGHBOR-N1",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N1",
+      "version": "Current verified report version in source map; not newly certified here",
+      "declared_locations": "Existing comparison library source locations for Training-support coverage",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N1/body.txt"
+      ],
+      "scope_status": "Unresolved neighboring range: source not reread in this finite pass",
+      "remaining_gap": "Primary Methods/Results/figures need separate finite source review; current registered evidence retained. Do not claim allcontextcomparisons complete.",
+      "actual_read_utc": "",
+      "reader_type": "AI",
+      "source_read": false,
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true
+    },
+    {
+      "scope_id": "CT-NEIGHBOR-E09-UPD0601",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "E09-UPD0601",
+      "version": "Current verified report version in source map; not newly certified here",
+      "declared_locations": "Existing comparison library source locations for PANEL_SIZE, REFERENCE_CONTEXTS, ZERO_SHOT_REFERENCE_CONTEXTS",
+      "source_paths": [
+        "evidence/screening/decisions/fulltext/new_candidates_sources/UPD-0601/preprint_v1.txt"
+      ],
+      "scope_status": "Unresolved neighboring range: source not reread in this finite pass",
+      "remaining_gap": "Primary Methods/Results/figures need separate finite source review; current registered evidence retained. Do not claim allcontextcomparisons complete.",
+      "actual_read_utc": "",
+      "reader_type": "AI",
+      "source_read": false,
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true
+    }
+  ],
+  "reading_boundary": "Scientific Methods/Results/captions/figures and analysis transformations were read; plotting-style boilerplate not audited; explicit native sources unavailable remain gaps. No human approval invented."
+}

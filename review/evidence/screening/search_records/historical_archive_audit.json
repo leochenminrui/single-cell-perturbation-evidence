@@ -1,0 +1,19 @@
+{
+  "audited_utc": "2026-10-08T14:18:08.728595+00:00",
+  "archived_manifest_requests": 12,
+  "hashes_matching": 12,
+  "returned_records": 1908,
+  "unique_screening_ids": 1079,
+  "screening_decisions": 1079,
+  "all_return_ids_mapped": true,
+  "historical_initial_duplicate_removals": 702,
+  "historical_initial_title_abstract_exclusions": 2095,
+  "historical_initial_recovery_status": "Individual original events remain unavailable. The retained archive has aggregate counts, query/count documentation, retained-study/report reconstruction and16 original full-text exclusions; these do not reconstruct the702 removals or2095 exclusions.",
+  "historical_sources_inspected": [
+    "evidence/screening/record_recovery/archive_inventory.json",
+    "evidence/screening/record_recovery/recovery_manifest.json",
+    "evidence/screening/record_recovery/external/Screening_Record_Recovery_Status.csv",
+    "evidence/screening/record_recovery/preserved/PRISMA_fulltext_reconciliation.md"
+  ],
+  "reviewer_statement": "This audit validates archived bytes and mappings. It does not fabricate original human reviewer identities, dual screening, consensus dates, agreement coefficients or preregistration."
+}

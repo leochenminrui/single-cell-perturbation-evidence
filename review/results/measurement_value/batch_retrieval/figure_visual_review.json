@@ -1,0 +1,35 @@
+{
+  "reviewed_utc": "2026-10-09T04:58:24.306242+00:00",
+  "reviewer": "AI actual image inspection",
+  "file": "batch_matching.png",
+  "panels": [
+    "a Norman all27",
+    "b Tian all20"
+  ],
+  "findings": [],
+  "checked": [
+    "all points and whiskers inside axes",
+    "original vs matched budgets displayed",
+    "chance lines and legend legible",
+    "no overlap or cropping"
+  ],
+  "method": "tools.view_image",
+  "supplement_include_check": {
+    "compile_engine": "existing Tectonic",
+    "pdf": "batch_matching_check.pdf",
+    "pages_actual_viewed": [
+      1,
+      2,
+      3
+    ],
+    "rasterizer": "pdftoppm 140dpi",
+    "checked": [
+      "formula denominator and control offsets visible",
+      "four-column 9pt table with two dataset blocks readable",
+      "all figure whiskers/labels and full caption fit",
+      "no overfull boxes or unresolved references"
+    ],
+    "findings": [],
+    "reviewed_utc": "2026-10-09T05:02:39.460921+00:00"
+  }
+}

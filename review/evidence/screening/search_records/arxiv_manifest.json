@@ -1,0 +1,9 @@
+{
+  "source": "arXiv",
+  "field": "title/abstract prediction block; all-field exposure block",
+  "query": "(ti:\"single cell\" OR ti:\"single-cell\" OR ti:\"scRNA-seq\" OR abs:\"single cell\" OR abs:\"single-cell\" OR abs:\"scRNA-seq\") AND (all:perturbation OR all:genetic OR all:drug OR all:chemical OR all:stimulation OR all:cytokine OR all:dose OR all:temporal OR all:treatment) AND (ti:prediction OR abs:prediction OR ti:predicting OR abs:predicting OR ti:counterfactual OR abs:counterfactual OR ti:forecast OR abs:forecast) AND submittedDate:[199101010000 TO 202607162359]",
+  "cutoff": "2026-07-16",
+  "reported_count": 210,
+  "exported_count": 210,
+  "complete": true
+}

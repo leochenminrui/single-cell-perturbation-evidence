@@ -1,0 +1,16 @@
+{
+  "protocol_version": "v0.4",
+  "frozen_at_utc": "2026-09-21T12:05:52.708489+00:00",
+  "scope": "single_dataset_controlled_reanalysis_freeze_unit_tests_pilot_only",
+  "protocol_sha256": "f108cc51b4ba69639a7e55841b53767d1fe4065ed35109b0549605827b1f7bef",
+  "config_sha256": "9dc8d3c005911fd487f0392e34a35ed0a06f74c59c9e86996b1d8f6d5d91ebd3",
+  "source_sha256_observed": "12d6a0cf9378c4f09411e27f0ce07b59f1d97731bd576d6fadf112f6f088d1a4",
+  "source_sha256_expected": "12d6a0cf9378c4f09411e27f0ce07b59f1d97731bd576d6fadf112f6f088d1a4",
+  "partition_sha256": "e3e60c35f11e2594bc677e25cef311270a21acc4fea0cb5ada71875c800c402d",
+  "pilot_release_sha256": "a367320129c22a861bac31c0c5714f175fd361623cd5489d1e49b27993b9256a",
+  "effects_computed_before_freeze": false,
+  "formal_200_draw_analysis_authorized": false,
+  "pilot_authorized": true,
+  "analysis_changes_require_new_protocol_version": true,
+  "external_author_request_or_data": false
+}

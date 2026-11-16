@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-10-09T03:39:28.854376+00:00",
+  "completed_utc": "2026-10-09T03:39:28.879297+00:00",
+  "plan_sha256": "1a8174880ea26321673aa63be429d3569e770af0e18b2c185e5a2790524dd979",
+  "script_sha256": "823097e5d2dcdcae41ab8f67938950e17ec8303f3c8fd6cc6192514e65221f22",
+  "source_arrays_accessed": [
+    "training_targets",
+    "training_features",
+    "targets",
+    "test_features"
+  ],
+  "outcome_arrays_accessed": [],
+  "selection_input_sha256": "661628efe533a3f3b313458d772f9a333ecd28fb2dad1e5e6f5c1bbd62d65c66",
+  "choices_sha256": "c048c7815a565ad9b90a235d51790545e208208dd52713b7a9286fe208967f7d",
+  "candidate_scores_sha256": "35af466afaf2f72a6af9edc856257f8dd6a1eda355695c42a8ab2903bb87b597",
+  "context": "All decisions frozen before running evaluation mode; earlier support-ablation results were already known."
+}

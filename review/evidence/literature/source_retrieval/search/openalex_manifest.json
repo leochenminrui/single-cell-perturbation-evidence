@@ -1,0 +1,50 @@
+{
+  "query": "title.search:single-cell,title.search:perturbation,to_publication_date:2026-07-16",
+  "count": 439,
+  "exported": 439,
+  "complete": true,
+  "requests": [
+    {
+      "url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:single-cell,title.search:perturbation,to_publication_date:2026-07-16",
+        "per-page": 200,
+        "cursor": "*"
+      },
+      "utc": "2026-09-30T07:33:56.061283+00:00",
+      "status": 200,
+      "resolved_url": "https://api.openalex.org/works?filter=title.search%3Asingle-cell%2Ctitle.search%3Aperturbation%2Cto_publication_date%3A2026-07-16&per-page=200&cursor=%2A",
+      "bytes": 6288272,
+      "path": "../reference_data/literature_sources/raw_search/literature/source_retrieval/search/openalex_000.json",
+      "sha256": "9a6dcbedcff6c286d9844bcb5d33d27ecdde0d99c4a255a66dc717bcd9307297"
+    },
+    {
+      "url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:single-cell,title.search:perturbation,to_publication_date:2026-07-16",
+        "per-page": 200,
+        "cursor": "Ils4My40MTgxMDYsIDE3NzUwMDE2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDQxMjM1MTI0MSddIg=="
+      },
+      "utc": "2026-09-30T07:34:04.335783+00:00",
+      "status": 200,
+      "resolved_url": "https://api.openalex.org/works?filter=title.search%3Asingle-cell%2Ctitle.search%3Aperturbation%2Cto_publication_date%3A2026-07-16&per-page=200&cursor=Ils4My40MTgxMDYsIDE3NzUwMDE2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDQxMjM1MTI0MSddIg%3D%3D",
+      "bytes": 3457074,
+      "path": "../reference_data/literature_sources/raw_search/literature/source_retrieval/search/openalex_001.json",
+      "sha256": "65d5e4d3bc537f5a47229dd55c8b3e2c42bdc796457c85c666c551056d915191"
+    },
+    {
+      "url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:single-cell,title.search:perturbation,to_publication_date:2026-07-16",
+        "per-page": 200,
+        "cursor": "IlsxOS43MjY1MzYsIDE3MjM3NjY0MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDQwMTY4MjgyNSddIg=="
+      },
+      "utc": "2026-09-30T07:34:08.764986+00:00",
+      "status": 200,
+      "resolved_url": "https://api.openalex.org/works?filter=title.search%3Asingle-cell%2Ctitle.search%3Aperturbation%2Cto_publication_date%3A2026-07-16&per-page=200&cursor=IlsxOS43MjY1MzYsIDE3MjM3NjY0MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDQwMTY4MjgyNSddIg%3D%3D",
+      "bytes": 772178,
+      "path": "evidence/literature/source_retrieval/search/openalex_002.json",
+      "sha256": "b24e759d193649303c029bf236bc1a61f66b7220f739f6dbea69eed7e0efbd12"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "source_absolute_path": "source-records/virtual-cell/BIB/02_Overleaf_Source/supplementary_data/Screening_Record_Recovery_Status.csv",
+    "copied_to": "review/evidence/screening/record_recovery/external/Screening_Record_Recovery_Status.csv",
+    "sha256": "284234c701c4f6f2bb4b0400b106a806545ce4ec9ad7d503fdf4f4de06194134",
+    "bytes": 993,
+    "category": "Earlier recovery-status statement; aggregate-only status for 702 duplicate/version removals and 2095 title/abstract exclusions",
+    "historical_raw_export_recovered": false
+  },
+  {
+    "source_absolute_path": "source-records/virtual-cell/BIB/02_Overleaf_Source/supplementary_data/Supplementary_Table_S6_Search_Strategies.csv",
+    "copied_to": "review/evidence/screening/record_recovery/external/Supplementary_Table_S6_Search_Strategies.csv",
+    "sha256": "34afa2da83ba08e79d5d334da9c08137b05bdd41f653ce471fee07267a590443",
+    "bytes": 8780,
+    "category": "Surviving generic search concepts and platform totals; original platform-specific syntax and exports are referenced but absent",
+    "historical_raw_export_recovered": false
+  },
+  {
+    "source_absolute_path": "source-records/virtual-cell/BIB/02_Overleaf_Source/supplementary_data/Audit_A3_ACM_Query_Log_20260717.csv",
+    "copied_to": "review/evidence/screening/record_recovery/external/Audit_A3_ACM_Query_Log_20260717.csv",
+    "sha256": "18dc6f5ff8403fd3609ea7ee293b4e02b4d920c5efc9b124d1c21d983ba42973",
+    "bytes": 529,
+    "category": "Post hoc ACM query-validation log; not original 49-record export",
+    "historical_raw_export_recovered": false
+  },
+  {
+    "source_absolute_path": "source-records/virtual-cell/BIB/02_Overleaf_Source/supplementary_data/Audit_A3_ACM_Broad_Sample_20260717.csv",
+    "copied_to": "review/evidence/screening/record_recovery/external/Audit_A3_ACM_Broad_Sample_20260717.csv",
+    "sha256": "6bed2b7757646f4424d7064c57234e65f8ce08f15a39c5085ea30ff5cb68cf60",
+    "bytes": 61895,
+    "category": "Post hoc broad ACM sample; not original title/abstract exclusions",
+    "historical_raw_export_recovered": false
+  },
+  {
+    "source_absolute_path": "source-records/generalization-review/BIB_project/03_Audit/protocol_timeline.csv",
+    "copied_to": "review/evidence/screening/record_recovery/external/protocol_timeline.csv",
+    "sha256": "fc3e1121533c8a1c316d2d3b42f550d287279ac7a1c4d837f27a8bfd66337ad7",
+    "bytes": 6672,
+    "category": "Dated protocol timeline with historical source-file pointers",
+    "historical_raw_export_recovered": false
+  },
+  {
+    "source_absolute_path": "source-records/virtual-cell/BIB/02_Overleaf_Source/Supplementary_Tables_S1-S23.xlsx",
+    "copied_to": "reference_data/literature_sources/workbooks/screening/record_recovery/external/Supplementary_Tables_S1-S23.xlsx",
+    "sha256": "3d28595aebdd495af79c2a54cd050aac4c60c77958c7dd855040372cdf239c64",
+    "bytes": 332637,
+    "category": "Earlier workbook, inspected search/timeline/correction sheets; OpenAlex 37-record search summarized only",
+    "historical_raw_export_recovered": false
+  },
+  {
+    "source_absolute_path": "source-records/virtual-cell/projects/virtual_cell_review/OPEN_ISSUES.md",
+    "copied_to": "review/evidence/screening/record_recovery/external/OPEN_ISSUES.md",
+    "sha256": "c09b47c5be08eb3ba582eddd6c3c394e24d2816078da64006d3a67f63c24e6d7",
+    "bytes": 629,
+    "category": "Earlier manuscript project statement that original item-level 702/2095 decisions were not recovered",
+    "historical_raw_export_recovered": false
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "assessed_utc": "2026-10-08T14:16:54.031041+00:00",
+  "original_candidates": 35,
+  "prior_states": {
+    "Awaiting source": 29,
+    "Unresolved eligibility": 6
+  },
+  "current_states": {
+    "Awaiting source": 22,
+    "Include": 3,
+    "Unresolved eligibility": 7,
+    "Exclude after full text": 3
+  },
+  "remaining_unresolved": 29,
+  "included_study_updates": "new_study_suggestions.json; integration into authoritative current tables is performed by evidence-builder, not this script"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "raw_sha256": "12d6a0cf9378c4f09411e27f0ce07b59f1d97731bd576d6fadf112f6f088d1a4",
+  "keys_identical": true,
+  "gene_order_identical": true,
+  "max_abs_array_differences": {
+    "y": 0.0,
+    "p1": 0.0,
+    "p0": 0.0,
+    "weights": 0.0,
+    "refs": 0.0,
+    "counts": 0.0
+  },
+  "executed_utc": "2026-09-29T03:07:54.473513+00:00"
+}

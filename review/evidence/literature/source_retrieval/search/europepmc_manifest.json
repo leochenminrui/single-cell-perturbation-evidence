@@ -1,0 +1,25 @@
+{
+  "source": "Europe PMC",
+  "query": "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND (TITLE_ABS:perturbation* OR TITLE_ABS:counterfactual) AND (TITLE_ABS:predict* OR TITLE_ABS:forecast*) AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+  "expected": 824,
+  "exported": 824,
+  "complete": true,
+  "requests": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "params": {
+        "format": "json",
+        "resultType": "core",
+        "query": "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND (TITLE_ABS:perturbation* OR TITLE_ABS:counterfactual) AND (TITLE_ABS:predict* OR TITLE_ABS:forecast*) AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+        "pageSize": 1000,
+        "cursorMark": "*"
+      },
+      "utc": "2026-09-30T07:30:44.718402+00:00",
+      "status": 200,
+      "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=%28TITLE_ABS%3A%22single+cell%22+OR+TITLE_ABS%3A%22single-cell%22+OR+TITLE_ABS%3A%22scRNA-seq%22%29+AND+%28TITLE_ABS%3Aperturbation%2A+OR+TITLE_ABS%3Acounterfactual%29+AND+%28TITLE_ABS%3Apredict%2A+OR+TITLE_ABS%3Aforecast%2A%29+AND+FIRST_PDATE%3A%5B1900-01-01+TO+2026-07-16%5D&pageSize=1000&cursorMark=%2A",
+      "bytes": 5283617,
+      "path": "evidence/literature/source_retrieval/search/europepmc_000.json",
+      "sha256": "3f9226cdfbfc528776ef81e20b4837a02ddbbe2b971a1b21dea195b31231fd27"
+    }
+  ]
+}

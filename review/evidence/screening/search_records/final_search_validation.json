@@ -1,0 +1,23 @@
+{
+  "validated_utc": "2026-10-08T17:41:34.491976+00:00",
+  "checks": [
+    "Six actual full-text completion decisions merged with original statuses and UTC timestamps preserved",
+    "Only six current decisions changed; unchanged reading timestamps preserved",
+    "12-excerpt QC and two linked-report suggestions byte-identical to preserved history",
+    "17-study inherited evidence audit SHA unchanged",
+    "13 executed query groups retained; 9401 returns/7846 unique",
+    "6291 unresolved = 6287 unread + 4 read unresolved; prior35 remains29 unresolved",
+    "All 6291 abstract availability classifications cross-checked against retained duplicate returns"
+  ],
+  "files": {
+    "screening_decisions.csv": "cac17f3f6581d60dd5c24a9f4c388707ed743c8180dd0607a2b54388d231d67a",
+    "ai_priority_reading_decisions.csv": "017b28d9c4083f8e1ab93a2941d57eae9b6566e03f2e7fc1202e58777a58cad1",
+    "final_screening_summary.json": "842931adf54d54933ba3e167796038086f27b50bc75dbaddabccdc2f0d534d1a",
+    "search_summary.json": "eeb0a067a5f5d512040361ad09325e81436f21871393decc74596916a173af1b",
+    "search_update.tex": "06a73f97f0e94afa4180f3207d35195e2a2e5776f468c00356e0aadaeb9e6f10",
+    "README.md": "3e66b62eed2cc0f3b0dd01c87bdbd1aca7c1779e369a301323ae67f5f2d372bd",
+    "unresolved_abstract_coverage.csv": "967fc6c1518d3749e7da8ff4cf7fb9a7601e1886b8d845a745cb7cf3dea1cccc",
+    "unresolved_abstract_coverage.json": "50c82a8bb6f4113427229f52be114c2373fae7895157123b23a207b32e7a62b6",
+    "executed_query_strategies.csv": "34dc4620f6c985c52f7cac8c7413d5ba94c0b4b69fb009ba762b8afd9cd9306a"
+  }
+}

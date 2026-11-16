@@ -1,0 +1,32 @@
+{
+  "actor": "AI deterministic record validation",
+  "actual_utc": "2026-10-09T07:18:28.604659+00:00",
+  "source_scope_unit_count": 9,
+  "candidate_family_count": 47,
+  "dispositions": {
+    "include": 24,
+    "exclude": 13,
+    "redundant": 4,
+    "unresolved": 6
+  },
+  "proposed_C4_count": 25,
+  "proposed_new_task_count": 5,
+  "proposed_C16_count": 805,
+  "N26_Table1_numeric_scalars_verified": 56,
+  "checks": {
+    "all_source_paths_exist": true,
+    "source_hashes_match": true,
+    "all_included_candidates_link_existing_or_proposed_metrics": true,
+    "all_C16_differences_equal_native_comparison_minus_reference": true,
+    "N26_native_HTML_means_and_SD_equal_transcription": true,
+    "no_threshold_input_denominator_inflation": true
+  },
+  "output_sha256": {
+    "acquisition_function_results.json": "09f7293b3ea7be6937a08e86dca730a0bd73221c4697bca10bb28a6563b86956",
+    "acquisition_function_additions.json": "fe0b3274813750052a7d9c49d141238df26b8200f8b263a4a874feb9cff96863",
+    "acquisition_function_candidates.csv": "edc7bae26a802897bb233568199fcf24be3773bf667a7da5a73dd074379377d8",
+    "iterpert_all_policy_random_native_contrasts.csv": "f9a3b0d9838da67c35643a3e20a36feef1fcf891abcf399ef45dd7e85c423ea3",
+    "n26_dose_table1_native.csv": "653c96d019973ecd03c0d49fa42cb6718e50b5d15f6a523c5c152e839b7be5af"
+  },
+  "limitations": "These checks validate transcription, linkage and declared scope records, not independent human screening or full source availability."
+}

@@ -1,0 +1,3007 @@
+{
+  "candidates": 547,
+  "all_test_targets": [
+    {
+      "target": "ABCB10",
+      "n_cells": 27,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ABCB7",
+      "n_cells": 45,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ABHD11",
+      "n_cells": 56,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "AC118549.1",
+      "n_cells": 62,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ACSS2",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ACTR1A",
+      "n_cells": 139,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ACTR2",
+      "n_cells": 69,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ADAT2",
+      "n_cells": 72,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ADAT3",
+      "n_cells": 286,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ADNP2",
+      "n_cells": 25,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ADRM1",
+      "n_cells": 85,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ADSL",
+      "n_cells": 127,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "AHCTF1",
+      "n_cells": 79,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "AIFM1",
+      "n_cells": 115,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ALG1",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ALG11",
+      "n_cells": 21,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ALG2",
+      "n_cells": 78,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ALYREF",
+      "n_cells": 54,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ANAPC4",
+      "n_cells": 17,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "ANAPC5",
+      "n_cells": 40,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ANKRD39",
+      "n_cells": 41,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "AQR",
+      "n_cells": 18,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "ARF4",
+      "n_cells": 23,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ARHGAP6",
+      "n_cells": 50,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ARPC1B",
+      "n_cells": 35,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ARRB2",
+      "n_cells": 13,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "ATP5F1B",
+      "n_cells": 108,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "AURKA",
+      "n_cells": 35,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "AURKAIP1",
+      "n_cells": 29,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BCAR1",
+      "n_cells": 922,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BGLAP",
+      "n_cells": 59,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BNIP1",
+      "n_cells": 59,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BOP1",
+      "n_cells": 166,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BORA",
+      "n_cells": 73,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BRD4",
+      "n_cells": 77,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BRD8",
+      "n_cells": 25,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BRF1",
+      "n_cells": 61,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BRIX1",
+      "n_cells": 42,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BTAF1",
+      "n_cells": 74,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BTF3",
+      "n_cells": 110,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BUB1",
+      "n_cells": 75,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "BUB3",
+      "n_cells": 17,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "C14orf178",
+      "n_cells": 292,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "C1D",
+      "n_cells": 53,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "C1QBP",
+      "n_cells": 22,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "C1orf109",
+      "n_cells": 214,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "C6orf15",
+      "n_cells": 105,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "C7orf26",
+      "n_cells": 380,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CACNB3",
+      "n_cells": 244,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CALR",
+      "n_cells": 74,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CBLL1",
+      "n_cells": 74,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CBLN1",
+      "n_cells": 80,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CCDC144A",
+      "n_cells": 140,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CCDC144NL",
+      "n_cells": 250,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CCDC78",
+      "n_cells": 492,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CCNA2",
+      "n_cells": 13,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "CCNQ",
+      "n_cells": 42,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CCP110",
+      "n_cells": 50,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CCT4",
+      "n_cells": 65,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CCT5",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "CCT6A",
+      "n_cells": 79,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CCT8",
+      "n_cells": 48,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CDC23",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "CDC42",
+      "n_cells": 38,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CDC45",
+      "n_cells": 27,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CDIPT",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CDK12",
+      "n_cells": 64,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CDK7",
+      "n_cells": 4,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "CENPK",
+      "n_cells": 80,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CFL1",
+      "n_cells": 140,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CHAF1A",
+      "n_cells": 31,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CHAF1B",
+      "n_cells": 58,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CHCHD2",
+      "n_cells": 94,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CHCHD4",
+      "n_cells": 137,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CIAO1",
+      "n_cells": 102,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CKAP5",
+      "n_cells": 173,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CLCC1",
+      "n_cells": 94,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CLP1",
+      "n_cells": 27,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CLTC",
+      "n_cells": 50,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CMPK1",
+      "n_cells": 160,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CNIH4",
+      "n_cells": 104,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "COA5",
+      "n_cells": 135,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "COG8",
+      "n_cells": 20,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "COMTD1",
+      "n_cells": 142,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "COPB2",
+      "n_cells": 31,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "COPS2",
+      "n_cells": 49,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "COPZ1",
+      "n_cells": 145,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "COX10",
+      "n_cells": 167,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "COX11",
+      "n_cells": 116,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CPSF2",
+      "n_cells": 28,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CPSF6",
+      "n_cells": 27,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CRCP",
+      "n_cells": 91,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CRLS1",
+      "n_cells": 51,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CSDE1",
+      "n_cells": 57,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CSE1L",
+      "n_cells": 276,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CSNK2B",
+      "n_cells": 78,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CTPS1",
+      "n_cells": 26,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CXXC1",
+      "n_cells": 93,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CYP2A13",
+      "n_cells": 94,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "CYP4F11",
+      "n_cells": 90,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DAD1",
+      "n_cells": 39,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DAXX",
+      "n_cells": 123,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DCTN2",
+      "n_cells": 102,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DDN",
+      "n_cells": 266,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DDX21",
+      "n_cells": 28,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DDX46",
+      "n_cells": 225,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DDX49",
+      "n_cells": 6,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "DDX56",
+      "n_cells": 28,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DHFR",
+      "n_cells": 63,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DHX16",
+      "n_cells": 73,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DHX29",
+      "n_cells": 23,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DHX8",
+      "n_cells": 95,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DNAJA1",
+      "n_cells": 176,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DNAJC8",
+      "n_cells": 153,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DNAJC9",
+      "n_cells": 22,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DNM1L",
+      "n_cells": 99,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DNTTIP2",
+      "n_cells": 22,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DONSON",
+      "n_cells": 25,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DPH6",
+      "n_cells": 127,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DPM2",
+      "n_cells": 89,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DRAP1",
+      "n_cells": 148,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DSN1",
+      "n_cells": 40,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DTL",
+      "n_cells": 49,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DUT",
+      "n_cells": 55,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DYNLL1",
+      "n_cells": 69,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "DYNLRB1",
+      "n_cells": 242,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EFR3A",
+      "n_cells": 219,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EFTUD2",
+      "n_cells": 104,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EGLN2",
+      "n_cells": 162,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EHMT2",
+      "n_cells": 174,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF2B1",
+      "n_cells": 102,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF2S1",
+      "n_cells": 83,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF3A",
+      "n_cells": 62,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF3B",
+      "n_cells": 123,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF3D",
+      "n_cells": 55,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF3G",
+      "n_cells": 8,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "EIF3J",
+      "n_cells": 66,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF3L",
+      "n_cells": 120,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF4A1",
+      "n_cells": 51,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF4A3",
+      "n_cells": 32,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF4H",
+      "n_cells": 169,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EIF6",
+      "n_cells": 57,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ELOB",
+      "n_cells": 134,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ELOF1",
+      "n_cells": 154,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ELP2",
+      "n_cells": 74,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ELP3",
+      "n_cells": 110,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EMC3",
+      "n_cells": 153,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EMC7",
+      "n_cells": 140,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ESF1",
+      "n_cells": 94,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ESPL1",
+      "n_cells": 26,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ETF1",
+      "n_cells": 94,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EXOC8",
+      "n_cells": 46,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EXOSC1",
+      "n_cells": 48,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EXOSC7",
+      "n_cells": 47,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "EXOSC8",
+      "n_cells": 47,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FAF2",
+      "n_cells": 118,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FAM102B",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FAM207A",
+      "n_cells": 208,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FAM229A",
+      "n_cells": 206,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FAM50A",
+      "n_cells": 123,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FAM72D",
+      "n_cells": 51,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FARSA",
+      "n_cells": 60,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FBL",
+      "n_cells": 10,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "FBLIM1",
+      "n_cells": 197,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FBRSL1",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FBXL14",
+      "n_cells": 91,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FDXR",
+      "n_cells": 116,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FEN1",
+      "n_cells": 50,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FIP1L1",
+      "n_cells": 13,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "FNTA",
+      "n_cells": 40,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FOXO1",
+      "n_cells": 65,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FTSJ3",
+      "n_cells": 45,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "FUNDC2",
+      "n_cells": 44,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GABPA",
+      "n_cells": 67,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GABPB1",
+      "n_cells": 48,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GAK",
+      "n_cells": 80,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GATA1",
+      "n_cells": 64,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GCLC",
+      "n_cells": 198,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GEMIN5",
+      "n_cells": 95,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GEMIN7",
+      "n_cells": 12,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "GET1",
+      "n_cells": 113,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GFM1",
+      "n_cells": 1699,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GINS1",
+      "n_cells": 44,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GINS2",
+      "n_cells": 59,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GINS4",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GIT2",
+      "n_cells": 52,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GLMN",
+      "n_cells": 13,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "GNB1L",
+      "n_cells": 105,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GNL3",
+      "n_cells": 46,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GNPAT",
+      "n_cells": 12,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "GNPNAT1",
+      "n_cells": 189,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GRB2",
+      "n_cells": 186,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GRPEL1",
+      "n_cells": 101,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GRSF1",
+      "n_cells": 133,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GSK3B",
+      "n_cells": 95,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GTF2A1",
+      "n_cells": 40,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GTF2F1",
+      "n_cells": 39,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GTF2H1",
+      "n_cells": 20,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GTF3C3",
+      "n_cells": 71,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GTF3C4",
+      "n_cells": 942,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "GTF3C5",
+      "n_cells": 108,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "H2AFX",
+      "n_cells": 109,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HAPLN2",
+      "n_cells": 67,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HBS1L",
+      "n_cells": 49,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HHEX",
+      "n_cells": 209,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HIST1H2AB",
+      "n_cells": 50,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HIST1H2BB",
+      "n_cells": 109,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HIST1H2BE",
+      "n_cells": 61,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HIST1H2BM",
+      "n_cells": 113,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HIST1H2BN",
+      "n_cells": 86,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HIST2H2AA3",
+      "n_cells": 45,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HMGA1",
+      "n_cells": 71,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HNRNPDL",
+      "n_cells": 14,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "HNRNPH1",
+      "n_cells": 174,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HNRNPU",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HOXC10",
+      "n_cells": 89,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HSCB",
+      "n_cells": 237,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HSPA5",
+      "n_cells": 75,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HSPA8",
+      "n_cells": 148,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HSPA9",
+      "n_cells": 113,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HTATSF1",
+      "n_cells": 61,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HUWE1",
+      "n_cells": 77,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "HYOU1",
+      "n_cells": 65,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "IFITM3",
+      "n_cells": 55,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ILF3",
+      "n_cells": 33,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "IMPDH2",
+      "n_cells": 156,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "INO80E",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "INTS6",
+      "n_cells": 31,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "INTS7",
+      "n_cells": 21,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "INTS9",
+      "n_cells": 27,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ITGB1BP1",
+      "n_cells": 45,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "IWS1",
+      "n_cells": 114,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "KANSL3",
+      "n_cells": 52,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "KEAP1",
+      "n_cells": 163,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "KIF11",
+      "n_cells": 15,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "KIF4A",
+      "n_cells": 80,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "KLHL11",
+      "n_cells": 120,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "KPNA6",
+      "n_cells": 37,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "KRT10",
+      "n_cells": 201,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "KRT8",
+      "n_cells": 216,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "KRTAP4-7",
+      "n_cells": 125,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LAMB1",
+      "n_cells": 14,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "LAMTOR1",
+      "n_cells": 371,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LAMTOR2",
+      "n_cells": 25,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LCE1C",
+      "n_cells": 102,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LPA",
+      "n_cells": 59,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LRRC37A3",
+      "n_cells": 155,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LSM11",
+      "n_cells": 15,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "LSM12",
+      "n_cells": 115,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LSM5",
+      "n_cells": 85,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LSM7",
+      "n_cells": 67,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "LTB4R2",
+      "n_cells": 126,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MARS2",
+      "n_cells": 91,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MAT2A",
+      "n_cells": 160,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MBNL1",
+      "n_cells": 70,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MCM4",
+      "n_cells": 40,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MCM6",
+      "n_cells": 125,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MED17",
+      "n_cells": 7,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "MED19",
+      "n_cells": 201,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MED26",
+      "n_cells": 15,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "MED27",
+      "n_cells": 11,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "MED30",
+      "n_cells": 17,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "MED4",
+      "n_cells": 76,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MEIS3",
+      "n_cells": 114,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "METAP2",
+      "n_cells": 14,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "METTL14",
+      "n_cells": 76,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "METTL17",
+      "n_cells": 118,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "METTL21A",
+      "n_cells": 106,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MIER1",
+      "n_cells": 155,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MIOS",
+      "n_cells": 131,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MNAT1",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MPHOSPH6",
+      "n_cells": 51,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRM1",
+      "n_cells": 29,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL1",
+      "n_cells": 146,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL11",
+      "n_cells": 54,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL13",
+      "n_cells": 13,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "MRPL20",
+      "n_cells": 109,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL21",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "MRPL22",
+      "n_cells": 65,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL23",
+      "n_cells": 85,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL27",
+      "n_cells": 191,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL35",
+      "n_cells": 1491,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL37",
+      "n_cells": 90,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL39",
+      "n_cells": 286,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL41",
+      "n_cells": 218,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL43",
+      "n_cells": 91,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL45",
+      "n_cells": 45,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL46",
+      "n_cells": 106,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL53",
+      "n_cells": 122,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPL54",
+      "n_cells": 165,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPS18C",
+      "n_cells": 65,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPS21",
+      "n_cells": 251,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPS24",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPS26",
+      "n_cells": 128,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPS6",
+      "n_cells": 213,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MRPS7",
+      "n_cells": 118,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MT2A",
+      "n_cells": 59,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MTG2",
+      "n_cells": 215,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MTHFD1",
+      "n_cells": 98,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MTOR",
+      "n_cells": 102,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MTPAP",
+      "n_cells": 84,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MVD",
+      "n_cells": 72,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "MYSM1",
+      "n_cells": 108,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NAA15",
+      "n_cells": 57,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NAA20",
+      "n_cells": 98,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NAA35",
+      "n_cells": 316,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NAPA",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "NARS2",
+      "n_cells": 224,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NAT10",
+      "n_cells": 3,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "NBAS",
+      "n_cells": 70,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NBPF3",
+      "n_cells": 83,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NCAPG",
+      "n_cells": 33,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NCAPH2",
+      "n_cells": 64,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NDUFA3",
+      "n_cells": 181,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NDUFA4",
+      "n_cells": 115,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NDUFAB1",
+      "n_cells": 76,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NDUFB6",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NDUFS5",
+      "n_cells": 109,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NEDD1",
+      "n_cells": 151,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NELFCD",
+      "n_cells": 113,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NEPRO",
+      "n_cells": 15,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "NHLRC2",
+      "n_cells": 76,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NKAP",
+      "n_cells": 83,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NLE1",
+      "n_cells": 37,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NOL11",
+      "n_cells": 30,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NOL8",
+      "n_cells": 38,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NOMO1",
+      "n_cells": 69,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NOMO3",
+      "n_cells": 115,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NOP14",
+      "n_cells": 37,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NOP56",
+      "n_cells": 93,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NPAT",
+      "n_cells": 3,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "NSRP1",
+      "n_cells": 43,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NUBP2",
+      "n_cells": 92,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NUDT15",
+      "n_cells": 74,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NUDT21",
+      "n_cells": 17,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "NUP107",
+      "n_cells": 143,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NUP153",
+      "n_cells": 113,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NUP155",
+      "n_cells": 31,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NUP43",
+      "n_cells": 72,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NUP85",
+      "n_cells": 77,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "NXF1",
+      "n_cells": 196,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "OR1D2",
+      "n_cells": 77,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "OR4F4",
+      "n_cells": 24,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "OR7A10",
+      "n_cells": 57,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "OR7A17",
+      "n_cells": 84,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ORC5",
+      "n_cells": 116,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "OTOP1",
+      "n_cells": 162,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PAF1",
+      "n_cells": 75,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PAK1IP1",
+      "n_cells": 13,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "PCM1",
+      "n_cells": 28,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PDCD2",
+      "n_cells": 32,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PELP1",
+      "n_cells": 72,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PGAM1",
+      "n_cells": 120,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PGD",
+      "n_cells": 102,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PGPEP1",
+      "n_cells": 14,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "PHB",
+      "n_cells": 84,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PHF12",
+      "n_cells": 52,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PHF5A",
+      "n_cells": 47,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PIP4K2C",
+      "n_cells": 7,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "PKM",
+      "n_cells": 232,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PLK4",
+      "n_cells": 174,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PMF1",
+      "n_cells": 338,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PMPCB",
+      "n_cells": 196,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PNO1",
+      "n_cells": 17,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "POGLUT3",
+      "n_cells": 784,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "POLA1",
+      "n_cells": 53,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "POLA2",
+      "n_cells": 45,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "POLE2",
+      "n_cells": 13,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "POLG",
+      "n_cells": 77,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "POLR1A",
+      "n_cells": 11,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "POLR2C",
+      "n_cells": 22,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "POLR2D",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "POLR2K",
+      "n_cells": 25,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "POLR2M",
+      "n_cells": 173,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "POP7",
+      "n_cells": 65,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PPA1",
+      "n_cells": 145,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PPIA",
+      "n_cells": 119,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PPIL4",
+      "n_cells": 87,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PPME1",
+      "n_cells": 169,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PPP1R12A",
+      "n_cells": 52,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PPP2CB",
+      "n_cells": 95,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PPWD1",
+      "n_cells": 48,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PPY",
+      "n_cells": 57,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PRELID3B",
+      "n_cells": 132,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PRIM2",
+      "n_cells": 33,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PRPF6",
+      "n_cells": 62,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PSMA1",
+      "n_cells": 23,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PSMA2",
+      "n_cells": 33,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PSMB4",
+      "n_cells": 57,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PSMC1",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PSMC5",
+      "n_cells": 106,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PSMD12",
+      "n_cells": 26,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PSME1",
+      "n_cells": 102,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PSMG3",
+      "n_cells": 266,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PTGR2",
+      "n_cells": 98,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PTPMT1",
+      "n_cells": 103,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PTPN1",
+      "n_cells": 98,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PTPN23",
+      "n_cells": 33,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PUF60",
+      "n_cells": 53,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PUM1",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "PYURF",
+      "n_cells": 15,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "RAB18",
+      "n_cells": 48,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RABGGTA",
+      "n_cells": 190,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RAC3",
+      "n_cells": 130,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RAN",
+      "n_cells": 69,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RARS",
+      "n_cells": 48,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RBM10",
+      "n_cells": 136,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RBM15",
+      "n_cells": 213,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RBM17",
+      "n_cells": 42,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RBM19",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "RBM28",
+      "n_cells": 25,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RBMX2",
+      "n_cells": 105,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RCC1",
+      "n_cells": 186,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "REXO2",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RFFL",
+      "n_cells": 24,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RNF113A",
+      "n_cells": 59,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RNF168",
+      "n_cells": 55,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RNF31",
+      "n_cells": 21,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RNGTT",
+      "n_cells": 46,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPF1",
+      "n_cells": 21,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL13",
+      "n_cells": 54,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL14",
+      "n_cells": 43,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL21",
+      "n_cells": 32,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL23",
+      "n_cells": 110,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL23A",
+      "n_cells": 50,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL26",
+      "n_cells": 55,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL27A",
+      "n_cells": 47,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL38",
+      "n_cells": 27,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL39",
+      "n_cells": 45,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPL7A",
+      "n_cells": 8,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "RPN1",
+      "n_cells": 70,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPP21",
+      "n_cells": 127,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPRD1B",
+      "n_cells": 71,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPS10",
+      "n_cells": 30,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPS15A",
+      "n_cells": 29,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPS2",
+      "n_cells": 52,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPS20",
+      "n_cells": 29,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPS3A",
+      "n_cells": 40,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPS4X",
+      "n_cells": 24,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPS9",
+      "n_cells": 35,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RPUSD3",
+      "n_cells": 112,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RRN3",
+      "n_cells": 44,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RRP15",
+      "n_cells": 25,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RRS1",
+      "n_cells": 64,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "RSRC2",
+      "n_cells": 70,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SACM1L",
+      "n_cells": 71,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SART1",
+      "n_cells": 105,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SART3",
+      "n_cells": 240,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SBNO1",
+      "n_cells": 172,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SCAF1",
+      "n_cells": 73,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SCD",
+      "n_cells": 138,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SDAD1",
+      "n_cells": 38,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SEC61B",
+      "n_cells": 54,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SEC61G",
+      "n_cells": 15,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "SERBP1",
+      "n_cells": 102,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SET",
+      "n_cells": 43,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SETD2",
+      "n_cells": 50,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SF3A1",
+      "n_cells": 88,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SF3A3",
+      "n_cells": 23,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SFSWAP",
+      "n_cells": 30,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SGPP1",
+      "n_cells": 105,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SIGLEC14",
+      "n_cells": 79,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SKA1",
+      "n_cells": 58,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SKA3",
+      "n_cells": 65,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SLC1A5",
+      "n_cells": 1962,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SLC25A26",
+      "n_cells": 50,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SLC35G2",
+      "n_cells": 393,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SLC39A10",
+      "n_cells": 142,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SLC7A5",
+      "n_cells": 253,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SLU7",
+      "n_cells": 78,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SMN2",
+      "n_cells": 424,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SMU1",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SMUG1",
+      "n_cells": 21,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNAPC3",
+      "n_cells": 126,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNAPC4",
+      "n_cells": 87,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNF8",
+      "n_cells": 155,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNIP1",
+      "n_cells": 46,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNRPA",
+      "n_cells": 36,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNRPD3",
+      "n_cells": 40,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNRPE",
+      "n_cells": 49,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNRPG",
+      "n_cells": 67,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SNW1",
+      "n_cells": 192,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SPC25",
+      "n_cells": 495,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SPDL1",
+      "n_cells": 11,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "SPG7",
+      "n_cells": 126,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SPTLC1",
+      "n_cells": 34,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SRF",
+      "n_cells": 95,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SRP19",
+      "n_cells": 45,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SRP54",
+      "n_cells": 27,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SRSF3",
+      "n_cells": 47,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SRSF6",
+      "n_cells": 175,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "STAT5A",
+      "n_cells": 95,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "STAT5B",
+      "n_cells": 173,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SUPT16H",
+      "n_cells": 33,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SUPT20H",
+      "n_cells": 185,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SUPT4H1",
+      "n_cells": 21,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "SUPT6H",
+      "n_cells": 21,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TAF13",
+      "n_cells": 186,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TAF1C",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "TAF3",
+      "n_cells": 58,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TAF7",
+      "n_cells": 49,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TAF8",
+      "n_cells": 76,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TANGO6",
+      "n_cells": 56,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TARDBP",
+      "n_cells": 1675,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TAZ",
+      "n_cells": 98,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TBRG4",
+      "n_cells": 9,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "TCERG1",
+      "n_cells": 63,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TEFM",
+      "n_cells": 100,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TERF1",
+      "n_cells": 36,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TFB1M",
+      "n_cells": 111,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TFB2M",
+      "n_cells": 108,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "THAP11",
+      "n_cells": 147,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "THOC3",
+      "n_cells": 70,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TIGD1",
+      "n_cells": 97,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TIMM23B",
+      "n_cells": 348,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TINF2",
+      "n_cells": 48,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TMED10",
+      "n_cells": 175,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TMEM161B",
+      "n_cells": 59,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TMEM240",
+      "n_cells": 94,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TMSB10",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TNRC6A",
+      "n_cells": 112,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TONSL",
+      "n_cells": 46,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TOP2A",
+      "n_cells": 6,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "TPT1",
+      "n_cells": 583,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TRAPPC1",
+      "n_cells": 82,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TRAPPC3",
+      "n_cells": 77,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TREML2",
+      "n_cells": 74,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TRMT5",
+      "n_cells": 62,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TRMT6",
+      "n_cells": 117,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TRPM7",
+      "n_cells": 54,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TSFM",
+      "n_cells": 101,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TSG101",
+      "n_cells": 59,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TSR2",
+      "n_cells": 95,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TSSK3",
+      "n_cells": 95,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TTI1",
+      "n_cells": 81,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TUBA3D",
+      "n_cells": 35,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TUBGCP2",
+      "n_cells": 166,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TVP23C",
+      "n_cells": 104,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TWSG1",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "TXNL4A",
+      "n_cells": 33,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "TYK2",
+      "n_cells": 60,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "U2AF1",
+      "n_cells": 83,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "U2AF2",
+      "n_cells": 43,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UBA1",
+      "n_cells": 96,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UBC",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "UBE2H",
+      "n_cells": 97,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UBE2I",
+      "n_cells": 74,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UBE2N",
+      "n_cells": 121,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UBQLN4",
+      "n_cells": 48,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UCHL5",
+      "n_cells": 86,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UHRF1",
+      "n_cells": 107,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UPF1",
+      "n_cells": 46,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UPF2",
+      "n_cells": 113,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UQCRFS1",
+      "n_cells": 32,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "URI1",
+      "n_cells": 86,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "USP9X",
+      "n_cells": 125,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UTP11",
+      "n_cells": 15,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "UTP15",
+      "n_cells": 34,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "UTP25",
+      "n_cells": 10,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "UTP3",
+      "n_cells": 63,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "VHL",
+      "n_cells": 63,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "VPS13D",
+      "n_cells": 97,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "VPS28",
+      "n_cells": 51,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "VPS33A",
+      "n_cells": 65,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "VPS41",
+      "n_cells": 272,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "VPS54",
+      "n_cells": 232,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "VPS72",
+      "n_cells": 89,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "WARS",
+      "n_cells": 61,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "WDFY3",
+      "n_cells": 54,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "WDR43",
+      "n_cells": 33,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "WDTC1",
+      "n_cells": 71,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "WTAP",
+      "n_cells": 384,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "XAB2",
+      "n_cells": 15,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "XPO5",
+      "n_cells": 164,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "XRCC1",
+      "n_cells": 107,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "XRN1",
+      "n_cells": 51,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "XRN2",
+      "n_cells": 19,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "YARS2",
+      "n_cells": 92,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "YBX1",
+      "n_cells": 29,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "YEATS2",
+      "n_cells": 72,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "YJEFN3",
+      "n_cells": 237,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "YPEL1",
+      "n_cells": 77,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZBTB4",
+      "n_cells": 40,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZC3H13",
+      "n_cells": 112,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZC3H18",
+      "n_cells": 66,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZC3H8",
+      "n_cells": 4,
+      "first_exclusion_reason": "fewer_than_20_total_cells"
+    },
+    {
+      "target": "ZFC3H1",
+      "n_cells": 85,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF24",
+      "n_cells": 49,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF253",
+      "n_cells": 158,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF292",
+      "n_cells": 133,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF335",
+      "n_cells": 47,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF492",
+      "n_cells": 101,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF506",
+      "n_cells": 104,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF559",
+      "n_cells": 57,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF718",
+      "n_cells": 435,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNF763",
+      "n_cells": 111,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZNHIT1",
+      "n_cells": 38,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZRANB2",
+      "n_cells": 54,
+      "first_exclusion_reason": null
+    },
+    {
+      "target": "ZW10",
+      "n_cells": 63,
+      "first_exclusion_reason": null
+    }
+  ],
+  "budget_support": {
+    "4": true,
+    "2": true,
+    "8": true,
+    "16": true,
+    "20": true
+  }
+}

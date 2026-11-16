@@ -1,0 +1,472 @@
+{
+  "metadata": {
+    "created_utc": "2026-10-09T03:51:42.354503+00:00",
+    "Reader_type": "AI",
+    "Scope": "Additional source-location closure and fields"
+  },
+  "reviews": [
+    {
+      "Study_ID": "RAFT084",
+      "Status": "Additional qualifying gene-panel comparison extracted",
+      "Read_scope": "Direct original Table5 all 8 models ×3 endpoints ×2 gene panels; main5.2.2 and AppendixA.1.1–A.1.3; synthetic, unconditional and algorithmic ablation sections distinguished.",
+      "Original_sources": [
+        "evidence/literature/source_extraction/search_remaining_readings/RAFT084.txt"
+      ],
+      "Source_version": "arXiv2410.05292v1 (2024-10)",
+      "Scientific_scope": "Gene-panel score comparison meets O scope. Only single-cell perturbation5.2.2 enters; unconditional generation, synthetic trajectories and model-only ablations do not.",
+      "Completion": "Declared experimental section and appendix inventory mapped to comparisons and exclusions; no proof of unobserved supplementary-file completeness",
+      "Actual_read_utc": "2026-10-09T03:51:42.354503+00:00",
+      "Reader_type": "AI"
+    }
+  ],
+  "tasks": [
+    {
+      "Study_ID": "RAFT084",
+      "Task_key": "GENEPANEL",
+      "Question": "Endpoint / gene-set definition",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Direction": "Mixed",
+      "Reference_condition": "Full cell expression coordinates",
+      "Comparison_condition": "Top100 most differentially expressed gene coordinates",
+      "Available_support": "Same fitted model and generated/observed response profiles as the full-expression evaluation; gene subset used for scoring changes, not training information. Main5.2 states input features are the first1000 principal components, while AppendixA.1.1 defines top100 DE genes; reconstruction from PCA to gene coordinates is not specified in the inspected passages.",
+      "Target_set": "Same five held-out combinatorial labels: cell type, perturbation and exposure chronicity",
+      "Dataset_scope": "Dong2023 cytokine-responsive immune-cell dataset; seven cell types, ten perturbation conditions and two exposure chronicities; five held-out combinatorial labels",
+      "Model_scope": "CFM,CFM-OT,CFM-SB,scVI,scGPT,CPA,CaLMFlow random initialization,CaLMFlow natural-language pretraining",
+      "Evaluation_experiments": "Dong2023 immune-cell cytokine-response experiment",
+      "Test_objects_identical": "Same response identities and saved predictions; evaluated gene coordinates change",
+      "Report_version": "arXiv2410.05292v1 (2024-10)",
+      "Source_URL": "https://arxiv.org/html/2410.05292v1",
+      "Source_locator": "Main5.2.2 Table5; AppendixA.1.1–A.1.3; original paragraph-indexed text P86–94,P140–182",
+      "Evidence_locator": "Main5.2.2 Table5; AppendixA.1.1–A.1.3",
+      "Uncertainty_unit": "Table5 prints mean±SD over five repeated runs and five unique combinatorial labels; separate run versus label variance components not reported",
+      "Target_response_exposure": "Source AppendixA.1.3 explicitly gives scGPT 2500 context genes from sampled test expression; other model inputs differ. Endpoint contrast is within each model, not a matched biological validation across all models.",
+      "Quality_exclusion_required": "Yes",
+      "Quality_exclusion_reason": "The pooled model task includes scGPT with measured target expression as generation context; model-stratified endpoint differences are diagnostic and do not establish target-blind forecast improvement.",
+      "Metrics": [
+        {
+          "key": "R2",
+          "label": "R-squared; full expression versus top100 DE genes",
+          "direction": "Mixed",
+          "basis": "Source-defined model strata have opposing full-to-DE100 directions; preserve Mixed regardless of a pooled percentage. All eight model means and printed SDs recovered from Table5.",
+          "higher_is_better": true,
+          "pairs": [
+            {
+              "stratum": "CFM",
+              "model": "CFM",
+              "reference": 0.4138,
+              "comparison": 0.3928,
+              "reference_uncertainty": 0.1916,
+              "comparison_uncertainty": 0.2481
+            },
+            {
+              "stratum": "CFM-OT",
+              "model": "CFM-OT",
+              "reference": 0.8431,
+              "comparison": 0.8315,
+              "reference_uncertainty": 0.0247,
+              "comparison_uncertainty": 0.0676
+            },
+            {
+              "stratum": "CFM-SB",
+              "model": "CFM-SB",
+              "reference": 0.4541,
+              "comparison": 0.4182,
+              "reference_uncertainty": 0.1747,
+              "comparison_uncertainty": 0.2423
+            },
+            {
+              "stratum": "scVI",
+              "model": "scVI",
+              "reference": 0.107,
+              "comparison": 0.3534,
+              "reference_uncertainty": 0.0092,
+              "comparison_uncertainty": 0.0668
+            },
+            {
+              "stratum": "scGPT",
+              "model": "scGPT",
+              "reference": 0.213,
+              "comparison": 0.3387,
+              "reference_uncertainty": 0.0347,
+              "comparison_uncertainty": 0.0778
+            },
+            {
+              "stratum": "CPA",
+              "model": "CPA",
+              "reference": 0.5986,
+              "comparison": 0.8545,
+              "reference_uncertainty": 0.0459,
+              "comparison_uncertainty": 0.079
+            },
+            {
+              "stratum": "CaLMFlow R.I.",
+              "model": "CaLMFlow R.I.",
+              "reference": 0.9862,
+              "comparison": 0.9653,
+              "reference_uncertainty": 0.0087,
+              "comparison_uncertainty": 0.027
+            },
+            {
+              "stratum": "CaLMFlow N.L.",
+              "model": "CaLMFlow N.L.",
+              "reference": 0.9887,
+              "comparison": 0.9762,
+              "reference_uncertainty": 0.0076,
+              "comparison_uncertainty": 0.013
+            }
+          ],
+          "native_values": [
+            {
+              "stratum": "CFM",
+              "model": "CFM",
+              "reference": 0.4138,
+              "comparison": 0.3928,
+              "reference_uncertainty": 0.1916,
+              "comparison_uncertainty": 0.2481
+            },
+            {
+              "stratum": "CFM-OT",
+              "model": "CFM-OT",
+              "reference": 0.8431,
+              "comparison": 0.8315,
+              "reference_uncertainty": 0.0247,
+              "comparison_uncertainty": 0.0676
+            },
+            {
+              "stratum": "CFM-SB",
+              "model": "CFM-SB",
+              "reference": 0.4541,
+              "comparison": 0.4182,
+              "reference_uncertainty": 0.1747,
+              "comparison_uncertainty": 0.2423
+            },
+            {
+              "stratum": "scVI",
+              "model": "scVI",
+              "reference": 0.107,
+              "comparison": 0.3534,
+              "reference_uncertainty": 0.0092,
+              "comparison_uncertainty": 0.0668
+            },
+            {
+              "stratum": "scGPT",
+              "model": "scGPT",
+              "reference": 0.213,
+              "comparison": 0.3387,
+              "reference_uncertainty": 0.0347,
+              "comparison_uncertainty": 0.0778
+            },
+            {
+              "stratum": "CPA",
+              "model": "CPA",
+              "reference": 0.5986,
+              "comparison": 0.8545,
+              "reference_uncertainty": 0.0459,
+              "comparison_uncertainty": 0.079
+            },
+            {
+              "stratum": "CaLMFlow R.I.",
+              "model": "CaLMFlow R.I.",
+              "reference": 0.9862,
+              "comparison": 0.9653,
+              "reference_uncertainty": 0.0087,
+              "comparison_uncertainty": 0.027
+            },
+            {
+              "stratum": "CaLMFlow N.L.",
+              "model": "CaLMFlow N.L.",
+              "reference": 0.9887,
+              "comparison": 0.9762,
+              "reference_uncertainty": 0.0076,
+              "comparison_uncertainty": 0.013
+            }
+          ]
+        },
+        {
+          "key": "PEARSON",
+          "label": "Pearson correlation; full expression versus top100 DE genes",
+          "direction": "Mixed",
+          "basis": "Source-defined model strata have opposing full-to-DE100 directions; preserve Mixed regardless of a pooled percentage. All eight model means and printed SDs recovered from Table5.",
+          "higher_is_better": true,
+          "pairs": [
+            {
+              "stratum": "CFM",
+              "model": "CFM",
+              "reference": 0.628,
+              "comparison": 0.5851,
+              "reference_uncertainty": 0.1395,
+              "comparison_uncertainty": 0.2262
+            },
+            {
+              "stratum": "CFM-OT",
+              "model": "CFM-OT",
+              "reference": 0.9181,
+              "comparison": 0.9111,
+              "reference_uncertainty": 0.0134,
+              "comparison_uncertainty": 0.0369
+            },
+            {
+              "stratum": "CFM-SB",
+              "model": "CFM-SB",
+              "reference": 0.6623,
+              "comparison": 0.6127,
+              "reference_uncertainty": 0.1248,
+              "comparison_uncertainty": 0.2069
+            },
+            {
+              "stratum": "scVI",
+              "model": "scVI",
+              "reference": 0.3268,
+              "comparison": 0.5919,
+              "reference_uncertainty": 0.0137,
+              "comparison_uncertainty": 0.0554
+            },
+            {
+              "stratum": "scGPT",
+              "model": "scGPT",
+              "reference": 0.4598,
+              "comparison": 0.5785,
+              "reference_uncertainty": 0.0398,
+              "comparison_uncertainty": 0.064
+            },
+            {
+              "stratum": "CPA",
+              "model": "CPA",
+              "reference": 0.7731,
+              "comparison": 0.9234,
+              "reference_uncertainty": 0.03,
+              "comparison_uncertainty": 0.0432
+            },
+            {
+              "stratum": "CaLMFlow R.I.",
+              "model": "CaLMFlow R.I.",
+              "reference": 0.9931,
+              "comparison": 0.9824,
+              "reference_uncertainty": 0.0044,
+              "comparison_uncertainty": 0.0138
+            },
+            {
+              "stratum": "CaLMFlow N.L.",
+              "model": "CaLMFlow N.L.",
+              "reference": 0.9943,
+              "comparison": 0.988,
+              "reference_uncertainty": 0.0038,
+              "comparison_uncertainty": 0.0066
+            }
+          ],
+          "native_values": [
+            {
+              "stratum": "CFM",
+              "model": "CFM",
+              "reference": 0.628,
+              "comparison": 0.5851,
+              "reference_uncertainty": 0.1395,
+              "comparison_uncertainty": 0.2262
+            },
+            {
+              "stratum": "CFM-OT",
+              "model": "CFM-OT",
+              "reference": 0.9181,
+              "comparison": 0.9111,
+              "reference_uncertainty": 0.0134,
+              "comparison_uncertainty": 0.0369
+            },
+            {
+              "stratum": "CFM-SB",
+              "model": "CFM-SB",
+              "reference": 0.6623,
+              "comparison": 0.6127,
+              "reference_uncertainty": 0.1248,
+              "comparison_uncertainty": 0.2069
+            },
+            {
+              "stratum": "scVI",
+              "model": "scVI",
+              "reference": 0.3268,
+              "comparison": 0.5919,
+              "reference_uncertainty": 0.0137,
+              "comparison_uncertainty": 0.0554
+            },
+            {
+              "stratum": "scGPT",
+              "model": "scGPT",
+              "reference": 0.4598,
+              "comparison": 0.5785,
+              "reference_uncertainty": 0.0398,
+              "comparison_uncertainty": 0.064
+            },
+            {
+              "stratum": "CPA",
+              "model": "CPA",
+              "reference": 0.7731,
+              "comparison": 0.9234,
+              "reference_uncertainty": 0.03,
+              "comparison_uncertainty": 0.0432
+            },
+            {
+              "stratum": "CaLMFlow R.I.",
+              "model": "CaLMFlow R.I.",
+              "reference": 0.9931,
+              "comparison": 0.9824,
+              "reference_uncertainty": 0.0044,
+              "comparison_uncertainty": 0.0138
+            },
+            {
+              "stratum": "CaLMFlow N.L.",
+              "model": "CaLMFlow N.L.",
+              "reference": 0.9943,
+              "comparison": 0.988,
+              "reference_uncertainty": 0.0038,
+              "comparison_uncertainty": 0.0066
+            }
+          ]
+        },
+        {
+          "key": "SPEARMAN",
+          "label": "Spearman correlation; full expression versus top100 DE genes",
+          "direction": "Mixed",
+          "basis": "Source-defined model strata have opposing full-to-DE100 directions; preserve Mixed regardless of a pooled percentage. All eight model means and printed SDs recovered from Table5.",
+          "higher_is_better": true,
+          "pairs": [
+            {
+              "stratum": "CFM",
+              "model": "CFM",
+              "reference": 0.6947,
+              "comparison": 0.5183,
+              "reference_uncertainty": 0.0638,
+              "comparison_uncertainty": 0.2432
+            },
+            {
+              "stratum": "CFM-OT",
+              "model": "CFM-OT",
+              "reference": 0.8693,
+              "comparison": 0.8929,
+              "reference_uncertainty": 0.0227,
+              "comparison_uncertainty": 0.0519
+            },
+            {
+              "stratum": "CFM-SB",
+              "model": "CFM-SB",
+              "reference": 0.7148,
+              "comparison": 0.5584,
+              "reference_uncertainty": 0.05,
+              "comparison_uncertainty": 0.2054
+            },
+            {
+              "stratum": "scVI",
+              "model": "scVI",
+              "reference": 0.005,
+              "comparison": 0.2993,
+              "reference_uncertainty": 0.0118,
+              "comparison_uncertainty": 0.2755
+            },
+            {
+              "stratum": "scGPT",
+              "model": "scGPT",
+              "reference": 0.3813,
+              "comparison": 0.3928,
+              "reference_uncertainty": 0.1029,
+              "comparison_uncertainty": 0.1225
+            },
+            {
+              "stratum": "CPA",
+              "model": "CPA",
+              "reference": 0.9185,
+              "comparison": 0.9303,
+              "reference_uncertainty": 0.0151,
+              "comparison_uncertainty": 0.027
+            },
+            {
+              "stratum": "CaLMFlow R.I.",
+              "model": "CaLMFlow R.I.",
+              "reference": 0.9422,
+              "comparison": 0.9721,
+              "reference_uncertainty": 0.0245,
+              "comparison_uncertainty": 0.0213
+            },
+            {
+              "stratum": "CaLMFlow N.L.",
+              "model": "CaLMFlow N.L.",
+              "reference": 0.9468,
+              "comparison": 0.9803,
+              "reference_uncertainty": 0.0192,
+              "comparison_uncertainty": 0.0149
+            }
+          ],
+          "native_values": [
+            {
+              "stratum": "CFM",
+              "model": "CFM",
+              "reference": 0.6947,
+              "comparison": 0.5183,
+              "reference_uncertainty": 0.0638,
+              "comparison_uncertainty": 0.2432
+            },
+            {
+              "stratum": "CFM-OT",
+              "model": "CFM-OT",
+              "reference": 0.8693,
+              "comparison": 0.8929,
+              "reference_uncertainty": 0.0227,
+              "comparison_uncertainty": 0.0519
+            },
+            {
+              "stratum": "CFM-SB",
+              "model": "CFM-SB",
+              "reference": 0.7148,
+              "comparison": 0.5584,
+              "reference_uncertainty": 0.05,
+              "comparison_uncertainty": 0.2054
+            },
+            {
+              "stratum": "scVI",
+              "model": "scVI",
+              "reference": 0.005,
+              "comparison": 0.2993,
+              "reference_uncertainty": 0.0118,
+              "comparison_uncertainty": 0.2755
+            },
+            {
+              "stratum": "scGPT",
+              "model": "scGPT",
+              "reference": 0.3813,
+              "comparison": 0.3928,
+              "reference_uncertainty": 0.1029,
+              "comparison_uncertainty": 0.1225
+            },
+            {
+              "stratum": "CPA",
+              "model": "CPA",
+              "reference": 0.9185,
+              "comparison": 0.9303,
+              "reference_uncertainty": 0.0151,
+              "comparison_uncertainty": 0.027
+            },
+            {
+              "stratum": "CaLMFlow R.I.",
+              "model": "CaLMFlow R.I.",
+              "reference": 0.9422,
+              "comparison": 0.9721,
+              "reference_uncertainty": 0.0245,
+              "comparison_uncertainty": 0.0213
+            },
+            {
+              "stratum": "CaLMFlow N.L.",
+              "model": "CaLMFlow N.L.",
+              "reference": 0.9468,
+              "comparison": 0.9803,
+              "reference_uncertainty": 0.0192,
+              "comparison_uncertainty": 0.0149
+            }
+          ]
+        }
+      ],
+      "Reviewer_type": "AI",
+      "Actual_review_utc": "2026-10-09T03:51:42.354503+00:00",
+      "Reference_arm": "Full cell expression coordinates",
+      "Comparison_arm": "Top100 most differentially expressed gene coordinates",
+      "Limitations": "Source AppendixA.1.3 explicitly gives scGPT 2500 context genes from sampled test expression; other model inputs differ. Endpoint contrast is within each model, not a matched biological validation across all models. The pooled model task includes scGPT with measured target expression as generation context; model-stratified endpoint differences are diagnostic and do not establish target-blind forecast improvement. The source does not separate run and label variance, and PCA-to-gene reconstruction for correlation evaluation is not fully specified."
+    }
+  ],
+  "record_updates": []
+}

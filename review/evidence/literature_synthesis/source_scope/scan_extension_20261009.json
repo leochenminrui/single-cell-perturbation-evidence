@@ -1,0 +1,5 @@
+{
+  "recorded_utc": "2026-10-09T07:14:11.744214+00:00",
+  "reason": "Source-availability task wording includes cell line as well as cell type. Extend deterministic regex with cell.?lines? independent of numerical result or direction. Original122-candidate scan retained as snapshot.",
+  "not_a_new_search": "Current comparison library only"
+}

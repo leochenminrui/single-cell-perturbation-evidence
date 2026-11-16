@@ -1,0 +1,70 @@
+{
+  "recorded_utc": "2026-10-09T06:41:45.061061+00:00",
+  "actor": "AI assistant",
+  "classification": "Finite retrospective extraction-completeness plan, recorded before further primary-source reading in this round; not prospective registration",
+  "claims": [
+    "CORE_COMPONENT",
+    "CORE_DONOR"
+  ],
+  "questions": {
+    "CORE_COMPONENT": "Does access to experimentally measured direct singleton/component responses change prediction for the same unmeasured combination targets? Which nearby comparisons instead change targets or other information?",
+    "CORE_DONOR": "Do target-context baseline measurements and target-context treated examples help transfer prediction under fixed query targets, and which comparisons cannot isolate that contribution?"
+  },
+  "primary_named_scope": [
+    {
+      "study": "B5",
+      "range": "CPA/chemCPA VOR Results combination and unseen-drug sections;Fig3/4 including all panels;Methods chemCPA,combosciplex training/evaluation;related accessible supplement/source output"
+    },
+    {
+      "study": "A2",
+      "range": "Systema component support Fig1d and adjacent Results;Methods combination prediction;Supplementary Figs4/5 and their captions"
+    },
+    {
+      "study": "SUP0760",
+      "range": "SAMS-VAE combination-training support Fig4 and Methods split definition;available supplement for that figure"
+    },
+    {
+      "study": "SUP0294",
+      "range": "CellFlow v1 PBMC cytokine support Results/Fig2allpanels;Methods corresponding two donor/cytokine experiments;all code and saved output in pinned new_donor and new_cytokine analysis notebooks;combined-perturbation and donor-transfer results only where they bound these claims"
+    },
+    {
+      "study": "B4",
+      "range": "scVIDR actual IFN-beta source-cell-type support and target-context control inputs;Results Fig2/3 and associated Methods/supplement;noninterventional time-course results outside claim"
+    },
+    {
+      "study": "B6",
+      "range": "CellOT context-inclusion/exclusion comparisons in experimental IFN,GBM and cross-species LPS;Methods target controls and fixed scored cells;relevant supplement"
+    },
+    {
+      "study": "N4",
+      "range": "PertDiffBench target-control0/25/50% experiment, Fig3A/B;Methods train/test and feature selection boundaries"
+    }
+  ],
+  "library_scan": {
+    "input": "results/systematic_review/comparisons_current.csv and mechanisms_current.csv",
+    "selection_independent_of_direction_and_result": true,
+    "stage1": "Collect every Unseen combinations or Cell context / donor transfer task; additionally collect support/training tasks with declared singleton/component/combination or target-context/control/donor/cell-type support in the task,arms,Available_support,Target_set fields. No Direction/numerical performance consulted for selection.",
+    "stage2": "Individually disposition each candidate as direct fixed-target component measurement, direct fixed-target target-context measurement, related but changed-target/measurement-type comparator, redundant metric block, or out of these two finite claim questions. Library screening is candidate retrieval, not proof that original reports lack other comparisons.",
+    "extension_rule": "Any directly relevant fixed-target measurement contrast outside the named studies discovered by stage2 becomes an explicitly named additional source range. Read its corresponding original Methods/Results/figure/supplement before closing that range; inaccessible material remains unresolved.",
+    "bounds": "Do not expand to generic pretrained representations, pure architecture/loss comparisons, or measurement-quality simulations without direct experimental component/context measurement contrast."
+  },
+  "unit_rules": [
+    "Study/report/task/metric are distinct. Multiple panels/metrics do not create independent experiments.",
+    "One source location can support multiple metric records; record include/redundant relation.",
+    "Read scope,comparison extraction,and numerical recovery are separate statuses. No whole-report certification.",
+    "Missing original0 CellFlow arm remains missing even if allpositivebudgets recovered.",
+    "Retain allfive saved methods and allpositivebudgets; ordered endpoint comparison and adjacent-step nonmonotonicity are separate fields."
+  ],
+  "outputs": [
+    "component_transfer_library_candidates.csv",
+    "component_transfer_location_inventory.csv",
+    "component_transfer_read_log.json",
+    "component_transfer_claim_closure.json",
+    "cellflow_linked_positive_budget_values.csv",
+    "cellflow_recovery_summary.json"
+  ],
+  "input_sha256": {
+    "results/systematic_review/comparisons_current.csv": "2251ca236a72ae7556d9c45be56ed482336b2eaf879c44050cbb3e0c55041222",
+    "results/systematic_review/mechanisms_current.csv": "30704c87ad43de4dcd861cb573f7311f72d3a2a5578c04b1b7c267b0be810b5d"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "actor": "Codex AI actual visual inspection",
+  "actual_review_utc": "2026-10-09T04:52:34.030264+00:00",
+  "png_sha256": "ba2f9e30c7e017e998cbe1712ce5f2d3e594f98a2d5d80c332c8d41383880278",
+  "pdf_sha256": "458227b4346c1b8652825fc5a00c8e06bef14279f492e5e1a520126dcfa10e2a",
+  "actual_view": "Full-resolution rendered PNG through view_image; actual pdffonts output checked.",
+  "points": 23,
+  "checks": {
+    "all_target_labels_readable": true,
+    "no_overlapping_labels": true,
+    "no_clipping": true,
+    "zero_and_signed_axes_clear": true,
+    "bold_named_pair_present": true,
+    "fonts_embedded": [
+      "HelveticaNeue",
+      "HelveticaNeue-Bold",
+      "STIXGeneral-Regular"
+    ]
+  },
+  "compiled_S5_check": "Parent will compile integrated S5; separate figure include supplied for S9 after existing S8.",
+  "reused_visual_basis": "Byte-identical PNG after adding provenance-integrity assertions; no plotting changes."
+}

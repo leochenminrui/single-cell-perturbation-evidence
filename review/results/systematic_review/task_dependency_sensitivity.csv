@@ -1,0 +1,85 @@
+Question,Family,Removed_mechanisms,Remaining_mechanisms,Lower,Higher,Mixed,Unclear,Linkage_scope
+Cell context / donor transfer,Norman 2019 combinatorial Perturb-seq,3,18,6,1,3,8,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Cell context / donor transfer,Replogle Perturb-seq,5,16,5,1,3,7,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Cell context / donor transfer,sci-Plex / Srivatsan,5,16,5,1,2,8,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Cell context / donor transfer,Kang PBMC IFN,8,13,5,0,1,7,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Scoring construction,Norman 2019 combinatorial Perturb-seq,68,107,9,10,44,44,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Scoring construction,Replogle Perturb-seq,74,101,12,9,39,41,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Scoring construction,sci-Plex / Srivatsan,33,142,16,14,44,68,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Scoring construction,Kang PBMC IFN,28,147,19,15,44,69,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Unseen combinations,Norman 2019 combinatorial Perturb-seq,24,10,3,1,1,5,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Unseen combinations,Replogle Perturb-seq,16,18,5,0,3,10,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Unseen combinations,sci-Plex / Srivatsan,5,29,8,1,6,14,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Unseen combinations,Kang PBMC IFN,1,33,9,1,7,16,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Distribution / reconstruction,Norman 2019 combinatorial Perturb-seq,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Distribution / reconstruction,Replogle Perturb-seq,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Distribution / reconstruction,sci-Plex / Srivatsan,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Distribution / reconstruction,Kang PBMC IFN,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Target / training support,Norman 2019 combinatorial Perturb-seq,70,139,33,32,33,41,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Target / training support,Replogle Perturb-seq,78,131,32,31,30,38,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Target / training support,sci-Plex / Srivatsan,38,171,36,47,42,46,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Target / training support,Kang PBMC IFN,20,189,38,56,45,50,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Unseen identity / chemical neighborhood,Norman 2019 combinatorial Perturb-seq,2,9,2,1,1,5,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Unseen identity / chemical neighborhood,Replogle Perturb-seq,3,8,2,1,2,3,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Unseen identity / chemical neighborhood,sci-Plex / Srivatsan,5,6,1,0,1,4,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Unseen identity / chemical neighborhood,Kang PBMC IFN,2,9,2,1,2,4,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Dose / time,Norman 2019 combinatorial Perturb-seq,2,5,1,0,2,2,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Dose / time,Replogle Perturb-seq,0,7,1,0,2,4,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Dose / time,sci-Plex / Srivatsan,4,3,1,0,0,2,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Dose / time,Kang PBMC IFN,1,6,1,0,2,3,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Training exposure and perturbation representation,Norman 2019 combinatorial Perturb-seq,1,6,0,2,1,3,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Training exposure and perturbation representation,Replogle Perturb-seq,0,7,0,3,1,3,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Training exposure and perturbation representation,sci-Plex / Srivatsan,0,7,0,3,1,3,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Training exposure and perturbation representation,Kang PBMC IFN,0,7,0,3,1,3,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Training exposure,Norman 2019 combinatorial Perturb-seq,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Training exposure,Replogle Perturb-seq,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Training exposure,sci-Plex / Srivatsan,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Training exposure,Kang PBMC IFN,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Temporal support,Norman 2019 combinatorial Perturb-seq,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Temporal support,Replogle Perturb-seq,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Temporal support,sci-Plex / Srivatsan,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Temporal support,Kang PBMC IFN,0,1,1,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Support amount,Norman 2019 combinatorial Perturb-seq,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Support amount,Replogle Perturb-seq,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Support amount,sci-Plex / Srivatsan,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Support amount,Kang PBMC IFN,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Measurement depth,Norman 2019 combinatorial Perturb-seq,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Measurement depth,Replogle Perturb-seq,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Measurement depth,sci-Plex / Srivatsan,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Measurement depth,Kang PBMC IFN,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Response-time generalization,Norman 2019 combinatorial Perturb-seq,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Response-time generalization,Replogle Perturb-seq,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Response-time generalization,sci-Plex / Srivatsan,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Response-time generalization,Kang PBMC IFN,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Perturbation identity generalization,Norman 2019 combinatorial Perturb-seq,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Perturbation identity generalization,Replogle Perturb-seq,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Perturbation identity generalization,sci-Plex / Srivatsan,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Perturbation identity generalization,Kang PBMC IFN,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Prior knowledge and representation,Norman 2019 combinatorial Perturb-seq,0,2,0,1,1,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Prior knowledge and representation,Replogle Perturb-seq,1,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Prior knowledge and representation,sci-Plex / Srivatsan,0,2,0,1,1,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Prior knowledge and representation,Kang PBMC IFN,0,2,0,1,1,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Gene selection,Norman 2019 combinatorial Perturb-seq,0,1,0,0,1,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Gene selection,Replogle Perturb-seq,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Gene selection,sci-Plex / Srivatsan,0,1,0,0,1,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Gene selection,Kang PBMC IFN,0,1,0,0,1,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Endpoint / gene-set definition,Norman 2019 combinatorial Perturb-seq,1,2,0,0,1,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Endpoint / gene-set definition,Replogle Perturb-seq,0,3,0,0,2,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Endpoint / gene-set definition,sci-Plex / Srivatsan,0,3,0,0,2,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Endpoint / gene-set definition,Kang PBMC IFN,0,3,0,0,2,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Response construction and reference,Norman 2019 combinatorial Perturb-seq,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Response construction and reference,Replogle Perturb-seq,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Response construction and reference,sci-Plex / Srivatsan,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Response construction and reference,Kang PBMC IFN,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Target-context training adaptation,Norman 2019 combinatorial Perturb-seq,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Target-context training adaptation,Replogle Perturb-seq,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Target-context training adaptation,sci-Plex / Srivatsan,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Target-context training adaptation,Kang PBMC IFN,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Similarity reference and biological endpoint,Norman 2019 combinatorial Perturb-seq,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Similarity reference and biological endpoint,Replogle Perturb-seq,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Similarity reference and biological endpoint,sci-Plex / Srivatsan,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Similarity reference and biological endpoint,Kang PBMC IFN,0,1,0,1,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Biological priors,Norman 2019 combinatorial Perturb-seq,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Biological priors,Replogle Perturb-seq,1,0,0,0,0,0,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Biological priors,sci-Plex / Srivatsan,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal
+Biological priors,Kang PBMC IFN,0,1,0,0,0,1,Study-level any-use exclusion; not comparison-specific independent experiment removal

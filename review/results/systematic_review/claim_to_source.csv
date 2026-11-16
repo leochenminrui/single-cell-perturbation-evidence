@@ -1,0 +1,19 @@
+Claim,Evidence_files_relative_to_project_or_plos_revision,Locator_and_scope,Manuscript_location
+151 studies / 152 reports,results/systematic_review/included_studies_151.csv; results/systematic_review/S20_workbook_export.csv,one C14 study with C14-R1/R2; A12 once,Methods 2.2; Results 3.1; Fig 1
+35 comparative studies / 37 mechanisms / 50 metric families,results/systematic_review/question_map_37.csv; metric_evidence_50.csv,unique Study_ID and row counts,Results 3.1; Fig 3
+Task directions,results/systematic_review/question_counts.csv,7 organizing questions; each mechanism counted once,Results 3.2; Fig 3
+Unseen identity and chemistry,results/systematic_review/metric_evidence_50.csv,"A11,N21,N23,B12; source locators and rationale preserved",Results 3.3.1; Table 2
+Component visibility,results/systematic_review/metric_evidence_50.csv,"A4,B8,N18,N19; B7 unclear direction retained",Results 3.3.2; Table 2
+Context transfer,results/systematic_review/metric_evidence_50.csv,"A3,B13,N11/C07,B6; N34 and RAFT033 donor/support limits",Results 3.3.3; Table 2
+Dose/time and support,results/systematic_review/metric_evidence_50.csv,"B5,N26,N1,C05,C12,N33,RAFT033,RAFT066",Results 3.3.4; Table 2
+Metric-specific outcomes,results/systematic_review/metric_evidence_50.csv,A9 and C05 across metric families,Results 3.4
+Norman/Replogle 32/30 studies,results/systematic_review/dataset_normalization.csv; S10_workbook_export.csv,final study-linked baseline 28/24 plus documented corrections,Results 3.5; Fig 3B; S1 section 6
+28 historical no-full-text studies,results/review/fulltext_28_checklist.csv,metadata retrieval does not relabel full-text availability,Methods 2.2; Results 3.5
+Availability subset 123/33/48,results/review/evidence_subset_sensitivity.csv,"historical availability subset, not re-adjudication",Results 3.5
+702/2095 unrecovered early records,results/review/unrecovered_screening_stages.csv,no synthetic individual decisions,Methods 2.2; Fig 1; S1
+OpenAlex 37 missing from S6 sum,results/systematic_review/S6_workbook_export.csv; S21_workbook_export.csv; S22_workbook_export.csv,retained aggregate only; complete query/export unavailable,Methods 2.2; Fig 1; S1 section 3
+Four source cases,reports/source_cases.md; results/source_cases/nicol_function_new_inputs.csv,historical score blocks distinguished from new-input function checks,Table 3; S5 source-case sections
+RPE1 0.1431 and 86/547,results/rpe1_replay/verification.json; replogle_conclusion_changes_20260921/tables/transition_summary.csv,"technical pools, local paths; aggregate ordering retained",Results 3.6; Fig 4A
+Norman and Tian identity recovery,results/external_primary/norman/identity_retrieval_g2000.csv; results/external_primary/tian/identity_retrieval_g2000.csv,"20/27,8/27 versus 1/20,2/20",Results 3.6; Fig 4D
+3/320 near-tie conditional distinctions,results/simulation/confirmation/pooled_summary.csv,conditional fixed-input stability differs from ideal response target,Results 3.6; S5
+No new model training; results preserved,reports/pre_review_result_hashes.json,1961 scientific numerical files unchanged by SHA-256,delivery verification

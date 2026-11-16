@@ -1,0 +1,44 @@
+{
+  "norman": {
+    "score_max_absolute_error": 2.4424906541753444e-15,
+    "metrics": [
+      "pearson",
+      "cosine"
+    ],
+    "replayed_draws": [
+      0,
+      99,
+      199
+    ],
+    "budgets": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "all_reference_sample_identity_disjointness_checked": true,
+    "interpretation": "Fixed predictions, targets and finite control pool; no training or biological resampling"
+  },
+  "tian": {
+    "score_max_absolute_error": 2.1094237467877974e-15,
+    "metrics": [
+      "pearson",
+      "cosine"
+    ],
+    "replayed_draws": [
+      0,
+      99,
+      199
+    ],
+    "budgets": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "all_reference_sample_identity_disjointness_checked": true,
+    "interpretation": "Fixed predictions, targets and finite control pool; no training or biological resampling"
+  }
+}

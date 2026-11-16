@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "started_utc": "2026-10-09T04:14:28.700018+00:00",
+  "completed_utc": "2026-10-09T04:14:30.430007+00:00",
+  "verified_utc": "2026-10-09T04:14:30.430007+00:00",
+  "verifier_script_sha256": "e9e09e71d30c6c0785bd150955af5dc33aef7f256c9171314f07476144c703a1",
+  "selection_implementation_sha256": "eb0bd1f469e7a77f85c49ee818d2898fb34f27d8be87c9f11bc64d24607d23f3",
+  "selection_reproduced_without_any_response_arrays": true,
+  "selection_unchanged_with_poisoned_responses": true,
+  "selection_keys_available": [
+    "training_targets",
+    "training_features",
+    "targets",
+    "test_features"
+  ],
+  "selection_completed_before_outcome_access": true,
+  "independent_direct_inverse_gain_checks": 54,
+  "max_design_gain_difference": 4.996003610813204e-16,
+  "independent_sklearn_arm_refits": 108,
+  "max_prediction_difference": 0.0,
+  "max_mse_difference": 9.93129189996722e-17,
+  "all27target_decisions_verified": true,
+  "all81target_policy_outcomes_verified": true,
+  "all72component_omissions_verified": true,
+  "random_assignment_draws_verified": 100000,
+  "bootstrap_draws_per_population_verified": 2000,
+  "interpretation": "Independent numerical replay of one retrospective source experiment; not new biological evidence or prospective experimental validation."
+}

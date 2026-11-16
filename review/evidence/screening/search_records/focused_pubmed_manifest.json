@@ -1,0 +1,23 @@
+[
+  {
+    "query_name": "response",
+    "query": "(\"single cell\"[Title/Abstract] OR \"single-cell\"[Title/Abstract] OR \"scRNA-seq\"[Title/Abstract]) AND ((\"transcriptional response\"[Title/Abstract] OR \"transcriptomic response\"[Title/Abstract] OR \"perturbation response\"[Title/Abstract]) AND (predict*[Title/Abstract] OR forecast*[Title/Abstract] OR counterfactual[Title/Abstract])) AND (\"1900/01/01\"[Date - Publication] : \"2026/07/16\"[Date - Publication])",
+    "reported_count": 51,
+    "exported_count": 51,
+    "complete": true
+  },
+  {
+    "query_name": "counterfactual",
+    "query": "(\"single cell\"[Title/Abstract] OR \"single-cell\"[Title/Abstract] OR \"scRNA-seq\"[Title/Abstract]) AND ((\"gene expression\"[Title/Abstract] OR transcriptom*[Title/Abstract] OR \"cell state\"[Title/Abstract]) AND (forecast*[Title/Abstract] OR counterfactual[Title/Abstract])) AND (\"1900/01/01\"[Date - Publication] : \"2026/07/16\"[Date - Publication])",
+    "reported_count": 129,
+    "exported_count": 129,
+    "complete": true
+  },
+  {
+    "query_name": "dose_time",
+    "query": "(\"single cell\"[Title/Abstract] OR \"single-cell\"[Title/Abstract] OR \"scRNA-seq\"[Title/Abstract]) AND ((\"dose-dependent\"[Title/Abstract] OR \"dose-response\"[Title/Abstract] OR \"time-dependent\"[Title/Abstract] OR \"time-resolved\"[Title/Abstract] OR \"time course\"[Title/Abstract]) AND (predict*[Title/Abstract] OR generative[Title/Abstract] OR forecast*[Title/Abstract])) AND (\"1900/01/01\"[Date - Publication] : \"2026/07/16\"[Date - Publication])",
+    "reported_count": 327,
+    "exported_count": 327,
+    "complete": true
+  }
+]

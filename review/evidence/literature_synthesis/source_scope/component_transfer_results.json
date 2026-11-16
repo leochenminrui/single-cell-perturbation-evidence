@@ -1,0 +1,2384 @@
+{
+  "recorded_utc": "2026-10-09T07:21:45.177536+00:00",
+  "actor": "AI",
+  "plan_path": "evidence/literature_synthesis/source_scope/component_transfer_plan.json",
+  "plan_recorded_before_reading_utc": "2026-10-09T06:41:45.061061+00:00",
+  "scope_definition": "All within-rule candidates in the named accessible source locations are inventoried; this does not certify whole reports or complete numerical recovery.",
+  "library_scan": {
+    "retrieved_tasks": 148,
+    "retrieved_studies": 96,
+    "all_candidates_dispositioned": true,
+    "selection_used_results": false,
+    "library_scope_screen_is_not_primary_reading": true
+  },
+  "scopes": [
+    {
+      "scope_id": "CT-B5",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "B5",
+      "version": "VOR DOI10.15252/msb.202211517,2023-05-08;PMC10258562",
+      "declared_locations": "Results paragraphs28–41;Methods52–102;Fig3 captions/protocol and Fig4A–H original pixels;chemCPA fingerprint/training definitionP89",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt",
+        "evidence/literature/evidence_validation/source_checks/B5/Fig4.jpg"
+      ],
+      "scope_status": "Partial: Relevant appendix inaccessible; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Appendix cached downloads are HTML challenges/empty archive; raw nine-target pairs absent. Main Fig. 4 median table complete.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt": "0d7e59dcb82d1054caeab2577c83c354abfe9d4e6734c2f4c41055f5fc10465b",
+        "evidence/literature/evidence_validation/source_checks/B5/Fig4.jpg": "86028d725e1f0d72a3354ffe22090f2b5c22d32d12eb05bc0112f077d7995d92"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-A2",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "A2",
+      "version": "VOR DOI10.1038/s41587-025-02777-8;online2025-08-25;June2026 issue",
+      "declared_locations": "Results lines60–85;Fig1 caption223–247;Methods combination/baseline definitions879–965 (targeted scientific passages);Fig1d pixels;SupplementaryFigs4d–f/5 and captions pixels",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/figure1_page.png",
+        "evidence/literature/source_extraction/systema/supp_fig4.png",
+        "evidence/literature/source_extraction/systema/supp_fig5.png"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/systema/article_layout.txt": "b7656a1545e5912c2cde5542cbe7d7bc21b32b9a4cc332e06c9434c73499f44b",
+        "evidence/literature/source_extraction/systema/figure1_page.png": "61f8f53b5d4f3faf106e98918e190be240c47f6aea7e5ae25c554583faabaff0",
+        "evidence/literature/source_extraction/systema/supp_fig4.png": "7231625710c47cfa517fb9568ece64e8ca88fb8a9f0846741517af21dcc028c8",
+        "evidence/literature/source_extraction/systema/supp_fig5.png": "26a4b86788dcfc6a800b3b0ffe2c453143e9210f9cc48234333469bdbf722242"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-SUP0760",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "SUP0760",
+      "version": "Archived cutoff-eligible SAMS-VAE report and integrated AppendixA3/Fig4; explicit saved-source hash supplied",
+      "declared_locations": "Fig4 two support experiments, actual pixels;Results80–86;AppendixA3 paragraphs114–118 and124–126",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0760/body.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0760/body.txt": "1d9e7a459943e9083ed27c24f036b819ac3f41c1ceb56f95052c0d1921de1115"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "version": "bioRxiv10.1101/2025.04.11.648220v1 posted2025-04-17; associated later code snapshot2025-10-14 b93f5d4e1c46b52166d025257cce4782359c362b",
+      "declared_locations": "ResultsP17–23;Fig2A–L caption;SupplementaryFigS1–S3 captionsP67–69;MethodsP209–231;all scientific target/allocation/aggregation cells of pinned new_donor/new_cytokine analysis notebooks and baseline allocation/identity scripts",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt",
+        "evidence/literature_synthesis/source_scope/CellFlow/final_code_read_manifest.json",
+        "evidence/literature_synthesis/source_scope/CellFlow/new_donor_additional_contact.png",
+        "evidence/literature_synthesis/source_scope/CellFlow/new_cytokine_additional_contact.png"
+      ],
+      "scope_status": "Partial: Original supplementary raster/code linkage and baseline matching unresolved; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Original zero-budget native means and target-level CSV absent; v1 supplementary raster requestsF7/F9 HTTP429 on2026-10-09; later notebook saved plots available but exact v1-output linkage unproven. Identity target mismatch and baseline score-based deduplication explicitly retained.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt": "e1973217f6dc67b3cebb7bb7a91eafe396da392b2185ceb6d7e6bc88c7b390e8",
+        "evidence/literature_synthesis/source_scope/CellFlow/final_code_read_manifest.json": "993d94dd90e6e35d252c71e3ff41c2812126ca11132d771f6aa25aa2ae8933c5",
+        "evidence/literature_synthesis/source_scope/CellFlow/new_donor_additional_contact.png": "e4709ecd115bc081f7ec69f520b3c9eaebd46c7eb3c12c054b9380c9bc91e50f",
+        "evidence/literature_synthesis/source_scope/CellFlow/new_cytokine_additional_contact.png": "32e534dc2d245b71b62867356debb6c49e674396f503e58012dba118d89f027d"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-B4",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B4",
+      "version": "scVIDR VOR and full supplementary mmc1; source-version relationship retained in study/report map",
+      "declared_locations": "Relevant IFN Results/MethodsP13–17,56–75;all nine supplementary figure captions;S3C/D andS7B/C actual pixels",
+      "source_paths": [
+        "evidence/literature/source_extraction/root_remaining_reading/B4/readable.txt",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/supplements/mmc1.txt",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/rendered/p-04.png",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/rendered/p-11.png"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/root_remaining_reading/B4/readable.txt": "a4ba755dd1b238ea9e2190eb536efb9d1196f279c95f9d554296c98217006517",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/supplements/mmc1.txt": "d5e647c864411cb77abdebe4a2cc10d2b944e139163b173d9d08fa1e0a29af6c",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/rendered/p-04.png": "5b79e2cc160176be44b595a40ee05dea9bf41998144e80e4684f5f82718b9051",
+        "evidence/literature/source_extraction/root_remaining_reading/B4/rendered/p-11.png": "c26a40731d8fca520652f66c1e844c073bbeb4ea86a3a586d2d9d7b2e112a26e"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-B6",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B6",
+      "version": "CellOT VOR DOI10.1038/s41592-023-01969-x",
+      "declared_locations": "ResultsP34–43;Fig4a–k/ExtendedData4/6 captions;previous source-located Methods setup/evaluation retained, not newly reread in full;natural differentiationP44–46 inspected for exclusion",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/B6/body.txt"
+      ],
+      "scope_status": "Partial: Relevant supplement and legacy numerical panel linkage unavailable; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Supplement PDF retrieval failed; legacy pooled14/11-context numerical units not mapped to intervention-only panels in this finite pass. Cannot certify those pooled arrays; main relevant experiments are identified.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/B6/body.txt": "1bb14f83e38f11940e3369a582287d2c93a90696f789bfcb7ace1a76379d9565"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-N4",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N4",
+      "version": "bioRxiv10.64898/2026.06.13.732013v1,2026-06-13",
+      "declared_locations": "ResultsP25–27;Fig3A/B caption;DiscussionP47;MethodsP61–70;original numerical figure grid unavailable",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N4/body.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Complete model×cell-type×control-fraction native values not available from saved source; direction remains source-qualified.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/N4/body.txt": "d2309ba392d11be732721a042113a815010d9532f9c875292a854f8368f169df"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-B1",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B1",
+      "version": "scGen original VOR supplement, including Notes9/Figs7,9,13",
+      "declared_locations": "Full supplementary Notes9 andFigs7,9,13 captions covering source-cell-type support, species reference and balancing",
+      "source_paths": [
+        "evidence/literature/source_extraction/access_followup/B1/supplement.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Supplementary support-panel native paired arrays not newly recovered; this pass verifies design and candidate coverage, not all numbers.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/access_followup/B1/supplement.txt": "1b1f9cb8d2feca05bb0ca1e8c4692f1617be628648bac7ae3975684cf6682cd4"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-B9",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B9",
+      "version": "scDisInFact original VOR; saved full Results and Methods",
+      "declared_locations": "ResultsP36–42;GBM control-source comparison and source-defined target;previous Methods97 retained",
+      "source_paths": [
+        "evidence/literature/source_extraction/remaining_reading/B9/body.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/remaining_reading/B9/body.txt": "42668dec9b4a2cf1d49c0a0b5856ca8ec05fb4f45b2623ce53f9a856a80d9531"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-N17",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N17",
+      "version": "PrePR-CT original report full supplement,Note1/FigS7",
+      "declared_locations": "SupplementNote1 pages3–7 (source lines1–192);target-control Cases1/2 and baseline definition;FigS7 caption",
+      "source_paths": [
+        "evidence/literature/source_extraction/remaining_analyses_sources/N17/supplement.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "FigS7 complete per-target arm values not recovered; top5000genes jointly ranked over PBMC/Tahoe and baseline uses other test-cell-type treated measurements.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/remaining_analyses_sources/N17/supplement.txt": "0566a62a6aee2e5a2c9788347b26f94d32a232a3f220ffd168340e58cb71f879"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-N21",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N21",
+      "version": "MORPH cutoff-eligible archived report; saved Methods/Results paragraph numbering",
+      "declared_locations": "ResultsP34–40;control-gene embedding MethodsP95–102;target fine-tuning paragraph and Figure3 reference",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_root_reading/N21/readable.txt"
+      ],
+      "scope_status": "Partial: Target adaptation/test alignment unresolved; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Target-list alignment between zero-perturbation and100-perturbation adaptation not recoverable from available supplement; do not promote to fixed-target inference.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_root_reading/N21/readable.txt": "57c6fb2463c2eb62d198fbc537396244cb1dc881572b224f75bfaf6d818ca626"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-SUP0223",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0223",
+      "version": "DeSCOPE bioRxiv10.64898/2026.04.13.718147v1,2026-04-15",
+      "declared_locations": "Results lines263–329;relevant Methods unseen-context definitions;Fig3/ExtendedData descriptions",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0223/primary_0.txt"
+      ],
+      "scope_status": "Partial: Relevant supplementary numerical/target boundary material unavailable; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Fig. 3/ExtendedData native values not recovered; mixed implementation notation and feature-selection boundary remain.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_retrieval/sources/SUP0223/primary_0.txt": "feff4e707966271a9af49a8966f8d838535274380c4fae1a0f3b25471452b0ff"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-SUP0631",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0631",
+      "version": "NTNet conference report2020-10-20;PMC8456777 author copy2021-09-22",
+      "declared_locations": "Full relevant Results/MethodsP15–41,49–89;Table3 native values and out-of-sample training definitionP61",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/SUP0631/reading_paragraphs.txt"
+      ],
+      "scope_status": "Partial: Other three Table3assay columns unresolved in thisRNA scope; all accessible named candidate constructions inventoried",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/screening/search_records/pending_sources/SUP0631/reading_paragraphs.txt": "63e959661787aa0709315a4aaaae0eef6d09c6a5b89152e19031951a67a2a75b"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": false
+    },
+    {
+      "scope_id": "CT-RAFT021",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "RAFT021",
+      "version": "OCOO-T v1,2026-06-11",
+      "declared_locations": "Relevant MethodsP55–64;ResultsP100–104;Fig6 original pixelsS1–S7 and nine endpoints",
+      "source_paths": [
+        "evidence/literature/source_extraction/raft_readings/RAFT021.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native arrays not reconstructed beyond the values explicitly recorded; other report sections outside this scope.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/raft_readings/RAFT021.txt": "eafff598b57340061ca5c265049cac264f35255365eea565af0f6f29c99827d4"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-N33",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N33",
+      "version": "C3TL arXiv2603.13051v1,2026-03-13",
+      "declared_locations": "Sections4/5 paragraphs71–106;Figure3 pixels and caption;five fixed held-out contexts and nested source/adaptation split definitions",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/body.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/Figure3.png"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "No complete native model×context×budget array; figure visual direction available. Adaptation-fraction comparison changes the test set.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/body.txt": "2f1008f61cc9b2b9a4bbcb1cbe9db718b55dd2e7788505d5beac62d4f7d87122",
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/Figure3.png": "bf88c5cb36f8b2b1ad8650ee134721b05cf6585944214129745030909ca9e195"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-C05",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "C05",
+      "version": "bioRxiv10.64898/2026.06.28.735106v2,2026-07-02; cutoff-laterv3excluded",
+      "declared_locations": "Results4.1P49–52;AppendixA5P138–166;AppendixD3–4P238–245, actually reread scientific protocol and source-response feature definitions",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt"
+      ],
+      "scope_status": "Complete for named accessible comparison locations; numerical recovery separate",
+      "remaining_gap": "Native cell-count sweep array unavailable; source2k/5kHVG inconsistency retained. Named input-response contrasts are already registered.",
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "read_time_semantics": "Recorded at completion of actual source reading in this round; not a historical human-review date",
+      "reader_type": "AI",
+      "source_hashes": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt": "51e24509f2a45a4ef2a78d0bbf14e2346acdc08bdffef569a103ab6ca1d79fb9"
+      },
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true,
+      "source_read": true,
+      "scope_extraction_complete": true
+    },
+    {
+      "scope_id": "CT-NEIGHBOR-N1",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N1",
+      "version": "Current verified report version in source map; not newly certified here",
+      "declared_locations": "Existing comparison library source locations for Training-support coverage",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N1/body.txt"
+      ],
+      "scope_status": "Unresolved neighboring range: source not reread in this finite pass",
+      "remaining_gap": "Primary Methods/Results/figures need separate finite source review; current registered evidence retained. Do not claim allcontextcomparisons complete.",
+      "actual_read_utc": "",
+      "reader_type": "AI",
+      "source_read": false,
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true
+    },
+    {
+      "scope_id": "CT-NEIGHBOR-E09-UPD0601",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "E09-UPD0601",
+      "version": "Current verified report version in source map; not newly certified here",
+      "declared_locations": "Existing comparison library source locations for PANEL_SIZE, REFERENCE_CONTEXTS, ZERO_SHOT_REFERENCE_CONTEXTS",
+      "source_paths": [
+        "evidence/screening/decisions/fulltext/new_candidates_sources/UPD-0601/preprint_v1.txt"
+      ],
+      "scope_status": "Unresolved neighboring range: source not reread in this finite pass",
+      "remaining_gap": "Primary Methods/Results/figures need separate finite source review; current registered evidence retained. Do not claim allcontextcomparisons complete.",
+      "actual_read_utc": "",
+      "reader_type": "AI",
+      "source_read": false,
+      "whole_report_extraction_certified": false,
+      "numeric_completion_independent": true
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "CT-B5-FIG4G_DE",
+      "scope_id": "CT-B5",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "B5",
+      "source_location": "Fig4G;Results35;Methods89",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt"
+      ],
+      "comparison_ids": [
+        "REV8-B5-DIRECT_SINGLE_SUPPORT-r2de"
+      ],
+      "task_id": "DIRECT_SINGLE_SUPPORT: Nine Panobinostat combinations held out; single Panobinostat retained versus Same nine combinations held out; single Panobinostat also removed",
+      "disposition": "include",
+      "reason": "Same nine targets, direct singleton retained/removed; include under existing task.",
+      "targets": "Nine named Panobinostat combinations in A549",
+      "changed_information": "Direct Panobinostat single-drug response retained versus removed; RDKit descriptors retained",
+      "metric": "Median DEG R²",
+      "direction": "More singleton information: Higher; source removal: Lower",
+      "critical_exposure_issue": "Training number and identity change together; chemical identity remains representable. Not complete gene zero-shot and not interaction-residual accuracy.",
+      "numeric_status": "Recovered two aggregate medians0.85→0.38; not nine paired raw values",
+      "conclusion_effect": "Direct literature demonstration that a measured constituent response can help these fixed combination targets.",
+      "strict_filter_disposition": "retain_conditional",
+      "evaluation_source_family": "A549 combosciplex combination screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B5-FIG4G_ALL",
+      "scope_id": "CT-B5",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "B5",
+      "source_location": "Fig4G all-gene printed table;Methods89",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt"
+      ],
+      "comparison_ids": [
+        "REV8-B5-DIRECT_SINGLE_SUPPORT-r2all"
+      ],
+      "task_id": "DIRECT_SINGLE_SUPPORT: Nine Panobinostat combinations held out; single Panobinostat retained versus Same nine combinations held out; single Panobinostat also removed",
+      "disposition": "include",
+      "reason": "Additional all-gene metric of the same task; proposed stableID REV8-B5-DIRECT_SINGLE_SUPPORT-r2all, not another independent task.",
+      "targets": "Same nine named Panobinostat combinations",
+      "changed_information": "As Fig4G DEG comparison",
+      "metric": "Median all-gene R²",
+      "direction": "More singleton information: Higher; source removal: Lower",
+      "critical_exposure_issue": "Same as DEG metric; do not count as independent corroboration.",
+      "numeric_status": "Recovered aggregate medians0.92→0.77; complete target-level array unavailable",
+      "conclusion_effect": "Extends endpoint coverage while preserving the stronger loss on response-focused genes.",
+      "strict_filter_disposition": "retain_conditional",
+      "evaluation_source_family": "A549 combosciplex combination screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/chemCPA_metric_addition.json"
+    },
+    {
+      "candidate_id": "CT-B5-FIG4D_LOWDOSE",
+      "scope_id": "CT-B5",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "B5",
+      "source_location": "Fig4D;Results34;source explicitly cites Hetzel2022 fully-unseen result",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt"
+      ],
+      "comparison_ids": [
+        "CORE-B5-LOW_DOSE_EXPOSURE-R2ALL",
+        "CORE-B5-LOW_DOSE_EXPOSURE-R2DE"
+      ],
+      "task_id": "LOW_DOSE_EXPOSURE",
+      "disposition": "include",
+      "reason": "Eligible original Fig4D support-exposure comparison, separated from genericDIR-B5-DOSE-UNCLEAR. Cross-report arm equivalence limits causal interpretation but does not justify omitting its adverse values.",
+      "targets": "Nine unseen SciPlex3 drugs at10µM",
+      "changed_information": "Reference:no test-drug responses in training (source-reused Hetzel2022);comparison:two lowest test-drug doses retained (2023 report);all evaluated at10µM.",
+      "metric": "Median all-gene R²;median DEG R²",
+      "direction": "Descriptive aggregateLower with low-dose inclusion;scientific common-effect directionNotapplicable because protocol/reportconditionsmaychange",
+      "critical_exposure_issue": "Report/protocol change can confound direct information comparison.",
+      "numeric_status": "Recovered aggregate pairs .79→.74 allgenes and.62→.41DEG;complete target-level arrays unavailable",
+      "conclusion_effect": "Prevents a universal assertion that any extra related measurement improves prediction.",
+      "strict_filter_disposition": "exclude_cross_report_alignment_unresolved",
+      "evaluation_source_family": "SciPlex3",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/chemCPA_lowdose_comparison_proposals.json"
+    },
+    {
+      "candidate_id": "CT-B5-FIG3",
+      "scope_id": "CT-B5",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "B5",
+      "source_location": "Fig3 andResults28–32",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "FIG3",
+      "disposition": "exclude",
+      "reason": "Model-versus-model combination prediction, without a controlled direct-singleton availability change.",
+      "targets": "A549 drug combinations",
+      "changed_information": "Prediction method changes",
+      "metric": "Joint-expression and DEG R²",
+      "direction": "Not applicable to information contrast",
+      "critical_exposure_issue": "",
+      "numeric_status": "No new support-effect pair",
+      "conclusion_effect": "Provides experimental context, not a direct support ablation.",
+      "strict_filter_disposition": "outside_claim",
+      "evaluation_source_family": "A549 combosciplex combination screen",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B5-FIG4EFH",
+      "scope_id": "CT-B5",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "B5",
+      "source_location": "Fig4E/F/H;Results35",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "FIG4EFH",
+      "disposition": "redundant",
+      "reason": "Per-combination illustrative outcomes and singleton prediction under the same withholding regime; retain failure example without creating a new task.",
+      "targets": "Nine combinations;Alvespimycin+Panobinostat low-DEG example;singlePanobinostat",
+      "changed_information": "No additional controlled information axis beyond Fig4G",
+      "metric": "DEG R²",
+      "direction": "Condition-specific;Alvespimycin+Panobinostat around0.3 for bothmodels",
+      "critical_exposure_issue": "",
+      "numeric_status": "Illustrative prose/figure; no complete per-target pair array",
+      "conclusion_effect": "Positive aggregate does not imply uniformly accurate combination or interaction recovery.",
+      "strict_filter_disposition": "not_independent_task",
+      "evaluation_source_family": "A549 combosciplex combination screen",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B5-COMBOCOVERAGE",
+      "scope_id": "CT-B5",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "B5",
+      "source_location": "Fig5F;Results39–40",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt"
+      ],
+      "comparison_ids": [
+        "REV8-B5-COMBINATION_TRAINING-r2"
+      ],
+      "task_id": "COMBINATION_TRAINING: No measured double perturbations versus Increasing measured double perturbations in training",
+      "disposition": "exclude",
+      "reason": "Number of measured double perturbations changes; all singleton responses available. This is not direct-singleton support.",
+      "targets": "Norman combinations",
+      "changed_information": "Other double-perturbation measurements",
+      "metric": "R² of predicted mean expression",
+      "direction": "Higher",
+      "critical_exposure_issue": "",
+      "numeric_status": "Native series not recovered",
+      "conclusion_effect": "Related combination-coverage result retained in review but outside this direct-singleton claim.",
+      "strict_filter_disposition": "outside_direct_singleton_claim",
+      "evaluation_source_family": "Norman2019",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-A2-COMPONENTS",
+      "scope_id": "CT-A2",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "A2",
+      "source_location": "Fig1d;SuppFigs4d–f/5;Methods matching mean",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt"
+      ],
+      "comparison_ids": [
+        "REV8-A2-COMPONENTS-PCC",
+        "REV8-A2-COMPONENTS-PCC20",
+        "REV8-A2-COMPONENTS-RMSE",
+        "REV8-A2-COMPONENTS-RMSE20",
+        "REV8-A2-COMPONENTS-JACCARD"
+      ],
+      "task_id": "COMPONENTS: Two matched single-gene responses available versus One or zero matched single-gene responses available",
+      "disposition": "exclude",
+      "reason": "Both component visibility and target identities change across0/1/2 groups.",
+      "targets": "Norman combination subsets;Fig1d39/147/39 target-run occurrences across3splits",
+      "changed_information": "Measured singleton availability changes with the tested group",
+      "metric": "Pearson delta; Pearson delta20; RMSE all genes; RMSE top20 DE genes; Top20 DEG Jaccard overlap",
+      "direction": "Lower; Lower; Lower; Unclear; Unclear",
+      "critical_exposure_issue": "Not a same-target information intervention; matching mean averages available centroids and substitutes perturbed mean for missing components.",
+      "numeric_status": "No complete raw target×split array recovered; plots and all metric definitions read",
+      "conclusion_effect": "Supports task stratification, not the causal gain from adding a singleton to a fixed target.",
+      "strict_filter_disposition": "exclude_targets_changed",
+      "evaluation_source_family": "Norman2019",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-A2-SINGLEDOUBLE",
+      "scope_id": "CT-A2",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "A2",
+      "source_location": "SuppFig4a–c",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "SINGLEDOUBLE",
+      "disposition": "exclude",
+      "reason": "Single-versus-double target sets differ, not matched direct-singleton availability.",
+      "targets": "Different single and double targets",
+      "changed_information": "Perturbation order and target distribution",
+      "metric": "",
+      "direction": "",
+      "critical_exposure_issue": "",
+      "numeric_status": "Box plots only",
+      "conclusion_effect": "Scope boundary retained; not another fixed-target component experiment.",
+      "strict_filter_disposition": "exclude_targets_changed",
+      "evaluation_source_family": "Norman2019",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0760-COMBOIDS",
+      "scope_id": "CT-SUP0760",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "SUP0760",
+      "source_location": "Fig4left;AppendixA3",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0760/body.txt"
+      ],
+      "comparison_ids": [
+        "CUR-SUP0760-11"
+      ],
+      "task_id": "Increasing combination training support",
+      "disposition": "exclude",
+      "reason": "All singleton measurements retained;0–75%combination identities withheld but100% exposes every combination identity via other cells.",
+      "targets": "Fixed final25%cell test set;target identities become trained at100%",
+      "changed_information": "Additional double-perturbation measurements",
+      "metric": "ATE Pearson / IWELBO",
+      "direction": "Higher",
+      "critical_exposure_issue": "100%endpoint is cell-level holdout, not unseen combination identities.",
+      "numeric_status": "Full native array unavailable; source figure inspected",
+      "conclusion_effect": "Evidence that measured combination training responses aid heldout cells; not singleton ablation.",
+      "strict_filter_disposition": "outside_direct_singleton_claim",
+      "evaluation_source_family": "Norman2019",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0760-COMBOCELLS",
+      "scope_id": "CT-SUP0760",
+      "claim_ids": [
+        "CORE_COMPONENT"
+      ],
+      "study_id": "SUP0760",
+      "source_location": "Fig4right;AppendixA3",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0760/body.txt"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0760-CELLSUPPORT-IWELBO",
+        "REV8-SUP0760-CELLSUPPORT-ATEPCC"
+      ],
+      "task_id": "CELLSUPPORT: Allsinglemeasurements plus0%combinationcells versus 25/50/75/100%trainingcombinationcells uniformlysampled acrossallcombinationidentities",
+      "disposition": "exclude",
+      "reason": "Uniform cells from already observed combination identities; all105singletons retained.",
+      "targets": "Same heldout cells",
+      "changed_information": "Number of training cells across all combination identities",
+      "metric": "Relative testimportanceweightedELBO; Pearsoncorrelation modelATE versusobservedDE",
+      "direction": "Higher; Higher",
+      "critical_exposure_issue": "",
+      "numeric_status": "No numeric raw array;0/25/50/75/100% sourceplot",
+      "conclusion_effect": "Cell sampling does not independently establish benefit of measured single constituents.",
+      "strict_filter_disposition": "outside_direct_singleton_claim",
+      "evaluation_source_family": "Norman2019",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-FIXED",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "Fig2F–H;MethodsP219/P228;linked author saved means",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0294-FIXED_DONOR_CYTOKINES-r2",
+        "REV8-SUP0294-FIXED_DONOR_CYTOKINES-energy"
+      ],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "include",
+      "reason": "Same ten cytokines×twelve donors; target response measurements increased while other11donors all90cytokines remain.",
+      "targets": "120 donor×cytokine distributions;ten cytokines explicitly enumerated",
+      "changed_information": "Zero,1,2,4,8,16,32,64,80 other cytokine responses from each target donor",
+      "metric": "Top50DE mean-expression R²; Latent energy distance",
+      "direction": "Higher; Higher",
+      "critical_exposure_issue": "Whole-cohort HVG selection; fixed100-PC training basis fits other11donors; full-cohort30-PC evaluation basis/DEG/labels define endpoint. Later code identitybaseline targets differ.",
+      "numeric_status": "Recovered eight positive CellFlow means1→80:17.264954→9.355928;zero and R² arm means missing",
+      "conclusion_effect": "Conditional information gain in this atlas;not strict outcome-blind full-pipeline proof;not a universal benefit from each added condition.",
+      "strict_filter_disposition": "exclude_strict_outcome_blind_due_full_cohort_input_HVG",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-IDENTITY",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "Identity launch/allocate scripts;fixed-target plot/fit notebooks",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0294-FIXED_DONOR_CYTOKINES-r2",
+        "REV8-SUP0294-FIXED_DONOR_CYTOKINES-energy"
+      ],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "unresolved",
+      "reason": "Saved identitybaseline uses twelvecytokines instead of ten;onlyADSF/BAFF/OX40L overlap. No matching-target refiltered raw data available.",
+      "targets": "144 identity donor×cytokine targets versus120 CellFlowtargets",
+      "changed_information": "No changing information;baseline copied across budgets",
+      "metric": "Energy distance;all40means retained",
+      "direction": "Identity constant29.576082 in saved means",
+      "critical_exposure_issue": "Target mismatch invalidates clean model ranking of these saved aggregates.",
+      "numeric_status": "Recovered eight identitymeans but not aligned target-level rows",
+      "conclusion_effect": "Do not use the saved five-model table to claim a clean common-target baseline advantage.",
+      "strict_filter_disposition": "exclude_target_mismatch",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-OTHERBASELINES",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "Mean1/Mean2/closest allocation notebooks cells7/11/8 and12/15/12",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0294-FIXED_DONOR_CYTOKINES-r2",
+        "REV8-SUP0294-FIXED_DONOR_CYTOKINES-energy"
+      ],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "unresolved",
+      "reason": "Nominal ten-target roster matches, but full-budget rows deduplicated on R² value;rowwise target matching cannot be certified without source CSV.",
+      "targets": "Nominal120targetpairs",
+      "changed_information": "Measured training-response mean baselines or closest embedding",
+      "metric": "Energy distance",
+      "direction": "m1improves1→80 butworsens1→2;m2/closest constant",
+      "critical_exposure_issue": "Score-based deduplication and unavailable target-level CSV;not automatically equivalent sampling.",
+      "numeric_status": "Recovered24nativepositive means;allretained;nozero",
+      "conclusion_effect": "Preserve descriptive baseline series without clean matched-ranking claim.",
+      "strict_filter_disposition": "unresolved_rowwise_matching",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-OTHERDONORS",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "Fig2B;MethodsP218",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0294-CYTOKINE_DONOR_SUPPORT-r2",
+        "REV8-SUP0294-CYTOKINE_DONOR_SUPPORT-energy"
+      ],
+      "task_id": "CYTOKINE_DONOR_SUPPORT: Test cytokine observed in zero other donors versus Same cytokine observed in1–11 donors",
+      "disposition": "exclude",
+      "reason": "Training donors and remaining evaluated donors change together;zeroarm belongs to this distinct task.",
+      "targets": "Twelve cytokines;remaining12−kdonors pertraining configuration",
+      "changed_information": "Number of donors measured for the test cytokine",
+      "metric": "DEG R²;energy distance",
+      "direction": "Source trendHigher;R²0.601444→0.785028 butnonmonotonicpositivebudgets",
+      "critical_exposure_issue": "",
+      "numeric_status": "Recovered twelve DEG-R²means;not fixed-donor zeroarm",
+      "conclusion_effect": "Useful related donor-transfer evidence without same-target causal interpretation.",
+      "strict_filter_disposition": "exclude_targets_changed",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-CD14ILLUSTRATION",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "Fig2C–E;new_cytokine_cd14notebook",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "CD14ILLUSTRATION",
+      "disposition": "redundant",
+      "reason": "Selected donor1/IL15 illustration of zero versus donor8support;not a new full-cohort contrast.",
+      "targets": "Selected donor1IL15/CD14monocytes",
+      "changed_information": "No IL15 measurement versusdonor8IL15",
+      "metric": "Selected cell population/genes FCN1andIDO1",
+      "direction": "Selected exampleimproves",
+      "critical_exposure_issue": "",
+      "numeric_status": "No complete comparable rawmetric array",
+      "conclusion_effect": "Illustration retained;does not create independent experiment or confirm wholecohort benefit.",
+      "strict_filter_disposition": "selected_subgroup_not_independent",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-SCALEFIT",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "Fig2G;fit_scaling_law;plot_fitted_scaling_law",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "SCALEFIT",
+      "disposition": "redundant",
+      "reason": "Regression of the same positive-budget means;top-fourfit repeats16/32/64/80not newobservations.",
+      "targets": "Same fixed120targetdesign",
+      "changed_information": "No additional experiment",
+      "metric": "Log2energy-distance scaling;fitR²",
+      "direction": "Declining aggregate distance;nonmonotonic8→16",
+      "critical_exposure_issue": "",
+      "numeric_status": "Recovered saved40unique means;20_redrows areduplicates",
+      "conclusion_effect": "Scaling fit summarizes the existing curve;notnewindependent support.",
+      "strict_filter_disposition": "not_independent_task",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-SIMILARITY",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "Fig2I/J;SuppFigS2A–E;similaritynotebooks",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "SIMILARITY",
+      "disposition": "exclude",
+      "reason": "Observed/predicted response-similarity summaries and80-budget evaluation, not an information-availability contrast.",
+      "targets": "Donor/cytokine similarities",
+      "changed_information": "No controlled measurement change",
+      "metric": "Cosines;correlation of similarities",
+      "direction": "",
+      "critical_exposure_issue": "",
+      "numeric_status": "No support-effect pair",
+      "conclusion_effect": "Supports coarse response structure;notanother measurement-benefit experiment.",
+      "strict_filter_disposition": "outside_information_contrast",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-LASSO",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "Fig2K/L;MethodsP231;feature-rank notebook",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "LASSO",
+      "disposition": "exclude",
+      "reason": "Posthoc association between sampled training membership and observed prediction error usingLassoCV;not prospective selection validation.",
+      "targets": "Samecompleted donor-support runs",
+      "changed_information": "Cytokine membership indicators and totalbudget enter regression",
+      "metric": "LASSO coefficient predictingenergy distance",
+      "direction": "",
+      "critical_exposure_issue": "",
+      "numeric_status": "Coefficientsnotindependentaccuracy effects",
+      "conclusion_effect": "Can motivate candidate measurements butdoesnotvalidate acquisition benefit.",
+      "strict_filter_disposition": "outside_controlled_information_gain",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-FIXED_MMD",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS3A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-FIXED_DONOR_CYTOKINES-MMD"
+      ],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Global latentMMD",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell5",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-FIXED_CT_R2",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS3A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-FIXED_DONOR_CYTOKINES-CT_R2"
+      ],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Mean all-gene R²within transferredcelltypes",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell7",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-FIXED_CT_ENERGY",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS3A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "unresolved",
+      "reason": "Per-cell-type energy metric occurs in later pinned notebook, but original v1 supplementary caption specifically listsMMD/Sinkhorn/R². Exact report-to-code endpoint mapping unresolved; retained as code-only candidate, not forced into v1C4.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Mean cell-type energy distance",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell9",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-FIXED_CT_MMD",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS3A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-FIXED_DONOR_CYTOKINES-CT_MMD"
+      ],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Mean cell-type MMD",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell11",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-FIXED_ALL_R2",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS3A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-FIXED_DONOR_CYTOKINES-ALL_R2"
+      ],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Global all-gene R²",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell13",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-FIXED_SINKHORN",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS3A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-FIXED_DONOR_CYTOKINES-SINKHORN",
+        "CORE-SUP0294-FIXED_DONOR_CYTOKINES-CT_SINKHORN"
+      ],
+      "task_id": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Global/per-cell-type Sinkhorndivergence",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-OTHERDONORS_MMD",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS1A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-CYTOKINE_DONOR_SUPPORT-MMD"
+      ],
+      "task_id": "CYTOKINE_DONOR_SUPPORT: Test cytokine observed in zero other donors versus Same cytokine observed in1–11 donors",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Global latentMMD",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell5",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-OTHERDONORS_CT_R2",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS1A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-CYTOKINE_DONOR_SUPPORT-CT_R2"
+      ],
+      "task_id": "CYTOKINE_DONOR_SUPPORT: Test cytokine observed in zero other donors versus Same cytokine observed in1–11 donors",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Mean all-gene R²within transferredcelltypes",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell7",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-OTHERDONORS_CT_ENERGY",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS1A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "CYTOKINE_DONOR_SUPPORT: Test cytokine observed in zero other donors versus Same cytokine observed in1–11 donors",
+      "disposition": "unresolved",
+      "reason": "Per-cell-type energy metric occurs in later pinned notebook, but original v1 supplementary caption specifically listsMMD/Sinkhorn/R². Exact report-to-code endpoint mapping unresolved; retained as code-only candidate, not forced into v1C4.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Mean cell-type energy distance",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell9",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0294-OTHERDONORS_CT_MMD",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS1A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-CYTOKINE_DONOR_SUPPORT-CT_MMD"
+      ],
+      "task_id": "CYTOKINE_DONOR_SUPPORT: Test cytokine observed in zero other donors versus Same cytokine observed in1–11 donors",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Mean cell-type MMD",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell11",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-OTHERDONORS_ALL_R2",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS1A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-CYTOKINE_DONOR_SUPPORT-ALL_R2"
+      ],
+      "task_id": "CYTOKINE_DONOR_SUPPORT: Test cytokine observed in zero other donors versus Same cytokine observed in1–11 donors",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Global all-gene R²",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable；notebook savedplotcell13",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-SUP0294-OTHERDONORS_SINKHORN",
+      "scope_id": "CT-SUP0294",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0294",
+      "source_location": "SuppFigS1A",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt"
+      ],
+      "comparison_ids": [
+        "CORE-SUP0294-CYTOKINE_DONOR_SUPPORT-SINKHORN",
+        "CORE-SUP0294-CYTOKINE_DONOR_SUPPORT-CT_SINKHORN"
+      ],
+      "task_id": "CYTOKINE_DONOR_SUPPORT: Test cytokine observed in zero other donors versus Same cytokine observed in1–11 donors",
+      "disposition": "include",
+      "reason": "Explicit additional metric construction in original v1 caption; supplied canonical C4/C16/C12 rows on existing task. DirectionUnclear and missing native values are preserved; no zero-arm recovery claimed.",
+      "targets": "Same protocol asparent task",
+      "changed_information": "Same parent supportaxis",
+      "metric": "Global/per-cell-type Sinkhorndivergence",
+      "direction": "Do not substitute the existingenergy/DEGR²direction for this metric;native denominatorunresolved",
+      "critical_exposure_issue": "Retain parenttarget/exposurelimits;notanadditionalindependenttask.",
+      "numeric_status": "Source definition/caption recovered;native armmeans unavailable",
+      "conclusion_effect": "Finite endpointinventory iscomplete;metricnumericalextraction is explicitly partial.",
+      "strict_filter_disposition": "pending_version_and_numeric_linkage",
+      "evaluation_source_family": "Parse10M PBMC cytokine screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00",
+      "canonical_proposal": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json"
+    },
+    {
+      "candidate_id": "CT-B4-SOURCECELLTYPES",
+      "scope_id": "CT-B4",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B4",
+      "source_location": "SuppS3C/D andS7B/C;MethodsR²definition",
+      "source_paths": [
+        "evidence/literature/source_extraction/root_remaining_reading/B4/readable.txt"
+      ],
+      "comparison_ids": [
+        "REV8-B4-SOURCECELLTYPES-R2",
+        "REV8-B4-SOURCECELLTYPES-R2DE"
+      ],
+      "task_id": "SOURCECELLTYPES: Other PBMC cell types provide IFN-beta responses versus Only CD4T cells provide IFN-beta responses",
+      "disposition": "include",
+      "reason": "FixedB-cellIFNresponse;reduce treatedsupport toCD4T only.",
+      "targets": "SameB-cellIFNresponse inKangPBMC",
+      "changed_information": "Several supportingPBMCcelltypes versusonlyCD4T",
+      "metric": "HVG andDEG squaredPearsoncorrelation",
+      "direction": "More source typesHigher",
+      "critical_exposure_issue": "Trainingtypecomposition andcellnumbercochange;whole-cohort featurepreprocessing;100resamples of80%testcells aretechnicalnotnewexperiments.",
+      "numeric_status": "Recovered plottedR²HVG0.97→0.91;DEG0.96→0.82",
+      "conclusion_effect": "Benefits source coverage for this B-celltarget;doesnot isolate sourceidentity fromcellcount.",
+      "strict_filter_disposition": "exclude_strict_outcome_blind_featureselection_unresolved",
+      "evaluation_source_family": "Kang2018 IFN-betaPBMC",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B4-OTHERPANELS",
+      "scope_id": "CT-B4",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B4",
+      "source_location": "SuppS5/S8/S9 captions andMethods",
+      "source_paths": [
+        "evidence/literature/source_extraction/root_remaining_reading/B4/readable.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "OTHERPANELS",
+      "disposition": "exclude",
+      "reason": "S5across-cell-type correlations lack matchedsupport intervention;S8unmeasuredZhengIFNhasnoexperimentalvalidation;S9LPSmodelcomparison doesnotvarysupport.",
+      "targets": "VariousPBMC/liver/ratillustrations",
+      "changed_information": "No within-rule fixedquery measurementcontrast",
+      "metric": "",
+      "direction": "",
+      "critical_exposure_issue": "",
+      "numeric_status": "Notapplicable",
+      "conclusion_effect": "No additional independent directcontext-gain evidence.",
+      "strict_filter_disposition": "outside_claim",
+      "evaluation_source_family": "",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-N4-TARGETCONTROL",
+      "scope_id": "CT-N4",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N4",
+      "source_location": "ResultsP25–27;Fig3A/B;MethodsP69",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N4/body.txt"
+      ],
+      "comparison_ids": [
+        "DIR-N4-EXPOSURE-PCC"
+      ],
+      "task_id": "Access to target-cell-type controls",
+      "disposition": "include",
+      "reason": "Sameheldoutcelltype treatedtargets;include0/25/50%targetcontrols in training.",
+      "targets": "SevenKangPBMCcelltypes",
+      "changed_information": "Baselinecontrols fromtestcelltype",
+      "metric": "PCCdelta",
+      "direction": "Source largelystable/context-dependent;currentMixed retainedwithoutnewnumericthreshold",
+      "critical_exposure_issue": "Nativecomplete model×celltype arrays unavailable;controls alsousedatprediction;globalfeature boundarynotfullyspecified.",
+      "numeric_status": "No complete native values recovered",
+      "conclusion_effect": "Morecontrols do notensure monotone orsubstantialimprovement.",
+      "strict_filter_disposition": "retain_conditional_qualitative_only",
+      "evaluation_source_family": "Kang2018 IFN-betaPBMC",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B6-CONTEXT",
+      "scope_id": "CT-B6",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B6",
+      "source_location": "Fig4a–g;ExtData4/6;Methodssetup",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/B6/body.txt"
+      ],
+      "comparison_ids": [
+        "DIR-B6-CONTEXT-MMD",
+        "DIR-B6-CONTEXT-L2",
+        "DIR-B6-CONTEXT-PEARSON"
+      ],
+      "task_id": "Donor/species/cellular-context holdout",
+      "disposition": "include",
+      "reason": "Same heldouttestcells;IID additionally seesothercells fromtargetresponse context.",
+      "targets": "Kangpatients;GBMpatients;selectedmouse/ratLPS",
+      "changed_information": "Same-contexttreated/controltrainingmeasurements includedversusexcluded",
+      "metric": "MMD,L2,reportedr2-means (authorcode usesunsquaredPearson)",
+      "direction": "Mixed acrosscontexts;Kangsmallloss;GBMtransferdifficult",
+      "critical_exposure_issue": "Targetconditionresponseexposure inIIDarm;crossspecies pair chosenusingobservedresponse agreement. Rawpooled14/11context provenance notfullymapped.",
+      "numeric_status": "Legacy pooledarrays notcertified here;source qualitative/panel results preserved",
+      "conclusion_effect": "Contextmembership isnotuniformly interchangeable;fixedtestcells do not makeIID unseen-contextprediction.",
+      "strict_filter_disposition": "exclude_strict_target_response_blind_IID",
+      "evaluation_source_family": "Kang2018;GBMpanobinostat;Hagai2018LPS",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B6-DEVELOPMENT",
+      "scope_id": "CT-B6",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B6",
+      "source_location": "Fig4h–k;ResultsP44–46",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/B6/body.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "DEVELOPMENT",
+      "disposition": "exclude",
+      "reason": "Naturaldevelopmentbetween day2/day4/day6without anexternalintervention.",
+      "targets": "Weinreb progenitordifferentiation",
+      "changed_information": "Sourcecellpotency",
+      "metric": "",
+      "direction": "",
+      "critical_exposure_issue": "",
+      "numeric_status": "Excluded fromexperimentalintervention-sourcecount",
+      "conclusion_effect": "Cannot inflate the intervention evidence orsourceindependence.",
+      "strict_filter_disposition": "outside_intervention_scope",
+      "evaluation_source_family": "",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B1-SOURCECELLTYPES",
+      "scope_id": "CT-B1",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B1",
+      "source_location": "SuppFig7/Note9",
+      "source_paths": [
+        "evidence/literature/source_extraction/access_followup/B1/supplement.txt"
+      ],
+      "comparison_ids": [
+        "REV8-B1-SUPPORTCELLTYPES-R2",
+        "REV8-B1-SUPPORTCELLTYPES-R2DE"
+      ],
+      "task_id": "SUPPORTCELLTYPES: Two cell types held out from treated-response support versus Four or six cell types held out; fewer supporting types",
+      "disposition": "include",
+      "reason": "FixedCD4T/FCGR3Amonocyte targets while source-treatedcelltypeswithheld.",
+      "targets": "KangheldoutIFNcelltypes",
+      "changed_information": "Two,four,sixcelltypesheldout",
+      "metric": "Squared Pearson; all genes; Squared Pearson; top100DEGs",
+      "direction": "Mixed; Lower",
+      "critical_exposure_issue": "",
+      "numeric_status": "Figurecaption/designverified;complete pairednumbers notnewlyrecovered",
+      "conclusion_effect": "Additionalsourcecoverageexample in the sameKangscreen;not independentexperimental replication.",
+      "strict_filter_disposition": "retain_conditional",
+      "evaluation_source_family": "Kang2018 IFN-betaPBMC",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B1-BALANCING",
+      "scope_id": "CT-B1",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B1",
+      "source_location": "SuppFig9/Note9",
+      "source_paths": [
+        "evidence/literature/source_extraction/access_followup/B1/supplement.txt"
+      ],
+      "comparison_ids": [
+        "REV8-B1-BALANCING-R2",
+        "REV8-B1-BALANCING-R2DE"
+      ],
+      "task_id": "BALANCING: Cell-type and condition-balanced support when estimating delta versus Unbalanced support when estimating delta",
+      "disposition": "exclude",
+      "reason": "Reweighting/selection of alreadyavailablecells in estimatingdelta;not gainingnewmeasurements.",
+      "targets": "SameIFNtargets",
+      "changed_information": "Balancedversusunbalancedcelltype/conditionweights",
+      "metric": "Squared Pearson; all genes; Squared Pearson; top100DEGs",
+      "direction": "Lower; Lower",
+      "critical_exposure_issue": "",
+      "numeric_status": "No newmeasurement-effect pair",
+      "conclusion_effect": "Compositionmatters,butnotadditionalexperimentbenefit.",
+      "strict_filter_disposition": "outside_more_measurement_claim",
+      "evaluation_source_family": "Kang2018 IFN-betaPBMC",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B1-SPECIES",
+      "scope_id": "CT-B1",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B1",
+      "source_location": "SuppFig13/Note9",
+      "source_paths": [
+        "evidence/literature/source_extraction/access_followup/B1/supplement.txt"
+      ],
+      "comparison_ids": [
+        "REV8-B1-SUPPORTSPECIES-R2",
+        "REV8-B1-SUPPORTSPECIES-R2DE"
+      ],
+      "task_id": "SUPPORTSPECIES: Rat control plus average perturbation shift from all supporting species versus Rat control plus mouse-specific perturbation shift",
+      "disposition": "exclude",
+      "reason": "Replacepooledspeciesaverage with selectedmouse shift;notnestedmoreinformation.",
+      "targets": "RatLPSresponses",
+      "changed_information": "Whichsourcepopulation providesreference",
+      "metric": "Squared Pearson; all genes; Squared Pearson; top100DEGs",
+      "direction": "Higher; Higher",
+      "critical_exposure_issue": "",
+      "numeric_status": "No complete nativepair array",
+      "conclusion_effect": "Sourceidentityselection,notuniversaladditionalmeasurementbenefit.",
+      "strict_filter_disposition": "nonnested_support",
+      "evaluation_source_family": "Hagai2018LPS",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-B9-CONTROLINPUT",
+      "scope_id": "CT-B9",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "B9",
+      "source_location": "ResultsP36–42;Fig4d;Methods97",
+      "source_paths": [
+        "evidence/literature/source_extraction/remaining_reading/B9/body.txt"
+      ],
+      "comparison_ids": [
+        "REV8-B9-BATCHSOURCE-MSE",
+        "REV8-B9-BATCHSOURCE-PEARSON",
+        "REV8-B9-BATCHSOURCE-R2"
+      ],
+      "task_id": "BATCHSOURCE: Controlinputfromsamepatient/batchastarget versus Controlinputfromdifferentpatient/batch",
+      "disposition": "include",
+      "reason": "Comparepatient-matched vsdifferentpatientcontrol inputfor sameheldouttarget.",
+      "targets": "GBMPW034-705;Myeloid/Oligodendrocyte/tumor",
+      "changed_information": "Matchedsourcecontrol insteadof anotherpatient/batch",
+      "metric": "CelltypecentroidMSE; CelltypecentroidPearson; Coefficientofdetermination",
+      "direction": "Unclear; Unclear; Unclear",
+      "critical_exposure_issue": "Nonnestedinputreplacement;notadditionaldataquantity.",
+      "numeric_status": "Originalmetricvaluesnotrecovered;source3sample95%CI",
+      "conclusion_effect": "Matchingtargetbasalstate matters;not monotone informationamount.",
+      "strict_filter_disposition": "exclude_ordered_more_information_claim",
+      "evaluation_source_family": "GBMpanobinostat",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-N17-TARGETCONTROL",
+      "scope_id": "CT-N17",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N17",
+      "source_location": "SupplementNote1Cases1/2;FigS7",
+      "source_paths": [
+        "evidence/literature/source_extraction/remaining_analyses_sources/N17/supplement.txt"
+      ],
+      "comparison_ids": [
+        "REV8-N17-TARGETCONTROL-MEANR2"
+      ],
+      "task_id": "TARGETCONTROL: Train on NeurIPS PBMC perturbations; exclude Tahoe cells from training versus Also provide Tahoe control cells as pseudo-treatment during training",
+      "disposition": "include",
+      "reason": "Same234Tahoe18drug×13cellline targets;addTahoecontrolsaspseudotreatmenttraining.",
+      "targets": "234fixedTahoeconditions",
+      "changed_information": "NeurIPSPBMCtrainingonly vsadditionaltargetcontextcontrols",
+      "metric": "Coefficient of determination for mean DEG expression",
+      "direction": "Higher",
+      "critical_exposure_issue": "Top5000genes rankedusingbothcohorts;targetcontrolsavailableatpredictionbotharms;meanbaselineusesotherTahoetesttreatedmeasurements.",
+      "numeric_status": "Directionqualified;complete pertarget numericarraysnotrecovered",
+      "conclusion_effect": "Trainingcontroluse distinctfromhavingbaselineinput;cannotcallCase1targetcontextentirelyunseen.",
+      "strict_filter_disposition": "exclude_strict_outcome_blind_joint_featureselection",
+      "evaluation_source_family": "Tahoe100M",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0631-TARGETCONTROL",
+      "scope_id": "CT-SUP0631",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0631",
+      "source_location": "MethodsP61;Table3Kang/Habercolumns",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/SUP0631/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0631-TARGETCONTROL-MMD"
+      ],
+      "task_id": "TARGETCONTROL: OutOfSampleCycleGAN with target-context untreated cells versus CycleGAN without target-context untreated training cells",
+      "disposition": "include",
+      "reason": "Sameheldouttargettreatedcells;OutofSampleCycleGAN additionallyuses targetcontextuntreatedcells.",
+      "targets": "KangIFN;Haberintestinalperturbation",
+      "changed_information": "Targetuntreatedtrainingcells added",
+      "metric": "MMD",
+      "direction": "MorecontrolsLower:Kang0.115→0.189;Haber0.133→0.352",
+      "critical_exposure_issue": "Supportquantity/compositionchange;five modelrunSDnotbiologicalreplication. OtherthreeTable3assaycolumns notincludedwithoutassayeligibilityconfirmation.",
+      "numeric_status": "Recovered two complete experiment-level nativepairs withrunSD .008/.027 and.018/.106",
+      "conclusion_effect": "Explicitunfavorablecounterexample:measuring/includingbaselinecontrolsdoesnotguarantee improvedmodelprediction.",
+      "strict_filter_disposition": "retain_conditional_counterexample",
+      "evaluation_source_family": "Kang2018;Haber2017intestinal",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": true,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0631-OTHERASSAYS",
+      "scope_id": "CT-SUP0631",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0631",
+      "source_location": "Table3otherthreecolumns",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/SUP0631/reading_paragraphs.txt"
+      ],
+      "comparison_ids": [],
+      "task_id": "OTHERASSAYS",
+      "disposition": "unresolved",
+      "reason": "Tcell/ALL/Dengue assaygrains notconfirmed inthisfiniteRNAclaim;do notcountthemjustbecause theyare numeric.",
+      "targets": "NonKang/Habercolumns",
+      "changed_information": "Same trainingstrategyaxis",
+      "metric": "MMD",
+      "direction": "Bothpositiveandnegativeprintedpairs retainedinoriginalreport",
+      "critical_exposure_issue": "",
+      "numeric_status": "Numbersavailablebutassayeligibilitynotcertified",
+      "conclusion_effect": "DoesnotstrengthentheRNAclaimoritsindependent-sourcecount.",
+      "strict_filter_disposition": "exclude_assay_unresolved",
+      "evaluation_source_family": "",
+      "source_read": true,
+      "comparison_extracted": false,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-RAFT021-CONTROLCOUNT",
+      "scope_id": "CT-RAFT021",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "RAFT021",
+      "source_location": "Fig6S2–S7pixels;MethodsP55–64/ResultsP100–104",
+      "source_paths": [
+        "evidence/literature/source_extraction/raft_readings/RAFT021.txt"
+      ],
+      "comparison_ids": [
+        "REV8-RAFT021-CONTROLSIZE-PD",
+        "REV8-RAFT021-CONTROLSIZE-DEOVER",
+        "REV8-RAFT021-CONTROLSIZE-DEPREC",
+        "REV8-RAFT021-CONTROLSIZE-DIRAGR",
+        "REV8-RAFT021-CONTROLSIZE-PDSL1",
+        "REV8-RAFT021-CONTROLSIZE-PDSL2",
+        "REV8-RAFT021-CONTROLSIZE-PDSCOS",
+        "REV8-RAFT021-CONTROLSIZE-MSE",
+        "REV8-RAFT021-CONTROLSIZE-MAE"
+      ],
+      "task_id": "CONTROLSIZE: Mean from1 target-control cell versus Mean from64 target-control cells;4/8/16/32 retained as intermediate",
+      "disposition": "include",
+      "reason": "Samecontextmeaninputcomputedfrom1,4,8,16,32,64controls;allnineendpointsinventoried.",
+      "targets": "Source-definedheldoutgeneticperturbations",
+      "changed_information": "Controlcellcountusedforcontextvector",
+      "metric": "PDCorr,DEover,DEPrec,DirAgr,PDSL1,PDSL2,PDScos,MSE,MAE",
+      "direction": "Mixedendpointbehavior;nonmonotonecurves",
+      "critical_exposure_issue": "Contextalreadyrepresentedtraining;do notinterpret asstrictnewcontexttransfer.",
+      "numeric_status": "Visualdirections;noexactdigitization/nativearray",
+      "conclusion_effect": "Morecontrolcells canhelpselectedmetricsbutnotuniversally.",
+      "strict_filter_disposition": "retain_conditional_nonnewcontext",
+      "evaluation_source_family": "Replogle/NadigcelllinePerturbseq",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-RAFT021-CONTROLREP",
+      "scope_id": "CT-RAFT021",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "RAFT021",
+      "source_location": "Fig6S1versusS2–S7",
+      "source_paths": [
+        "evidence/literature/source_extraction/raft_readings/RAFT021.txt"
+      ],
+      "comparison_ids": [
+        "REV8-RAFT021-CONTEXTREP-PD",
+        "REV8-RAFT021-CONTEXTREP-DEOVER",
+        "REV8-RAFT021-CONTEXTREP-DEPREC",
+        "REV8-RAFT021-CONTEXTREP-DIRAGR",
+        "REV8-RAFT021-CONTEXTREP-PDSL1",
+        "REV8-RAFT021-CONTEXTREP-PDSL2",
+        "REV8-RAFT021-CONTEXTREP-PDSCOS",
+        "REV8-RAFT021-CONTEXTREP-MSE",
+        "REV8-RAFT021-CONTEXTREP-MAE"
+      ],
+      "task_id": "CONTEXTREP: Learned categorical context embedding S1 versus Target-control mean profile from1–64cells S2–S7",
+      "disposition": "exclude",
+      "reason": "Categoricalembedding vscontrolmeanchangesrepresentationandmeasurementinputjointly.",
+      "targets": "Sameascontrolcounttask",
+      "changed_information": "Representationandinputdefinition",
+      "metric": "Pearson delta; DE overlap; DE precision; Direction agreement; PDS L1; PDS L2; PDS cosine; MSE; MAE",
+      "direction": "Mixed; Lower; Lower; Mixed; Lower; Lower; Lower; Lower; Lower",
+      "critical_exposure_issue": "",
+      "numeric_status": "Visualpanelsread;no nativevalues",
+      "conclusion_effect": "Relatedrepresentationresult,notisolatedamountbenefit.",
+      "strict_filter_disposition": "exclude_joint_representation",
+      "evaluation_source_family": "Replogle/NadigcelllinePerturbseq",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0223-TARGETCONTROL",
+      "scope_id": "CT-SUP0223",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0223",
+      "source_location": "Resultsunseencelltypes;Fig3/ExtFig3;Methods",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0223/primary_0.txt"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0223-TARGETCONTROL-METRICS"
+      ],
+      "task_id": "TARGETCONTROL: K562 pretrained model without target control fine-tuning versus Fine-tune using target-cell-line control cells",
+      "disposition": "include",
+      "reason": "Samepretrainedmodeltargetcontextcontrolfine-tuningcontrasted withnone.",
+      "targets": "HepG2/RPE1/Jurkatresponses",
+      "changed_information": "Targetcontrolfine-tuning",
+      "metric": "Transcriptomic prediction metrics",
+      "direction": "Unclear",
+      "critical_exposure_issue": "Figurearmvaluesunavailable;observedtestgenefeatureboundarynotfullyresolved.",
+      "numeric_status": "Nativearraysmissing;directionUnclear",
+      "conclusion_effect": "Eligiblemeasurementcontrast withoutresolvedbenefitdirection.",
+      "strict_filter_disposition": "unresolved_numerics_and_input_boundary",
+      "evaluation_source_family": "Replogle/NadigcelllinePerturbseq",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-SUP0223-FEWSHOT",
+      "scope_id": "CT-SUP0223",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "SUP0223",
+      "source_location": "ResultsFig3/Methodsfewshot",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0223/primary_0.txt"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0223-FEWSHOT-PD20",
+        "REV8-SUP0223-FEWSHOT-OVERLAP100"
+      ],
+      "task_id": "FEWSHOT: Zero target perturbed genes available versus 1,5,10,50,100 target-context perturbed genes for fine-tuning",
+      "disposition": "exclude",
+      "reason": "Adaptationperturbedgenesare removedfromtest;supportandtargetsalter together.",
+      "targets": "Remainingtargetcelllineperturbations",
+      "changed_information": "1/5/10/50/100targettreatedgenemeasurements",
+      "metric": "Pearson delta top20DEG; DEG100 overlap",
+      "direction": "Higher; Higher",
+      "critical_exposure_issue": "",
+      "numeric_status": "Partialreportedrangesnotmatchedtargeteffect",
+      "conclusion_effect": "Retainadaptiveperformancebutnotfixedtargetcausalgain.",
+      "strict_filter_disposition": "exclude_targets_changed",
+      "evaluation_source_family": "Replogle/NadigcelllinePerturbseq",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-N21-ADAPT",
+      "scope_id": "CT-N21",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N21",
+      "source_location": "ResultsP34–40;Methods95–102",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_root_reading/N21/readable.txt"
+      ],
+      "comparison_ids": [
+        "REV8-N21-TRANSFERADAPTATION-MMD",
+        "REV8-N21-TRANSFERADAPTATION-RMSE"
+      ],
+      "task_id": "TRANSFERADAPTATION: RPE1-pretrained model adapted with only K562 controls versus Same source-pretrained model adapted with100 treated K562 perturbations",
+      "disposition": "unresolved",
+      "reason": "RPE1pretrain→K562controls versus100treatedresponses;exactevaluationtargetalignmentunavailable.",
+      "targets": "K562genetictargets",
+      "changed_information": "Targetcontextcontrols or100treatedexamples",
+      "metric": "Maximum mean discrepancy; RMSE of mean expression",
+      "direction": "Higher; Higher",
+      "critical_exposure_issue": "Potentialtestsetremoval/selectionunresolved;do notpromoteF.",
+      "numeric_status": "Rawarmgridmissing",
+      "conclusion_effect": "Suggestivecontextadaptationresult;cannotstrengthenfixedqueryclaim.",
+      "strict_filter_disposition": "unresolved_target_alignment",
+      "evaluation_source_family": "ReplogleK562",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-N33-SOURCECOUNT",
+      "scope_id": "CT-N33",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N33",
+      "source_location": "Section5P99–101;Fig3",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/body.txt"
+      ],
+      "comparison_ids": [
+        "REV8-N33-SOURCECONTEXTS-PCC"
+      ],
+      "task_id": "SOURCECONTEXTS: 43sourcecontexts versus Nested20/10/5sourcecontexts atfixedtargetadaptationfraction",
+      "disposition": "include",
+      "reason": "Nested43/20/10/5sourcecontexts withsamefiveheldouttargetcontexts andfixedadaptationfraction.",
+      "targets": "SameTahoequerytargetswithin a fixedadaptationfraction",
+      "changed_information": "Numberofsourcecelllinecontexts",
+      "metric": "Pearson",
+      "direction": "C3TLtrendHigherwithmoresourcecontexts;model/stratumexceptionsnotpooled",
+      "critical_exposure_issue": "Sourcecontextnumberandsamplescochange;fiveheldoutcontextsfromoneatlasnotfiveindependentstudies.",
+      "numeric_status": "Sourcepixelsread;complete arrayunavailable",
+      "conclusion_effect": "Broadercontextcoveragecanhelp;not universalmonotonegain.",
+      "strict_filter_disposition": "retain_conditional_sourcecoverage",
+      "evaluation_source_family": "Tahoe100M",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-N33-TARGETADAPT",
+      "scope_id": "CT-N33",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N33",
+      "source_location": "Section5P99–101;Fig3",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/body.txt"
+      ],
+      "comparison_ids": [
+        "DIR-N33-ADAPT-UNCLEAR"
+      ],
+      "task_id": "Target adaptation/training-context coverage",
+      "disposition": "exclude",
+      "reason": "Adaptationfractionandcomplementarytesttargetschangetogether,evenwithnestedsets.",
+      "targets": "Differenttestperturbationsasfractionchanges",
+      "changed_information": "Targetcontexttreatedexamples",
+      "metric": "Pearsoncorrelation of pseudobulk perturbationeffects",
+      "direction": "Lower",
+      "critical_exposure_issue": "",
+      "numeric_status": "Visualtrendnotfixed-targeteffect",
+      "conclusion_effect": "Do notuse thisx-axisasfixedtargetbenefit.",
+      "strict_filter_disposition": "exclude_targets_changed",
+      "evaluation_source_family": "Tahoe100M",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-C05-SOURCECELLS",
+      "scope_id": "CT-C05",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "C05",
+      "source_location": "Results4.1/Fig5;AppendixA5P138–166/D3P238–239",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt"
+      ],
+      "comparison_ids": [
+        "REV8-C05-CONTEXTCELLS-DPC",
+        "REV8-C05-CONTEXTCELLS-DESP",
+        "REV8-C05-CONTEXTCELLS-DIR",
+        "REV8-C05-CONTEXTCELLS-DE_REC",
+        "REV8-C05-CONTEXTCELLS-PDS",
+        "REV8-C05-CONTEXTCELLS-ED"
+      ],
+      "task_id": "CONTEXTCELLS: 100% source T cells versus 10%,25%,50%,75% of source T cells",
+      "disposition": "include",
+      "reason": "Fixed143drug responses forNK/B/Myeloid within eachdonor;reduce measuredsourceTcontrolanddrugcells.",
+      "targets": "Same143drugs×3targetcelltypes within OpenProblems donor",
+      "changed_information": "SourceTcell fraction10/25/50/75/100%;targetDMSO retained",
+      "metric": "Pearson delta; DE Spearman; DE direction match; DE significant gene recall; Discrimination score; Pearson of real/predicted energy distances",
+      "direction": "Unclear; Unclear; Unclear; Unclear; Unclear; Unclear",
+      "critical_exposure_issue": "PCA/OTsourcepopulation maychange;2kversus5kHVG sourceinconsistency;not newindependent biologicalexperiments.",
+      "numeric_status": "No complete native sweepvalues;registered sixendpoint recordsretained",
+      "conclusion_effect": "Amount ofsourcecontext measurement is relevant, conditional oninput/preprocessing design.",
+      "strict_filter_disposition": "retain_conditional",
+      "evaluation_source_family": "OpenProblems2023PBMCdrug screen",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-C05-RNAREFERENCE",
+      "scope_id": "CT-C05",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "C05",
+      "source_location": "AppendixD4P240–245;Figs6/7;Tables8/9",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt"
+      ],
+      "comparison_ids": [
+        "REV8-C05-REFERENCEEXPRESSION-RMSE",
+        "REV8-C05-REFERENCEEXPRESSION-COS",
+        "REV8-C05-REFERENCEEXPRESSION-AUROC",
+        "REV8-C05-REFERENCEEXPRESSION-RECALL"
+      ],
+      "task_id": "REFERENCEEXPRESSION: Auxiliary multimodal embeddings only versus Add cross-cell-line measured Perturb-seq pseudobulk reference features",
+      "disposition": "include",
+      "reason": "Measuredsame-perturbation RNAreference features fromothercelllines added tofixedauxiliaryfeatures.",
+      "targets": "Heldouttargetcellline perturbations",
+      "changed_information": "Cross-cell-line pseudobulk responses added;targetcellline excluded",
+      "metric": "Relative MSE top20DE; Cosine top20DE; Phenocopy AUROC; Phenocopy Recall@10",
+      "direction": "Higher; Unclear; Unclear; Unclear",
+      "critical_exposure_issue": "Knownresponsesinothercelllines supplied;sourcequantity andrepresentationdimensionchange;not all-biological-contextzero-shot.",
+      "numeric_status": "Existing registeredmetric valuesnotre-extracted in thispass",
+      "conclusion_effect": "A relatedsource-context measurement comparison, distinctfromtargetdonor responsequantity.",
+      "strict_filter_disposition": "retain_conditional",
+      "evaluation_source_family": "Replogle/NadigPerturbseq",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-C05-AUXILIARY",
+      "scope_id": "CT-C05",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "C05",
+      "source_location": "AppendixD4andmodelinputdefinition",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt"
+      ],
+      "comparison_ids": [
+        "REV8-C05-AUXILIARYMODALITY-RMSE"
+      ],
+      "task_id": "AUXILIARYMODALITY: Cross-cell-line expression plus all six auxiliary modalities versus Leave out one auxiliary modality at a time",
+      "disposition": "exclude",
+      "reason": "RemovesauxiliarymodalitieswhileRNAreference supportisfixed;outside directcomponent/contextmeasurementamountquestion.",
+      "targets": "Samecross-cell-lineperturbationtargets",
+      "changed_information": "Externalmodality features",
+      "metric": "Relative MSE top20DE",
+      "direction": "Mixed",
+      "critical_exposure_issue": "",
+      "numeric_status": "Not a newcontext-measurement contrast",
+      "conclusion_effect": "Retainedelsewhereinreview;not additional independentcontextmeasurement evidence.",
+      "strict_filter_disposition": "outside_claim",
+      "evaluation_source_family": "",
+      "source_read": true,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": "2026-10-09T07:21:45.177536+00:00"
+    },
+    {
+      "candidate_id": "CT-NEIGHBOR-N1-Training-support_coverage",
+      "scope_id": "CT-NEIGHBOR-N1",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "N1",
+      "source_location": "Sections5.3/Fig2/AppendixD2andE4;imbalanceSec5.4nowseparatetask",
+      "source_paths": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N1/body.txt"
+      ],
+      "comparison_ids": [
+        "DIR-N1-COVERAGE-COS",
+        "DIR-N1-COVERAGE-RANK"
+      ],
+      "task_id": "Training-support coverage",
+      "disposition": "unresolved",
+      "reason": "Directly relevant library neighbor; existing extraction is linked but original source has not been reread for this newly bounded claim scope.",
+      "targets": "Source-defined target collection: McFaline2023 combined genetic/drug screen; nested6/9/15 cell-line×drug contexts with identical held-out test/validation sets. Srivatsan imbalance is a distinct newly extracted task, not this coverage contrast.. Exact target identities are not separately enumerated in this inherited record; see original arms and locator.",
+      "changed_information": "3heldoutcontexts(a172+nintedanib,t98g+lapatinib,u87mg+control)each70%geneticpertsval/test;smalladds3crossmatchedcontexts;medium9;full15. Samefixedquerytargets;trainingdensityanddiversitybothchange.",
+      "metric": "cosine LogFC;rank metrics",
+      "direction": "Current registered directions retained; not newly certified",
+      "critical_exposure_issue": "Await named primary-source check",
+      "numeric_status": "Existing values not newly verified",
+      "conclusion_effect": "Prevents a claim that every current context-support source has newly completed extraction.",
+      "strict_filter_disposition": "unresolved_neighbor",
+      "evaluation_source_family": "",
+      "source_read": false,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": ""
+    },
+    {
+      "candidate_id": "CT-NEIGHBOR-E09-UPD0601-PANEL_SIZE",
+      "scope_id": "CT-NEIGHBOR-E09-UPD0601",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "E09-UPD0601",
+      "source_location": "Results performance scales with panel size; Fig3 left",
+      "source_paths": [
+        "evidence/screening/decisions/fulltext/new_candidates_sources/UPD-0601/preprint_v1.txt"
+      ],
+      "comparison_ids": [
+        "REV9-E09-UPD0601-PANEL_SIZE-delta_pcc",
+        "REV9-E09-UPD0601-PANEL_SIZE-discrimination",
+        "REV9-E09-UPD0601-PANEL_SIZE-prauc",
+        "REV9-E09-UPD0601-PANEL_SIZE-lfc_spearman",
+        "REV9-E09-UPD0601-PANEL_SIZE-de_overlap",
+        "REV9-E09-UPD0601-PANEL_SIZE-effect_size"
+      ],
+      "task_id": "PANEL_SIZE: Full120-drug panel, each three doses versus Subsampled panel including one drug×three doses",
+      "disposition": "unresolved",
+      "reason": "Directly relevant library neighbor; existing extraction is linked but original source has not been reread for this newly bounded claim scope.",
+      "targets": "Tahoe-100M fixed non-panel targets: 240 drugs × 3 doses in each of five query cell lines per split",
+      "changed_information": "Panel drug response summary statistics in query contexts; same non-panel drugs measured in reference contexts. Rhaister-O uses only baseline expression in query context.",
+      "metric": "Delta PCC;Perturbation discrimination;DE-gene PR AUC;Log-fold-change Spearman;DE-gene overlap;Perturbation effect-size Spearman",
+      "direction": "Current registered directions retained; not newly certified",
+      "critical_exposure_issue": "Await named primary-source check",
+      "numeric_status": "Existing values not newly verified",
+      "conclusion_effect": "Prevents a claim that every current context-support source has newly completed extraction.",
+      "strict_filter_disposition": "unresolved_neighbor",
+      "evaluation_source_family": "",
+      "source_read": false,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": ""
+    },
+    {
+      "candidate_id": "CT-NEIGHBOR-E09-UPD0601-REFERENCE_CONTEXTS",
+      "scope_id": "CT-NEIGHBOR-E09-UPD0601",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "E09-UPD0601",
+      "source_location": "Fig3 right and adjacent Results",
+      "source_paths": [
+        "evidence/screening/decisions/fulltext/new_candidates_sources/UPD-0601/preprint_v1.txt"
+      ],
+      "comparison_ids": [
+        "REV9-E09-UPD0601-REFERENCE_CONTEXTS-delta_pcc",
+        "REV9-E09-UPD0601-REFERENCE_CONTEXTS-discrimination",
+        "REV9-E09-UPD0601-REFERENCE_CONTEXTS-prauc",
+        "REV9-E09-UPD0601-REFERENCE_CONTEXTS-lfc_spearman",
+        "REV9-E09-UPD0601-REFERENCE_CONTEXTS-de_overlap",
+        "REV9-E09-UPD0601-REFERENCE_CONTEXTS-effect_size"
+      ],
+      "task_id": "REFERENCE_CONTEXTS: 45 reference cell lines versus Reduced number of reference cell lines",
+      "disposition": "unresolved",
+      "reason": "Directly relevant library neighbor; existing extraction is linked but original source has not been reread for this newly bounded claim scope.",
+      "targets": "Tahoe-100M fixed non-panel targets: 240 drugs × 3 doses in each of five query cell lines per split",
+      "changed_information": "Panel drug response summary statistics in query contexts; same non-panel drugs measured in reference contexts. Rhaister-O uses only baseline expression in query context.",
+      "metric": "Delta PCC;Perturbation discrimination;DE-gene PR AUC;Log-fold-change Spearman;DE-gene overlap;Perturbation effect-size Spearman",
+      "direction": "Current registered directions retained; not newly certified",
+      "critical_exposure_issue": "Await named primary-source check",
+      "numeric_status": "Existing values not newly verified",
+      "conclusion_effect": "Prevents a claim that every current context-support source has newly completed extraction.",
+      "strict_filter_disposition": "unresolved_neighbor",
+      "evaluation_source_family": "",
+      "source_read": false,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": ""
+    },
+    {
+      "candidate_id": "CT-NEIGHBOR-E09-UPD0601-ZERO_SHOT_REFERENCE_CONTEXTS",
+      "scope_id": "CT-NEIGHBOR-E09-UPD0601",
+      "claim_ids": [
+        "CORE_DONOR"
+      ],
+      "study_id": "E09-UPD0601",
+      "source_location": "Fig4 bottom and adjacent Results",
+      "source_paths": [
+        "evidence/screening/decisions/fulltext/new_candidates_sources/UPD-0601/preprint_v1.txt"
+      ],
+      "comparison_ids": [
+        "REV9-E09-UPD0601-ZERO_SHOT_REFERENCE_CONTEXTS-delta_pcc",
+        "REV9-E09-UPD0601-ZERO_SHOT_REFERENCE_CONTEXTS-discrimination",
+        "REV9-E09-UPD0601-ZERO_SHOT_REFERENCE_CONTEXTS-prauc",
+        "REV9-E09-UPD0601-ZERO_SHOT_REFERENCE_CONTEXTS-lfc_spearman",
+        "REV9-E09-UPD0601-ZERO_SHOT_REFERENCE_CONTEXTS-de_overlap",
+        "REV9-E09-UPD0601-ZERO_SHOT_REFERENCE_CONTEXTS-effect_size"
+      ],
+      "task_id": "ZERO_SHOT_REFERENCE_CONTEXTS: Larger reference-context pool versus Reduced reference-context pool",
+      "disposition": "unresolved",
+      "reason": "Directly relevant library neighbor; existing extraction is linked but original source has not been reread for this newly bounded claim scope.",
+      "targets": "Tahoe-100M fixed non-panel targets: 240 drugs × 3 doses in each of five query cell lines per split",
+      "changed_information": "Panel drug response summary statistics in query contexts; same non-panel drugs measured in reference contexts. Rhaister-O uses only baseline expression in query context.",
+      "metric": "Delta PCC;Perturbation discrimination;DE-gene PR AUC;Log-fold-change Spearman;DE-gene overlap;Perturbation effect-size Spearman",
+      "direction": "Current registered directions retained; not newly certified",
+      "critical_exposure_issue": "Await named primary-source check",
+      "numeric_status": "Existing values not newly verified",
+      "conclusion_effect": "Prevents a claim that every current context-support source has newly completed extraction.",
+      "strict_filter_disposition": "unresolved_neighbor",
+      "evaluation_source_family": "",
+      "source_read": false,
+      "comparison_extracted": true,
+      "numeric_recovered": false,
+      "actual_read_utc": ""
+    }
+  ],
+  "claim_sensitivity": [
+    {
+      "claim_id": "CORE_COMPONENT",
+      "matched_target_retained_candidate_ids": [
+        "CT-B5-FIG4G_DE",
+        "CT-B5-FIG4G_ALL"
+      ],
+      "excluded_from_fixed_target_claim": [
+        "CT-A2-COMPONENTS",
+        "CT-A2-SINGLEDOUBLE",
+        "CT-SUP0760-COMBOIDS",
+        "CT-SUP0760-COMBOCELLS",
+        "CT-B5-COMBOCOVERAGE"
+      ],
+      "included_adverse_related_counterexample": [
+        "CT-B5-FIG4D_LOWDOSE"
+      ],
+      "counterexample_design_limit": "Cross-report fitting/protocol equality unresolved; included asO ratherthanexcludedfromreview",
+      "literature_studies": 1,
+      "independent_named_experimental_source_families": [
+        "A549 combosciplex combination screen"
+      ],
+      "source_count_semantics": "One experimental screen family in this direct-singleton literature contrast; the two metrics are one task. The local Norman analysis is a separate experimental source, outside this source audit.",
+      "after_scope_filter": "Under the descriptive fixed-target filter, the reported chemCPA comparison retains the same nine Panobinostat combinations: removing direct singleton responses lowers all-gene R² from 0.92 to 0.77 and DEG R² from 0.85 to 0.38, while training size also changes. This filter does not require completed source-range verification; chemCPA is excluded from the stricter completed-scope synthesis. Systema/GEARS-style support strata compare different target sets.",
+      "after_removing_key_source": "Removing B5 leaves no directly verified singleton-removal literature experiment within these declared locations. The independent local Norman experiment remains, but is not a literature replication.",
+      "strict_exposure_judgment": "The same nine target combinations are held out; chemical priors remain. This is not a claim that the missing singleton is unseen in all representations or that sample-count effects have been isolated.",
+      "conclusion": "The reported chemCPA A549 comparison provides descriptive evidence that constituent responses can aid fixed-target joint-expression prediction when training size also changes. The separate local Norman analysis assesses this measurement question under its own design; it does not complete the chemCPA literature scope.",
+      "strict_completion_retained_candidate_ids": [],
+      "strict_completion_excluded_candidate_ids": [
+        "CT-B5-FIG4G_DE",
+        "CT-B5-FIG4G_ALL",
+        "CT-B5-FIG4D_LOWDOSE"
+      ],
+      "after_strict_completion_filter": "No literature candidate is retained after requiring completion of the declared source range, comparable conditions and no unresolved critical exposure: the relevant chemCPA appendix is inaccessible. Its reported fixed-target contrast remains descriptive evidence (all-gene R² 0.92 to 0.77; DEG R² 0.85 to 0.38 after singleton-response removal, with training size also changed). The separate Norman analysis does not complete this literature scope.",
+      "scope_filter_definition": "Descriptive comparison on fixed targets; completed declared-source verification is not required. The two endpoint candidates describe one task.",
+      "do_not_split_scope_posthoc": "Do not split Fig. 4G into a new complete scope merely to retain it in the strict-completion sensitivity."
+    },
+    {
+      "claim_id": "CORE_DONOR",
+      "matched_target_retained_candidate_ids": [
+        "CT-SUP0294-FIXED",
+        "CT-B4-SOURCECELLTYPES",
+        "CT-B1-SOURCECELLTYPES",
+        "CT-N4-TARGETCONTROL",
+        "CT-B6-CONTEXT",
+        "CT-N17-TARGETCONTROL",
+        "CT-SUP0631-TARGETCONTROL",
+        "CT-RAFT021-CONTROLCOUNT",
+        "CT-SUP0223-TARGETCONTROL",
+        "CT-N33-SOURCECOUNT",
+        "CT-C05-SOURCECELLS",
+        "CT-C05-RNAREFERENCE"
+      ],
+      "nonnested_related_candidate_ids": [
+        "CT-B9-CONTROLINPUT",
+        "CT-B1-SPECIES",
+        "CT-B1-BALANCING"
+      ],
+      "unresolved_candidate_ids": [
+        "CT-N21-ADAPT",
+        "CT-SUP0294-OTHERBASELINES",
+        "CT-SUP0223-TARGETCONTROL"
+      ],
+      "excluded_from_clean_ranking": [
+        "CT-SUP0294-IDENTITY"
+      ],
+      "strict_outcome_blind_excluded_candidate_ids": [
+        "CT-SUP0294-FIXED",
+        "CT-B4-SOURCECELLTYPES",
+        "CT-N17-TARGETCONTROL",
+        "CT-B6-CONTEXT"
+      ],
+      "strict_filter_reason": "Confirmed whole-cohort input-feature selection inCellFlow andPrePR-CT;scVIDR feature boundary unresolved at target-blind level;CellOT IID deliberately includes target-response-context cells. These are specific prospective-use restrictions, not deletion from descriptive review.",
+      "retained_under_named_restriction_filter": [
+        "CT-B1-SOURCECELLTYPES",
+        "CT-N4-TARGETCONTROL",
+        "CT-SUP0631-TARGETCONTROL",
+        "CT-RAFT021-CONTROLCOUNT",
+        "CT-N33-SOURCECOUNT",
+        "CT-C05-SOURCECELLS",
+        "CT-C05-RNAREFERENCE"
+      ],
+      "strict_unresolved": [
+        "CT-SUP0223-TARGETCONTROL",
+        "CT-N21-ADAPT"
+      ],
+      "strict_certification_caution": "Retained under this named-restriction removal is not blanket certification that every remaining pipeline was independently outcome-blind; preserve each record-specific boundary.",
+      "main_positive_demonstration_sources": [
+        "Parse10M PBMC cytokine screen",
+        "Kang2018 IFN-betaPBMC"
+      ],
+      "additional_counterexample_sources": [
+        "Kang2018 IFN-betaPBMC",
+        "Haber2017intestinal"
+      ],
+      "experimental_dependence": "scVIDR,scGen,PertDiffBench,CellOT andNTNet reuseKang;CellOT/scDisInFact reuseGBM family;othercontextbenchmarks shareReplogle/Nadig orTahoe. Do not countmodels,donors,budgetdraws,metrics orpapers ononeatlas asindependentexperiments.",
+      "after_scope_filter": "CellFlow positive1→80 information-gain curve survives conditionally at fixed preprocessing;thezeroarmremainsmissing andthefive-model savedmeans do notsupport a cleancommon-target ranking. scVIDRfixedB-celltarget supports contextcoverage;NTNetshows addingtargetcontrols canworsenMMD;PertDiffBench mostlystablecontrols prevent universalmonotoneclaim.",
+      "after_removing_key_source": "Removing Parse/CellFlow removes the quantitative positive1→80 donor-response curve but leaves mixed source/control findings onKang/Haber andcontextcoverage onTahoe. RemovingKang aswell leaves no independent replication of the specific scVIDR B-cell result;the broader claim must remain conditional.",
+      "after_strict_outcome_blind_filter": "The central positive Parse and scVIDR examples no longer establish a strict outcome-blind prospective pipeline gain. Conditional measurement-use evidence and explicit neutral/unfavorable controls remain; universal additional-data benefit is unsupported.",
+      "conclusion": "Which baseline and treated responses are supplied matters, but their value depends on target alignment, source identity, preprocessing and model. Neither extra controls nor every extra measured condition guarantees improvement.",
+      "strict_completion_retained_candidate_ids": [
+        "CT-B4-SOURCECELLTYPES",
+        "CT-B1-SOURCECELLTYPES",
+        "CT-N4-TARGETCONTROL",
+        "CT-N17-TARGETCONTROL",
+        "CT-RAFT021-CONTROLCOUNT",
+        "CT-N33-SOURCECOUNT",
+        "CT-C05-SOURCECELLS",
+        "CT-C05-RNAREFERENCE"
+      ],
+      "strict_completion_and_named_exposure_retained_candidate_ids": [
+        "CT-B1-SOURCECELLTYPES",
+        "CT-N4-TARGETCONTROL",
+        "CT-RAFT021-CONTROLCOUNT",
+        "CT-N33-SOURCECOUNT",
+        "CT-C05-SOURCECELLS",
+        "CT-C05-RNAREFERENCE"
+      ],
+      "after_strict_completion_and_named_exposure_filter": "Six candidate locations retain conditional, heterogeneous source/control-information evidence after completion of their declared ranges and the named comparability/exposure restrictions. The CellFlow curve and NTNet counterexample remain descriptive because their source ranges are incomplete; scVIDR, PrePR-CT and CellOT are removed by the named exposure restrictions. The retained evidence concerns its stated source composition, representation and endpoints, without a blanket outcome-blind prospective-pipeline certification.",
+      "after_strict_completion_filter": "The CellFlow quantitative donor curve and the specific NTNet counterexample remain descriptively registered but are not retained by the completed-whole-declared-range filter. Completed named context ranges provide conditional, heterogeneous information-use evidence, without validating the removed Parse result on another independent screen.",
+      "strict_filter_note": "Completeness, comparability and exposure are separate filters. A complete source range does not mean all numeric arms recovered or all preprocessing outcome-blind. Partial sources stay in the review with specific limitations."
+    }
+  ],
+  "cellflow_linkage_file": "evidence/literature_synthesis/source_scope/cellflow_linked_positive_budget_values.csv",
+  "cellflow_recovery_summary": "evidence/literature_synthesis/source_scope/cellflow_recovery_summary.json",
+  "new_metric_proposal": "evidence/literature_synthesis/source_scope/chemCPA_metric_addition.json",
+  "additional_metric_proposals": "evidence/literature_synthesis/source_scope/cellflow_additional_metric_proposals.json",
+  "lowdose_task_proposals": "evidence/literature_synthesis/source_scope/chemCPA_lowdose_comparison_proposals.json",
+  "unresolved_requirements": [
+    "CellFloworiginalzeroarm and alltarget-levelrows;baselinecommon-targetreconciliation;exactv1relationship oflatercode;originalSinkhorncurves.",
+    "chemCPAcomplete nine-targetarmvalues;Fig4D crossreportalignment;unavailableappendix.",
+    "CellOTintervention-only provenance oflegacy poolednumericarray.",
+    "MORPHtransferadaptationtargetalignment;DeSCOPE andPertDiffBenchcompletearmnumericgrids."
+  ],
+  "authority_tables_modified": false,
+  "regenerated_utc": "2026-10-09T08:26:07.513340+00:00"
+}

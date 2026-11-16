@@ -1,0 +1,22 @@
+Question,Fixed targets; information changed,Support and targets changed,Fixed predictions and observations; scoring changed,"Representation, endpoint, gene set or other conditions changed",Design not fully resolved from available source
+Biological priors,0,0,0,1,0
+Cell context / donor transfer,5,14,0,2,0
+Distribution / reconstruction,0,1,0,0,0
+Dose / time,0,3,0,3,1
+Endpoint / gene-set definition,0,0,0,3,0
+Gene selection,0,0,0,1,0
+Measurement depth,0,0,0,1,0
+Perturbation identity generalization,0,1,0,0,0
+Prior knowledge and representation,0,0,0,2,0
+Response construction and reference,0,0,0,1,0
+Response-time generalization,0,1,0,0,0
+Scoring construction,0,0,32,143,0
+Similarity reference and biological endpoint,0,0,0,1,0
+Support amount,0,0,0,1,0
+Target / training support,74,22,0,111,2
+Target-context training adaptation,0,0,0,1,0
+Temporal support,0,1,0,0,0
+Training exposure,0,1,0,0,0
+Training exposure and perturbation representation,0,2,0,5,0
+Unseen combinations,0,33,0,1,0
+Unseen identity / chemical neighborhood,0,10,0,1,0

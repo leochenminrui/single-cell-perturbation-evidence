@@ -1,0 +1,7 @@
+{
+  "utc": "2026-09-29T03:21:24.107870+00:00",
+  "simulation_config_unchanged": true,
+  "technical_checks": "results/method_checks/verification.json",
+  "development_results_exist": true,
+  "no_threshold_or_grid_changes_after_development": true
+}

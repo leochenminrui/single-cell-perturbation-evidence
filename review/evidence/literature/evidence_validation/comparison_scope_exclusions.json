@@ -1,0 +1,35 @@
+{
+  "actual_utc": "2026-10-09T03:44:45.462851+00:00",
+  "review_type": "AI original-source reassessment",
+  "rule": "The comparative synthesis requires experimentally measured post-intervention single-cell outcomes. Pure simulation contrasts are retained as methodological context but do not enter experimental comparison counts. Studies containing qualifying experimental tasks remain included.",
+  "exclusions": [
+    {
+      "Study_ID": "B9",
+      "Task_prefix": "MATRIXSUPPORT:",
+      "Direction_IDs": [
+        "REV8-B9-MATRIXSUPPORT-MSE",
+        "REV8-B9-MATRIXSUPPORT-PEARSON",
+        "REV8-B9-MATRIXSUPPORT-R2"
+      ],
+      "Reason": "Pure SymSim simulation with artificial condition effects; no experimentally measured intervention response in this contrast.",
+      "Source_path": "evidence/literature/source_extraction/remaining_reading/B9/body.txt",
+      "Source_sha256": "42668dec9b4a2cf1d49c0a0b5856ca8ec05fb4f45b2623ce53f9a856a80d9531",
+      "Source_locator": "Results paragraphs [29]–[35]; Methods Simulation procedure [91]–[93]; Supplementary Fig. 6c,d / Table 4",
+      "Retained_study_basis": "GBM 0.2 µM panobinostat intervention held-out sample PW034-705, Results [37], [41]–[42], Methods [97]; BATCHSOURCE remains eligible."
+    },
+    {
+      "Study_ID": "A9",
+      "Task_prefix": "VARIANCE_DIAGNOSTIC:",
+      "Direction_IDs": [
+        "REV8-A9-VARIANCE_DIAGNOSTIC-w",
+        "REV8-A9-VARIANCE_DIAGNOSTIC-energy",
+        "REV8-A9-VARIANCE_DIAGNOSTIC-mix"
+      ],
+      "Reason": "Pure Gaussian and negative-binomial simulated profiles diagnose variance sensitivity of distribution metrics; no experimentally measured intervention response enters this contrast.",
+      "Source_path": "evidence/literature/source_retrieval/sources/A9/primary_0.txt",
+      "Source_sha256": "24aeab85929e2f390de9b924aa9ae6708a6c3bfc57754850b89ef8bac145ac90",
+      "Source_locator": "Figure 5B–I and Results Evaluation of the Wasserstein distance metric on simulated data, lines 296–355; supplementary Notes 1 and 5",
+      "Retained_study_basis": "Other tasks evaluate original Kang/Datlinger perturbation responses; controlled perturbations of real observed arrays remain empirical scoring diagnostics and are distinct from entirely synthetic distributions."
+    }
+  ]
+}

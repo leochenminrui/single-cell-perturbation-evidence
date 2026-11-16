@@ -1,0 +1,29 @@
+{
+  "source": "Europe PMC",
+  "field": "title and abstract",
+  "query": "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND (TITLE_ABS:perturb* OR TITLE_ABS:genetic OR TITLE_ABS:gene* OR TITLE_ABS:CRISPR OR TITLE_ABS:drug* OR TITLE_ABS:chemical* OR TITLE_ABS:stimulat* OR TITLE_ABS:cytokine* OR TITLE_ABS:dose* OR TITLE_ABS:time* OR TITLE_ABS:treat* OR TITLE_ABS:intervention*) AND (TITLE_ABS:predict* OR TITLE_ABS:forecast* OR TITLE_ABS:counterfactual OR TITLE_ABS:\"in silico\") AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+  "cutoff": "2026-07-16",
+  "reported_count": 17024,
+  "exported_count": 17025,
+  "complete": false,
+  "request_files": [
+    "raw/europepmc_000.request.json",
+    "raw/europepmc_001.request.json",
+    "raw/europepmc_002.request.json",
+    "raw/europepmc_003.request.json",
+    "raw/europepmc_004.request.json",
+    "raw/europepmc_005.request.json",
+    "raw/europepmc_006.request.json",
+    "raw/europepmc_007.request.json",
+    "raw/europepmc_008.request.json",
+    "raw/europepmc_009.request.json",
+    "raw/europepmc_010.request.json",
+    "raw/europepmc_011.request.json",
+    "raw/europepmc_012.request.json",
+    "raw/europepmc_013.request.json",
+    "raw/europepmc_014.request.json",
+    "raw/europepmc_015.request.json",
+    "raw/europepmc_016.request.json",
+    "raw/europepmc_017.request.json"
+  ]
+}

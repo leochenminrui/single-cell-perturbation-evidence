@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-10-08T14:00:03.428764+00:00",
+  "created_Asia_Shanghai": "2026-10-08T22:00:03.428980+08:00",
+  "eligibility_cutoff": "2026-07-16",
+  "purpose": "Broaden vocabulary coverage while preserving the eligible period; this is a newly executed search, not a recreation of historical searches.",
+  "queries": {
+    "Europe PMC": "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND (TITLE_ABS:perturb* OR TITLE_ABS:genetic OR TITLE_ABS:gene* OR TITLE_ABS:CRISPR OR TITLE_ABS:drug* OR TITLE_ABS:chemical* OR TITLE_ABS:stimulat* OR TITLE_ABS:cytokine* OR TITLE_ABS:dose* OR TITLE_ABS:time* OR TITLE_ABS:treat* OR TITLE_ABS:intervention*) AND (TITLE_ABS:predict* OR TITLE_ABS:forecast* OR TITLE_ABS:counterfactual OR TITLE_ABS:\"in silico\") AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+    "PubMed": "(\"single cell\"[Title/Abstract] OR \"single-cell\"[Title/Abstract] OR \"scRNA-seq\"[Title/Abstract]) AND (perturb*[Title/Abstract] OR genetic[Title/Abstract] OR gene*[Title/Abstract] OR CRISPR[Title/Abstract] OR drug*[Title/Abstract] OR chemical*[Title/Abstract] OR stimulat*[Title/Abstract] OR cytokine*[Title/Abstract] OR dose*[Title/Abstract] OR time*[Title/Abstract] OR treat*[Title/Abstract] OR intervention*[Title/Abstract]) AND (predict*[Title/Abstract] OR forecast*[Title/Abstract] OR counterfactual[Title/Abstract] OR \"in silico\"[Title/Abstract]) AND (\"1900/01/01\"[Date - Publication] : \"2026/07/16\"[Date - Publication])",
+    "arXiv": "(ti:\"single cell\" OR ti:\"single-cell\" OR ti:\"scRNA-seq\" OR abs:\"single cell\" OR abs:\"single-cell\" OR abs:\"scRNA-seq\") AND (all:perturbation OR all:genetic OR all:drug OR all:chemical OR all:stimulation OR all:cytokine OR all:dose OR all:temporal OR all:treatment) AND (ti:prediction OR abs:prediction OR ti:predicting OR abs:predicting OR ti:counterfactual OR abs:counterfactual OR ti:forecast OR abs:forecast) AND submittedDate:[199101010000 TO 202607162359]",
+    "OpenAlex": [
+      "title.search:single-cell,title.search:perturbation,to_publication_date:2026-07-16",
+      "title.search:single-cell,title.search:drug,to_publication_date:2026-07-16",
+      "title.search:single-cell,title.search:chemical,to_publication_date:2026-07-16",
+      "title.search:single-cell,title.search:stimulation,to_publication_date:2026-07-16",
+      "title.search:single-cell,title.search:prediction,to_publication_date:2026-07-16"
+    ]
+  },
+  "screening": "AI-assisted; no independent dual human screening is claimed. Keep record-level screening and decision basis separate. Missing full text is unresolved, not exclusion.",
+  "date_rule": "First report on or before cutoff; later indexed metadata is not itself eligibility. Use original report dates/versions before any new inclusion.",
+  "sentinel_rule": "A designated sample of relevant known studies is a sensitivity check, never proof of completeness.",
+  "known_sentinels_fixed_before_execution": [
+    "A2",
+    "B1",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B9",
+    "B12",
+    "N23",
+    "N26",
+    "SUP0401",
+    "SUP0067"
+  ]
+}

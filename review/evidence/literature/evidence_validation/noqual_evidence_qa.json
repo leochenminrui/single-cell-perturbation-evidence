@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "Protocol": "source_qa_protocol_20261009.json",
+    "Expansion_plan": "noqual_expansion_plan.csv",
+    "Actual_completed_utc": "2026-10-08T19:19:40.345932+00:00",
+    "Reader_type": "AI"
+  },
+  "reviews": [
+    {
+      "Study_ID": "C11",
+      "Status": "No qualifying comparison confirmed in assessed source scope",
+      "Read_scope": "Main4.4–4.5, Fig5/Table5; AppendicesE,G,J including Table19/20 and perturbation-specific methods.",
+      "Scientific_scope": "Kang leave-one-cell-type prediction uses one support regime. Conditional masking changes regularization, not available measurements. Reporting PCC/R² together is not a tested scoring-construct comparison. Top5 DE violin annotations are not separately evaluated gene-panel scores. Heart/lung conditional generation and unrelated ablations are not external perturbation-response comparisons.",
+      "Source_version": "arXiv2604.16776v1 (2026-04)",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/C11/primary_0.txt"
+      ],
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/C11/primary_0.txt": "b98df3ccfec3bf30e73bab105c718c0138400c7959ee3bc617e99009bb04d95f"
+      },
+      "Actual_read_utc": "2026-10-08T19:19:40.345932+00:00",
+      "Reader_type": "AI",
+      "Sample_type": "Systematic-error expansion of all previously no-qualifying studies",
+      "Completion": "Named available Methods, Results and figure/appendix material checked; whole-report supplement completeness not certified"
+    },
+    {
+      "Study_ID": "N32",
+      "Status": "No qualifying comparison confirmed in assessed source scope",
+      "Read_scope": "Main2.1,3.1–3.6, Tables2/3/5 and Fig5; AppendixD metrics and E network comparisons.",
+      "Scientific_scope": "GPO loss changes optimization of the same supplied data, not external priors or exposure. Three unseen-gene examples have no matched seen/support arm. ATE Pearson/R²/Jaccard are multiple reported endpoints without an explicit scoring comparison. Network-edge inference/calibration differs from transcriptome response forecasting. Original arXivv1 date is2025-01-31; rendered2026-08-24 is not a demonstrated new report version.",
+      "Source_version": "arXiv2501.18973v1 submitted2025-01-31; rendered date2026-08-24 is not a report revision; official arXiv lists onlyv1",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/N32/primary_0.txt"
+      ],
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/N32/primary_0.txt": "7a4ece49c47f6f755fc4cecbe6df6844743b8afd77e562a3518ebdac1798d4f1"
+      },
+      "Actual_read_utc": "2026-10-08T19:19:40.345932+00:00",
+      "Reader_type": "AI",
+      "Sample_type": "Systematic-error expansion of all previously no-qualifying studies",
+      "Completion": "Named available Methods, Results and figure/appendix material checked; whole-report supplement completeness not certified"
+    },
+    {
+      "Study_ID": "RAFT054",
+      "Status": "No qualifying comparison confirmed in assessed source scope",
+      "Read_scope": "MainMethods2.1–2.6, Results3 and Fig2–5 captions.",
+      "Scientific_scope": "Irf8 KO and cardiotoxin intervention are used, but latent2vs32 is architecture-only and gradient/classifier analyses do not compare heldout response forecasts under changed measurements. Cardiotoxin classification uses one10%label condition. T2D pathway associations and C.elegans development are outside external intervention endpoint scope. No claim to have read unavailable appendices.",
+      "Source_version": "Published2025-12-02; PMC12732504",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT054/PMC12732504.txt"
+      ],
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT054/PMC12732504.txt": "f6a75e3491139fa5adc0a5c80fb2ec2880c1c0fc61d312a614a926167561484b"
+      },
+      "Actual_read_utc": "2026-10-08T19:19:40.345932+00:00",
+      "Reader_type": "AI",
+      "Sample_type": "Systematic-error expansion of all previously no-qualifying studies",
+      "Completion": "Named available Methods, Results and figure/appendix material checked; whole-report supplement completeness not certified"
+    },
+    {
+      "Study_ID": "SCOPUS_FT02",
+      "Status": "No qualifying comparison confirmed in assessed source scope",
+      "Read_scope": "Methods3–5 and Results6; AppendixD2/D3 and E2–E4; Figs4/5/11/12/13 definitions.",
+      "Scientific_scope": "Information-content PCA and partial/full OOD comparisons use synthetic SCMs, not measured scRNA responses. SciPlex3 holds highest dose of each of four drugs in three cell lines in one exposure setup; GIM/MLP/baseline comparison alone is not eligible support manipulation. Top2 marker histograms are illustrative, not alternative panel scoring. All biological prediction evaluation uses fixed top50 marker panel; no alternative panel performance contrast.",
+      "Source_version": "ICML2025 PMLR267 conference fulltext including25pages appendices",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/SCOPUS_FT02/conference_fulltext.txt"
+      ],
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/SCOPUS_FT02/conference_fulltext.txt": "533a4fea32ee34c70edcbec70ac907fac18dbdc045329f191958b49fb0c01850"
+      },
+      "Actual_read_utc": "2026-10-08T19:19:40.345932+00:00",
+      "Reader_type": "AI",
+      "Sample_type": "Systematic-error expansion of all previously no-qualifying studies",
+      "Completion": "Named available Methods, Results and figure/appendix material checked; whole-report supplement completeness not certified"
+    },
+    {
+      "Study_ID": "SUP0349",
+      "Status": "No qualifying comparison confirmed in assessed source scope",
+      "Read_scope": "Results4.1–4.5, inference/readout methods and limitations; full response-prediction and test-time-scaling descriptions.",
+      "Scientific_scope": "Test-time gene-read scaling concerns PBMC cell-type classification, not response prediction. Drug-dose inference is reverse prediction. Response benchmark gives only pre-calibration results; no implemented before/after contrast reported. Knockout vectors are checked against observational WT/MUT proxies or computational input ablation, with no independent experimental knockout target validation for that comparison.",
+      "Source_version": "bioRxiv10.1101/2025.10.14.682378v1, posted2025-10-15",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0349/primary_0.txt"
+      ],
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0349/primary_0.txt": "6b9a9115b4a02d4be3ab26d2cb5f7f3ff85ed8cf569dfd13c8b274a1c8e7fafc"
+      },
+      "Actual_read_utc": "2026-10-08T19:19:40.345932+00:00",
+      "Reader_type": "AI",
+      "Sample_type": "Systematic-error expansion of all previously no-qualifying studies",
+      "Completion": "Named available Methods, Results and figure/appendix material checked; whole-report supplement completeness not certified"
+    },
+    {
+      "Study_ID": "SUP0828",
+      "Status": "No qualifying comparison confirmed in assessed source scope",
+      "Read_scope": "Main3.1–3.5 and Figs3–7; AppendixA2.6/A2.7 full split/score definitions; A4.3 modality comparison and A4.8–A4.11 robustness/algorithm scaffold sections.",
+      "Scientific_scope": "Prediction tasks are present, but scaffold/backbone/compute changes are algorithmic comparisons. The2h→12h experiment concerns chemical-biology and phenotype-disease domains, not the single-cell response task. Multimodal-vs-unimodal aggregates mix many tasks and do not isolate eligible transcriptomic perturbation comparisons. Successful-only vs failure-penalized benchmark aggregates also lack a separable response-task contrast. No eligible support/response-definition comparison in assessed scope.",
+      "Source_version": "arXiv2605.15766v1 (2026-05)",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0828/primary_0.txt"
+      ],
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0828/primary_0.txt": "f7ba787327c2b2c321c8d756a58e57df998e9855be382673b32833db78afc21d"
+      },
+      "Actual_read_utc": "2026-10-08T19:19:40.345932+00:00",
+      "Reader_type": "AI",
+      "Sample_type": "Systematic-error expansion of all previously no-qualifying studies",
+      "Completion": "Named available Methods, Results and figure/appendix material checked; whole-report supplement completeness not certified"
+    },
+    {
+      "Study_ID": "OCT1960",
+      "Status": "No qualifying comparison confirmed in assessed source scope",
+      "Read_scope": "CompleteMethods3–3.2, Experiments4.1–4.2, Discussion and related footnotes.",
+      "Scientific_scope": "PerturbX tests three heldout contexts separately for idasanutlin and trametinib; only model-to-model prediction comparisons. Mutation/CNV augmentation is explicitly future work. Top20DE selection across cell lines and red top10 scatter annotations do not provide a separately evaluated whole-vs-panel contrast. No measured support addition/removal comparison.",
+      "Source_version": "See original report and existing version mapping",
+      "Original_sources": [
+        "evidence/screening/search_records/pending_sources/UPD-1960/reading_paragraphs.txt"
+      ],
+      "Source_SHA256": {
+        "evidence/screening/search_records/pending_sources/UPD-1960/reading_paragraphs.txt": "7881c3ad539f4ca46da89c943748c5b74c9f73f92de645f5cfea18f1013c4dea"
+      },
+      "Actual_read_utc": "2026-10-08T19:19:40.345932+00:00",
+      "Reader_type": "AI",
+      "Sample_type": "Systematic-error expansion of all previously no-qualifying studies",
+      "Completion": "Named available Methods, Results and figure/appendix material checked; whole-report supplement completeness not certified"
+    },
+    {
+      "Study_ID": "SUP0260",
+      "Status": "Error detected: explicit information/representation comparison previously missed",
+      "Read_scope": "CompleteMethods2–3, Results4.1–4.3, Figs1–6 captions, Discussion5, original conference pages467–477.",
+      "Scientific_scope": "Section3.2 explicitly calls scETM and GSFA benchmarks ablations of perturbation-label information and knowledge-graph regularization. Information, architecture, normalization and GSFA cell downsampling change together; eligible Other comparison, not isolated prior benefit. Biological interpretation is evaluated separately from expression forecast; only forecasting outcome counted here. AppendixA/C referred to but not in accessed15-pagechapter.",
+      "Source_version": "See original report and existing version mapping",
+      "Original_sources": [
+        "evidence/screening/search_records/pending_sources/SUP0260/source_00.txt"
+      ],
+      "Source_SHA256": {
+        "evidence/screening/search_records/pending_sources/SUP0260/source_00.txt": "902178ce06d70b989bd5159cbf4394e06f45c8e608caff8e9e057ae0e8db8118"
+      },
+      "Actual_read_utc": "2026-10-08T19:19:40.345932+00:00",
+      "Reader_type": "AI",
+      "Sample_type": "Systematic-error expansion of all previously no-qualifying studies",
+      "Completion": "Named available Methods, Results and figure/appendix material checked; whole-report supplement completeness not certified"
+    }
+  ],
+  "tasks": [
+    {
+      "Study_ID": "SUP0260",
+      "Task_key": "EXPLICITINFORMATIONBENCHMARK",
+      "Question": "Biological priors",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Direction": "Unclear",
+      "Reference_arm": "scETM without perturbation design matrix or GSFA without graph regularization",
+      "Comparison_arm": "PertSpectra with perturbation design matrix and STRING graph regularization",
+      "Model_scope": "PertSpectra; scETM; GSFA",
+      "Evaluation_experiments": "Norman2019 K562; in-house A549 TNFa/IL1B combinatorial perturbations; Replogle2022 K562",
+      "Source_URL": "https://psb.stanford.edu/psb-online/proceedings/psb26/",
+      "Evidence_locator": "Methods3.2 pp472; Results4.1/Fig2 p473; Methods2.2 p468",
+      "Report_version": "Pacific Symposium on Biocomputing2026 conference chapter, copyright2025, pp465–479; original15-page source",
+      "Available_support": "Observed singleton responses and70%combinations for combinatorial experiments; seen-perturbation cell split for Replogle. Models differ in explicit label design and graph prior; GSFA additionally downsampled for memory.",
+      "Target_set": "Unseen30%combinations for Norman/in-house;20%heldoutcells of seen perturbations for Replogle. GSFA data downsampling changes evaluation sampling.",
+      "Test_objects_identical": "Not fully: scETM/PertSpectra nominal same splits; GSFA train/test downsampled; single-versus-combination experiments also differ",
+      "Uncertainty_unit": "Fig2 errorbars SD across per-perturbation Spearman correlations, not independent training runs; exact SD not transcribed",
+      "Target_response_exposure": "Top5000HVG selected across all samples; seen-perturbation Replogle cell holdout differs from unseen combinations",
+      "Limitations": "Authors explicitly describe information ablations, but architectures, optimization, normalization and GSFA training/test cell sample size also change. This does not estimate a causal benefit of prior data. GSFA complete numerical grid absent from accessed text; scETM aggregate rounded ties do not establish equivalence.",
+      "Quality_exclusion_required": "Yes: joint information/method/sampling contrast; whole-sample HVG selection",
+      "Metrics": [
+        {
+          "key": "SPEARMAN",
+          "label": "Per-perturbation mean-expression Spearman correlation",
+          "direction": "Unclear",
+          "higher_is_better": true,
+          "basis": "Partial scETM→PertSpectra means are in-house .94→.95; Norman .94→.94; Replogle .77→.92. Full GSFA comparison and unrounded panel values unavailable; do not claim a complete directional denominator.",
+          "missing": "Complete GSFA numerical conditions and per-perturbation native grid unavailable in accessed chapter",
+          "recovered_partial_pairs": [
+            {
+              "stratum": "in-house",
+              "reference": 0.94,
+              "comparison": 0.95
+            },
+            {
+              "stratum": "Norman",
+              "reference": 0.94,
+              "comparison": 0.94
+            },
+            {
+              "stratum": "Replogle",
+              "reference": 0.77,
+              "comparison": 0.92
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "record_updates": []
+}

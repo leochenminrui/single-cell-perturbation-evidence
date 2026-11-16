@@ -1,0 +1,14 @@
+Decision,Records,Denominator,Unit
+Automated title/abstract exclusion,760,7846,Unique October search records; overlapping study/report identities are not added as studies
+Exclude,30,7846,Unique October search records; overlapping study/report identities are not added as studies
+Exclude after abstract recovery,1,7846,Unique October search records; overlapping study/report identities are not added as studies
+Exclude after full text,160,7846,Unique October search records; overlapping study/report identities are not added as studies
+Exclude at abstract,86,7846,Unique October search records; overlapping study/report identities are not added as studies
+Exclude at full text,10,7846,Unique October search records; overlapping study/report identities are not added as studies
+Exclude at title,284,7846,Unique October search records; overlapping study/report identities are not added as studies
+Exclude at title/abstract,6264,7846,Unique October search records; overlapping study/report identities are not added as studies
+Include,67,7846,Unique October search records; overlapping study/report identities are not added as studies
+Linked prior study,123,7846,Unique October search records; overlapping study/report identities are not added as studies
+Linked report version,13,7846,Unique October search records; overlapping study/report identities are not added as studies
+Unresolved eligibility,6,7846,Unique October search records; overlapping study/report identities are not added as studies
+Unresolved: source unavailable,42,7846,Unique October search records; overlapping study/report identities are not added as studies

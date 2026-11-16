@@ -1,0 +1,30 @@
+{
+  "rule": "sha256(v04-pilot:+target)",
+  "targets": [
+    "PKM",
+    "ELP3",
+    "PPA1",
+    "ZC3H18",
+    "CDC45",
+    "BNIP1",
+    "NDUFS5",
+    "GINS2",
+    "ADAT3",
+    "SMN2",
+    "PDCD2",
+    "RNGTT",
+    "FEN1",
+    "POLA1",
+    "DNAJC8",
+    "PRELID3B",
+    "DAD1",
+    "POLA2",
+    "SNRPE",
+    "RPUSD3",
+    "HSCB",
+    "MRPL11",
+    "MAT2A",
+    "CCDC78"
+  ],
+  "selection_before_expression_scores": true
+}

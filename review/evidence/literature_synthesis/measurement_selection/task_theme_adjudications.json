@@ -1,0 +1,777 @@
+{
+  "actor": "AI assistant; not human independent reviewer",
+  "actual_recorded_at_utc": "2026-10-09T03:54:20.554384+00:00",
+  "source": "current77 fixed-target task records; exact key matching",
+  "rows": [
+    {
+      "Study_ID": "B6",
+      "Independence_mechanism": "Donor/species/cellular-context holdout",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Experimental context \u00d7 endpoint",
+      "Heterogeneity_explanation": "CellOT: opposing donor/species/cellular-context strata; the bootstrap units do not represent independent experiments.",
+      "Additional_claim_restriction": "Low-independence arm already includes other cells from target response/context; establishes context support, not unobserved-response discovery.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "N4",
+      "Independence_mechanism": "Access to target-cell-type controls",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Model \u00d7 target cell type",
+      "Heterogeneity_explanation": "Target-control support gives mostly stable results with minor model/cell-type differences; no universal ordinal gain established.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0631",
+      "Independence_mechanism": "TARGETCONTROL: OutOfSampleCycleGAN with target-context untreated cells versus CycleGAN without target-context untreated training cells",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "CycleGAN and OutOfSampleCycleGAN differ in training formulation as well as target-control access; cannot attribute decrement solely to controls.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "RAFT021",
+      "Independence_mechanism": "CONTROLSIZE: Mean from1 target-control cell versus Mean from64 target-control cells;4/8/16/32 retained as intermediate",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Endpoint",
+      "Heterogeneity_explanation": "Control depth 1 to64 cells improves some DE/error endpoints but lowers other correlation/direction/retrieval endpoints; not a scalar benefit.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N17",
+      "Independence_mechanism": "TARGETCONTROL: Train on NeurIPS PBMC perturbations; exclude Tahoe cells from training versus Also provide Tahoe control cells as pseudo-treatment during training",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Full-target-dataset HVG ranking; target-outcome mean baseline does not independently validate acquisition benefit.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "RAFT086",
+      "Independence_mechanism": "CONTROLSAMPLING: 1000 sampled control cells at inference versus 100 sampled control cells at inference",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT066",
+      "Independence_mechanism": "SUPPORTCONTEXT: Few-shot: other half of IFNg treatments supplied as interventional context versus Zero-shot: no IFNg interventional context",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0223",
+      "Independence_mechanism": "TARGETCONTROL: K562 pretrained model without target control fine-tuning versus Fine-tune using target-cell-line control cells",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N21",
+      "Independence_mechanism": "CONTROLINPUT: Observed control-cell expression plus DepMap prior versus Control-cell expression set to zero; DepMap prior retained",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N21",
+      "Independence_mechanism": "PARTIALMASK: Unmasked control-cell expression versus 10% or90% control-gene masking",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0294",
+      "Independence_mechanism": "FIXED_DONOR_CYTOKINES: Zero measured cytokine responses from each target donor versus 1,2,4,8,16,32,64,80 measured cytokine responses from target donor",
+      "Theme": "T1_target_context_measurements",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "C05",
+      "Independence_mechanism": "REFERENCEEXPRESSION: Auxiliary multimodal embeddings only versus Add cross-cell-line measured Perturb-seq pseudobulk reference features",
+      "Theme": "T2_matching_perturbation_responses",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT081",
+      "Independence_mechanism": "SOURCECONTEXTS: 30% K562 perturbation conditions for training versus Add matched-gene RPE1/HepG2/Jurkat responses individually and jointly",
+      "Theme": "T2_matching_perturbation_responses",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "B5",
+      "Independence_mechanism": "DIRECT_SINGLE_SUPPORT: Nine Panobinostat combinations held out; single Panobinostat retained versus Same nine combinations held out; single Panobinostat also removed",
+      "Theme": "T2_matching_perturbation_responses",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N1",
+      "Independence_mechanism": "Training-support coverage",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Model \u00d7 endpoint",
+      "Heterogeneity_explanation": "PerturBench: most models gain from support, but CPA* rank does not; validation overfitting is reported. Exact curve arrays missing.",
+      "Additional_claim_restriction": "DE/HVG panel selected from full cohort before split; held-out outcomes influence feature choice.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "C05",
+      "Independence_mechanism": "Training-support coverage",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Support composition \u00d7 model \u00d7 endpoint",
+      "Heterogeneity_explanation": "Tabular benchmark: quarter-size FPS exceeds full support for RPE1 cosine in both TFMs, while relative MSE and phenocopy AUROC/Recall@10 favor full support. Source-defined strata retained.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0760",
+      "Independence_mechanism": "Increasing combination training support",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Use 0\u201375% other-combination support for unseen identity inference; 100% arm includes evaluation identities in other training cells.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "B1",
+      "Independence_mechanism": "SUPPORTCELLTYPES: Two cell types held out from treated-response support versus Four or six cell types held out; fewer supporting types",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Target cell type \u00d7 endpoint",
+      "Heterogeneity_explanation": "scGen: fewer support types worsens CD4-T all-gene R\u00b2 (.97 to .67) but improves F-Mono (.93 to .95); DE-gene R\u00b2 declines for both.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "B1",
+      "Independence_mechanism": "SUPPORTSPECIES: Rat control plus average perturbation shift from all supporting species versus Rat control plus mouse-specific perturbation shift",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "All-species averaging replaces a single mouse response with a differently composed average; more species need not improve target similarity.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "B11",
+      "Independence_mechanism": "ATTENTIONSUPPORT: 10% training cells used to calculate attention perturbation vector versus 0.1%,0.5%,1%,5% training cells used",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT023",
+      "Independence_mechanism": "LABELLEDCELLS: 5% supervised trainingcells perperturbation versus 1% supervised trainingcells perperturbation",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "B15",
+      "Independence_mechanism": "CELLS: 100%training cells versus 10%training cells",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT031",
+      "Independence_mechanism": "DIVERSITY: Highest training identity diversity versus Lowest training identity diversity",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SCOPUS_FT06",
+      "Independence_mechanism": "BUDGET: 100initial observed single-gene perturbations (round0) versus Five additional rounds of100perturbations,600observed total (round5)",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "B4",
+      "Independence_mechanism": "SOURCECELLTYPES: Other PBMC cell types provide IFN-beta responses versus Only CD4T cells provide IFN-beta responses",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N27",
+      "Independence_mechanism": "TRAINRATIO: 75% of perturbations in standard training/validation portion versus 40% effective training ratio;50%/60% also reported",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Experimental system \u00d7 model \u00d7 endpoint",
+      "Heterogeneity_explanation": "PertAdapt: Adamson MSE improves for GEARS/scFoundation when training shrinks while PertAdapt worsens; Dixit all worsen; Pearson also differs by dataset.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0226",
+      "Independence_mechanism": "TRAINCOUNT: Fewer labelled perturbation instructions versus More labelled perturbation instructions",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Exact underlying Perturbase evaluation experiment unresolved.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "RAFT034",
+      "Independence_mechanism": "EXAMPLES: Five retrieved labeled training examples versus Ten retrieved labeled training examples",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "C05",
+      "Independence_mechanism": "CONTEXTCELLS: 100% source T cells versus 10%,25%,50%,75% of source T cells",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N33",
+      "Independence_mechanism": "SOURCECONTEXTS: 43sourcecontexts versus Nested20/10/5sourcecontexts atfixedtargetadaptationfraction",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "A3",
+      "Independence_mechanism": "CONTEXT_COMPOSITION: Baseline training cell contexts versus Add specified similar or dissimilar measured cell contexts",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Measured context identity \u00d7 endpoint",
+      "Heterogeneity_explanation": "Added similar/dissimilar contexts yield opposing changes in Kang/Haber; similarity is characterized using measured responses and is not a validated premeasurement selector.",
+      "Additional_claim_restriction": "Similar/dissimilar categories use measured responses; training volume and identity change together.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "E09-UPD0601",
+      "Independence_mechanism": "PANEL_SIZE: Full120-drug panel, each three doses versus Subsampled panel including one drug\u00d7three doses",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "E09-UPD0601",
+      "Independence_mechanism": "REFERENCE_CONTEXTS: 45 reference cell lines versus Reduced number of reference cell lines",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "E09-UPD0601",
+      "Independence_mechanism": "ZERO_SHOT_REFERENCE_CONTEXTS: Larger reference-context pool versus Reduced reference-context pool",
+      "Theme": "T3_support_breadth_and_depth",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0223",
+      "Independence_mechanism": "Leave-one-cell-line-out pretraining versus training from scratch",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0754",
+      "Independence_mechanism": "Bulk pretraining versus no bulk pretraining",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "A12",
+      "Independence_mechanism": "PRETRAIN: scGPT Human CP pretrained weights versus Random initialization with identical architecture/hyperparameters",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "OCT1968",
+      "Independence_mechanism": "PRETRAIN: Gene2Vec-initialized prior versus Random initialization within each architecture",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Architecture \u00d7 support regime",
+      "Heterogeneity_explanation": "Gene2Vec benefit reverses for unmodified GEARS across all three support regimes; 8/12 pooled favorable strata do not override reversal.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT025",
+      "Independence_mechanism": "PRIORS: LLM+GO+STRING priors versus LLM+GO orLLMonly priors",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Experimental system \u00d7 gene panel",
+      "Heterogeneity_explanation": "Removing STRING hurts full-gene metrics but an Adamson DE-gene countertrend remains; RPE1 source citation conflict unresolved.",
+      "Additional_claim_restriction": "RPE1 label/reference-year conflict prevents exact experiment identification for that stratum.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "SUP0230",
+      "Independence_mechanism": "PRETRAIN: CGCompass with scCompass-h50M pretraining versus Same model without pretraining",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0147",
+      "Independence_mechanism": "PRETRAIN: Stack pretrained on148.8million scBaseCountcells thenposttrained versus Stack posttrained fromscratch",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "External pretraining overlap and numeric contrast remain unresolved.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "RAFT050",
+      "Independence_mechanism": "CONDITIONING: Drug,dose,cellstate condition inputs available versus NoCond: removeallconditioninginputs",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT079",
+      "Independence_mechanism": "PRETRAINING: ST+SE trained on query dataset, no ST Tahoe pretraining versus ST+SE initialized from Tahoe-100M perturbation pretraining and fine-tuned on same query training split",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "C14",
+      "Independence_mechanism": "PRIOR: Graph-only nodefeatures versus Addcontrolexpression/topologicalstatistics andGOfeatures",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT019",
+      "Independence_mechanism": "PRETRAIN: LINCS or Tahoe pretraining versus No external pretraining",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Pretraining assay \u00d7 objective \u00d7 endpoint",
+      "Heterogeneity_explanation": "LINCS and Tahoe pretraining differ in assay, coverage and size; some source/objective contrasts reverse. Training sources are not replication cohorts.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT075",
+      "Independence_mechanism": "CELLLABEL: Cell-type labels supplied versus Labels removed",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0149",
+      "Independence_mechanism": "STAGEDDATA: Base Qwen model or representation-pretrained stage versus OCellus with additional instruction and perturbation tasks",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Instruction/pretraining overlap and exact experimental source unresolved.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "SCOPUS_FT06",
+      "Independence_mechanism": "PRIORS: Each individual prior: RPE1Perturb-seq; OPS A549/HeLa DMEM/HeLa HPLM; scRNAatlas; ESM2; PPI; BioGPT versus All eight prior kernels fused with the model kernel",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Prior composition \u00d7 acquisition round",
+      "Heterogeneity_explanation": "IterPert full eight-prior ensemble beats six single priors at round5 but trails RPE1 and HeLa-HPLM; source-specific gains change across rounds.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N27",
+      "Independence_mechanism": "PRETRAIN: Pretrained frozenFM versus Randomized frozenFM, sameadapter/mask/adaptiveloss",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT018",
+      "Independence_mechanism": "KNOWLEDGESCALE: Randomized knowledge encoders versus MoleculeSTM, then PrimeKG, then MAP-KG pretraining",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT018",
+      "Independence_mechanism": "KNOWLEDGETYPE: Full MAP-KG information versus Remove drug text, gene sequence/text, drug\u2013gene or gene\u2013gene edges individually",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0226",
+      "Independence_mechanism": "FINETUNE: CellHermes without perturbation-task fine-tuning versus Instruction fine-tuning on perturbation data",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Within-context versus cross-context deployment",
+      "Heterogeneity_explanation": "CellHermes fine-tuning helps within cell line but worsens cross-line prediction; direction-score contrast numerics unavailable.",
+      "Additional_claim_restriction": "Exact underlying Perturbase evaluation experiment unresolved.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "SUP0226",
+      "Independence_mechanism": "EXPRESSIONINPUT: No gene expression profile in prompt versus Expression-ranked gene profile in prompt",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Exact underlying Perturbase evaluation experiment and contrast numerics unresolved.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "SUP0226",
+      "Independence_mechanism": "TASKSUPERVISION: Perturbation-task-only instruction fine-tuning versus Joint fine-tuning including six other biological databases",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Exact underlying Perturbase evaluation experiment and contrast numerics unresolved.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "N25",
+      "Independence_mechanism": "GRAPH: Intact STRINGdb graph versus Random rewiring0\u2013100% or random removal of increasing fraction of edges",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT084",
+      "Independence_mechanism": "PRETRAIN: Randomly initialized Pythia160M backbone versus Natural-language-pretrained Pythia160M backbone",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "C05",
+      "Independence_mechanism": "AUXILIARYMODALITY: Cross-cell-line expression plus all six auxiliary modalities versus Leave out one auxiliary modality at a time",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Auxiliary modality \u00d7 model \u00d7 experimental system",
+      "Heterogeneity_explanation": "Leave-one-modality effects have both signs, mostly absolute relative-MSE changes below1%; auxiliary value is conditional on already supplied cross-cell-line expression.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N21",
+      "Independence_mechanism": "INFORMATIVEPRIOR: Informative DepMap prior versus Random, identity or permuted DepMap prior",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N21",
+      "Independence_mechanism": "MATCHEDLINEPRIOR: Full DepMap prior versus DepMap prior excluding K562 or RPE1 lineage columns",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N35",
+      "Independence_mechanism": "PRIOR_RANDOMIZATION: Original five external biological-prior embeddings versus Randomize each source separately at inference",
+      "Theme": "T4_external_priors_pretraining_covariates",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Prior source \u00d7 endpoint",
+      "Heterogeneity_explanation": "Prior randomization reduces centroid/overlap scores, while ESM2 shows a slight opposite differential-correlation change; randomization can create off-distribution inputs.",
+      "Additional_claim_restriction": "Held-out iPSC/APEL outcomes enter checkpoint selection elsewhere; source randomization is off-distribution and not a literal measurement acquisition.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "SUP0005",
+      "Independence_mechanism": "ORACLE: Propagate inferred perturbation effects through fitted expression models versus Apply identical fitted per-gene models to true observed predictor-gene means from held-out test cells",
+      "Theme": "T5_evaluated_response_exposure",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Observed held-out predictor-gene means are oracle inputs; this is a propagation diagnostic, not deployable prediction.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "C08",
+      "Independence_mechanism": "TARGETEXPOSURE: All107 nominal test perturbations inadvertently remain in training versus Corrected identity holdout;138 training perturbations plus control",
+      "Theme": "T5_evaluated_response_exposure",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Reference fit includes the evaluated perturbation identities; deliberately diagnostic exposure contrast.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "SUP0800",
+      "Independence_mechanism": "HELD_TIME: All EMT timepoint distributions available, including evaluation timepoints versus Leave each intermediate timepoint out of training",
+      "Theme": "T5_evaluated_response_exposure",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Reference training includes evaluation timepoint distributions; exposes target response.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "SUP0760",
+      "Independence_mechanism": "CELLSUPPORT: Allsinglemeasurements plus0%combinationcells versus 25/50/75/100%trainingcombinationcells uniformlysampled acrossallcombinationidentities",
+      "Theme": "T5_evaluated_response_exposure",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Every combination identity is exposed in supported arms; held-out cells are not held-out interventions.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "A11",
+      "Independence_mechanism": "UPSTREAMORACLE: Control profile for upstream predictors versus Heldout measured upstream gene-expression values",
+      "Theme": "T5_evaluated_response_exposure",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Measured post-perturbation target-gene and upstream responses supplied.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "E09-SCR0082",
+      "Independence_mechanism": "MEASURED_KO_EXPOSURE: WT-only fitting (TFdisc); pseudo-KO10%WT label substitution for CPA/GEARS required by their training procedures versus WT+measured Nkx2-1 KO fitting",
+      "Theme": "T5_evaluated_response_exposure",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Model capability \u00d7 target-response exposure",
+      "Heterogeneity_explanation": "Measured Nkx2-1 KO improves TFdisc but reverses ratio/delta-correlation strata for GEARS; pseudo-KO adaptation of models is not a universal zero-shot test.",
+      "Additional_claim_restriction": "Measured target KO enters supported fit; pseudo-KO adaptation differs by model; not an independent unseen-intervention test.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "A1",
+      "Independence_mechanism": "PRETRAIN: Perturbation embedding from independent Replogle cell line versus Perturbation embedding estimated from local training responses",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "B1",
+      "Independence_mechanism": "BALANCING: Cell-type and condition-balanced support when estimating delta versus Unbalanced support when estimating delta",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "RAFT003",
+      "Independence_mechanism": "CONDITIONEMBED: GeneCompass condition embeddings versus ESM2 condition embeddings",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "B9",
+      "Independence_mechanism": "BATCHSOURCE: Controlinputfromsamepatient/batchastarget versus Controlinputfromdifferentpatient/batch",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "B14",
+      "Independence_mechanism": "SOURCESPECIES: Rat source species versus Rabbit or pig source species",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "C05",
+      "Independence_mechanism": "SUPPORTCOMPOSITION: Random subset of25%,50%,75% training perturbations versus Equal-sized FPS subset of same measured training pool",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "FPS selects using measured response vectors from the entire candidate training pool; cannot be deployed to select unmeasured experiments.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "A11",
+      "Independence_mechanism": "GRNPRIOR: Dense or empty TF-target graph versus 10published regulatory/functional prior graphs",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Measured post-perturbation target-gene expression supplied in both arms.",
+      "Strict_claim_sensitivity_remove": true
+    },
+    {
+      "Study_ID": "N21",
+      "Independence_mechanism": "ACQUISITION: Randomly acquired perturbations at each measurement budget versus Perturbations acquired by predicted loss in the learned MORPH representation",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "N21",
+      "Independence_mechanism": "BUDGETALLOCATION: Front-load all500 perturbations without active acquisition, or start with300 versus Start with100 perturbations and allocate the remaining400 to later acquisition rounds",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SUP0069",
+      "Independence_mechanism": "TRAIN_STATISTICS: Observed real training cells versus Synthetic independent-gene or correlated scDesign3 training cells",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "E09-UPD4784",
+      "Independence_mechanism": "TRAINENVSTABILITY: A refit omitting one of nine training intervention environments versus Other refits omitting a different training intervention environment (nine refits total; no full-support score reported)",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "AI qualitative grouping; post-result descriptive synthesis",
+      "Heterogeneity_axis": "Not classified as Mixed",
+      "Heterogeneity_explanation": "",
+      "Additional_claim_restriction": "Nine post-treatment predictor genes supplied; target intervention chosen using observed response shifts.",
+      "Strict_claim_sensitivity_remove": true
+    }
+  ]
+}

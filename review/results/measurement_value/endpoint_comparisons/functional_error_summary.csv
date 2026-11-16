@@ -1,0 +1,7 @@
+dataset,model,total_wrong_matches,eligible_wrong_matches,shared_pathway_errors,expected_shared_pathway_errors,shared_pathway_fraction,query_matched_random_fraction,conditional_difference,count_unit
+norman,knn,3679.0,490.0,0.0,44.93636363636364,0.0,0.09170686456400742,-0.09170686456400742,match assignments accumulated over 200 conditional splits; not independent experimental observations
+norman,observed_split,633.0,107.0,3.0,7.345454545454546,0.028037383177570093,0.06864910790144435,-0.040611724723874254,match assignments accumulated over 200 conditional splits; not independent experimental observations
+norman,ridge,1897.0,243.0,0.0,18.181818181818183,0.0,0.07482229704451927,-0.07482229704451927,match assignments accumulated over 200 conditional splits; not independent experimental observations
+tian,knn,3788.0,2016.0,17.0,23.88235294117647,0.008432539682539682,0.01184640522875817,-0.0034138655462184874,match assignments accumulated over 200 conditional splits; not independent experimental observations
+tian,observed_split,2761.0,1627.0,38.0,18.823529411764707,0.023355869698832205,0.011569471058245056,0.01178639864058715,match assignments accumulated over 200 conditional splits; not independent experimental observations
+tian,ridge,3788.0,2157.0,11.0,28.588235294117645,0.005099675475197033,0.01325370203714309,-0.008154026561946057,match assignments accumulated over 200 conditional splits; not independent experimental observations

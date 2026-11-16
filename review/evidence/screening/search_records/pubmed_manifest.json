@@ -1,0 +1,9 @@
+{
+  "source": "PubMed",
+  "field": "title and abstract",
+  "query": "(\"single cell\"[Title/Abstract] OR \"single-cell\"[Title/Abstract] OR \"scRNA-seq\"[Title/Abstract]) AND (perturb*[Title/Abstract] OR genetic[Title/Abstract] OR gene*[Title/Abstract] OR CRISPR[Title/Abstract] OR drug*[Title/Abstract] OR chemical*[Title/Abstract] OR stimulat*[Title/Abstract] OR cytokine*[Title/Abstract] OR dose*[Title/Abstract] OR time*[Title/Abstract] OR treat*[Title/Abstract] OR intervention*[Title/Abstract]) AND (predict*[Title/Abstract] OR forecast*[Title/Abstract] OR counterfactual[Title/Abstract] OR \"in silico\"[Title/Abstract]) AND (\"1900/01/01\"[Date - Publication] : \"2026/07/16\"[Date - Publication])",
+  "cutoff": "2026-07-16",
+  "reported_count": 14375,
+  "exported_count": 9999,
+  "complete": false
+}

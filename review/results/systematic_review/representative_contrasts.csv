@@ -1,0 +1,8 @@
+Source,Scale,Arms,Difference,Uncertainty_scope
+"N26 CMonge, Table1","R-squared, top 50 DEG means",IS 0.882/0.905/0.905/0.974; OOS 0.864/0.931/0.878/0.527,-0.018/+0.026/-0.027/-0.447,10/100/1000/10000 nM; mean/SD across 9 drugs per dose. Source prose conflicts with low-dose table means; paired covariance unavailable
+"N23 PRnet, Fig2d",Mean reported score,Random 0.961734; unseen compound 0.968636,+0.006902,Five folds; SD 0.003398 and 0.007200; different compounds; paired covariance unavailable
+"N23 PRnet, Fig2d",Mean reported score,Random 0.961734; unseen pathway 0.970436,+0.008702,Five folds; SD 0.005867 for pathway arm; same random comparator reused
+"B8 biolord, Extended Data2",Normalized MSE,Both seen 0.20; one seen 0.35; neither seen 0.50,"+0.30, extreme arms",Different combination targets; paired variance unrecovered
+"N18 scLAMBDA, Results",Mean change PCC,Both seen 0.850; one seen 0.718; neither 0.593,"-0.257, extreme arms",Ten splits described; complete arm variance not recovered
+"C12 scDCA, Table3",R-squared,Few-shot 0.88; zero-shot 0.82,-0.06,Source reports +/-0.004 and +/-0.032; uncertainty definition not verified
+"C05, Table11 RPE1",Cosine,25% random/FPS: TabICL 0.503/0.630; TabPFN 0.416/0.611,+0.127; +0.195,Full support 0.583/0.570; support composition differs

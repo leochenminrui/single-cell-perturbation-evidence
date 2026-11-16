@@ -1,0 +1,5 @@
+dataset,technical_pool,budget,metric,model,shared_absolute_score,nonshared_absolute_score,absolute_score_change
+rpe1,R1,4,pearson,perturbation_mean,0.579558188210722,0.372577153510464,-0.20698103470025797
+rpe1,R1,4,pearson,control_mean,0.38000834678492296,0.029896074588978916,-0.35011227219594404
+rpe1,R2,4,pearson,perturbation_mean,0.5793512926263373,0.3713543676553284,-0.20799692497100908
+rpe1,R2,4,pearson,control_mean,0.379632923634542,0.02813912023596581,-0.3514938033985762

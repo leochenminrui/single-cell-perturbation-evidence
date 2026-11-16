@@ -1,0 +1,8 @@
+Analysis,Unit,Studies,Tasks,Lower,Higher,Mixed,Unclear,Interpretation
+All comparisons,Study-task comparison,196,481,93,86,127,175,Descriptive dependency check; source-arm directions have different orientations; no pooled causal effect
+Omit PRnet source-data conflict,Study-task comparison,195,479,93,84,127,175,Descriptive dependency check; source-arm directions have different orientations; no pooled causal effect
+Omit CMonge prose/table conflict,Study-task comparison,195,477,93,84,126,174,Descriptive dependency check; source-arm directions have different orientations; no pooled causal effect
+Omit both PRnet and CMonge,Study-task comparison,194,475,93,82,126,174,Descriptive dependency check; source-arm directions have different orientations; no pooled causal effect
+Omit CGCompass target-feature/source-label restrictions,Study-task comparison,195,478,92,86,125,175,Descriptive dependency check; source-arm directions have different orientations; no pooled causal effect
+Omit all three source-restricted studies,Study-task comparison,193,472,92,82,124,174,Descriptive dependency check; source-arm directions have different orientations; no pooled causal effect
+Omit post-freeze QA-added comparisons,Study-task comparison,168,439,86,75,116,162,Descriptive dependency check; source-arm directions have different orientations; no pooled causal effect

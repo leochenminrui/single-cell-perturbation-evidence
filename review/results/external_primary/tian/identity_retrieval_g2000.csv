@@ -1,0 +1,5 @@
+model,accuracy,chance,permutation_mean,permutation_q025,permutation_q975,permutation_p_descriptive
+control_mean,0.05,0.05,0.05,0.05,0.05,1.0
+perturbation_mean,0.05,0.05,0.05,0.05,0.05,1.0
+ridge,0.05,0.05,0.05325,0.0,0.1,0.8159203980099502
+knn,0.1,0.05,0.05525,0.0,0.1,0.3184079601990049

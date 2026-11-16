@@ -1,0 +1,6 @@
+Design_class,Studies,Study_task_comparisons,Metric_blocks,Lower,Higher,Mixed,Unclear
+Fixed targets; information changed,55,79,251,22,18,18,21
+Fixed predictions and observations; scoring changed,25,32,44,5,7,10,10
+Support and targets changed,74,89,193,28,8,14,39
+"Representation, endpoint, gene set or other conditions changed",162,278,539,37,52,85,104
+Design not fully resolved from available source,3,3,4,1,1,0,1

@@ -1,0 +1,364 @@
+{
+  "recorded_utc": "2026-10-09T05:02:24.426926+00:00",
+  "actor": "AI assistant",
+  "scope": "Focused original-source and preserved author-output verification; not a whole-catalogue audit",
+  "claims": [
+    {
+      "Claim_ID": "CORE_COMPONENT",
+      "question": "Which measured components support a fixed unmeasured combination?",
+      "Study_IDs": [
+        "A2",
+        "B5"
+      ],
+      "Comparison_ID_fragments": [
+        "COMPONENTS",
+        "DIRECT_SINGLE_SUPPORT"
+      ],
+      "Experimental_sources": [
+        {
+          "family": "Norman2019",
+          "unit": "K562 single/double CRISPRa screen;GSE133344",
+          "locator": "Systema Methods datasets; source accession GSE146194 conflicts with official GEO",
+          "role": "Evaluation"
+        },
+        {
+          "family": "combosciplex",
+          "unit": "A549 nine Panobinostat-containing combinations",
+          "locator": "CPA report Fig. 4G and combination Methods",
+          "role": "Evaluation"
+        }
+      ],
+      "judgment": "Direct singleton responses can materially support combination prediction. Cross-target visibility strata establish an association, not the benefit of buying one additional singleton for fixed targets.",
+      "values": "chemCPA median DEG R\u00b2 .85 with Panobinostat singleton \u2192 .38 without it, nine fixed combinations; chemical-structure priors retained. Systema support 0/1/2 target strata have 39/147/39 target\u00d7run occurrences pooled across three splits, not matched fixed targets.",
+      "boundary": "chemCPA is the model in Fig. 4G, not CPA without chemical features. Missing direct singleton measurement does not imply that its gene/drug has no other training or prior information.",
+      "missing": "Individual nine chemCPA paired values and Systema full component-stratum arrays remain unavailable; retain reported median and source-defined direction limits.",
+      "removal": "Remove Systema: fixed-target singleton evidence still rests on the chemCPA combination screen. Remove that chemical screen: Systema alone cannot establish a fixed-target marginal measurement benefit; the review\u2019s fixed-target Norman analysis addresses a distinct genetic setting.",
+      "locator": "Systema Fig. 1d/Methods combinatorial prediction; CPA/chemCPA Fig. 4G,Results combination prediction,Methods training and evaluation",
+      "files": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/inherited_search_readings/B5.txt"
+      ]
+    },
+    {
+      "Claim_ID": "CORE_DONOR",
+      "question": "Can measurements in a target donor help predict other stimuli in that donor?",
+      "Study_IDs": [
+        "SUP0294"
+      ],
+      "Comparison_ID_fragments": [
+        "FIXED_DONOR_CYTOKINES",
+        "CYTOKINE_DONOR_SUPPORT"
+      ],
+      "Experimental_sources": [
+        {
+          "family": "ParsePBMC",
+          "unit": "Twelve donors\u00d7ninety cytokines from one PBMC cytokine collection",
+          "locator": "CellFlow Fig. 2F\u2013H;Methods PBMC experimental design",
+          "role": "Evaluation"
+        }
+      ],
+      "judgment": "Fixed-target donor calibration improves aggregate CellFlow prediction over a broad support range, but the marginal gain is not monotonic and requires the donor\u2019s control profile.",
+      "values": "Official saved positive-budget E-distance means: 1\u219280 measured non-test cytokines, 17.264954\u21929.355928; 8\u219216 is 12.907948\u219213.449046. Different-design cytokine support curve: 0\u21921 supporting donors DEG R\u00b2 .601444\u2192.759522, with test donors changing.",
+      "boundary": "Fixed comparison: ten held-out cytokines\u00d7twelve donors; other eleven donors retain all ninety cytokines. Non-test cytokine support 0/1/2/4/8/16/32/64/80; baseline donor controls always supplied. The first donor-support curve changes remaining test donors.",
+      "missing": "Zero-budget E-distance was filtered out of the saved scaling table; do not present 1\u219280 as recovered 0\u219280. Exact per-target curves/cluster-aware uncertainty are not in saved table. Author code snapshot 2025-10-14 postdates report v1.",
+      "removal": "This specific fixed-donor cytokine claim has one experimental collection and one study; removing it eliminates the direct example, not all broader context-support evidence.",
+      "locator": "CellFlow report v1 Fig. 2F\u2013H,Methods PBMC experiment;official fit_scaling_law.ipynb Cells 2/3/11",
+      "files": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0294.txt",
+        "evidence/literature_synthesis/core_claims/sources/CellFlow/exported/fig_2/downstream_analysis/pbmc/new_donor/fit_scaling_law.ipynb"
+      ]
+    },
+    {
+      "Claim_ID": "CORE_REFERENCE",
+      "question": "Does changing a shared reference change apparent predictive quality?",
+      "Study_IDs": [
+        "A2",
+        "A8"
+      ],
+      "Comparison_ID_fragments": [
+        "REFERENCE",
+        "CONTROL-CORR"
+      ],
+      "Experimental_sources": [
+        {
+          "family": "Adamson2016",
+          "unit": "K562 unfolded-protein-response CRISPRi screen",
+          "locator": "Systema Methods datasets;Fig. 1/4",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Norman2019",
+          "unit": "K562 single/double CRISPRa screen;GSE133344",
+          "locator": "Systema Methods datasets; source accession GSE146194 conflicts with official GEO",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Replogle2022",
+          "unit": "K562 genome-wide and RPE1 essential-gene CRISPRi collections",
+          "locator": "Systema Methods datasets;Fig. 1/4",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Tian2021",
+          "unit": "Human neuron CRISPRa and CRISPRi collections",
+          "locator": "Systema Methods datasets;Fig. 1/4",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Xu2024",
+          "unit": "Kinetics perturbation collection",
+          "locator": "Systema Methods datasets;Fig. 1/4",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Frangieh2021",
+          "unit": "Control,co-culture and IFN arms of Perturb-CITE-seq collection",
+          "locator": "Systema Methods datasets;Fig. 1/4",
+          "role": "Evaluation"
+        }
+      ],
+      "judgment": "Reference choice changes absolute correlation and model comparisons even with predictions and targets fixed. Independent control splits test shared-reference effects conditionally; they do not measure training or biological repeat variability.",
+      "values": "All 100 printed Systema reference pairs retained (ten datasets\u00d7five models\u00d7two endpoints). Nicol multifold official output has 20 additional saved pairs, but split cosine versus shared Pearson prevents treating that table as a pure Pearson reference contrast.",
+      "boundary": "Systema training-perturbation centroid and Nicol split controls address different reference questions. Nicol original single-split code uses Pearson both arms; later multifold code changes the statistic. Neither correction recovers a universal biological upper bound.",
+      "missing": "Printed Systema values rounded to 0.01; no per-arm heatmap uncertainty. Nicol multifold table is separately qualified and does not replace report v1 score definitions.",
+      "removal": "Systema and Nicol reuse the same six collection families (ten task datasets): two reports are not independent experimental replications. Removing either study preserves a different reference mechanism; removing reused collections removes both reports\u2019 evidence on that collection.",
+      "locator": "Systema Fig. 1c/4c and Methods evaluation;Nicol v1 full Results/Methods/derivation;official single-split Cell 2 and multifold Cells 2\u20134",
+      "files": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb"
+      ]
+    },
+    {
+      "Claim_ID": "CORE_WEIGHTING",
+      "question": "Which changes in expression does a high joint-profile score recover?",
+      "Study_IDs": [
+        "OCT0675"
+      ],
+      "Comparison_ID_fragments": [
+        "GENEWEIGHT"
+      ],
+      "Experimental_sources": [
+        {
+          "family": "Norman2019",
+          "unit": "K562 combinatorial CRISPRa",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Wessels2023",
+          "unit": "Combinatorial RNA-targeting screen",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Replogle2020",
+          "unit": "Direct-capture combinatorial CRISPRi",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Frangieh2021",
+          "unit": "Melanoma immune-escape perturbation collection",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Adamson2016",
+          "unit": "K562 unfolded-protein-response CRISPRi",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Replogle2022",
+          "unit": "K562 single CRISPRi screen",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Nadig2025",
+          "unit": "HepG2 perturbation screen",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        }
+      ],
+      "judgment": "Joint-profile accuracy can mask failure on response-relevant genes; changing gene weights changes the scientific endpoint and may change the model\u2019s standing.",
+      "values": "Nadig HepG2 PRESAGE calibrated MSE 0.00\u2192DEG-weighted .81; Pearson \u0394 .09\u2192weighted .76. Calibrated scale 0 = technical duplicate, 1 = uninformative baseline; these increases mean poorer weighted performance.",
+      "boundary": "Weighted and unweighted scores answer complementary questions. These are fixed predictions with changed gene weighting/calibration, not improved or degraded model training. Technical duplicate is a same-pool reproducibility reference.",
+      "missing": "Complete per-target calibrated tables and all weighted/unweighted arm values not recovered from archived v1 prose; selected exact values are explicitly source-selected examples.",
+      "removal": "The specific .00/.81 and .09/.76 example depends on one HepG2 screen. Removing that screen removes this example, although six other SBB collections remain for broader endpoint calibration. No pooled effect magnitude is inferred.",
+      "locator": "SBB v1 Results paragraph 21/Fig. 3d,Methods calibration/DEG weighting",
+      "files": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt"
+      ]
+    },
+    {
+      "Claim_ID": "CORE_DISCRIMINATION",
+      "question": "Can the observed responses be separated under the chosen endpoint?",
+      "Study_IDs": [
+        "OCT0675"
+      ],
+      "Comparison_ID_fragments": [
+        "OBSERVEDDISCRIM"
+      ],
+      "Experimental_sources": [
+        {
+          "family": "Norman2019",
+          "unit": "K562 combinatorial CRISPRa",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Wessels2023",
+          "unit": "Combinatorial RNA-targeting screen",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Replogle2020",
+          "unit": "Direct-capture combinatorial CRISPRi",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Frangieh2021",
+          "unit": "Melanoma immune-escape perturbation collection",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Adamson2016",
+          "unit": "K562 unfolded-protein-response CRISPRi",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Replogle2022",
+          "unit": "K562 single CRISPRi screen",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Nadig2025",
+          "unit": "HepG2 perturbation screen",
+          "locator": "SBB Methods datasets",
+          "role": "Evaluation"
+        }
+      ],
+      "judgment": "Observed-response discrimination should be checked separately from chance-label performance. Metric-specific technical duplicates demonstrate distinguishability under those sampling and scoring conditions.",
+      "values": "Unweighted-MSE BDS .275 for Replogle K562 and Nadig HepG2, .004 for Frangieh; weighted MSE BDS range .84\u20131 across seven datasets. Pearson \u0394 PDS .919/.841/.501 for these three sources respectively.",
+      "boundary": "BDS compares technical replicate with an uninformed control; PDS is a rescaled rank statistic in [-1,1], not exact Top-1 identity accuracy. Same-pool technical splits are not independent biological replicates.",
+      "missing": "Source prose provides three PDS values and three BDS values plus a seven-dataset weighted range, not complete paired weighted arrays. No identity Top-1 numerical substitution is justified.",
+      "removal": "Removing any one source leaves six SBB source families, but no claim of uniform discrimination is supported: Frangieh\u2019s weaker result is retained. The local Norman/Tian exact-identity experiment addresses a different endpoint and candidate set.",
+      "locator": "SBB v1 Results 24\u201325/Fig. 4,Methods technical duplicates/BDS/PDS",
+      "files": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt"
+      ]
+    },
+    {
+      "Claim_ID": "CORE_ACQUISITION",
+      "question": "Can an acquired response improve subsequent measurement choices?",
+      "Study_IDs": [
+        "SCOPUS_FT06",
+        "N21"
+      ],
+      "Comparison_ID_fragments": [
+        "BUDGET",
+        "PRIORS",
+        "ACQUISITION"
+      ],
+      "Experimental_sources": [
+        {
+          "family": "Replogle2022",
+          "unit": "K562 essential-gene acquisition simulation; genome-wide extension from same screen family",
+          "locator": "IterPert v1\u00a74/Appendix D;MORPH v2 Fig. 4/Methods activelearning",
+          "role": "Evaluation"
+        },
+        {
+          "family": "Replogle2022_RPE1",
+          "unit": "Same candidate genes measured in auxiliary RPE1 CRISPRi",
+          "locator": "IterPert Appendix A[99]",
+          "role": "Prior only"
+        },
+        {
+          "family": "OPS_PERISCOPE",
+          "unit": "Same candidate perturbations measured by optical phenotype in HeLa/A549",
+          "locator": "IterPert Appendix A[100]",
+          "role": "Prior only"
+        }
+      ],
+      "judgment": "Retrospective acquisition can improve predictions on fixed targets, with prior information and learned error/coverage guiding which current-screen responses are measured next.",
+      "values": "IterPert 100\u2192600 measured perturbations, fixed 205 K562 tests: all ten runs MSE20 .115269985\u2192.085072626 and Pearson \u0394 .111788498\u2192.271860822 (generated summary is authoritative for rounding). All named methods, priors, rounds and seven metrics preserved; late-round single priors can beat fused prior.",
+      "boundary": "Candidate response is unavailable in the CURRENT K562 screen at selection; the same gene may already have a measured response in auxiliary RPE1 or optical screens. Acquisition comparisons do not isolate information type from training-set size. MORPH predicts MMD error from already acquired responses.",
+      "missing": "Random has five matched archived runs despite source-caption ten; individual-prior notebook plots the first three, while the archive contains five. SD over these runs is not biological replication or the source\u2019s 95% CI. Some MORPH curve arrays unavailable.",
+      "removal": "Both acquisition demonstrations reuse Replogle2022 K562 family. Removing this family leaves no independent experimental confirmation for these two named acquisition examples; auxiliary RPE1/OPS are not validation sources.",
+      "locator": "IterPert v1\u00a73.3/\u00a74,Fig. 3/4/6,Appendix A\u2013D;official archive preprint-preceding commit;MORPH v2 Fig. 4,Methods [116\u2013125]",
+      "files": [
+        "evidence/literature/source_extraction/search_remaining_readings/SCOPUS_FT06/biorxiv_original.txt",
+        "evidence/literature/source_extraction/inherited_root_reading/N21/readable.txt"
+      ]
+    },
+    {
+      "Claim_ID": "CORE_COMPOSITION",
+      "question": "Can limited combination support recover a useful cell-state distinction?",
+      "Study_IDs": [
+        "SUP0396"
+      ],
+      "Comparison_ID_fragments": [
+        "COMBINATION_SUPPORT"
+      ],
+      "Experimental_sources": [
+        {
+          "family": "DSPIN_PBMCdrug",
+          "unit": "PBMC dasatinib\u00d7halcinonide 5\u00d76 dosage-combination experiment",
+          "locator": "D-SPIN v6 Fig. 7/Methods 2.17",
+          "role": "Evaluation"
+        }
+      ],
+      "judgment": "One measured combination can help describe nonlinear drug-dose cell-state composition in the tested PBMC system, but this is not a clean fixed-representation proof of genetic-interaction prediction.",
+      "values": "Mean cosine of cell-subtype proportions .72 with no combination\u2192.84 with one combination; ten selected support sets share one experimental cohort. Gene-program mean, cross-correlation and OT errors reported directionally without recovered native arrays.",
+      "boundary": "Program/network learning and nearest-neighbour projection use the observed experimental state space; \u03b3 is set to zero without combination support and fitted with combination support. Count as joint-condition comparison outside the fixed 77. Cell-proportion cosine is not gene-profile correlation.",
+      "missing": "Complete support-set curves and three transcriptomic/distributional metric arrays unavailable; no additional precision inferred from .72/.84 prose.",
+      "removal": "One experimental collection and one study support this concrete dose-combination example. Removing its representation/target-exposure-limited comparison removes the example from a strict prospective forecast claim.",
+      "locator": "D-SPIN v6 Results Fig. 7,Methods 2.14/2.17;source paragraphs [91\u2013107],[368\u2013388]",
+      "files": [
+        "evidence/literature/source_extraction/inherited_search_readings/SUP0396.txt"
+      ]
+    },
+    {
+      "Claim_ID": "CORE_DOWNSTREAM",
+      "question": "Does expression reconstruction preserve a downstream drug-response decision?",
+      "Study_IDs": [
+        "OCT0900"
+      ],
+      "Comparison_ID_fragments": [
+        "ENDPOINT"
+      ],
+      "Experimental_sources": [
+        {
+          "family": "sciPlex3",
+          "unit": "Three cell lines \u00d7 chemical treatments; five-fold 80/20 cell-line\u2013drug splits for held-out generated profiles; drug-sensitivity labels",
+          "locator": "Brouwer v1 Fig. 1d,Extended 3\u20136,Methods 52\u201378",
+          "role": "Evaluation"
+        },
+        {
+          "family": "McFarland2020",
+          "unit": "Measured nine-drug mixed-cell-line responses; leave-one-(tissue, drug) validation",
+          "locator": "Brouwer v1Extended Fig. 1\u20132,Methods preprocessing",
+          "role": "Measured-profile auxiliary analysis"
+        }
+      ],
+      "judgment": "Expression reconstruction quality and downstream drug-sensitivity usefulness need separate tests: CPA retains informative signal in this evaluation; GEARS depends on downstream training setup; scFoundation\u2019s predictions perform poorly.",
+      "values": "Reported cosine between observed and predicted gene\u2013drug-sensitivity correlation vectors: CPA .94; GEARS .51/.58; scFoundation .20; baselines .46/.40. These are not the downstream AUDRC prediction correlation.",
+      "boundary": "Main generated-profile validation uses sciPlex3; the larger McFarland measured-profile analysis is not a second validation of generated expression. Downstream train-on-observed/test-on-predicted and self-trained pipelines differ; do not combine their model rankings.",
+      "missing": "Complete downstream regression arm arrays not printed in report v1. The official pre-cutoff repository references two results CSV files absent from the repository and the 132-member public DATA-v2.zip central directory; available input profiles do not constitute recovered result values. No model retraining performed.",
+      "removal": "Removing sciPlex3 removes the generated-profile drug-sensitivity example. McFarland still supports measured-response relevance but cannot establish utility of generated profiles.",
+      "locator": "Brouwer v1 Results [15\u201326],Methods [45\u201378];official create_figures_predictions notebook;SURF archive full member inventory",
+      "files": [
+        "evidence/screening/search_records/pending_sources/UPD-0900/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/Brouwer/exported/scripts/04_predict_drug_response/create_figures_predictions.ipynb"
+      ]
+    }
+  ]
+}

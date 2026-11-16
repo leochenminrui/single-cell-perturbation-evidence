@@ -1,0 +1,7 @@
+{
+  "actual_utc": "2026-10-09T07:14:11.788158+00:00",
+  "input_sha256": "2251ca236a72ae7556d9c45be56ed482336b2eaf879c44050cbb3e0c55041222",
+  "algorithm": "Exact question selection plus preread declared task/arm/support/target regex; no direction or numerical results used",
+  "candidate_tasks": 148,
+  "candidate_studies": 96
+}

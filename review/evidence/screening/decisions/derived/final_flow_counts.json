@@ -1,0 +1,68 @@
+{
+  "eligibility_cutoff": "2026-07-16",
+  "search_date_utc": "2026-10-08",
+  "screening_local_date": "2026-10-09 Asia/Shanghai",
+  "retrieved_records": 9401,
+  "unique_records": 7846,
+  "duplicate_returns": 1555,
+  "initial_prior_record_links": 574,
+  "newly_unassessed_records": 7272,
+  "automated_exclusions": 954,
+  "automatic_exclusion_AI_QA": 194,
+  "prior_priority_records": 31,
+  "prior_priority_includes": 5,
+  "prior_priority_linked_reports": 2,
+  "prior_priority_exclusions": 20,
+  "prior_priority_unresolved_current": {
+    "Unresolved: source unavailable": 2,
+    "Unresolved eligibility": 2
+  },
+  "title_abstract_records_actually_read": 6287,
+  "first_title_abstract_exclusions": 6075,
+  "second_AI_QA": 658,
+  "second_AI_escalations": 5,
+  "final_title_abstract_exclusions": 6070,
+  "new_fulltext_assessments": 217,
+  "new_fulltext_current_counts": {
+    "Exclude after full text": 158,
+    "Include": 26,
+    "Unresolved: source unavailable": 26,
+    "Exclude after abstract recovery": 1,
+    "Linked report version": 6
+  },
+  "prior29_current_counts": {
+    "Unresolved: source unavailable": 17,
+    "Include": 5,
+    "Unresolved eligibility": 5,
+    "Linked report version": 1,
+    "Exclude after full text": 1
+  },
+  "all_source_assessments": 250,
+  "all_source_assessment_counts": {
+    "Exclude after full text": 159,
+    "Unresolved: source unavailable": 45,
+    "Linked report version": 7,
+    "Include": 31,
+    "Unresolved eligibility": 7,
+    "Exclude after abstract recovery": 1
+  },
+  "remaining_title_abstract_unread": 0,
+  "remaining_new_fulltext_unassessed": 0,
+  "screening_complete": true,
+  "unit_note": "Flow counts are retrieved or deduplicated records and assessment events. Linked versions and shared reports are resolved separately into studies; assessment events do not represent independent experiments.",
+  "original35_current_counts": {
+    "Unresolved: source unavailable": 17,
+    "Include": 8,
+    "Unresolved eligibility": 5,
+    "Linked report version": 1,
+    "Exclude after full text": 4
+  },
+  "new7272_final_groups": {
+    "excluded_records": 7203,
+    "include_records": 31,
+    "linked_report_records": 8,
+    "source_unavailable_records": 28,
+    "unresolved_eligibility_records": 2
+  },
+  "generated_utc": "2026-10-08T20:35:38.105769+00:00"
+}

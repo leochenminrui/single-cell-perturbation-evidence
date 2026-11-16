@@ -1,0 +1,8 @@
+Question,Lower,Higher,Mixed,Unclear
+Cell context / donor transfer,6,1,3,8
+Scoring construction,21,15,54,60
+Unseen combinations,10,1,7,16
+Distribution / reconstruction,1,0,0,0
+Target / training support,42,56,46,54
+Unseen identity / chemical neighborhood,3,1,2,5
+Dose / time,1,0,1,4

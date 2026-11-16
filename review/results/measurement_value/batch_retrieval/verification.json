@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "started_utc": "2026-10-09T05:08:14.777111+00:00",
+  "completed_utc": "2026-10-09T05:08:25.892791+00:00",
+  "verification_script_sha256": "124f6dbca6c61e5cf7d89c8fcae69dc036d489aa357ae91f3ee595d82a3350e9",
+  "plan_sha256": "7c216566204c873269c7e58ecf3a78ca4ca14f31b098dc5ca0c4a33084c534e3",
+  "datasets": [
+    {
+      "dataset": "norman",
+      "targets": 27,
+      "genes": 2000,
+      "cells_per_half": 19,
+      "draws": 200,
+      "condition_direction_model_rows": 2400,
+      "per_target_distance_rows": 64800,
+      "saved_cell_indices_checked": 615600,
+      "control_mean_max_error": 5.329070518200751e-15,
+      "direct_distance_max_error": 4.724554081292354e-13,
+      "common_reference_distance_invariance_max_error": 5.551115123125783e-17,
+      "raw_check": {
+        "performed": false,
+        "reason": "No --data-dir supplied; cached normalized inputs only"
+      },
+      "fixed_predictors_unchanged": true,
+      "all_original_targets_retained": true,
+      "all_index_budget_stratum_disjointness_checks": true,
+      "reciprocal_averaging_verified": true,
+      "permutation_reference_verified": true,
+      "original_budget_summary_preserved": true
+    },
+    {
+      "dataset": "tian",
+      "targets": 20,
+      "genes": 2000,
+      "cells_per_half": 41,
+      "draws": 200,
+      "condition_direction_model_rows": 2400,
+      "per_target_distance_rows": 48000,
+      "saved_cell_indices_checked": 984000,
+      "control_mean_max_error": 2.6645352591003757e-15,
+      "direct_distance_max_error": 1.0378434223135002e-12,
+      "common_reference_distance_invariance_max_error": 2.7755575615628914e-17,
+      "raw_check": {
+        "performed": false,
+        "reason": "No --data-dir supplied; cached normalized inputs only"
+      },
+      "fixed_predictors_unchanged": true,
+      "all_original_targets_retained": true,
+      "all_index_budget_stratum_disjointness_checks": true,
+      "reciprocal_averaging_verified": true,
+      "permutation_reference_verified": true,
+      "original_budget_summary_preserved": true
+    }
+  ],
+  "scope": "Conditional technical sampling replay only; no refitting, biological replication, or new source evidence."
+}

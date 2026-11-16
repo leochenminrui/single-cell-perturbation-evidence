@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-29T03:12:58.093170+00:00",
+  "files": {
+    "external_validation.json": "e1512c4d4858a21d46967bedbe5e6fc7b47a705b6a382a04c9496b06896d6409",
+    "analysis_protocol.md": "aea0b7dd0e9b803b5f1aca7607eb5058469ce2abb2899bbde2209fcbcfc329be"
+  },
+  "stage": "external v1 scores now inspected; simulation not started"
+}

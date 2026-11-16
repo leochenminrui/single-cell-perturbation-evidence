@@ -1,0 +1,32 @@
+{
+  "file": "../reference_data/literature_sources/workbooks/literature/source_retrieval/sources/N23/source_data/1.source data for all figures.xlsx",
+  "sha256": "6fc1823f7f0581609acc63a669c43aeb053b5a684a1533c9a8cf01f1ae016514",
+  "duplicate_Figure2d_2e_data_rows": 45,
+  "duplicated_fields": [
+    "split_key",
+    "r2_score",
+    "methods",
+    "Statistical",
+    "split"
+  ],
+  "Figure2e_label_conflict": "Source sheet repeats Statistical=drug and every Figure 2d score; caption defines cov_compound. Figure 2e cannot independently validate cell-line-specific values.",
+  "primary_endpoint": "Figure 2d compound-aggregated R2 only",
+  "direction": "Higher",
+  "basis": "Two strategy means exceed random-split mean; both contrasts concern different test sets. No causal effect or paired variance inferred.",
+  "source_rows": {
+    "random": [
+      2,
+      6
+    ],
+    "unseen_pathways": [
+      17,
+      21
+    ],
+    "unseen_compounds": [
+      32,
+      36
+    ]
+  },
+  "sensitivity": "Retain source-qualified Higher in primary analysis; additionally omit N23 in source-anomaly sensitivity.",
+  "not_recovered": "Exact test IDs, paired covariance, original per-cell predictions and why Figure 2e was duplicated."
+}

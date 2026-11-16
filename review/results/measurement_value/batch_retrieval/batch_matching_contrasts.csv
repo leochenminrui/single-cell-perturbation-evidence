@@ -1,0 +1,13 @@
+dataset,model,comparison,reference,mean_accuracy_difference,conditional_draw_q025,conditional_draw_q975,n_targets,cells_per_half
+norman,knn,common_batch_composition,target_specific_matched_budget,-0.0077777777777777,-0.1481481481481481,0.1120370370370372,27,19
+norman,knn,cross_batch_groups,common_batch_composition,-0.0059259259259259,-0.1296296296296296,0.1111111111111111,27,19
+norman,observed_split,common_batch_composition,target_specific_matched_budget,0.002037037037037,-0.149074074074074,0.1120370370370373,27,19
+norman,observed_split,cross_batch_groups,common_batch_composition,0.0001851851851851,-0.148611111111111,0.1296296296296296,27,19
+norman,ridge,common_batch_composition,target_specific_matched_budget,0.0022222222222222,-0.1481481481481481,0.1851851851851851,27,19
+norman,ridge,cross_batch_groups,common_batch_composition,0.0011111111111111,-0.1296296296296296,0.148148148148148,27,19
+tian,knn,common_batch_composition,target_specific_matched_budget,-0.00025,-0.05,0.05,20,41
+tian,knn,cross_batch_groups,common_batch_composition,0.000875,-0.05,0.075,20,41
+tian,observed_split,common_batch_composition,target_specific_matched_budget,0.00425,-0.15,0.15,20,41
+tian,observed_split,cross_batch_groups,common_batch_composition,-0.09225,-0.275,0.075,20,41
+tian,ridge,common_batch_composition,target_specific_matched_budget,0.0002499999999999,-0.0999999999999999,0.05,20,41
+tian,ridge,cross_batch_groups,common_batch_composition,-0.0024999999999999,-0.05,0.0506250000000001,20,41

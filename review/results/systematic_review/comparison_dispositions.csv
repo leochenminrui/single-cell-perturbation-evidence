@@ -1,0 +1,51 @@
+Direction_ID,Study_ID,High_independence_result,Current_role,Current_direction
+DIR-B6-CONTEXT-MMD,B6,Lower,Primary experimental prediction synthesis,Lower
+DIR-B6-CONTEXT-L2,B6,Lower,Primary experimental prediction synthesis,Lower
+DIR-B6-CONTEXT-PEARSON,B6,Lower,Primary experimental prediction synthesis,Lower
+DIR-B9-BLOCK-MSE,B9,Mixed,Simulation-only extracted contrast; retained methodological source case,Mixed
+DIR-B9-BLOCK-PEARSON,B9,Mixed,Simulation-only extracted contrast; retained methodological source case,Mixed
+DIR-B9-BLOCK-R2,B9,Mixed,Simulation-only extracted contrast; retained methodological source case,Mixed
+DIR-B12-LEAK-R2DEG,B12,Lower,Bulk LINCS stereoisomer contrast; retained methodological source case,Lower
+DIR-B12-LEAK-R2ALL,B12,Lower,Bulk LINCS stereoisomer contrast; retained methodological source case,Lower
+DIR-A8-CONTROL-CORR,A8,Lower,Primary experimental prediction synthesis,Lower
+DIR-A3-CELLCTX-MSE,A3,Lower,Primary experimental prediction synthesis,Unclear
+DIR-A3-CELLCTX-PCC,A3,Lower,Primary experimental prediction synthesis,Unclear
+DIR-A4-COMBO-MULTI,A4,Lower,Primary experimental prediction synthesis,Lower
+DIR-A5-SPARSE-MSE,A5,Lower,Primary experimental prediction synthesis,Lower
+DIR-A9-EXPOSURE-PCC,A9,Lower,Primary experimental prediction synthesis,Lower
+DIR-A9-EXPOSURE-DIST,A9,Mixed,Primary experimental prediction synthesis,Mixed
+DIR-A11-PERT-BASELINE,A11,Lower,Primary experimental prediction synthesis,Lower
+DIR-B8-COMBO-NMSE,B8,Lower,Primary experimental prediction synthesis,Lower
+DIR-B13-CELLCTX-R2,B13,Lower,Primary experimental prediction synthesis,Lower
+DIR-B13-CELLCTX-L2,B13,Lower,Primary experimental prediction synthesis,Lower
+DIR-B13-CELLCTX-DIST,B13,Lower,Primary experimental prediction synthesis,Lower
+DIR-N1-COVERAGE-COS,N1,Mixed,Primary experimental prediction synthesis,Mixed
+DIR-N1-COVERAGE-RANK,N1,Mixed,Primary experimental prediction synthesis,Mixed
+DIR-N4-EXPOSURE-PCC,N4,Mixed,Primary experimental prediction synthesis,Mixed
+DIR-N18-COMBO-MULTI,N18,Lower,Primary experimental prediction synthesis,Lower
+DIR-N23-DRUG-R2,N23,Higher,Primary experimental prediction synthesis,Higher
+DIR-N26-DOSE-R2,N26,Lower,Primary experimental prediction synthesis,Lower
+DIR-C05-COVERAGE-RMSE,C05,Lower,Primary experimental prediction synthesis,Lower
+DIR-C05-COVERAGE-COS,C05,Mixed,Primary experimental prediction synthesis,Mixed
+DIR-C05-COVERAGE-AUROC,C05,Lower,Primary experimental prediction synthesis,Lower
+DIR-C05-COVERAGE-RECALL,C05,Lower,Primary experimental prediction synthesis,Lower
+DIR-C07-CONTEXT-MULTI,N11/C07,Lower,Primary experimental prediction synthesis,Lower
+DIR-C12-CELLLINE-R2,C12,Lower,Primary experimental prediction synthesis,Lower
+DIR-C13-OOD-RECON,C13,Lower,Outcome-cell reconstruction; study retained for separate eligible forward task,Lower
+DIR-B5-DRUG-UNCLEAR,B5,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-B5-DOSE-UNCLEAR,B5,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-B5-CONTEXT-UNCLEAR,B5,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-B7-COMBO-UNCLEAR,B7,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-B17-PERT-UNCLEAR,B17,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-N19-COMBO-UNCLEAR,N19,Lower,Primary experimental prediction synthesis,Unclear
+DIR-N21-OUTLIER-UNCLEAR,N21,Lower,Primary experimental prediction synthesis,Unclear
+DIR-N22-ZEROSHOT-UNCLEAR,N22,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-N29-CROSSCTX-UNCLEAR,N29,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-N33-ADAPT-UNCLEAR,N33,Lower,Primary experimental prediction synthesis,Unclear
+DIR-N34-SEED-UNCLEAR,N34,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-N35-TTA-UNCLEAR,N35,Unclear,Primary experimental prediction synthesis,Unclear
+DIR-C10-SUPPORT-UNCLEAR,C10,Lower,Primary experimental prediction synthesis,Unclear
+DIR-SCOPUS_FT05-PERT-MIXED,SCOPUS_FT05,Mixed,Target-outcome calibration without separate final OOD test; interpolation study retained,Mixed
+DIR-RAFT073-COMBO-NMSE,RAFT073,Lower,Primary experimental prediction synthesis,Unclear
+DIR-RAFT033-SUPPORT-PEARSON,RAFT033,Lower,Primary experimental prediction synthesis,Unclear
+DIR-RAFT066-SUPPORT-COMPOSITE,RAFT066,Lower,Primary experimental prediction synthesis,Lower

@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-10-08T14:03:13.145836+00:00",
+  "recorded_Asia_Shanghai": "2026-10-08T22:03:13.146027+08:00",
+  "cutoff": "2026-07-16",
+  "reason_for_amendment": "The broad genetic/gene/time vocabulary probe returned 17024 Europe PMC and 14375 PubMed hits, dominated by generic prognostic/diagnostic prediction rather than forecasting responses to interventions. It is an exploratory vocabulary probe, preserved separately, and does not enter the selection flow. The defined supplemental queries below complement the complete prior perturbation/counterfactual searches with response, forecast, and dose/time terminology. arXiv and OpenAlex title queries from the original protocol remain in the screening flow.",
+  "scope": "Searches improve ascertainment; neither the vocabulary sample nor sentinel recovery certifies complete coverage.",
+  "queries": [
+    [
+      "response",
+      "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND ((TITLE_ABS:\"transcriptional response\" OR TITLE_ABS:\"transcriptomic response\" OR TITLE_ABS:\"perturbation response\") AND (TITLE_ABS:predict* OR TITLE_ABS:forecast* OR TITLE_ABS:counterfactual)) AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]"
+    ],
+    [
+      "counterfactual",
+      "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND ((TITLE_ABS:\"gene expression\" OR TITLE_ABS:transcriptom* OR TITLE_ABS:\"cell state\") AND (TITLE_ABS:forecast* OR TITLE_ABS:counterfactual)) AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]"
+    ],
+    [
+      "dose_time",
+      "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND ((TITLE_ABS:\"dose-dependent\" OR TITLE_ABS:\"dose-response\" OR TITLE_ABS:\"time-dependent\" OR TITLE_ABS:\"time-resolved\" OR TITLE_ABS:\"time course\") AND (TITLE_ABS:predict* OR TITLE_ABS:generative OR TITLE_ABS:forecast*)) AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]"
+    ]
+  ],
+  "known_sentinels_fixed_before_execution": [
+    "A2",
+    "B1",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B9",
+    "B12",
+    "N23",
+    "N26",
+    "SUP0401",
+    "SUP0067"
+  ]
+}

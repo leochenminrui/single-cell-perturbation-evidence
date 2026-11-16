@@ -1,0 +1,47 @@
+{
+  "analysis_status": "Post hoc reviewer-requested sensitivity; primary endpoints unchanged",
+  "seed": 20261005,
+  "permutation_draws": 10000,
+  "candidate_subset_draws": 10000,
+  "original_reproduction_seed": 20260929,
+  "original_reproduction_draws": 200,
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "tie_atol": 1e-12,
+  "tie_rtol": 1e-10,
+  "seed_streams": {
+    "label_permutations": "seed + dataset_index (Norman=0, Tian=1)",
+    "candidate_subsets": "seed + 100 + dataset_index"
+  },
+  "uncertainty": "Permutation ranges describe random reassignment of labels; candidate-subset ranges describe random distractor selection conditional on fixed queries. Neither is a biological confidence interval or independent-target inference. Full-set accuracy is exactly measured for these finite candidate sets.",
+  "gene_panel_scope": "Each panel uses its existing panel-specific saved model fits. No retraining or new gene selection was performed; panel changes do not isolate gene number from its original saved fit.",
+  "primary_reproduction_maximum_absolute_difference": 8.326672684688674e-17,
+  "exact_subset_formula_exhaustive_tie_check_maximum_error": 0.0,
+  "input_sha256": {
+    "config/external_validation.json": "e1512c4d4858a21d46967bedbe5e6fc7b47a705b6a382a04c9496b06896d6409",
+    "scripts/identity_sensitivity_review.py": "4f2bb1e0c2e664fd7953ffedf3026938f6481fc1db4ca771fd5d397214ee8c6e",
+    "scripts/paired_reference.py": "58c81a1653b82de9e74c1f638b279307e83e62c16ff2fae465adfd11cf868639",
+    "results/external_primary/norman/score_schema.json": "3017ca4213dd28cdc0ddb2a6bf9629ae7411659a538cc7350a8bb149bdc45643",
+    "results/external_primary/norman/keys.json": "4c0e62ba9b0d80147add5ba6d8de269ca7dbbcc681774b1435d22d084ac2221e",
+    "results/external_primary/norman/fixed_predictions_g1000.npz": "da2a9dc29e871502a5a6248b9b1cbd2718ae115a9e7961975aff5feab7f9605b",
+    "results/external_primary/norman/identity_retrieval_g1000.csv": "f642c28a9f2378fccdb26feb8bba6cfff0a467d016081f037f0cc8af68a3103b",
+    "results/external_primary/norman/fixed_predictions_g2000.npz": "cd6c646da8e837dba60fd43fdf300ac48528e1c2b26cb81aba4b0d4906fc1704",
+    "results/external_primary/norman/identity_retrieval_g2000.csv": "73a31b0c74e6210d55f18fda88bad7fa58369facf48d0c4057c08cd072aac4b7",
+    "results/external_primary/tian/score_schema.json": "fb8d0b4f88b1adf6ae7442dbaa7b90cd230b669fd752cbe0add2b1bad6bb44d5",
+    "results/external_primary/tian/keys.json": "4a165d95a19ef4ef73391901b6975e1b0458b2ebde9e34b83397ab8607766f9a",
+    "results/external_primary/tian/fixed_predictions_g1000.npz": "ccac4a03bb86c763df00ef8868fa40ed284915ddd922ec7cc567746ec3404bbc",
+    "results/external_primary/tian/identity_retrieval_g1000.csv": "780b82efa44945d2654e684f5311a26ce389920ec173f01b1d18b1ff1ccf08d5",
+    "results/external_primary/tian/fixed_predictions_g2000.npz": "a71f6a23573722d0099f5f2a77a5bf7295ded84e78ed97d12be7e8f3c36f6f93",
+    "results/external_primary/tian/identity_retrieval_g2000.csv": "25fa7dceab2614dd445308a91c0eab11b8e478003bcfb95b979424a573c2160b"
+  },
+  "output_rows": {
+    "primary_reproduction": 96,
+    "full_candidate_results": 80,
+    "candidate_subset_results": 288,
+    "query_results": 1692,
+    "common_offset_invariance": 32,
+    "baselines": 8
+  }
+}

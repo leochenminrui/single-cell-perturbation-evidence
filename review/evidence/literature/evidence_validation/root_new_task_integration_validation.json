@@ -1,0 +1,66 @@
+[
+  {
+    "input": "root_comparison_additions.json",
+    "study": "E09-UPD0067",
+    "task": "TARGET_EXPOSURE",
+    "expected_metric_records": 1,
+    "actual_metric_records": 1,
+    "passed": true
+  },
+  {
+    "input": "root_comparison_additions.json",
+    "study": "E09-UPD0097",
+    "task": "TIME_SPLIT",
+    "expected_metric_records": 1,
+    "actual_metric_records": 1,
+    "passed": true
+  },
+  {
+    "input": "root_comparison_additions.json",
+    "study": "E09-UPD0097",
+    "task": "SCORING",
+    "expected_metric_records": 1,
+    "actual_metric_records": 1,
+    "passed": true
+  },
+  {
+    "input": "root_additional20_comparisons.json",
+    "study": "E09-UPD0735",
+    "task": "HOLDOUT",
+    "expected_metric_records": 2,
+    "actual_metric_records": 2,
+    "passed": true
+  },
+  {
+    "input": "root_additional20_comparisons.json",
+    "study": "E09-UPD0735",
+    "task": "ENDPOINT",
+    "expected_metric_records": 1,
+    "actual_metric_records": 1,
+    "passed": true
+  },
+  {
+    "input": "root_additional20_comparisons.json",
+    "study": "E09-UPD0886",
+    "task": "EMBEDDING",
+    "expected_metric_records": 2,
+    "actual_metric_records": 2,
+    "passed": true
+  },
+  {
+    "input": "root_additional20_comparisons.json",
+    "study": "E09-UPD0886",
+    "task": "GENEPANEL",
+    "expected_metric_records": 1,
+    "actual_metric_records": 1,
+    "passed": true
+  },
+  {
+    "input": "root_additional20_comparisons.json",
+    "study": "E09-UPD0915",
+    "task": "PROMOTER",
+    "expected_metric_records": 1,
+    "actual_metric_records": 1,
+    "passed": true
+  }
+]

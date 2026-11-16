@@ -1,0 +1,89 @@
+{
+  "date": "2026-10-05",
+  "scope": "Current project only; file-name inventory, central-directory inspection of 33 ZIP archives, original S2 workbook and retained S3 records. No large numeric archives expanded.",
+  "archives_checked": 33,
+  "existing_documents": [
+    {
+      "source": "plos_manuscript/PLOS_Computational_Biology_20260923/supporting_information/S3_machine_readable_data/Supplementary_Table_S6_Search_Strategies.csv",
+      "copy": "review/evidence/screening/record_recovery/preserved/Supplementary_Table_S6_Search_Strategies.csv",
+      "sha256": "34afa2da83ba08e79d5d334da9c08137b05bdd41f653ce471fee07267a590443",
+      "data_rows": 11,
+      "scope": "Archived source-level strategies and counts; generic query blocks, not complete platform-executed syntax",
+      "recovery_type": "Existing archived file re-indexed; no newly recovered raw event log"
+    },
+    {
+      "source": "plos_manuscript/PLOS_Computational_Biology_20260923/supporting_information/S3_machine_readable_data/Audit_A3_ACM_Query_Log_20260717.csv",
+      "copy": "review/evidence/screening/record_recovery/preserved/Audit_A3_ACM_Query_Log_20260717.csv",
+      "sha256": "18dc6f5ff8403fd3609ea7ee293b4e02b4d920c5efc9b124d1c21d983ba42973",
+      "data_rows": 5,
+      "scope": "Five archived query-level events including three post hoc checks; no full 49-record initial export",
+      "recovery_type": "Existing archived file re-indexed; no newly recovered raw event log"
+    },
+    {
+      "source": "plos_manuscript/PLOS_Computational_Biology_20260923/supporting_information/S3_machine_readable_data/Audit_A3_ACM_Broad_Sample_20260717.csv",
+      "copy": "review/evidence/screening/record_recovery/preserved/Audit_A3_ACM_Broad_Sample_20260717.csv",
+      "sha256": "6bed2b7757646f4424d7064c57234e65f8ce08f15a39c5085ea30ff5cb68cf60",
+      "data_rows": 100,
+      "scope": "100 post hoc ACM validation sample records dated 17 July; not the 2095 initial exclusions",
+      "recovery_type": "Existing archived file re-indexed; no newly recovered raw event log"
+    },
+    {
+      "source": "plos_manuscript/PLOS_Computational_Biology_20260923/supporting_information/S3_machine_readable_data/Audit_A3_ACM_Known_Item_Recall_20260717.csv",
+      "copy": "review/evidence/screening/record_recovery/preserved/Audit_A3_ACM_Known_Item_Recall_20260717.csv",
+      "sha256": "5002c7919cfdae05d008bbcbea38603e6a30bd4d4d61c70cae5f95b50619a554",
+      "data_rows": 1,
+      "scope": "Archived known-item recall check; not a complete search export",
+      "recovery_type": "Existing archived file re-indexed; no newly recovered raw event log"
+    },
+    {
+      "source": "plos_manuscript/PLOS_Computational_Biology_20260923/supporting_information/S3_machine_readable_data/Supplementary_Table_S4_Fulltext_Exclusions_16_refrozen.csv",
+      "copy": "review/evidence/screening/record_recovery/preserved/Supplementary_Table_S4_Fulltext_Exclusions_16_refrozen.csv",
+      "sha256": "f9dae120df833087993bb84f51925ece19415374a3f9008e3680135ef43f75d2",
+      "data_rows": 16,
+      "scope": "Sixteen retained full-text exclusion records; separate stage from initial title/abstract exclusion",
+      "recovery_type": "Existing archived file re-indexed; no newly recovered raw event log"
+    },
+    {
+      "source": "plos_manuscript/PLOS_Computational_Biology_20260923/supporting_information/S3_machine_readable_data/revision_stage_20260919/PRISMA_fulltext_reconciliation.md",
+      "copy": "review/evidence/screening/record_recovery/preserved/PRISMA_fulltext_reconciliation.md",
+      "sha256": "5d3017c6f37600e04b609106a6d2b24a5bc2ac745c2f351b9cb81ecf0437aae9",
+      "data_rows": null,
+      "scope": "Retained aggregate arithmetic and distinction between report assessment and full-text access",
+      "recovery_type": "Existing archived file re-indexed; no newly recovered raw event log"
+    },
+    {
+      "source": "plos_manuscript/PLOS_Computational_Biology_20260923/supporting_information/S2_Supplementary_Tables_S1-S23.xlsx#S21 Protocol timeline",
+      "copy": "review/evidence/screening/record_recovery/preserved/protocol_timeline_extracted.csv",
+      "sha256": "c3da19c2194426a4b04f31df9538454bfdc063308b82f8301ce7b22d06e6b14d",
+      "data_rows": 14,
+      "scope": "Direct cell-value export of historical worksheet; historical states preserved",
+      "recovery_type": "Existing historical workbook extracted; no new adjudication"
+    },
+    {
+      "source": "plos_manuscript/PLOS_Computational_Biology_20260923/supporting_information/S2_Supplementary_Tables_S1-S23.xlsx#S22 Corpus corrections",
+      "copy": "review/evidence/screening/record_recovery/preserved/corpus_corrections_extracted.csv",
+      "sha256": "7641b5c41471d9c267ff59b0af2236d5e4441dcde1602968e5515fe23034dcfd",
+      "data_rows": 15,
+      "scope": "Direct cell-value export of historical worksheet; historical states preserved",
+      "recovery_type": "Existing historical workbook extracted; no new adjudication"
+    }
+  ],
+  "results": {
+    "702_duplicate_version_events": "Original individual events not located in inspected project material",
+    "2095_title_abstract_exclusions": "Original individual events not located in inspected project material",
+    "exact_initial_platform_queries": "Generic search blocks and per-source counts retained; complete database-specific executed strings not located",
+    "source_record_exports": "Referenced scopus_export.csv, savedrecs.xls and acm_raw_49_20260716.json not located",
+    "supplementary_search": "30 September raw exports and 1079 screened unique records remain available separately; these do not replace the initial event logs"
+  },
+  "important_distinctions": [
+    "Confirmation of aggregate totals does not restore raw event-level files.",
+    "The ACM 100-record sample is a 17 July post hoc check and cannot be relabelled as the initial 2095 exclusions.",
+    "The 16 full-text exclusions and 152 retained report links identify eligibility-stage outcomes but cannot reconstruct the missing early-stage events."
+  ],
+  "external_reference_clues": [
+    "source-records/initial-search/research/scopus_export.csv",
+    "source-records/initial-search/research/savedrecs.xls",
+    "source-records/initial-search/research/formal_search/search_closure_20260716/PRISMA_search_and_screening_flow_20260716.md",
+    "acm_raw_49_20260716.json"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "actual_utc": "2026-10-09T07:24:24.213885+00:00",
+  "source": "Frozen finite core-source proposal inputs",
+  "rows": [
+    {
+      "Study_ID": "SCOPUS_FT06",
+      "Independence_mechanism": "ACQUISITION_POLICY: Randomly acquired perturbations at each matched budget versus IterPert all-prior acquisition at the same budget",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "Dated extension: same-budget non-nested acquisition comparison; no ordered information amount",
+      "Heterogeneity_axis": "Acquisition policy \u00d7 endpoint \u00d7 budget",
+      "Heterogeneity_explanation": "IterPert can lower expression loss while increasing wrong-direction fraction; full source-defined endpoint/runs retained.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    },
+    {
+      "Study_ID": "SCOPUS_FT06",
+      "Independence_mechanism": "GENOME_ACQUISITION: Random or named active policies at each matched genome-scale budget versus IterPert acquisition in the same genome-scale setting",
+      "Theme": "T6_support_replacement_and_allocation",
+      "Primary_theme_assignment": "Dated extension: same-budget non-nested acquisition comparison; no ordered information amount",
+      "Heterogeneity_axis": "Acquisition policy \u00d7 endpoint \u00d7 budget",
+      "Heterogeneity_explanation": "Reported genome-scale acquisition contrast; full numerical grid unrecovered.",
+      "Additional_claim_restriction": "",
+      "Strict_claim_sensitivity_remove": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "validated_utc": "2026-10-09T07:22:22.580837+00:00",
+  "scope_rows": 18,
+  "actual_read_ranges": 16,
+  "finite_extraction_complete_ranges": 10,
+  "partial_read_ranges": 6,
+  "unread_neighbor_ranges": 2,
+  "location_candidates": 56,
+  "library_tasks": 148,
+  "new_metric_records": 15,
+  "new_tasks": 1,
+  "new_studies": 0,
+  "new_complete_primary_threshold_arrays": 0,
+  "all_include_candidates_linked": true,
+  "all_original_CellFlow40values_preserved_exactly": true,
+  "no_original_zero_arm_recovered": true,
+  "claim_sensitivity_count": 2,
+  "hashes": {
+    "component_transfer_results.json": "9e1da5bec6647feec64753130134a62ccfd6528fe175d418020659b27de678ce",
+    "component_transfer_library_candidates.csv": "bec24c643a3380458218807e6bdeb9b0167adf69304ef0d292a3d3389a1c75bb",
+    "component_transfer_location_inventory.csv": "32a5f7ba4521ba7713d9859a0bbd58669d3df8870a821007249ca56e45d3ea06",
+    "component_transfer_read_log.json": "3a5b66210ad548ae10679fef1dfd38b2699ba53613a2e4133108d97e82a2023e",
+    "cellflow_linked_positive_budget_values.csv": "5f69fc72ba1c8d05e6d03b4a692ff75dff2bd3d13fe582e0aef05105968fbb7b",
+    "cellflow_recovery_summary.json": "d1de56fb78b314ded44e0c552ecdd8682bfee8fc1d6c849abe9841f4673d6cb0",
+    "cellflow_positive_budget_adjacent_directions.csv": "e1e9c97f4d0c8e17f9c424d5a661e6594c97fb6269a8f5aa90d84c27344b32f7",
+    "cellflow_positive_budget_endpoint_summary.csv": "5137f0f226b17a409597aa019a8400a9d7aa98b326fb3fb20579006c9292a51f",
+    "chemCPA_metric_addition.json": "f4fffdc097d445867ec239502b5ee9a04d83de71e7995c475a68e4c2d07fd32d",
+    "cellflow_additional_metric_proposals.json": "4bb6d45565d96d73fb45974b9403f210b08b6220eb784af48a9173c7081d0866",
+    "chemCPA_lowdose_comparison_proposals.json": "afa76088345f3fca7a34838cceeb40d42d62f693f133b1a7afc1a734e5459b1e"
+  },
+  "authority_evidence_modified_by_this_producer": false
+}

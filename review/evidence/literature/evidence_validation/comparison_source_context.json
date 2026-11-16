@@ -1,0 +1,19 @@
+{
+  "actual_utc": "2026-10-09T04:04:27.378876+00:00",
+  "Source_path": "evidence/literature/source_retrieval/sources/SUP0005/primary_0.txt",
+  "Source_sha256": "7839b0da27fbbcdc6a0c8dfb19575e8fd718d89de6630246f96c74c856f9120c",
+  "Source_locator": "Methods: Benchmarking perturbation effect prediction in simulations; Benchmarking perturbation effect prediction in real data; Oracle analysis and evaluation",
+  "record_updates": [
+    {
+      "Direction_ID": "REV8-SUP0005-ORACLE-DEGPREC",
+      "Dataset_scope": "Identical five-fold held-out perturbations within each experimental dataset: RPE1 267, K562 159, HCT116 199 curated strong knockdowns",
+      "Direction_basis": "Results state Complete Graph models achieve high accuracy when true test predictor means are supplied but fail under propagation in all three real datasets. Full curves of both frameworks and both DEG signs were not available to classify every declared subgroup.",
+      "Simulation_context": "The source separately reports an analogous GRN-scPerturbSim replicate 1 synthetic benchmark; retained as methodological context and excluded from the experimental-source count."
+    }
+  ],
+  "exclude_evaluation_link": {
+    "Study_ID": "SUP0005",
+    "match": "GRN-scPerturbSim",
+    "reason": "Synthetic replicate is a separate methodological benchmark, not an independent experimental evaluation source."
+  }
+}

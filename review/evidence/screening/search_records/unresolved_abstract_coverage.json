@@ -1,0 +1,65 @@
+{
+  "generated_utc": "2026-10-08T17:40:50.079977+00:00",
+  "population": "New October records unresolved after priority/source follow-up; exact screen IDs retained in CSV",
+  "overall": {
+    "records": 6291,
+    "nonempty_returned_abstract": 5611,
+    "no_returned_abstract": 680,
+    "terminal_ellipsis_flag": 4,
+    "explicit_truncation_flag": 6,
+    "nonempty_abstract_under150characters": 128
+  },
+  "not_yet_AI_abstract_read": {
+    "records": 6287,
+    "nonempty_returned_abstract": 5607,
+    "no_returned_abstract": 680,
+    "terminal_ellipsis_flag": 4,
+    "explicit_truncation_flag": 6,
+    "nonempty_abstract_under150characters": 128
+  },
+  "AI_read_but_unresolved": {
+    "records": 4,
+    "nonempty_returned_abstract": 4,
+    "no_returned_abstract": 0,
+    "terminal_ellipsis_flag": 0,
+    "explicit_truncation_flag": 0,
+    "nonempty_abstract_under150characters": 0
+  },
+  "by_selected_source": {
+    "Europe PMC": {
+      "records": 3679,
+      "nonempty_returned_abstract": 3678,
+      "no_returned_abstract": 1,
+      "terminal_ellipsis_flag": 0,
+      "explicit_truncation_flag": 2,
+      "nonempty_abstract_under150characters": 0
+    },
+    "OpenAlex": {
+      "records": 2487,
+      "nonempty_returned_abstract": 1808,
+      "no_returned_abstract": 679,
+      "terminal_ellipsis_flag": 4,
+      "explicit_truncation_flag": 4,
+      "nonempty_abstract_under150characters": 128
+    },
+    "PubMed": {
+      "records": 24,
+      "nonempty_returned_abstract": 24,
+      "no_returned_abstract": 0,
+      "terminal_ellipsis_flag": 0,
+      "explicit_truncation_flag": 0,
+      "nonempty_abstract_under150characters": 0
+    },
+    "arXiv": {
+      "records": 101,
+      "nonempty_returned_abstract": 101,
+      "no_returned_abstract": 0,
+      "terminal_ellipsis_flag": 0,
+      "explicit_truncation_flag": 0,
+      "nonempty_abstract_under150characters": 0
+    }
+  },
+  "method": "Checked longest returned abstract against every archived duplicate return; counted nonempty text and explicit ending/truncation flags. No keyword-based eligibility classifications and no new paper reading were performed.",
+  "completeness_limit": "Nonempty returned abstracts are not certified complete publisher abstracts. No request-level truncation was intentionally applied by the ledger builder, but database omissions/truncation cannot be excluded without per-source checks.",
+  "screening_feasibility": "Abstract availability permits further actual record-by-record reading, but no complete additional reading cycle is represented by these metadata counts. All unresolved records retain their status."
+}

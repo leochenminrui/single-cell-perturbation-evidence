@@ -1,0 +1,9 @@
+dataset,candidate_count,uniform_random_query_accuracy,always_one_label_full_set_accuracy,majority_class_full_set_accuracy,explanation
+norman,5,0.2,0.037037037037037035,0.037037037037037035,"One query per response identity; full-set classes are balanced. The 1/n constant-label baseline applies to the full set, whereas 1/k is query-wise chance for k retained candidates."
+norman,10,0.1,0.037037037037037035,0.037037037037037035,"One query per response identity; full-set classes are balanced. The 1/n constant-label baseline applies to the full set, whereas 1/k is query-wise chance for k retained candidates."
+norman,26,0.038461538461538464,0.037037037037037035,0.037037037037037035,"One query per response identity; full-set classes are balanced. The 1/n constant-label baseline applies to the full set, whereas 1/k is query-wise chance for k retained candidates."
+norman,27,0.037037037037037035,0.037037037037037035,0.037037037037037035,"One query per response identity; full-set classes are balanced. The 1/n constant-label baseline applies to the full set, whereas 1/k is query-wise chance for k retained candidates."
+tian,5,0.2,0.05,0.05,"One query per response identity; full-set classes are balanced. The 1/n constant-label baseline applies to the full set, whereas 1/k is query-wise chance for k retained candidates."
+tian,10,0.1,0.05,0.05,"One query per response identity; full-set classes are balanced. The 1/n constant-label baseline applies to the full set, whereas 1/k is query-wise chance for k retained candidates."
+tian,19,0.05263157894736842,0.05,0.05,"One query per response identity; full-set classes are balanced. The 1/n constant-label baseline applies to the full set, whereas 1/k is query-wise chance for k retained candidates."
+tian,20,0.05,0.05,0.05,"One query per response identity; full-set classes are balanced. The 1/n constant-label baseline applies to the full set, whereas 1/k is query-wise chance for k retained candidates."

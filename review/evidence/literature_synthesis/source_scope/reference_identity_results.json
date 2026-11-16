@@ -1,0 +1,3199 @@
+{
+  "recorded_utc": "2026-10-09T07:06:45.797948+00:00",
+  "plan_path": "evidence/literature_synthesis/source_scope/reference_identity_plan.json",
+  "reader": "AI assistant; no secondhuman screening claimed",
+  "scope_rule": "Enumerate every comparison in the declared locations that changes reference/control pairing, score normalization/calibration, gene weighting/set, endpoint aggregation, response discrimination/candidate definition, or explicitly contrasts profile accuracy with identity/functional recovery. Retain favorable, adverse, tied, null and model-dependent contrasts. Screening uses intervention/task/design relevance, never a favorable direction or significance. Same model comparisons without changed information/scoring are contextual rather than separate extraction tasks. Pure simulations/proofs are mechanistic context, not independent experimental comparisons. Multiple endpoints/plots/versions of the same contrast link as redundant, not independent studies. Unavailable material is unresolved, not evidence of absence.",
+  "scopes": [
+    {
+      "scope_id": "REFID-A2",
+      "study_id": "A2",
+      "version": "Systema VOR DOI10.1038/s41587-025-02777-8, published2025-08-25; issueJune2026",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "declared_locations": [
+        "Main Results and Figs1–4 including all panel captions",
+        "Methods: evaluation, references, baseline definitions, functional discrimination, systematic variation",
+        "Supplementary Figures1–37 caption inventory; inspect all panels directly relevant to reference/gene weighting/discrimination candidates identified by those captions",
+        "Saved evaluation implementation and notebook cells relevant to those definitions; no fitting executed",
+        "Fig5 and SF36–37/centroid_accuracy.py/centroid_reference_scores.py, explicitly added at library-extension timestamp"
+      ],
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "actual_read_utc": "2026-10-09T07:06:45.671445+00:00",
+      "reader": "AI assistant",
+      "scope_status": "Identification complete within declared text/caption/source-code locations; numerical completeness assessed separately",
+      "remaining_gap": "All 37 supplementary captions inventoried; relevant SF1–6,20–24,26–37 pixels viewed. Main Fig. 1/Fig. 4 native printed score grid available. Plot-only full per-target arrays and classifier test-prototype exclusion not available; pinned code explicitly includes test targets in prototypes.",
+      "source_hashes": {
+        "evidence/literature/source_extraction/systema/article_layout.txt": "b7656a1545e5912c2cde5542cbe7d7bc21b32b9a4cc332e06c9434c73499f44b",
+        "evidence/literature/source_extraction/systema/supplement.txt": "3421a03846406cfc2240f3eb1b04005cb3f8c48fb7ab8ecf649bcf194a707e79",
+        "evidence/literature/source_extraction/systema/supplement.pdf": "55c620635c686d72b1c932d91ce7ae4a7dd83a76aa9900d55de1fd561159a436",
+        "evidence/literature/source_extraction/systema/eval_utils.py": "ab8f33653d52bb2f5df1d59a10d70d3ab4e8146333d8151266191526def9a544",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb": "0dd1335fe8e2ffd7e1f691a62f8cc915e5b8d606487a3d4f8d5f10bdf8a5bded",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py": "dd82add60a9bcaf12d2705c58659e3393bff222d30dc0db3902dc9b0edc9e987",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py": "c6c0f74a871af89bd57539b482bb12e5b1c5edf84f9bc2e9b9834a91460bdb2f",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb": "061567d61a439aa2486ccccdc7af6de16c7b509c8dd86164e105937f5c1a6655"
+      },
+      "read_evidence": "Relevant main Results/Methods including Fig2 contextual pathways, all37 supplement captions, selected panel pixels, complete eval_utils/centroid_accuracy/centroid_reference_scores definitions, benchmark evaluation cell and functional notebook core computation cells read. Remaining notebook plotting cells not asserted as separately read.",
+      "visual_status": "Main PDF text/printed heatmap extracted; SF1–6,20–24,26–37 panels viewed, SF37 rechecked at full panel resolution. Other SF captions inventoried; no chart digitization.",
+      "candidate_ids": [
+        "REFID-A2-REFERENCE",
+        "REFID-A2-GENEPANEL",
+        "REFID-A2-COMBOREFERENCE",
+        "REFID-A2-COMPONENTS",
+        "REFID-A2-CELLCYCLE",
+        "REFID-A2-CONTROLTYPE",
+        "REFID-A2-TARGETSELECTION",
+        "REFID-A2-CROSSDATASETALIGNMENT",
+        "REFID-A2-REFERENCEBIOLOGY",
+        "REFID-A2-REFERENCEPANEL",
+        "REFID-A2-RANKENDPOINT",
+        "REFID-A2-FUNCTIONAL",
+        "REFID-A2-BIOLOGICALCONTEXT"
+      ],
+      "identification_completeness_unit": "Declared report-version-location-question scope, never whole study or whole report",
+      "numerical_completeness": "See candidate-specific native coverage; no automatic equation with identification completeness",
+      "actual_read_window_utc": {
+        "start": "2026-10-09T06:46:47.058323+00:00",
+        "end": "2026-10-09T07:30:06.154150+00:00",
+        "precision": "Source read within this actual session window; no invented per-page start time"
+      },
+      "comparison_extraction_status": "All identified eligible candidate families linked to canonical existing/new records; missing numeric values explicit"
+    },
+    {
+      "scope_id": "REFID-A8",
+      "study_id": "A8",
+      "version": "Nicol bioRxiv v1 posted2026-05-12 DOI10.64898/2026.05.07.723486; V2Aug11 outsidecutoff. Auxiliary officialcode commit56b3fd7d0a0ffd447425830bf46fcbdb3b6f1f06 June13 evaluated separately.",
+      "claim_ids": [
+        "CORE_REFERENCE"
+      ],
+      "declared_locations": [
+        "Entire archived v1 Results/Methods/derivation and all figure captions",
+        "All cells and outputs of pinned single-split and multifold evaluation notebooks"
+      ],
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb"
+      ],
+      "actual_read_utc": "2026-10-09T07:06:45.702071+00:00",
+      "reader": "AI assistant",
+      "scope_status": "Main-text and notebook identification complete; supplementary-location identification unresolved",
+      "remaining_gap": "Full v1 archived article and all two pinned notebook cells/outputs read. Supplementary S1–S3 source file inaccessible (PMC returned HTML; bioRxiv403; EuropePMC timeout); main figure pixels inaccessible. Caption/prose identify candidate families, but supplementary-panel completeness unresolved.",
+      "source_hashes": {
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt": "dd81ae38e202e83e505d174e913c3ce2da6dd49c867cb30d5808f625aab156ea",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb": "6e8189a20b52dae78662d097a671c2405e65b89dc2197176a8767d904b72ba93",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb": "6248f870527506bce364f6941ae6761cab62cd758e8dc791095008f0f3954471"
+      },
+      "read_evidence": "Actual reading in tool transcript, source-locator inventory below; fetch metadata is separate from reading.",
+      "visual_status": "Fig1 image HTTP429; v1 PDF403; supplementary PDF endpoint returned HTML. No image values inferred.",
+      "candidate_ids": [
+        "REFID-A8-MAINFIG1A",
+        "REFID-A8-MAINFIG1B",
+        "REFID-A8-MULTIFOLD",
+        "REFID-A8-DERIVATION",
+        "REFID-A8-SUPPLEMENT"
+      ],
+      "identification_completeness_unit": "Declared report-version-location-question scope, never whole study or whole report",
+      "numerical_completeness": "See candidate-specific native coverage; no automatic equation with identification completeness",
+      "actual_read_window_utc": {
+        "start": "2026-10-09T06:46:47.058323+00:00",
+        "end": "2026-10-09T07:30:06.154150+00:00",
+        "precision": "Source read within this actual session window; no invented per-page start time"
+      },
+      "comparison_extraction_status": "Main/notebook eligible contrasts linked; inaccessible supplement remains unresolved"
+    },
+    {
+      "scope_id": "REFID-SBB",
+      "study_id": "OCT0675",
+      "version": "SBB bioRxivv1 posted2026-04-22 DOI10.64898/2026.04.20.719650; auxiliarycode commitd5b291419343ffd6dc35c24f228a1da47194dd31 June22 separately",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "declared_locations": [
+        "All main Results and relevant Methods defining baselines, calibration, gene weighting, technicalduplicates, BDS/PDS",
+        "All mainfigurecaptions plus appendices referenced by these definitions; directly relevant availablefigurepanels",
+        "Pinned README and discrimination plotting code to locate complete resultseries versus absentexternalarrays"
+      ],
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "actual_read_utc": "2026-10-09T07:06:45.702685+00:00",
+      "reader": "AI assistant",
+      "scope_status": "Identification complete within declared text/caption/source-code locations; numerical completeness assessed separately",
+      "remaining_gap": "Full v1 Results/Methods and Notes1–8 with all eleven figure captions read. Direct image requests429, report PDF403; numerical grids not verified. Captions and associated prose enumerate all relevant panel types. Original external detailed_metrics/summary arrays absent from pinned repository.",
+      "source_hashes": {
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt": "ce5f8b791f05384e44e2ce3e36eb71220a0e96da5c9a319379a813ee2b43e2aa",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md": "f692098adbd6dc7f07547231176a1bd16ee4926f766ae04ad4b6f9f6e1e31438",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py": "6f50429eebda31ba2f19cd89d1fe8b59ca282687f5029e1e61a8570748358de0"
+      },
+      "read_evidence": "Actual reading in tool transcript, source-locator inventory below; fetch metadata is separate from reading.",
+      "visual_status": "No source image pixels recovered; graphical values beyond explicit source prose remain unverified.",
+      "candidate_ids": [
+        "REFID-SBB-WEIGHTMODELRANK",
+        "REFID-SBB-CALIBRATION",
+        "REFID-SBB-BDS",
+        "REFID-SBB-PDS",
+        "REFID-SBB-CELLSGENES",
+        "REFID-SBB-FILTERSTRATEGY",
+        "REFID-SBB-VISUALIZATION",
+        "REFID-SBB-PERMUTATION",
+        "REFID-SBB-REFERENCES",
+        "REFID-SBB-WEIGHTREFERENCE",
+        "REFID-SBB-DISTRIBUTIONAL",
+        "REFID-SBB-TRAINWEIGHTS",
+        "REFID-SBB-SCGPTGENECOVERAGE",
+        "REFID-SBB-BASELINES",
+        "REFID-SBB-MATHEMATICS"
+      ],
+      "identification_completeness_unit": "Declared report-version-location-question scope, never whole study or whole report",
+      "numerical_completeness": "See candidate-specific native coverage; no automatic equation with identification completeness",
+      "actual_read_window_utc": {
+        "start": "2026-10-09T06:46:47.058323+00:00",
+        "end": "2026-10-09T07:30:06.154150+00:00",
+        "precision": "Source read within this actual session window; no invented per-page start time"
+      },
+      "comparison_extraction_status": "All identified eligible candidate families linked to canonical existing/new records; missing numeric values explicit"
+    },
+    {
+      "scope_id": "REFID-C05",
+      "study_id": "C05",
+      "version": "Tabular Foundation Models bioRxiv10.64898/2026.06.28.735106v2 July2; v3July19 excluded; pinned auxiliary code commit3e04fcfd064f2483539bdea3fae4401d680662e8 author/committer2026-04-29T23:51:12Z verified by official API",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "declared_locations": [
+        "Main Methods3 and Results4; all main/appendix figure/table captions",
+        "AppendicesA.2,A.4,A.5,B.10,C,D.1–D.4,F,G.1,G.2 for endpoint/input/exposure conditions and candidatecomparisons",
+        "Complete pinned supportset numerical CSV across all datasets,subsets,endpoints; no selectionbydirection"
+      ],
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "actual_read_utc": "2026-10-09T07:06:45.703238+00:00",
+      "reader": "AI assistant",
+      "scope_status": "Identification complete within declared text/caption/source-code locations; numerical completeness assessed separately",
+      "remaining_gap": "Full relevant Results/Methods/Appendices/captions read. Native support-set CSV contains all230rows×12metrics, independently grouped; figure/table-only grids elsewhere not recovered. Fig. 12 caption conflicts with explicit G1 prose and CSV. 2k-vs5k-HVG wording conflict retained for cell context sweep.",
+      "source_hashes": {
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html": "ce0517e7e2901afa129b8d559da28703aa9c7cf487fa611f27df65e2aab47241",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt": "51e24509f2a45a4ef2a78d0bbf14e2346acdc08bdffef569a103ab6ca1d79fb9",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv": "f77e594f6fad18b994573098a85d7c15c961f686e2533444cb289477181c82a9",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py": "020c2008fc8d0cb8dff95816a2946c584efa57570d5e46555732d5b8f0c837d8",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py": "6bd4352c0ab4038ac38e39b3c15b482cf3445cad9687e1e6b58ee639aeb1bfce",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py": "aa5eeb1a24cc3f448d4f92f589774d4c1d7b67baf23c08ca47de1527e9b0eddb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py": "9e41282b41c766f4e5ded29438ec23465218ed8ac9d331bb2380f83e8906fd83",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py": "9021f3ecb0ce8ff16c169a96cb565fb1dcf74f45715461f30a9c747d67c38872",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py": "333db832a05951c63922490954aec639e1b189481ba7f462e5312b684826cab7",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py": "6aa20cd6763b727a02f0f21113da5e6b0feccb034fb59af593750feb5ebafdd0",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json": "703228a99e49f6c6d6a582abe9d71fdaad17dc77f09d5e8e2b5d9c3566be4b22"
+      },
+      "read_evidence": "Actual reading in tool transcript, source-locator inventory below; fetch metadata is separate from reading.",
+      "visual_status": "Relevant local source panels inspected where available; no chart-coordinate digitization asserted.",
+      "candidate_ids": [
+        "REFID-C05-MODELENDPOINT",
+        "REFID-C05-COVERAGE",
+        "REFID-C05-REFERENCEINPUT",
+        "REFID-C05-AUXMODALITY",
+        "REFID-C05-CONTEXT",
+        "REFID-C05-SUPPORTCOMPOSITION",
+        "REFID-C05-EXTRAENDPOINTS",
+        "REFID-C05-DEGENEPANEL",
+        "REFID-C05-GEOMETRY",
+        "REFID-C05-BOOTSTRAP",
+        "REFID-C05-ZEBRAFISH"
+      ],
+      "identification_completeness_unit": "Declared report-version-location-question scope, never whole study or whole report",
+      "numerical_completeness": "See candidate-specific native coverage; no automatic equation with identification completeness",
+      "implementation_read_scope": "presage_evaluator alias mapping130–218; EvaluationSuite constructor/call1–100, top-k and union207–275, cosine400–430, geometric preprocessing434–504, kNN569–630; PresagePaperEvaluator constructor/evaluation setup33–100,302–382; TabICL evaluator builder1128–1220, FPS1645–1685, training selection/transform fitting1690–1800,2080–2200, evaluator call2740–2818. DEG helper lines 1-164 and TabICL call lines 2771-2782 additionally read; metrics utils fetched for provenance, not claimed fully read.",
+      "implementation_findings": "Union-DE is the union of observed top-k lists across evaluated test targets. Cosine subtracts full original training-fold perturbation mean; relative MSE is ratio of summed errors to summed zero-baseline errors. Geometric-kNN evaluates neighborhood membership after separate observed/predicted PCA+sphering; not Top1. In-context subset changes transform fitting. FPS sees original candidate training effects. Report ceil versus implementation floor in requested subset-size rounding is a further source/code distinction.",
+      "actual_read_window_utc": {
+        "start": "2026-10-09T06:46:47.058323+00:00",
+        "end": "2026-10-09T07:30:06.154150+00:00",
+        "precision": "Source read within this actual session window; no invented per-page start time"
+      },
+      "comparison_extraction_status": "All identified eligible candidate families linked to canonical existing/new records; missing numeric values explicit",
+      "DE_ranking_source_qualification": "The top-k panels are source-defined observed DE-gene lists, not significance-filtered gene sets. At pinned commit 3e04fcfd064f2483539bdea3fae4401d680662e8, TabICL calls compute_or_load_presage_degs (tabicl_multiview.py lines 2771-2782): this loads an existing merged DE cache first (presage_degs.py lines 23-28), otherwise ranks Wilcoxon scores with rankby_abs=True (lines 50-68). A separate pseudobulk helper ranks absolute log-expression shifts (lines 76-89 and 132-157). The actual run-specific merged caches were not recovered, so an absolute-expression-change ranking for every released run is not verified.",
+      "DE_ranking_addendum_actual_read_utc": "2026-10-09T07:52:34.479053+00:00"
+    },
+    {
+      "scope_id": "REFID-LIB-N9",
+      "study_id": "N9",
+      "declared_locations": "Methods3 and Results4, all Tables1–3 and Figs1–9 captions; AppendicesA–E metric calibration and reference/weight conditions",
+      "source_paths": [
+        "evidence/review_sources/N9/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png"
+      ],
+      "reason_selected": "Direct evaluation construction/discriminability condition identified in task registry without filtering direction",
+      "version": "arXiv2506.22641v1,2025-06-27; original arXiv text and supplemental Fig6 pixels",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "actual_read_utc": "2026-10-09T07:06:45.704174+00:00",
+      "reader": "AI assistant",
+      "scope_status": "Identification complete within declared text/caption/source-code locations; numerical completeness assessed separately",
+      "remaining_gap": "Full declared prose/captions, Tables1–3 values and Fig. 6 pixels read. Other graph-only per-arm numeric arrays missing. Synthetic experiments excluded from experimental evidence; oracle/panel-selection dependence retained.",
+      "source_hashes": {
+        "evidence/review_sources/N9/alternative_0.txt": "d777fd62162538a2c391886614931aba9bc8ca2b5218dbd7050bbb484425f861",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt": "b4344d5ec57ff7c3e73bfaa03bee227cc6926f0f25ee449e95a361b9170c653e",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png": "65c63390ae65a70a6cf59da6b98f324be3efbc0e5b27b1e185f503337d5a6cd5"
+      },
+      "read_evidence": "Actual reading in tool transcript, source-locator inventory below; fetch metadata is separate from reading.",
+      "visual_status": "Relevant local source panels inspected where available; no chart-coordinate digitization asserted.",
+      "candidate_ids": [
+        "REFID-LIB-N9-REFBIAS",
+        "REFID-LIB-N9-CONTROLN",
+        "REFID-LIB-N9-PERTURBN",
+        "REFID-LIB-N9-WEIGHT",
+        "REFID-LIB-N9-GENESANDCELLS",
+        "REFID-LIB-N9-TECHNICALENDPOINT",
+        "REFID-LIB-N9-LOSSANDSIM"
+      ],
+      "identification_completeness_unit": "Declared report-version-location-question scope, never whole study or whole report",
+      "numerical_completeness": "See candidate-specific native coverage; no automatic equation with identification completeness",
+      "actual_read_window_utc": {
+        "start": "2026-10-09T06:46:47.058323+00:00",
+        "end": "2026-10-09T07:30:06.154150+00:00",
+        "precision": "Source read within this actual session window; no invented per-page start time"
+      },
+      "comparison_extraction_status": "All identified eligible candidate families linked to canonical existing/new records; missing numeric values explicit"
+    },
+    {
+      "scope_id": "REFID-LIB-SUP0364",
+      "study_id": "SUP0364",
+      "declared_locations": "Results negative/positive controls and metric calibration; SupplementaryNote1A,C,D,G,H; all main/supplement captions identifying endpoint/reference/control-cell comparisons",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0364/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/body.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/Table1.request.json"
+      ],
+      "reason_selected": "Direct evaluation construction/discriminability condition identified in task registry without filtering direction",
+      "version": "bioRxiv10.1101/2025.10.20.683304v1,2025-10-21",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "actual_read_utc": "2026-10-09T07:06:45.705541+00:00",
+      "reader": "AI assistant",
+      "scope_status": "Identification complete within declared text/caption/source-code locations; numerical completeness assessed separately",
+      "remaining_gap": "All declared text/captions read. Thirteen-metric native model grids and all14dataset cells not recovered. DEG filtering can change eligible target set; do not interpret composite13metric comparison as pure fixed-target rescoring.",
+      "source_hashes": {
+        "evidence/literature/source_retrieval/sources/SUP0364/primary_0.html": "59fd9649706374ae3e959c01c24be793ac1b4446fc73023e72cf0d1c8c89e838",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/body.txt": "8a24d500b29f910b6b26d035ef6aa612f70650ee7e17b325aee12c731c797548",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/Table1.request.json": "71f35e3d753befdc7a81b79d803e7fc99434c372ff52b5832be4b47fac92d70e"
+      },
+      "read_evidence": "Actual reading in tool transcript, source-locator inventory below; fetch metadata is separate from reading.",
+      "visual_status": "Relevant local source panels inspected where available; no chart-coordinate digitization asserted.",
+      "candidate_ids": [
+        "REFID-LIB-SUP0364-THIRTEENMETRICS",
+        "REFID-LIB-SUP0364-POSITIVEBASELINE",
+        "REFID-LIB-SUP0364-CELLS",
+        "REFID-LIB-SUP0364-COMBOS",
+        "REFID-LIB-SUP0364-BIOLOGY"
+      ],
+      "identification_completeness_unit": "Declared report-version-location-question scope, never whole study or whole report",
+      "numerical_completeness": "See candidate-specific native coverage; no automatic equation with identification completeness",
+      "actual_read_window_utc": {
+        "start": "2026-10-09T06:46:47.058323+00:00",
+        "end": "2026-10-09T07:30:06.154150+00:00",
+        "precision": "Source read within this actual session window; no invented per-page start time"
+      },
+      "comparison_extraction_status": "All identified eligible candidate families linked to canonical existing/new records; missing numeric values explicit"
+    },
+    {
+      "scope_id": "REFID-LIB-SUP0400",
+      "study_id": "SUP0400",
+      "declared_locations": "Results2.1–2.3 and associated Methods/metric formulas and Figure3 caption addressing observed separability and reverse-retrieval direction",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.txt",
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.html"
+      ],
+      "reason_selected": "Direct evaluation construction/discriminability condition identified in task registry without filtering direction",
+      "version": "bioRxiv10.1101/2025.05.11.653338v1,posted2025-05-15",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "actual_read_utc": "2026-10-09T07:06:45.706239+00:00",
+      "reader": "AI assistant",
+      "scope_status": "Identification complete within declared text/caption/source-code locations; numerical completeness assessed separately",
+      "remaining_gap": "Relevant complete Methods/Results and captions read; inference precision/heldout GEARS-training boundary not established; graphical baseline-alternative effect grid absent.",
+      "source_hashes": {
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.txt": "6b1eedd19def07543538e4d9dcc07fe6832f355ff085009c2ee5f88f73bcd88a",
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.html": "7fb90208b588fd03c8e85d25bfd094b00b6f7295dd7592235136c7cf4607ba87"
+      },
+      "read_evidence": "Actual reading in tool transcript, source-locator inventory below; fetch metadata is separate from reading.",
+      "visual_status": "Relevant local source panels inspected where available; no chart-coordinate digitization asserted.",
+      "candidate_ids": [
+        "REFID-LIB-SUP0400-SEPARABILITY",
+        "REFID-LIB-SUP0400-BASELINE",
+        "REFID-LIB-SUP0400-REVERSEIDENTITY"
+      ],
+      "identification_completeness_unit": "Declared report-version-location-question scope, never whole study or whole report",
+      "numerical_completeness": "See candidate-specific native coverage; no automatic equation with identification completeness",
+      "actual_read_window_utc": {
+        "start": "2026-10-09T06:46:47.058323+00:00",
+        "end": "2026-10-09T07:30:06.154150+00:00",
+        "precision": "Source read within this actual session window; no invented per-page start time"
+      },
+      "comparison_extraction_status": "All identified eligible candidate families linked to canonical existing/new records; missing numeric values explicit"
+    },
+    {
+      "scope_id": "REFID-LIB-RAFT083",
+      "study_id": "RAFT083",
+      "declared_locations": "Observed replicate/cross-donor discrimination Results and associated Methods, evaluation metric definitions and figure captions",
+      "source_paths": [
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.txt",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.html",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/manifest.json",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/pdf_readable.txt",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/Fig2_visual_read.png",
+        "evidence/literature_synthesis/source_scope/reference_identity/OP3_p31.png"
+      ],
+      "reason_selected": "Direct evaluation construction/discriminability condition identified in task registry without filtering direction",
+      "version": "NeurIPS2024 proceedings DOI10.52202/079017-0650; official author PDF",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "actual_read_utc": "2026-10-09T07:06:45.706835+00:00",
+      "reader": "AI assistant",
+      "scope_status": "Identification complete within declared text/caption/source-code locations; numerical completeness assessed separately",
+      "remaining_gap": "Complete Sections3.3–3.5,AppendixC1/C2,D and Figs2/5 captions read. Cross-donor rank curves not numerically digitized; same biological experiment, three donors, not three independent screens.",
+      "source_hashes": {
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.txt": "99b6a930fd711a0776c673af920c04059d5b572d6e1e4564c1f085d23d0f54f6",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.html": "988392359289a70fe288a1ce03f0d19bd5881b4482145a1388206e4bdeed51f8",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/manifest.json": "c217bb691c3edf9b8c540292705407e1919124b602f8eda7a922c1d91149272c",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/pdf_readable.txt": "91adc882d474d1b612bafabcf9bfb47771dcd02c7bc3a2302204d3a6bb56a2f2",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/Fig2_visual_read.png": "d7a231ac62c4e2818bed5dc37c59c8357bc4cdedd40a4ea5c4be99fc8d52dc9d",
+        "evidence/literature_synthesis/source_scope/reference_identity/OP3_p31.png": "3e94a9d8639a2135af76382653379cff886cfd38ad382adafcf99d9a2c013cf6"
+      },
+      "read_evidence": "Actual reading in tool transcript, source-locator inventory below; fetch metadata is separate from reading.",
+      "visual_status": "Actual primary Fig2/page5 pixels and Fig5/page31 pixels inspected. Official PDF bytes are saved under identified_fulltext.html; identified_author_copy.pdf is HTML and was not used as a PDF.",
+      "candidate_ids": [
+        "REFID-LIB-RAFT083-REPRESENTATION",
+        "REFID-LIB-RAFT083-DISTANCE",
+        "REFID-LIB-RAFT083-BINARIZATION"
+      ],
+      "identification_completeness_unit": "Declared report-version-location-question scope, never whole study or whole report",
+      "numerical_completeness": "See candidate-specific native coverage; no automatic equation with identification completeness",
+      "actual_read_window_utc": {
+        "start": "2026-10-09T06:46:47.058323+00:00",
+        "end": "2026-10-09T07:30:06.154150+00:00",
+        "precision": "Source read within this actual session window; no invented per-page start time"
+      },
+      "comparison_extraction_status": "All identified eligible candidate families linked to canonical existing/new records; missing numeric values explicit"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "REFID-A2-REFERENCE",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "MainFig1c/4c; Methods reference metrics; benchmark_all cell3",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [
+        "REV8-A2-REFERENCE-PCC",
+        "REV8-A2-REFERENCE-PCC20"
+      ],
+      "task_id": "REFERENCE: Control-cell centroid reference versus Mean of training perturbation-specific centroids reference",
+      "disposition": "include",
+      "reason": "Same saved predictions and observed targets rescored under control mean versus training-perturbation centroid.",
+      "targets": "10 task datasets from6experimental collection families;5model conditions;3splits",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Pearson delta all genes/top20",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Complete100paired printed means at0.01precision; no per-arm CI grid",
+      "conclusion_effect": "Reference choice changes scores; most decrease but Frangieh and some DEG/model cells increase or tie. No universal downward effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.720901+00:00",
+      "c26_location_ids": [
+        "REG-REV8-A2-REFERENCE-PCC",
+        "CORECHECK-A2-02"
+      ],
+      "c11_comparison_links": [
+        "REV8-A2-REFERENCE-PCC",
+        "REV8-A2-REFERENCE-PCC20"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "REFERENCE: Control-cell centroid reference versus Mean of training perturbation-specific centroids reference"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A2-GENEPANEL",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "MainFig1c/4c; SF1–3; Methods; notebookcell3",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [
+        "RC9-A2-GENEPANEL-PCC-CONTROL",
+        "RC9-A2-GENEPANEL-PCC-PERTURBED",
+        "RC9-A2-GENEPANEL-RMSE"
+      ],
+      "task_id": "GENEPANEL: All evaluated genes versus top20 outcome-defined DE genes",
+      "disposition": "include",
+      "reason": "Predefined all genes versus same observed top20DE panel changes evaluated genes, not information.",
+      "targets": "Same ten task datasets/5models; all genes versus per-target20DEGs",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Pearson delta;RMSE",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "PCC100pairs in printed grid; SF3RMSE printed cells available; no target-level arrays",
+      "conclusion_effect": "Reference and gene-panel effects interact. Different gene subsets define different accuracy targets.",
+      "actual_read_utc": "2026-10-09T07:06:45.721108+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-A2-GENEPANEL-PCC-CONTROL",
+        "RC9-A2-GENEPANEL-PCC-PERTURBED",
+        "RC9-A2-GENEPANEL-RMSE"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "GENEPANEL: All evaluated genes versus top20 outcome-defined DE genes"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A2-COMBOREFERENCE",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "Fig1d/4d;SF5/35c,d",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [
+        "REV8-A2-REFERENCE-PCC",
+        "REV8-A2-REFERENCE-PCC20"
+      ],
+      "task_id": "REFERENCE: Control-cell centroid reference versus Mean of training perturbation-specific centroids reference",
+      "disposition": "redundant",
+      "reason": "Same reference contrast as registered all-target metrics, displayed by support stratum; no new independent task or duplicate endpoint block.",
+      "targets": "Norman two-gene targets within each support stratum; occurrence counts39/147/39main; supplementn108conflict",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Pearson delta/all,top20",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Boxplots only, complete paired target arrays absent",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.721170+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "REV8-A2-REFERENCE-PCC",
+        "REV8-A2-REFERENCE-PCC20"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "REFERENCE: Control-cell centroid reference versus Mean of training perturbation-specific centroids reference"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A2-COMPONENTS",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "Fig1d;SF4d–f/5;SF35c,d",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [
+        "REV8-A2-COMPONENTS-PCC",
+        "REV8-A2-COMPONENTS-PCC20",
+        "REV8-A2-COMPONENTS-RMSE",
+        "REV8-A2-COMPONENTS-RMSE20",
+        "REV8-A2-COMPONENTS-JACCARD"
+      ],
+      "task_id": "COMPONENTS: Two matched single-gene responses available versus One or zero matched single-gene responses available",
+      "disposition": "redundant",
+      "reason": "Support-stratum comparison already extracted; changing strata changes test identities.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Number of measured single components and target pairs change",
+      "metric": [
+        "PCC",
+        "PCC20",
+        "RMSE",
+        "RMSE20",
+        "Jaccard"
+      ],
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Cannot attribute cross-stratum difference to measurement acquisition for fixed targets.",
+      "actual_read_utc": "2026-10-09T07:06:45.721288+00:00",
+      "c26_location_ids": [
+        "REG-REV8-A2-COMPONENTS-PCC",
+        "CORECHECK-A2-01"
+      ],
+      "c11_comparison_links": [
+        "REV8-A2-COMPONENTS-PCC",
+        "REV8-A2-COMPONENTS-PCC20",
+        "REV8-A2-COMPONENTS-RMSE",
+        "REV8-A2-COMPONENTS-RMSE20",
+        "REV8-A2-COMPONENTS-JACCARD"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "COMPONENTS: Two matched single-gene responses available versus One or zero matched single-gene responses available"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A2-CELLCYCLE",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "SF25/26; Results cell-cycle paragraph",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [
+        "REV8-A2-CELLCYCLE-PCC",
+        "REV8-A2-CELLCYCLE-PCC20"
+      ],
+      "task_id": "CELLCYCLE: Original Replogle RPE1 perturbed-cell sample versus Perturbed cells subsampled to approximate control phase proportions",
+      "disposition": "redundant",
+      "reason": "Already extracted matched identities but reweighted observed cells and retrained models.",
+      "targets": "353sameRPE1test identities; cell distributions changed",
+      "changed_information": "Training and evaluation cell composition changes jointly",
+      "metric": "PCC/PCC20",
+      "direction": "Lower",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.721607+00:00",
+      "c26_location_ids": [
+        "REG-REV8-A2-CELLCYCLE-PCC"
+      ],
+      "c11_comparison_links": [
+        "REV8-A2-CELLCYCLE-PCC",
+        "REV8-A2-CELLCYCLE-PCC20"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "CELLCYCLE: Original Replogle RPE1 perturbed-cell sample versus Perturbed cells subsampled to approximate control phase proportions"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A2-CONTROLTYPE",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "SF20",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Explicit fixed167Frangieh targets under non-targeting/intergenic/all-control reference. Contextual observed-shift geometry/pathway diagnostic without forecasting, repeat matching or explicit prediction-scoring contrast; retained as a counterexample/condition, not a new C4 performance comparison.",
+      "targets": "167targets in each3Frangiehconditions",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Cosine alignment with average perturbation shift",
+      "direction": "No substantial difference reported",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Reference sensitivity is not inevitable for every alternative control definition.",
+      "actual_read_utc": "2026-10-09T07:06:45.721770+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-A2-TARGETSELECTION",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "SF22a–d",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [
+        "RC9-A2-TARGETSELECTION"
+      ],
+      "task_id": "TARGETSELECTION: All Norman single targets versus Progressively remove targets most aligned to average perturbation shift",
+      "disposition": "include",
+      "reason": "Iteratively removes most aligned observed test targets while predictions remain fixed.",
+      "targets": "Nested Norman single-gene test subsets ranked by observed alignment",
+      "changed_information": "Test target set and reported aggregate change",
+      "metric": "PCC/PCC20;RMSE/RMSE20",
+      "direction": "Endpoint-dependent",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "PCC declines as aligned targets removed; RMSE not monotone. Target selection is not an information intervention.",
+      "actual_read_utc": "2026-10-09T07:06:45.721832+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-A2-TARGETSELECTION"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "TARGETSELECTION: All Norman single targets versus Progressively remove targets most aligned to average perturbation shift"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A2-CROSSDATASETALIGNMENT",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "Fig3b,c;Fig4e;SF21/23/24",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Association across different experimental target collections, mechanistic context rather than fixed-support scoring comparison.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Correlation of dataset score with systematic variation",
+      "direction": "Endpoint-dependent",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "PCC averageassociation .97control reference vs .21perturbed reference; specificGEARS.95/ftscGPT.91",
+      "conclusion_effect": "Between-dataset association does not isolate reference causality or predictive generalization.",
+      "actual_read_utc": "2026-10-09T07:06:45.721892+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-A2-REFERENCEBIOLOGY",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "SF27–33; Fig4b",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Explicit changes in observed response orientation/norms/pathway assignments under the reference. Contextual observed-shift geometry/pathway diagnostic without forecasting, repeat matching or explicit prediction-scoring contrast; retained as a counterexample/condition, not a new C4 performance comparison.",
+      "targets": "Same observed perturbations;6sourcefamilies",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Cosine shift alignment;L2norm;topGOpathway",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Cosalignment acrossdatasets .41±.18 to−.06;Norman .50±.26 to−.12±.45;norm/pathwayfulltablemissing",
+      "conclusion_effect": "Reference redefines biological contrast; magnitude/pathway changes are not prediction performance.",
+      "actual_read_utc": "2026-10-09T07:06:45.721949+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-A2-REFERENCEPANEL",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "SF34",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Excluding10weakest or10strongest observedperturbations changes centroid reference. Contextual observed-shift geometry/pathway diagnostic without forecasting, repeat matching or explicit prediction-scoring contrast; retained as a counterexample/condition, not a new C4 performance comparison.",
+      "targets": "Norman shifts; alternative reference pools",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Cosine shift alignment",
+      "direction": "Qualitatively stable",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Reference-panel robustness reported only within this screen.",
+      "actual_read_utc": "2026-10-09T07:06:45.722007+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-A2-RANKENDPOINT",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "Fig5a–c;Methodscentroidaccuracy;centroid_accuracy.py",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [
+        "RC9-A2-IDENTITYENDPOINT"
+      ],
+      "task_id": "IDENTITYENDPOINT: Aggregate expression correlation versus True response versus candidate-centroid discrimination",
+      "disposition": "include",
+      "reason": "Evaluates whether predictions distinguish the true response versus other candidatecentroids; explicitly contrasts strong profile scores with modest discrimination.",
+      "targets": "Test queries; all eligible single-gene candidatecentroids; predictions averaged acrossavailabletestseeds in pinnedcode",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Normalized pairwise centroid rank [0,1], NOT Top1",
+      "direction": "Endpoint-dependent",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Full native target-rank arrays absent; main barplots only",
+      "conclusion_effect": "High PCC need not imply strong identity discrimination; this is a prior contribution.",
+      "actual_read_utc": "2026-10-09T07:06:45.722066+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-A2-IDENTITYENDPOINT"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "IDENTITYENDPOINT: Aggregate expression correlation versus True response versus candidate-centroid discrimination"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A2-FUNCTIONAL",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "Fig5d,e;SF36/37;centroid_reference_scores.py",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [
+        "RC9-A2-FUNCTIONALENDPOINT"
+      ],
+      "task_id": "FUNCTIONALENDPOINT: Exact response ranking versus Coarse CIN/ribosome/mRNA-processing class discrimination",
+      "disposition": "include",
+      "reason": "Coarse class discrimination versus exact-response ranking is an explicit biological endpoint contrast.",
+      "targets": "ReplogleK562 subsets defined by measured CIN or known gene groups",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "CIN/ribosomal class ROC AUC",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Class prototypes computed from test ground-truth profiles including queried targets; outcome-informed retrospective decoder, not prospective phenotype classifier",
+      "numeric_status": "Fig5eCPA.54,GEARS.53,scGPT.56,ftscGPT.73;SF37two further ROCtasks",
+      "conclusion_effect": "Supports retrospective coarse distinctions only; removed from strict independent-target functional prediction inference.",
+      "actual_read_utc": "2026-10-09T07:06:45.722124+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-A2-FUNCTIONALENDPOINT"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "FUNCTIONALENDPOINT: Exact response ranking versus Coarse CIN/ribosome/mRNA-processing class discrimination"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A2-BIOLOGICALCONTEXT",
+      "scope_id": "REFID-A2",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "A2",
+      "source_location": "Fig2;SF7–19",
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_reference_scores.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/Systema_centroid_accuracy.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Observed pathway/cell-cycle differences and selected example predictions contextualize systematic variation; no within-source altered-support/scoring contrast in these panels.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Observed GSEA/AUCell/cell-cycle summaries",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.722184+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-A8-MAINFIG1A",
+      "scope_id": "REFID-A8",
+      "claim_ids": [
+        "CORE_REFERENCE"
+      ],
+      "study_id": "A8",
+      "source_location": "Fig1a;v1Results;Methods",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb"
+      ],
+      "comparison_ids": [
+        "DIR-A8-CONTROL-CORR"
+      ],
+      "task_id": "Scoring-reference independence/shared-control bias",
+      "disposition": "include",
+      "reason": "Shared versus split control references while varying available control count; includes RPE1 attenuation counterexample.",
+      "targets": "3selectedperturbations in3datasets;perturbedmean predictor",
+      "changed_information": "Control reference dependence and number of cells per reference",
+      "metric": "Pearson delta",
+      "direction": "Dataset-dependent",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Curves unavailable as complete native table",
+      "conclusion_effect": "Null correlation inflation can disappear, but true correlation also shrinks; not unbiased recovery.",
+      "actual_read_utc": "2026-10-09T07:06:45.722250+00:00",
+      "c26_location_ids": [
+        "REG-DIR-A8-CONTROL-CORR"
+      ],
+      "c11_comparison_links": [
+        "DIR-A8-CONTROL-CORR"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "Scoring-reference independence/shared-control bias"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A8-MAINFIG1B",
+      "scope_id": "REFID-A8",
+      "claim_ids": [
+        "CORE_REFERENCE"
+      ],
+      "study_id": "A8",
+      "source_location": "Fig1b;v1Results;single-splitnotebook",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb"
+      ],
+      "comparison_ids": [
+        "DIR-A8-CONTROL-CORR"
+      ],
+      "task_id": "Scoring-reference independence/shared-control bias",
+      "disposition": "redundant",
+      "reason": "Existingcontrolcomparison;10datasets×GEARS/mean/null with altered reference sharing.",
+      "targets": "All measured testtargets across10datasets; savedGEARS/mean3seedruns except K562GEARSseed3missing",
+      "changed_information": "Fullpoolshared reference versus halfpoolsplit references; per-vectorcellbudgetdiffers",
+      "metric": "Pearson delta",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Single notebook outputcell has no saved20rowtable; full30methoddatasetarray unavailable",
+      "conclusion_effect": "Model rank and score can change; no universal reduction or equalbudget estimate.",
+      "actual_read_utc": "2026-10-09T07:06:45.722368+00:00",
+      "c26_location_ids": [
+        "REG-DIR-A8-CONTROL-CORR"
+      ],
+      "c11_comparison_links": [
+        "DIR-A8-CONTROL-CORR"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "Scoring-reference independence/shared-control bias"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A8-MULTIFOLD",
+      "scope_id": "REFID-A8",
+      "claim_ids": [
+        "CORE_REFERENCE"
+      ],
+      "study_id": "A8",
+      "source_location": "June13pinnednotebook allcells/20savedrows",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb"
+      ],
+      "comparison_ids": [
+        "RC9-A8-CONTROL-MULTIFOLD"
+      ],
+      "task_id": "Scoring-reference independence/shared-control bias",
+      "disposition": "include",
+      "reason": "Auxiliary code uses shared Pearson versus split cosine plusB100bidirectional controlpartitions.",
+      "targets": "GEARS/mean,10datasets; same targets and savedpredictions",
+      "changed_information": "Reference sharing, per-reference sample size and statistic all change",
+      "metric": "SharedPearson vs splitdelta cosine",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "All20native savedmeans recovered:18lower,2higher; Adamsonmean .703510→.708907;FrangiehControlGEARS .039196→.042139",
+      "conclusion_effect": "Strict pure-reference sensitivity excludes this auxiliary joint-statistic contrast.",
+      "actual_read_utc": "2026-10-09T07:06:45.722483+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-A8-CONTROL-MULTIFOLD"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "Scoring-reference independence/shared-control bias"
+      ]
+    },
+    {
+      "candidate_id": "REFID-A8-DERIVATION",
+      "scope_id": "REFID-A8",
+      "claim_ids": [
+        "CORE_REFERENCE"
+      ],
+      "study_id": "A8",
+      "source_location": "MethodsPropositions1/2",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Analytical fixed-prediction asymptotics, not an independent experimental comparison.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Pearson asymptoticlimits",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Split eliminates sharednoise term under statediid/isotropic/high-dimensionalconditions but attenuatestruecorrelation; universalunbiasedclaim unsupported.",
+      "actual_read_utc": "2026-10-09T07:06:45.722548+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-A8-SUPPLEMENT",
+      "scope_id": "REFID-A8",
+      "claim_ids": [
+        "CORE_REFERENCE"
+      ],
+      "study_id": "A8",
+      "source_location": "ReferencedS1controlcontrol,S2PCA,S3simulation",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "unresolved",
+      "reason": "Supplement source unavailable after documented alternate primary endpoints; do not equate caption mention with full panel reading.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "ControlcontrolPCC;PCA;simulation",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No newly recovered supplementary figures/arrays",
+      "conclusion_effect": "Main-text and notebook scope closure cannot establish supplementary location completeness.",
+      "actual_read_utc": "2026-10-09T07:06:45.722607+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Source-insufficient location retained unresolved",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-SBB-WEIGHTMODELRANK",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Fig2a–d;Fig3a–d;Note1Fig6;Note2Fig7/8",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0675-GENEWEIGHT-MSE",
+        "REV8-OCT0675-GENEWEIGHT-PD",
+        "RC9-OCT0675-GENEWEIGHT-PDS"
+      ],
+      "task_id": "GENEWEIGHT: Unweighted calibrated scores versus DEG-weighted calibrated scores",
+      "disposition": "include",
+      "reason": "Reweights fixedmodel errors; full score and model-rank comparisons across7screens.",
+      "targets": "SevenSBBscreens; validcalibrationtargets may differ by metric",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "CalibratedMSE/PearsonDelta/PDS andmodelrank",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Outcome-derived evaluationweights known; calibration excludes targets with nonseparating bounds; matched-targetsubset not recoverable",
+      "numeric_status": "PRESAGEHepG2MSE .00→.81,PearsonDelta .09→.76 onlysource-selectedexactexample;0duplicate1negative,lowerbetter",
+      "conclusion_effect": "Endpoint construction changes ranking/interpretation, but selected calibrated medians cannot establish a fixed-target effect size.",
+      "actual_read_utc": "2026-10-09T07:06:45.722676+00:00",
+      "c26_location_ids": [
+        "REG-REV8-OCT0675-GENEWEIGHT-MSE"
+      ],
+      "c11_comparison_links": [
+        "REV8-OCT0675-GENEWEIGHT-MSE",
+        "REV8-OCT0675-GENEWEIGHT-PD",
+        "RC9-OCT0675-GENEWEIGHT-PDS"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "GENEWEIGHT: Unweighted calibrated scores versus DEG-weighted calibrated scores"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-CALIBRATION",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Fig3c–e;MethodsG;Notes1/4",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "RC9-OCT0675-CALIBRATION"
+      ],
+      "task_id": "CALIBRATION: Raw scores on all defined targets versus Per-target lower/upper-bound calibrated scores; invalid bounds omitted",
+      "disposition": "include",
+      "reason": "Raw versus perturbation-wise bounded calibration changes scaling and aggregate target eligibility.",
+      "targets": "Sameunderlying7screens, metric-specific validboundtargets",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Rawvs calibratedscores;effect-size associations",
+      "direction": "Unclear",
+      "critical_exposure_issue": "Invalidbounds excluded; denominators unknown. Clippingat0 andperturbation-specific scaling change aggregate rankings",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Per-target scale relative to technicalduplicates clarifies conditionalheadroom; it is not an experimental biologicalceiling.",
+      "actual_read_utc": "2026-10-09T07:06:45.722841+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-OCT0675-CALIBRATION"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "CALIBRATION: Raw scores on all defined targets versus Per-target lower/upper-bound calibrated scores; invalid bounds omitted"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-BDS",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Fig4a;MethodsD/E",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0675-OBSERVEDDISCRIM-BDS"
+      ],
+      "task_id": "OBSERVEDDISCRIM: Unweighted distance on fixed technical split profiles versus DEG-weighted distance on same profiles/candidates",
+      "disposition": "include",
+      "reason": "Observedtechnicalduplicate versusnegativebaseline distinguishability underweighted/unweighteddistances.",
+      "targets": "SevenSBBscreens technicalhalfsplits",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "BDS",
+      "direction": "Higher",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "MSEBDSK562/HepG2 .275,Frangieh .004;weightedMSErange .84–1;unmatchedindividualweightedcells missing",
+      "conclusion_effect": "Measurement discrimination depends onmetric;BDSnotidentityTop1.",
+      "actual_read_utc": "2026-10-09T07:06:45.722910+00:00",
+      "c26_location_ids": [
+        "REG-REV8-OCT0675-OBSERVEDDISCRIM-BDS"
+      ],
+      "c11_comparison_links": [
+        "REV8-OCT0675-OBSERVEDDISCRIM-BDS"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "OBSERVEDDISCRIM: Unweighted distance on fixed technical split profiles versus DEG-weighted distance on same profiles/candidates"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-PDS",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Fig4b;MethodsC/D;Note6",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0675-OBSERVEDDISCRIM-PDS"
+      ],
+      "task_id": "OBSERVEDDISCRIM: Unweighted distance on fixed technical split profiles versus DEG-weighted distance on same profiles/candidates",
+      "disposition": "include",
+      "reason": "Observed split-query/referenceretrieval with differentdistances/weights.",
+      "targets": "SevenSBBscreens;2combofolds/5singlefolds",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "PDS rescaled pairwiserank[-1,1]",
+      "direction": "Higher",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "PearsonDelta PDSK562.919,HepG2.841,Frangieh.501; fullweightedpairedgrid missing",
+      "conclusion_effect": "Observedresponse distinguishability ismetricconditional andtechnical; highrankdoesnotassertTop1identity.",
+      "actual_read_utc": "2026-10-09T07:06:45.723029+00:00",
+      "c26_location_ids": [
+        "REG-REV8-OCT0675-OBSERVEDDISCRIM-BDS"
+      ],
+      "c11_comparison_links": [
+        "REV8-OCT0675-OBSERVEDDISCRIM-PDS"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "OBSERVEDDISCRIM: Unweighted distance on fixed technical split profiles versus DEG-weighted distance on same profiles/candidates"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-CELLSGENES",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Fig4c;Note7Fig10c",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "RC9-OCT0675-CELLSGENES"
+      ],
+      "task_id": "CELLSGENES: Smaller observed cell bags / larger gene panels versus Larger bags and alternative gene counts",
+      "disposition": "include",
+      "reason": "Cell bag size andgene count changeobservedmatching; samepool notnewexperiments.",
+      "targets": "Wessels andFrangieh;50Frangiehperturbations,3trials forFig10c",
+      "changed_information": "Cellsperquery/reference andgene panel",
+      "metric": "TechnicalPDS",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Morecells mitigatesWesselsnoise,Frangieh unweighted dilutionpersists; weightedvariantsremainstrong. No universally adequatecellbudget.",
+      "actual_read_utc": "2026-10-09T07:06:45.723142+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-OCT0675-CELLSGENES"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "CELLSGENES: Smaller observed cell bags / larger gene panels versus Larger bags and alternative gene counts"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-FILTERSTRATEGY",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Fig4e/f;Fig5a/b",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "RC9-OCT0675-FILTERSTRATEGY"
+      ],
+      "task_id": "FILTERSTRATEGY: Global HVG/DEG/PDS rankings, varying topN versus Perturbation-specific DEG/PDS panels and continuous weights",
+      "disposition": "include",
+      "reason": "GlobalHVG/globalDEG/globalPDS versus perturbation-specificDEG/PDS; topN versuscontinuousweights.",
+      "targets": "Fixedobservedperturbations; target-specific outcomederivedpanels",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "PDS/effectivegene count",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Gene ranking uses evaluatedresponse; retrospective metricdiagnostic, not target-blind gene panelchoice",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Whichgenes are scored matters; global-versus-target-specific ranking isnotprospective featureselection.",
+      "actual_read_utc": "2026-10-09T07:06:45.723202+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-OCT0675-FILTERSTRATEGY"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "FILTERSTRATEGY: Global HVG/DEG/PDS rankings, varying topN versus Perturbation-specific DEG/PDS panels and continuous weights"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-VISUALIZATION",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Fig4d/g",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Weighted pairwise distance/UMAP visualization reiterates metricgeometry; not a separate modelperformance endpoint.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Distancequantilerank/UMAP",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Contextual evidence; cannot count additional independentcomparisons fromsame distances.",
+      "actual_read_utc": "2026-10-09T07:06:45.723260+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-SBB-PERMUTATION",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Note5;Note7Fig9a–d",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "REV8-OCT0675-OBSERVEDDISCRIM-BDS",
+        "REV8-OCT0675-OBSERVEDDISCRIM-PDS",
+        "RC9-OCT0675-FILTERSTRATEGY"
+      ],
+      "task_id": "OBSERVEDDISCRIM: Unweighted distance on fixed technical split profiles versus DEG-weighted distance on same profiles/candidates; FILTERSTRATEGY: Global HVG/DEG/PDS rankings, varying topN versus Perturbation-specific DEG/PDS panels and continuous weights",
+      "disposition": "redundant",
+      "reason": "Significance presentations reuse the same weighted/filtering observed-discrimination comparisons. Testing limitations and exact selected fractions retained in candidate ledger; no independent duplicated task.",
+      "targets": "Up to500perturbations per7datasets;999permutations",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "FractionBHq<.05;meanadjustedp±SD",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Weights learnedfromfulltestdata heldfixedduringlabelpermutations; exchangeability conditionalonselectedweights not established",
+      "numeric_status": "Weighted/filteredPDSsignificance≥.92;allunweightedFrangieh.00;AdamsonweightedBDS.85–.96",
+      "conclusion_effect": "Do not convert these outcome-adaptive pvalues into guaranteed calibratedFDR or definitive biologicalsignal.",
+      "actual_read_utc": "2026-10-09T07:06:45.723321+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "REV8-OCT0675-OBSERVEDDISCRIM-BDS",
+        "REV8-OCT0675-OBSERVEDDISCRIM-PDS",
+        "RC9-OCT0675-FILTERSTRATEGY"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "OBSERVEDDISCRIM: Unweighted distance on fixed technical split profiles versus DEG-weighted distance on same profiles/candidates",
+        "FILTERSTRATEGY: Global HVG/DEG/PDS rankings, varying topN versus Perturbation-specific DEG/PDS panels and continuous weights"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-REFERENCES",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Note7Fig9b/d;paragraph183",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "RC9-OCT0675-OBSERVEDREFERENCES"
+      ],
+      "task_id": "OBSERVEDREFERENCES: Uncentered response vectors or control-centered vectors versus Perturbation-centroid-centered vectors",
+      "disposition": "include",
+      "reason": "No centering versus control versusperturbation-centroid centering forobservedmatching.",
+      "targets": "Same7screens;metricadaptive tests as described",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "PDS/BDS significancefractions",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Significance fraction depends ondataset/cellbudget andtestingprocedure; not modelpredictivePCC",
+      "numeric_status": "NadigPDSplain.80,DeltaPert.75,DeltaCtrl.63;K562 .88,.86,.72;Wesselsplain.90,DeltaPert.98;WesselsBDSDeltaCtrl.94→DeltaPert1.00",
+      "conclusion_effect": "Directcounterexample to universal superiority ofdelta centering;retain eveninrestricted synthesis asconditionalopposition.",
+      "actual_read_utc": "2026-10-09T07:06:45.723381+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-OCT0675-OBSERVEDREFERENCES"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "OBSERVEDREFERENCES: Uncentered response vectors or control-centered vectors versus Perturbation-centroid-centered vectors"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-WEIGHTREFERENCE",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Note7Fig9;paragraph184–185",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "RC9-OCT0675-WEIGHTREFERENCE"
+      ],
+      "task_id": "WEIGHTREFERENCE: Weights from comparison to real control versus Weights from comparison to synthetic perturbed mean",
+      "disposition": "include",
+      "reason": "DEGweights againstsyntheticperturbedmean versusrealcontrol.",
+      "targets": "Same7screens andweightschemes",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "PDS/BDS significance",
+      "direction": "Qualitatively similar",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Completepairedcellsunavailable",
+      "conclusion_effect": "No major sensitivity difference reported; practicalreferencechoices alterbiologicalmeaning.",
+      "actual_read_utc": "2026-10-09T07:06:45.723446+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-OCT0675-WEIGHTREFERENCE"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "WEIGHTREFERENCE: Weights from comparison to real control versus Weights from comparison to synthetic perturbed mean"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-DISTRIBUTIONAL",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Note7Fig10a–d",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "RC9-OCT0675-DISTRIBUTIONAL"
+      ],
+      "task_id": "DISTRIBUTIONAL: Matched gene-filtered mean-MSE / per-gene MAE versus Global energy / per-gene energy or Wasserstein distance",
+      "disposition": "include",
+      "reason": "Matchedfiltered100gene mean-MSE versusenergy distance;pergeneMAE versusenergy/Wasserstein.",
+      "targets": "SevenSBBscreens;Frangiehcell-budget sweep",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "PDS andsignificancefraction",
+      "direction": "Native full matrix unavailable; global contrasts qualitatively similar, gene-wise distances modestly favor distributional metrics; not an opposing-direction vote",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No fullnativearrays;source saysglobalnearlyindistinguishable,pergene distributionaldistances slightlyhigher",
+      "conclusion_effect": "Preservingcell distributions doesnotuniformlyimproveglobal discrimination; effectofweighting larger inthissuite.",
+      "actual_read_utc": "2026-10-09T07:06:45.723509+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-OCT0675-DISTRIBUTIONAL"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "DISTRIBUTIONAL: Matched gene-filtered mean-MSE / per-gene MAE versus Global energy / per-gene energy or Wasserstein distance"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-TRAINWEIGHTS",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Note8Fig11 vsFig2",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "RC9-OCT0675-WEIGHTTRAINING"
+      ],
+      "task_id": "WEIGHTTRAINING: DE weights from evaluated outcomes against synthetic/control references versus Training-only DE weights versus all other cells, following cited Miller protocol",
+      "disposition": "include",
+      "reason": "Training-only versusall-data DEGweight construction compared bymodelrank.",
+      "targets": "Same7screens/modelpredictions",
+      "changed_information": "Evaluation DEG-weight construction changes to training-only versus all other cells following Miller protocol; both training restriction and reference recipe differ",
+      "metric": "Modelrank underweightedmetrics",
+      "direction": "Unclear",
+      "critical_exposure_issue": "Evaluation-only weight construction, not model retraining or added experimental support; exact ranking grid unavailable",
+      "numeric_status": "Captionidentifiescontrast; no direction/numericgridread",
+      "conclusion_effect": "Relevant source-defined sensitivity exists but remains numerically undetermined.",
+      "actual_read_utc": "2026-10-09T07:06:45.723568+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-OCT0675-WEIGHTTRAINING"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "WEIGHTTRAINING: DE weights from evaluated outcomes against synthetic/control references versus Training-only DE weights versus all other cells, following cited Miller protocol"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-SCGPTGENECOVERAGE",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "MethodsK",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [
+        "RC9-OCT0675-GENECOVERAGE"
+      ],
+      "task_id": "GENECOVERAGE: Evaluate only scGPT-output genes versus Impute missing genes with dataset mean and score whole panel",
+      "disposition": "include",
+      "reason": "Restrictinggeneevaluation toscGPToutputs versus imputingmissinggenes withdatasetmean andscoringfullpanel.",
+      "targets": "Samepredictions butgene coverage/imputationjointlychanged",
+      "changed_information": "Gene set andpredictions formissing genes change",
+      "metric": "WMSE/modelrank",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Qualitativeclaimonly; no fixedpairedgrid",
+      "conclusion_effect": "Cannot attribute discrepancy toalgorithmabilityalone; targetgenecoverage matters.",
+      "actual_read_utc": "2026-10-09T07:06:45.723626+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-OCT0675-GENECOVERAGE"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "GENECOVERAGE: Evaluate only scGPT-output genes versus Impute missing genes with dataset mean and score whole panel"
+      ]
+    },
+    {
+      "candidate_id": "REFID-SBB-BASELINES",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Fig2/3;MethodsB",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Linear/epistasis/targetscaling comparisons are method/baseline contrasts, not additional measurement/scoring contrasts beyond above. Oracles explicitlyuseheldouttruth.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Modelperformance andoraclegaps",
+      "direction": "Unclear",
+      "critical_exposure_issue": "Specific epistasis/target-scaling oracles useheldoutresponse",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Retainascontextandbaselinechoice,not independentforecast evidence.",
+      "actual_read_utc": "2026-10-09T07:06:45.723685+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-SBB-MATHEMATICS",
+      "scope_id": "REFID-SBB",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "study_id": "OCT0675",
+      "source_location": "Notes3/4/6",
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Distanceconcentration,calibratedMSE/R2equivalence andPDS/AUROCidentity areanalytical context.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Mathematicalidentities",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "PDS=2AUROC−1forpairwisedistances;no independentexperimentalunit.",
+      "actual_read_utc": "2026-10-09T07:06:45.723745+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-C05-MODELENDPOINT",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "MainTable1/Results4.1;AppC2",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [
+        "RC9-C05-BIOLOGICALENDPOINT"
+      ],
+      "task_id": "BIOLOGICALENDPOINT: Aggregate expression correlation versus Biological gene-response and discrimination endpoints",
+      "disposition": "include",
+      "reason": "Sourceexplicitly identifies differentleadingmodels byendpoint.",
+      "targets": "OpenProblemsDonor1×3targetcelltypes;143activedrugs",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "PearsonDelta/DESpearman/DEdirection/DErecall/discrimination/PearsonEdistance",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "TabICLPearson.570/discrimination.795;TabPFNDESpearman.682;CatBoostDErecall.751;STACKdirection.491/EdistancePearson.679",
+      "conclusion_effect": "Task-suitable model depends onbiologicalendpoint; numbersnotcommensurate orall-model paired effectgrid.",
+      "actual_read_utc": "2026-10-09T07:06:45.723810+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-C05-BIOLOGICALENDPOINT"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "BIOLOGICALENDPOINT: Aggregate expression correlation versus Biological gene-response and discrimination endpoints"
+      ]
+    },
+    {
+      "candidate_id": "REFID-C05-COVERAGE",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "Fig8/AppD2",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [
+        "DIR-C05-COVERAGE-RMSE",
+        "DIR-C05-COVERAGE-COS",
+        "DIR-C05-COVERAGE-AUROC",
+        "DIR-C05-COVERAGE-RECALL",
+        "RC9-C05-COVERAGE-RMSE20UNION",
+        "RC9-C05-COVERAGE-COS20UNION",
+        "RC9-C05-COVERAGE-RMSE200",
+        "RC9-C05-COVERAGE-COS200",
+        "RC9-C05-COVERAGE-RMSE200UNION",
+        "RC9-C05-COVERAGE-COS200UNION",
+        "RC9-C05-COVERAGE-GEOMRECALL",
+        "RC9-C05-COVERAGE-GEOMAUROC"
+      ],
+      "task_id": "Training-support coverage",
+      "disposition": "redundant",
+      "reason": "Alreadyextractedsupportfamily; allreportedendpoints inventoriedratherthan selectingcosine.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "25/50/75/100trainingcoverage;sharedtesttargets",
+      "metric": "See current linkedmetricblocks",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "All12nativeendpointcolumns availableforsupportset arms;otherfamiliesreport-specificgrid missing",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.723916+00:00",
+      "c26_location_ids": [
+        "REG-DIR-C05-COVERAGE-RMSE",
+        "CORECHECK-C05-01"
+      ],
+      "c11_comparison_links": [
+        "DIR-C05-COVERAGE-RMSE",
+        "DIR-C05-COVERAGE-COS",
+        "DIR-C05-COVERAGE-AUROC",
+        "DIR-C05-COVERAGE-RECALL",
+        "RC9-C05-COVERAGE-RMSE20UNION",
+        "RC9-C05-COVERAGE-COS20UNION",
+        "RC9-C05-COVERAGE-RMSE200",
+        "RC9-C05-COVERAGE-COS200",
+        "RC9-C05-COVERAGE-RMSE200UNION",
+        "RC9-C05-COVERAGE-COS200UNION",
+        "RC9-C05-COVERAGE-GEOMRECALL",
+        "RC9-C05-COVERAGE-GEOMAUROC"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "Training-support coverage"
+      ]
+    },
+    {
+      "candidate_id": "REFID-C05-REFERENCEINPUT",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "Fig6/7;AppD4",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [
+        "REV8-C05-REFERENCEEXPRESSION-RMSE",
+        "REV8-C05-REFERENCEEXPRESSION-COS",
+        "REV8-C05-REFERENCEEXPRESSION-AUROC",
+        "REV8-C05-REFERENCEEXPRESSION-RECALL"
+      ],
+      "task_id": "REFERENCEEXPRESSION: Auxiliary multimodal embeddings only versus Add cross-cell-line measured Perturb-seq pseudobulk reference features",
+      "disposition": "redundant",
+      "reason": "Alreadyextractedsupportfamily; allreportedendpoints inventoriedratherthan selectingcosine.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Relatedcell-line experimentalreferencesvsauxiliaryfeatures only",
+      "metric": "See current linkedmetricblocks",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Relevant reportmeans/plots retained",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.724197+00:00",
+      "c26_location_ids": [
+        "REG-REV8-C05-REFERENCEEXPRESSION-RMSE",
+        "CORECHECK-C05-02"
+      ],
+      "c11_comparison_links": [
+        "REV8-C05-REFERENCEEXPRESSION-RMSE",
+        "REV8-C05-REFERENCEEXPRESSION-COS",
+        "REV8-C05-REFERENCEEXPRESSION-AUROC",
+        "REV8-C05-REFERENCEEXPRESSION-RECALL"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "REFERENCEEXPRESSION: Auxiliary multimodal embeddings only versus Add cross-cell-line measured Perturb-seq pseudobulk reference features"
+      ]
+    },
+    {
+      "candidate_id": "REFID-C05-AUXMODALITY",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "Fig11",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [
+        "REV8-C05-AUXILIARYMODALITY-RMSE"
+      ],
+      "task_id": "AUXILIARYMODALITY: Cross-cell-line expression plus all six auxiliary modalities versus Leave out one auxiliary modality at a time",
+      "disposition": "redundant",
+      "reason": "Alreadyextractedsupportfamily; allreportedendpoints inventoriedratherthan selectingcosine.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Leaveoneauxiliarymodalityout",
+      "metric": "See current linkedmetricblocks",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Relevant reportmeans/plots retained",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.724473+00:00",
+      "c26_location_ids": [
+        "REG-REV8-C05-AUXILIARYMODALITY-RMSE",
+        "CORECHECK-C05-03"
+      ],
+      "c11_comparison_links": [
+        "REV8-C05-AUXILIARYMODALITY-RMSE"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "AUXILIARYMODALITY: Cross-cell-line expression plus all six auxiliary modalities versus Leave out one auxiliary modality at a time"
+      ]
+    },
+    {
+      "candidate_id": "REFID-C05-CONTEXT",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "Fig5/AppD3",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [
+        "REV8-C05-CONTEXTCELLS-DPC",
+        "REV8-C05-CONTEXTCELLS-DESP",
+        "REV8-C05-CONTEXTCELLS-DIR",
+        "REV8-C05-CONTEXTCELLS-DE_REC",
+        "REV8-C05-CONTEXTCELLS-PDS",
+        "REV8-C05-CONTEXTCELLS-ED"
+      ],
+      "task_id": "CONTEXTCELLS: 100% source T cells versus 10%,25%,50%,75% of source T cells",
+      "disposition": "redundant",
+      "reason": "Alreadyextractedsupportfamily; allreportedendpoints inventoriedratherthan selectingcosine.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "10/25/50/75/100sourcecellfractions",
+      "metric": "See current linkedmetricblocks",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Relevant reportmeans/plots retained",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.724630+00:00",
+      "c26_location_ids": [
+        "REG-REV8-C05-CONTEXTCELLS-DPC",
+        "CORECHECK-C05-04"
+      ],
+      "c11_comparison_links": [
+        "REV8-C05-CONTEXTCELLS-DPC",
+        "REV8-C05-CONTEXTCELLS-DESP",
+        "REV8-C05-CONTEXTCELLS-DIR",
+        "REV8-C05-CONTEXTCELLS-DE_REC",
+        "REV8-C05-CONTEXTCELLS-PDS",
+        "REV8-C05-CONTEXTCELLS-ED"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "CONTEXTCELLS: 100% source T cells versus 10%,25%,50%,75% of source T cells"
+      ]
+    },
+    {
+      "candidate_id": "REFID-C05-SUPPORTCOMPOSITION",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "Fig12/Table11/AppG1",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [
+        "REV8-C05-SUPPORTCOMPOSITION-RMSE",
+        "REV8-C05-SUPPORTCOMPOSITION-COS",
+        "REV8-C05-SUPPORTCOMPOSITION-AUROC",
+        "REV8-C05-SUPPORTCOMPOSITION-RECALL",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMRECALL",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMAUROC"
+      ],
+      "task_id": "SUPPORTCOMPOSITION: Random subset of25%,50%,75% training perturbations versus Equal-sized FPS subset of same measured training pool",
+      "disposition": "redundant",
+      "reason": "Alreadyextractedsupportfamily; allreportedendpoints inventoriedratherthan selectingcosine.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "MatchedbudgetFPSvsrandom",
+      "metric": "See current linkedmetricblocks",
+      "direction": "Mixed",
+      "critical_exposure_issue": "FPS uses alreadyobservedcandidate responsevectors; no unseenmeasurement selection claim",
+      "numeric_status": "All12nativeendpointcolumns availableforsupportset arms;otherfamiliesreport-specificgrid missing",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.725008+00:00",
+      "c26_location_ids": [
+        "REG-REV8-C05-SUPPORTCOMPOSITION-RMSE",
+        "CORECHECK-C05-05"
+      ],
+      "c11_comparison_links": [
+        "REV8-C05-SUPPORTCOMPOSITION-RMSE",
+        "REV8-C05-SUPPORTCOMPOSITION-COS",
+        "REV8-C05-SUPPORTCOMPOSITION-AUROC",
+        "REV8-C05-SUPPORTCOMPOSITION-RECALL",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMRECALL",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMAUROC"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "SUPPORTCOMPOSITION: Random subset of25%,50%,75% training perturbations versus Equal-sized FPS subset of same measured training pool"
+      ]
+    },
+    {
+      "candidate_id": "REFID-C05-EXTRAENDPOINTS",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "Pinnedauthor supportset_ablation_raw.csv,12metriccolumns",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [
+        "RC9-C05-COVERAGE-RMSE20UNION",
+        "RC9-C05-COVERAGE-COS20UNION",
+        "RC9-C05-COVERAGE-RMSE200",
+        "RC9-C05-COVERAGE-COS200",
+        "RC9-C05-COVERAGE-RMSE200UNION",
+        "RC9-C05-COVERAGE-COS200UNION",
+        "RC9-C05-COVERAGE-GEOMRECALL",
+        "RC9-C05-COVERAGE-GEOMAUROC",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMRECALL",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMAUROC"
+      ],
+      "task_id": "Training-support coverage; SUPPORTCOMPOSITION: Random subset of25%,50%,75% training perturbations versus Equal-sized FPS subset of same measured training pool",
+      "disposition": "include",
+      "reason": "Eight furthernative metrics in samecoverage/composition task families; no additional independenttask.",
+      "targets": "230savedfoldrows=46conditions×5folds;3datasets2models forreducedsupports,5datasetsfullbaseline",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "relMSE/cosine top20unionDE/top200DE/top200unionDE;geometrickNN AUROC/Recall",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Complete2760numericcells;all12endpoints preserved in C05_complete_native_endpoint_blocks.csv",
+      "conclusion_effect": "Fourheadline endpoints do notexhaust reportedmetrics; allpairednativeblocks exported for integration.",
+      "actual_read_utc": "2026-10-09T07:06:45.725250+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-C05-COVERAGE-RMSE20UNION",
+        "RC9-C05-COVERAGE-COS20UNION",
+        "RC9-C05-COVERAGE-RMSE200",
+        "RC9-C05-COVERAGE-COS200",
+        "RC9-C05-COVERAGE-RMSE200UNION",
+        "RC9-C05-COVERAGE-COS200UNION",
+        "RC9-C05-COVERAGE-GEOMRECALL",
+        "RC9-C05-COVERAGE-GEOMAUROC",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMRECALL",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMAUROC"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "Training-support coverage",
+        "SUPPORTCOMPOSITION: Random subset of25%,50%,75% training perturbations versus Equal-sized FPS subset of same measured training pool"
+      ],
+      "DE_ranking_source_qualification": "The top-k panels are source-defined observed DE-gene lists, not significance-filtered gene sets. At pinned commit 3e04fcfd064f2483539bdea3fae4401d680662e8, TabICL calls compute_or_load_presage_degs (tabicl_multiview.py lines 2771-2782): this loads an existing merged DE cache first (presage_degs.py lines 23-28), otherwise ranks Wilcoxon scores with rankby_abs=True (lines 50-68). A separate pseudobulk helper ranks absolute log-expression shifts (lines 76-89 and 132-157). The actual run-specific merged caches were not recovered, so an absolute-expression-change ranking for every released run is not verified."
+    },
+    {
+      "candidate_id": "REFID-C05-DEGENEPANEL",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "SamepinnedCSV;AppC1",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Native CSV contains parallel gene-panel variants, but no separately declared all20→200 or observed→union inferential question was located in the report. Preserve all endpoint columns within existing support comparisons; do not turn every parallel column into another task.",
+      "targets": "Same46runconditions;per-targetgene panels",
+      "changed_information": "Per-target top20/top200 observed DEG panels versus their union across evaluated test targets; not observed/predicted DEG unions",
+      "metric": "relMSE/cosine",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Completepairednativefoldvalues available;differencesnotglobalexpressionbenefits",
+      "conclusion_effect": "Endpointpaneltradeoffs cannot be treated as moremeasurements improving prediction.",
+      "actual_read_utc": "2026-10-09T07:06:45.725309+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": [],
+      "DE_ranking_source_qualification": "The top-k panels are source-defined observed DE-gene lists, not significance-filtered gene sets. At pinned commit 3e04fcfd064f2483539bdea3fae4401d680662e8, TabICL calls compute_or_load_presage_degs (tabicl_multiview.py lines 2771-2782): this loads an existing merged DE cache first (presage_degs.py lines 23-28), otherwise ranks Wilcoxon scores with rankby_abs=True (lines 50-68). A separate pseudobulk helper ranks absolute log-expression shifts (lines 76-89 and 132-157). The actual run-specific merged caches were not recovered, so an absolute-expression-change ranking for every released run is not verified."
+    },
+    {
+      "candidate_id": "REFID-C05-GEOMETRY",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "AppG2/Fig9;AppF/Fig10;Table10",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "PCA/NMF/ICA/rank andOT-vsNN alter method/representation on sameinput information. Not independentmeasuredsupport contrast.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Cosine/relMSE/othercellmetrics",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "NMFmean cosinegain+.117 butrelMSEdoesnottrack;source explicitlyunresolved scale/signissue",
+      "conclusion_effect": "Methodchoice can trade off endpoints; no new measurement-acquisition conclusion.",
+      "actual_read_utc": "2026-10-09T07:06:45.725370+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-C05-BOOTSTRAP",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "AppB10/Table6;A2",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Oracle resampling versus learned algorithms is a positive-control/method baseline contrast, not a changed support or scoring design. Preserve technical-ceiling caveat as contextual evidence; do not count a new task.",
+      "targets": "5cellline datasets;CD4pooledone-rowtarget excludedfrombootstrap",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "relMSE/cosine",
+      "direction": "Unclear",
+      "critical_exposure_issue": "Oracle resamplesheldouttargetcells; CD4woulddegeneratetoexacttruth, not biologicalupperbound",
+      "numeric_status": "BootstraprelMSE .007–.017 vs learned .38–.73;cosine .97–.99vs.22–.58;unmatchedrange endpoints",
+      "conclusion_effect": "Showswhy technicalself-reconstruction and forecast must be distinguished;nottrainingdata gain.",
+      "actual_read_utc": "2026-10-09T07:06:45.725433+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-C05-ZEBRAFISH",
+      "scope_id": "REFID-C05",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "C05",
+      "source_location": "Results4.3/AppA3/Fig3/4/Table5",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_metrics_utils.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluation_suite.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_paper_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_evaluator.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_train.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+        "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_commit.json"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Celltypecomposition endpoint liesoutside coreexpression/reference/discrimination scope; no sourceclaimabsence.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Spearman/R2",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Controlphenotypeembeddings includealltimepoints despite nominaltimepointholdout; not usedinthisstrictsynthesis",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Condition/contrast retained without a cross-metric pooled effect.",
+      "actual_read_utc": "2026-10-09T07:06:45.725500+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-LIB-N9-REFBIAS",
+      "scope_id": "REFID-LIB-N9",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "N9",
+      "source_location": "Fig2D/E;AppA",
+      "source_paths": [
+        "evidence/review_sources/N9/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png"
+      ],
+      "comparison_ids": [
+        "REV8-N9-REFBIAS-pearson"
+      ],
+      "task_id": "REFBIAS: Reference interpolated to perturbed population mean (beta0) versus Reference shifted toward actual control mean(beta1) through double displacement(beta2), steps.1",
+      "disposition": "redundant",
+      "reason": "Existingfamily; fullrelevant source-rangeread andconditionsretained.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Constructedcontrolinterpolation β0→2 withfixedmeanpredictor",
+      "metric": "PCC/MSE/weightedMSE/R2/weightedR2",
+      "direction": "Mixed",
+      "critical_exposure_issue": "All-data mean includes target for constructedreferencecases; Fig3top25DEGtruth-imputedprediction isanoracle",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Reference andweighting effects areconditional diagnostic mechanisms, not independentunseen-targetprediction gains.",
+      "actual_read_utc": "2026-10-09T07:06:45.725579+00:00",
+      "c26_location_ids": [
+        "REG-REV8-N9-REFBIAS-pearson"
+      ],
+      "c11_comparison_links": [
+        "REV8-N9-REFBIAS-pearson"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "REFBIAS: Reference interpolated to perturbed population mean (beta0) versus Reference shifted toward actual control mean(beta1) through double displacement(beta2), steps.1"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-N9-CONTROLN",
+      "scope_id": "REFID-LIB-N9",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "N9",
+      "source_location": "AppC;Fig5H/I;Table3",
+      "source_paths": [
+        "evidence/review_sources/N9/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png"
+      ],
+      "comparison_ids": [
+        "REV8-N9-CONTROLN-pearson"
+      ],
+      "task_id": "CONTROLN: Control population subsampled to1cell versus Control population increased through8192cells in powersof2",
+      "disposition": "redundant",
+      "reason": "Existingfamily; fullrelevant source-rangeread andconditionsretained.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Control-cellnumber1→8192",
+      "metric": "PCC/MSE/weightedMSE/R2/weightedR2",
+      "direction": "Mixed",
+      "critical_exposure_issue": "All-data mean includes target for constructedreferencecases; Fig3top25DEGtruth-imputedprediction isanoracle",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Reference andweighting effects areconditional diagnostic mechanisms, not independentunseen-targetprediction gains.",
+      "actual_read_utc": "2026-10-09T07:06:45.725727+00:00",
+      "c26_location_ids": [
+        "REG-REV8-N9-CONTROLN-pearson"
+      ],
+      "c11_comparison_links": [
+        "REV8-N9-CONTROLN-pearson"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "CONTROLN: Control population subsampled to1cell versus Control population increased through8192cells in powersof2"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-N9-PERTURBN",
+      "scope_id": "REFID-LIB-N9",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "N9",
+      "source_location": "AppD;Fig5L/M;Table3",
+      "source_paths": [
+        "evidence/review_sources/N9/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png"
+      ],
+      "comparison_ids": [
+        "REV8-N9-PERTURBN-pearson"
+      ],
+      "task_id": "PERTURBN: Few perturbations in mean-reference pool versus More perturbations up to175Norman/1334Replogle",
+      "disposition": "redundant",
+      "reason": "Existingfamily; fullrelevant source-rangeread andconditionsretained.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Referenceandtargetpoolperturbationcount1→175/1334",
+      "metric": "PCC/MSE/weightedMSE/R2/weightedR2",
+      "direction": "Mixed",
+      "critical_exposure_issue": "All-data mean includes target for constructedreferencecases; Fig3top25DEGtruth-imputedprediction isanoracle",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Reference andweighting effects areconditional diagnostic mechanisms, not independentunseen-targetprediction gains.",
+      "actual_read_utc": "2026-10-09T07:06:45.725877+00:00",
+      "c26_location_ids": [
+        "REG-REV8-N9-PERTURBN-pearson"
+      ],
+      "c11_comparison_links": [
+        "REV8-N9-PERTURBN-pearson"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "PERTURBN: Few perturbations in mean-reference pool versus More perturbations up to175Norman/1334Replogle"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-N9-WEIGHT",
+      "scope_id": "REFID-LIB-N9",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "N9",
+      "source_location": "Fig3/6;Methods3.3/3.4",
+      "source_paths": [
+        "evidence/review_sources/N9/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png"
+      ],
+      "comparison_ids": [
+        "REV8-N9-WEIGHT-rank"
+      ],
+      "task_id": "WEIGHT: Unweighted MSE and unweighted mean-referenced R2(delta) versus DEG-vs-rest weighted WMSE and weighted R2(delta)",
+      "disposition": "redundant",
+      "reason": "Existingfamily; fullrelevant source-rangeread andconditionsretained.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Weightedversusunweighted retrospectiveerrors andrank",
+      "metric": "PCC/MSE/weightedMSE/R2/weightedR2",
+      "direction": "Mixed",
+      "critical_exposure_issue": "All-data mean includes target for constructedreferencecases; Fig3top25DEGtruth-imputedprediction isanoracle",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Reference andweighting effects areconditional diagnostic mechanisms, not independentunseen-targetprediction gains.",
+      "actual_read_utc": "2026-10-09T07:06:45.726013+00:00",
+      "c26_location_ids": [
+        "REG-REV8-N9-WEIGHT-rank"
+      ],
+      "c11_comparison_links": [
+        "REV8-N9-WEIGHT-rank"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "WEIGHT: Unweighted MSE and unweighted mean-referenced R2(delta) versus DEG-vs-rest weighted WMSE and weighted R2(delta)"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-N9-GENESANDCELLS",
+      "scope_id": "REFID-LIB-N9",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "N9",
+      "source_location": "AppA;Table1/3;Methods3.2",
+      "source_paths": [
+        "evidence/review_sources/N9/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png"
+      ],
+      "comparison_ids": [
+        "RC9-N9-TECHNICALSAMPLING"
+      ],
+      "task_id": "TECHNICALSAMPLING: Low values across source-defined experimental subsampling grids versus Higher values in same grids; target/cell/gene composition can change",
+      "disposition": "include",
+      "reason": "All real-data experiments varyinggenecount,perturbedcellcount,librarysizedeciles,DEGstrength/targetsubset are explicitly inventoried.",
+      "targets": "Norman175 andReplogle1334perturbations;8192HVGs;256/64cellcaps",
+      "changed_information": "Gene count, perturbed-cell count, observed DEG extent/strength quantiles and library-size deciles alter cell/gene/target subsets",
+      "metric": "PCC/MSE associationwithparameter",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Table3cellcountPCC r=.39/.27;MSEr=−.74/−.85;genecountPCCr=.36/.10,MSEr=.21/.17;notpairedarmeffect sizes; effect-strength gene deciles are defined in Appendix A but no complete numeric arm array was recovered",
+      "conclusion_effect": "Technicalsampling/reference changescanchangeapparentperformance;recoveredcorrelationsnotmeasurementgain estimates.",
+      "actual_read_utc": "2026-10-09T07:06:45.726126+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-N9-TECHNICALSAMPLING"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "TECHNICALSAMPLING: Low values across source-defined experimental subsampling grids versus Higher values in same grids; target/cell/gene composition can change"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-N9-TECHNICALENDPOINT",
+      "scope_id": "REFID-LIB-N9",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "N9",
+      "source_location": "Fig6/7;Results4.4",
+      "source_paths": [
+        "evidence/review_sources/N9/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png"
+      ],
+      "comparison_ids": [
+        "RC9-N9-WEIGHT-TECHNICAL-R2",
+        "RC9-N9-WEIGHT-TECHNICAL-PCC"
+      ],
+      "task_id": "WEIGHT: Unweighted MSE and unweighted mean-referenced R2(delta) versus DEG-vs-rest weighted WMSE and weighted R2(delta)",
+      "disposition": "include",
+      "reason": "Measuredsplit-response comparator changesranking underwholegeneversusweighted/DEonlyscore.",
+      "targets": "Norman/Replogle same-poolhalfdraws;Replogle32cellsperhalf",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "R2/weightedR2;PCCall/DE-only",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Outcome-derivedweights;DEG-onlytargeteligibility differs; not independentreplicateceiling",
+      "numeric_status": "ReplogletechR2median−.355→weighted.772;PCC .328→.971;Norman .741→.969 and.872→.975;sourceprintedmedians",
+      "conclusion_effect": "Observedrepeatability itself depends onendpoint; technicalnoise canmakeunweightedmeanbaselinebetter.",
+      "actual_read_utc": "2026-10-09T07:06:45.726184+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-N9-WEIGHT-TECHNICAL-R2",
+        "RC9-N9-WEIGHT-TECHNICAL-PCC"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "WEIGHT: Unweighted MSE and unweighted mean-referenced R2(delta) versus DEG-vs-rest weighted WMSE and weighted R2(delta)"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-N9-LOSSANDSIM",
+      "scope_id": "REFID-LIB-N9",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "N9",
+      "source_location": "Methods3.1/3.5;Results4.1/4.5;AppB",
+      "source_paths": [
+        "evidence/review_sources/N9/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N9/score.png"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "Syntheticperturbations,loss-onlyretraining,andR2proof notnew experimental support/scoring tasks.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Syntheticcorrelation;lossfunctioncomparisons;proof",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "No modelbenefit attributedto moreexperimentalmeasurements; proofR2nonpositive includeszero,notstrictlynegative universally.",
+      "actual_read_utc": "2026-10-09T07:06:45.726245+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-LIB-SUP0364-THIRTEENMETRICS",
+      "scope_id": "REFID-LIB-SUP0364",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "SUP0364",
+      "source_location": "MainFig2E/3;SupNote1D;SF8–11",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0364/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/body.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/Table1.request.json"
+      ],
+      "comparison_ids": [
+        "CUR-SUP0364-09"
+      ],
+      "task_id": "Conventional versus calibrated evaluation",
+      "disposition": "redundant",
+      "reason": "Existingcomposite13metricconstruction; includes reference/gene-weight/filter/normalizedrank variants.",
+      "targets": "14calibrationscreens;4modelpredictiondatasets",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "13metrics inclNIR",
+      "direction": "Mixed",
+      "critical_exposure_issue": "DEGfilteringdropsinsufficienttargets; test-specificweights; NIRnotTop1",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "UsejointconstructionclassO;cannotinferonecommonmodelgainorcompletebiologicalprediction fromcalibration.",
+      "actual_read_utc": "2026-10-09T07:06:45.726315+00:00",
+      "c26_location_ids": [
+        "REG-CUR-SUP0364-09"
+      ],
+      "c11_comparison_links": [
+        "CUR-SUP0364-09"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "Conventional versus calibrated evaluation"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-SUP0364-POSITIVEBASELINE",
+      "scope_id": "REFID-LIB-SUP0364",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "SUP0364",
+      "source_location": "Fig2B;SF5/6/8;SupNote1A3/A4/B2",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0364/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/body.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/Table1.request.json"
+      ],
+      "comparison_ids": [
+        "RC9-SUP0364-POSITIVEBASELINE"
+      ],
+      "task_id": "POSITIVEBASELINE: Independent technical half of observed target cells versus DE-weighted interpolated technical duplicate positive control",
+      "disposition": "include",
+      "reason": "Technicalduplicateversusinterpolatedduplicate positivecontrols areexplicitcalibration alternatives.",
+      "targets": "Measuredtargethalfsplit; independentDEanalysishalvesforweightsvsinterpolation",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "DRF/MSE/PCC",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Bothpositivebaselinesaccessheldouttargetresponse;retrospectivemeasurementdiagnostic only",
+      "numeric_status": "Fullgridmissing;source reportsweighted/rank calibration persists undertechnicalduplicatepositivecontrol",
+      "conclusion_effect": "Calibrationsensitivity neednot reflectbiologicalutility; interpolationstillnotanindependentexperiment.",
+      "actual_read_utc": "2026-10-09T07:06:45.726439+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-SUP0364-POSITIVEBASELINE"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "POSITIVEBASELINE: Independent technical half of observed target cells versus DE-weighted interpolated technical duplicate positive control"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-SUP0364-CELLS",
+      "scope_id": "REFID-LIB-SUP0364",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "SUP0364",
+      "source_location": "SF3;Resultsparagraph14",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0364/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/body.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/Table1.request.json"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0364-OBSERVEDCELLS-MSE"
+      ],
+      "task_id": "OBSERVEDCELLS: Fewerobservedcellsusedforpositivetechnicalduplicate versus Increasingnumberofcellsperperturbation",
+      "disposition": "redundant",
+      "reason": "Existingcell-counttitration;3representativeperturbations only.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Cellbudget of observedpositivebaseline",
+      "metric": "ObservedtechnicalduplicateMSE",
+      "direction": "Higher",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Finite-cellnoise canexplaininferiorunweightedtechnicalduplicate; nofieldwidebound.",
+      "actual_read_utc": "2026-10-09T07:06:45.726509+00:00",
+      "c26_location_ids": [
+        "REG-REV8-SUP0364-OBSERVEDCELLS-MSE"
+      ],
+      "c11_comparison_links": [
+        "REV8-SUP0364-OBSERVEDCELLS-MSE"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "OBSERVEDCELLS: Fewerobservedcellsusedforpositivetechnicalduplicate versus Increasingnumberofcellsperperturbation"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-SUP0364-COMBOS",
+      "scope_id": "REFID-LIB-SUP0364",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "SUP0364",
+      "source_location": "Norman/WesselsResults/SF11",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0364/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/body.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/Table1.request.json"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0364-COMBOCOVERAGE-RELADDITIVE"
+      ],
+      "task_id": "COMBOCOVERAGE: Norman19:100singles,124pairs;31/4950pairs intraining(.63%) versus Wessels23:28singles,157pairs;39/378pairs intraining(10.3%)",
+      "disposition": "redundant",
+      "reason": "Existingcross-experimentcoveragecomparison; nofixedtargetmeasurementintervention.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Relativeadditiveperformance",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "0.63%vs10.3%coverage doesnotcausallyisolatecoverage;models/genepanel/perturbationtypes differ.",
+      "actual_read_utc": "2026-10-09T07:06:45.726626+00:00",
+      "c26_location_ids": [
+        "REG-REV8-SUP0364-COMBOCOVERAGE-RELADDITIVE"
+      ],
+      "c11_comparison_links": [
+        "REV8-SUP0364-COMBOCOVERAGE-RELADDITIVE"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "COMBOCOVERAGE: Norman19:100singles,124pairs;31/4950pairs intraining(.63%) versus Wessels23:28singles,157pairs;39/378pairs intraining(10.3%)"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-SUP0364-BIOLOGY",
+      "scope_id": "REFID-LIB-SUP0364",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "SUP0364",
+      "source_location": "SF7GSEA;Limitations",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0364/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/body.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/SUP0364/Table1.request.json"
+      ],
+      "comparison_ids": [],
+      "task_id": "",
+      "disposition": "exclude",
+      "reason": "SelectedTFexamples andobservationthatcalibrationneednotbiologicalmeaning areconditions, notnewpredictioncomparison.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "GSEA/DRF",
+      "direction": "Unclear",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Preserveexplicitqualification: well-calibrated metric neednotbiologicallymeaningful.",
+      "actual_read_utc": "2026-10-09T07:06:45.726749+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Explicit scope disposition recorded; contextual counterexample retained",
+      "task_ids": []
+    },
+    {
+      "candidate_id": "REFID-LIB-SUP0400-SEPARABILITY",
+      "scope_id": "REFID-LIB-SUP0400",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "SUP0400",
+      "source_location": "Resultsseparationtest;Methods;Fig3/Table1",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.txt",
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.html"
+      ],
+      "comparison_ids": [
+        "RC9-SUP0400-OBSERVEDSEPARABILITY"
+      ],
+      "task_id": "OBSERVEDSEPARABILITY: GEARS response representation versus scGPT/Geneformer response representation on same original224targets",
+      "disposition": "include",
+      "reason": "Observedcontrol/perturbedcell representationseparation isassessedbeforeISP.",
+      "targets": "224on-target/Edistance-selectedK562perturbations;141GEARS,117scGPT,96Geneformervalidated",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Separationaccuracy",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Samecellscontributeowncentroids; representation-dependentapplicability andpostoutcomeselection; not repeatmatchedidentitytest",
+      "numeric_status": "62.95%,52.23%,42.86%; differentrepresentation/modelnotcommoncausalsupportcontrast",
+      "conclusion_effect": "Earlierobserved-discriminabilitycondition;cannotbeconvertedtoindependentreplicaterepeatability.",
+      "actual_read_utc": "2026-10-09T07:06:45.726814+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-SUP0400-OBSERVEDSEPARABILITY"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "OBSERVEDSEPARABILITY: GEARS response representation versus scGPT/Geneformer response representation on same original224targets"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-SUP0400-BASELINE",
+      "scope_id": "REFID-LIB-SUP0400",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "SUP0400",
+      "source_location": "Methodsbaselineselection;Table2",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.txt",
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.html"
+      ],
+      "comparison_ids": [
+        "REV8-SUP0400-RANDOMREFERENCE-ISP"
+      ],
+      "task_id": "RANDOMREFERENCE: Zero, downsampled random-gene or full random-gene cosine-shift reference versus Maximum of full-random reference and zero",
+      "disposition": "redundant",
+      "reason": "Zero/downsampledrandom/allrandom/max(random,zero)definitions explicitly compared.",
+      "targets": "See explicitly named source cohort/condition at source location",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "ISPpassrate",
+      "direction": "Unclear",
+      "critical_exposure_issue": "GEARSoneepochtrainedK562buttargetheldoutboundaryunresolved; nofullbaselineeffectgrid",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Scoringnullconstruction affectsinterpretation;strictforecastqualityexcluded.",
+      "actual_read_utc": "2026-10-09T07:06:45.726884+00:00",
+      "c26_location_ids": [
+        "REG-REV8-SUP0400-RANDOMREFERENCE-ISP"
+      ],
+      "c11_comparison_links": [
+        "REV8-SUP0400-RANDOMREFERENCE-ISP"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "RANDOMREFERENCE: Zero, downsampled random-gene or full random-gene cosine-shift reference versus Maximum of full-random reference and zero"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-SUP0400-REVERSEIDENTITY",
+      "scope_id": "REFID-LIB-SUP0400",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "SUP0400",
+      "source_location": "MethodsMRR;ResultsTable3/Fig5",
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.txt",
+        "evidence/literature/source_retrieval/sources/SUP0400/primary_0.html"
+      ],
+      "comparison_ids": [
+        "RC9-SUP0400-IDENTITYENDPOINT"
+      ],
+      "task_id": "IDENTITYENDPOINT: Cosine-shift ISP success/separation endpoint versus Reverse candidate-perturbation rank",
+      "disposition": "include",
+      "reason": "Observedtarget usedto rankallpredictedcandidateperturbations; differentdirectionfromprediction-to-observedcandidate retrieval.",
+      "targets": "Model-specificseparation-passsets from224perturbations",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "MRR",
+      "direction": "Mixed",
+      "critical_exposure_issue": "Targetoutcomeselection andGEARSexposureunresolved",
+      "numeric_status": "GEARS.1020,Geneformer.0763,scGPT.0638",
+      "conclusion_effect": "Prioridentity-rankingendpoint, notgeneralTop1recoveryorbiologicalvalidation.",
+      "actual_read_utc": "2026-10-09T07:06:45.727007+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "RC9-SUP0400-IDENTITYENDPOINT"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "IDENTITYENDPOINT: Cosine-shift ISP success/separation endpoint versus Reverse candidate-perturbation rank"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-RAFT083-REPRESENTATION",
+      "scope_id": "REFID-LIB-RAFT083",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "RAFT083",
+      "source_location": "Sections3.3/AppC1/C2/Fig2",
+      "source_paths": [
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.txt",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.html",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/manifest.json",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/pdf_readable.txt",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/Fig2_visual_read.png",
+        "evidence/literature_synthesis/source_scope/reference_identity/OP3_p31.png"
+      ],
+      "comparison_ids": [
+        "REV8-RAFT083-RESPONSEREPRESENTATION-RETRIEVALRANK"
+      ],
+      "task_id": "RESPONSEREPRESENTATION: log(counts+1),log2foldchange,rawpvalues orbinaryDEthresholds versus Signed−log10p/significantadjustedp continuousrepresentation",
+      "disposition": "redundant",
+      "reason": "Explicitobservedcross-donorretrievalcomparison ofcount,logFC,pvalue/signedp/FDR.",
+      "targets": "140compounds×4celltypes×3donorpairs;5317genes",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Samecompound cross-donor rank",
+      "direction": "Mixed",
+      "critical_exposure_issue": "No modeltarget-exposureissue forobserved-onlydiagnostic;significance depends onsampling",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Independentdonorsprovidestrongerreproducibilitycheckthansame-pooltechnicaldraws; chosenrepresentation notuniversaloptimal.",
+      "actual_read_utc": "2026-10-09T07:06:45.727071+00:00",
+      "c26_location_ids": [
+        "REG-REV8-RAFT083-RESPONSEREPRESENTATION-RETRIEVALRANK"
+      ],
+      "c11_comparison_links": [
+        "REV8-RAFT083-RESPONSEREPRESENTATION-RETRIEVALRANK"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "RESPONSEREPRESENTATION: log(counts+1),log2foldchange,rawpvalues orbinaryDEthresholds versus Signed−log10p/significantadjustedp continuousrepresentation"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-RAFT083-DISTANCE",
+      "scope_id": "REFID-LIB-RAFT083",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "RAFT083",
+      "source_location": "Sections3.4/AppC1/Fig2",
+      "source_paths": [
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.txt",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.html",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/manifest.json",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/pdf_readable.txt",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/Fig2_visual_read.png",
+        "evidence/literature_synthesis/source_scope/reference_identity/OP3_p31.png"
+      ],
+      "comparison_ids": [
+        "REV8-RAFT083-RETRIEVALDISTANCE-RETRIEVALRANK"
+      ],
+      "task_id": "RETRIEVALDISTANCE: L1orL2distance betweenfixedobservedresponsevectors versus Cosinedistance between samevectors/candidates",
+      "disposition": "redundant",
+      "reason": "Cosine/L2/L1 cross-donor rank contrasted withamplitude-sensitiveforecast scoring.",
+      "targets": "Same140compounds/4celltypes/3donorpairs",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Retrievalrank vsMRRMSE/MAE",
+      "direction": "Mixed",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "No complete native per-arm array recovered",
+      "conclusion_effect": "Cosinebestobservedretrieval butauthorschooseMRRMSE to penalizefalsestrongeffects;identitydiscriminationaloneisnotcompleteutility.",
+      "actual_read_utc": "2026-10-09T07:06:45.727190+00:00",
+      "c26_location_ids": [
+        "REG-REV8-RAFT083-RETRIEVALDISTANCE-RETRIEVALRANK"
+      ],
+      "c11_comparison_links": [
+        "REV8-RAFT083-RETRIEVALDISTANCE-RETRIEVALRANK"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "RETRIEVALDISTANCE: L1orL2distance betweenfixedobservedresponsevectors versus Cosinedistance between samevectors/candidates"
+      ]
+    },
+    {
+      "candidate_id": "REFID-LIB-RAFT083-BINARIZATION",
+      "scope_id": "REFID-LIB-RAFT083",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "study_id": "RAFT083",
+      "source_location": "AppC2/Fig5",
+      "source_paths": [
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.txt",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/identified_fulltext.html",
+        "evidence/verification/targeted_source_checks/sources/RAFT083/manifest.json",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/pdf_readable.txt",
+        "evidence/literature/source_extraction/remaining_analyses_sources/RAFT083/Fig2_visual_read.png",
+        "evidence/literature_synthesis/source_scope/reference_identity/OP3_p31.png"
+      ],
+      "comparison_ids": [
+        "REV8-RAFT083-RESPONSEREPRESENTATION-RETRIEVALRANK"
+      ],
+      "task_id": "RESPONSEREPRESENTATION: log(counts+1),log2foldchange,rawpvalues orbinaryDEthresholds versus Signed−log10p/significantadjustedp continuousrepresentation",
+      "disposition": "redundant",
+      "reason": "Binary-threshold alternatives are explicitly already included in the registered response-representation task. All eight thresholds and Fig5 read; no new duplicate task.",
+      "targets": "Samecompound/celltype/donorpairs;thresholds .05,.01,.005,.001,.0005,.0001,1e−5,1e−10",
+      "changed_information": "Evaluation definition; no new predictor measurements",
+      "metric": "Cross-donorretrievalrank",
+      "direction": "Lower retrieval rank (better) for continuous signed significance than binarized representations",
+      "critical_exposure_issue": "None identified for the stated retrospective evaluation estimand",
+      "numeric_status": "Sourcecaption/prose/plot,complete nativearray absent",
+      "conclusion_effect": "Informationcoarseningcanloseobservedidentityresolution;nomodelmeasurementgain.",
+      "actual_read_utc": "2026-10-09T07:06:45.727316+00:00",
+      "c26_location_ids": [],
+      "c11_comparison_links": [
+        "REV8-RAFT083-RESPONSEREPRESENTATION-RETRIEVALRANK"
+      ],
+      "c16_c17_use": "Restricted source/quality sensitivity specified in claim_sensitivity; not an independent new vote.",
+      "extraction_completion": "Linked eligible C4 records/effects exported",
+      "task_ids": [
+        "RESPONSEREPRESENTATION: log(counts+1),log2foldchange,rawpvalues orbinaryDEthresholds versus Signed−log10p/significantadjustedp continuousrepresentation"
+      ]
+    }
+  ],
+  "claim_sensitivity": [
+    {
+      "claim_id": "CORE_REFERENCE",
+      "retained_candidate_ids": [
+        "REFID-A2-REFERENCE"
+      ],
+      "removed_or_restricted": [
+        "REFID-A8-MAINFIG1B: no fullsupplementclosure or completeoriginalnumericgrid",
+        "REFID-A8-MULTIFOLD: statistic andperreferencebudget jointlychanged",
+        "REFID-SBB-REFERENCES: observedPDSsignificance notmodelPCC; retainedcounterexamplecontext,notpooled"
+      ],
+      "restricted_conclusion": "The fixed-prediction, fixed-target Systema reference contrast establishes that reference choice changes reported correlation; the complete 100 printed score pairs include increases and ties as well as decreases. Removing Nicol does not remove that conclusion. Nicol additionally identifies shared-control sampling under stated assumptions, but split references can attenuate true correlation. No universal downward change or universally best reference follows; SBB observed-discrimination counterexamples and Systema control-type stability remain explicitly reported outside the narrow comparable-score filter.",
+      "undetermined": "Cross-study common effect size; originalNicolfull30methoddatasetpairedvalues; whichreferencebestpredictsnewbiology.",
+      "retained_metric_ids": [
+        "REV8-A2-REFERENCE-PCC",
+        "REV8-A2-REFERENCE-PCC20"
+      ],
+      "all_source_counterexamples_retained": [
+        "REFID-A2-CONTROLTYPE",
+        "REFID-A2-REFERENCEPANEL",
+        "REFID-A8-MAINFIG1A",
+        "REFID-A8-MULTIFOLD",
+        "REFID-SBB-REFERENCES"
+      ],
+      "restriction_rule": "Declared question/location identification closure; original experimental context; comparable endpoint for the stated narrow inference; no critical unaccounted target exposure. Diagnostic observed-response targets are not treated as forecast training examples. Numeric completeness assessed separately.",
+      "independent_source_note": "Study/report/metric multiplicity is not independent experimental replication. Shared Norman/Replogle/Frangieh/Adamson screens remain linked; OP3 uses three donors from one compound screen."
+    },
+    {
+      "claim_id": "CORE_WEIGHTING",
+      "retained_candidate_ids": [
+        "REFID-A2-GENEPANEL",
+        "REFID-C05-MODELENDPOINT",
+        "REFID-C05-EXTRAENDPOINTS",
+        "REFID-LIB-N9-TECHNICALENDPOINT"
+      ],
+      "removed_or_restricted": [
+        "REFID-SBB-WEIGHTMODELRANK: matchedcalibrationeligible targetintersection unavailable",
+        "REFID-SBB-PERMUTATION: data-selectedweightsfixedunderpermutation",
+        "REFID-LIB-N9-WEIGHT: truth-imputedoracle andoutcome-derivedweights arediagnostics,notlearning"
+      ],
+      "restricted_conclusion": "Evaluation gene panels and biological endpoints change model ordering and the apparent quality of measured-repeat matching. Systema printed gene-panel grid and all 12 C05 support endpoints retain this conclusion after removing SBB calibrated medians. N9 technical R2 versus weighted R2 supplies a separate conditional same-panel diagnostic. Outcome-derived evaluation weights define retrospective priorities; they do not establish a universally best weighting or an independent biological ceiling. The SBB .00→.81 example is a change in a calibrated MSE estimand with metric-dependent target eligibility, not a causal performance penalty.",
+      "undetermined": "SBBfullmatchedtargetseven-screenweighted/unweightedmodelgrid, general biological benefit and valid adaptive-weightFDR.",
+      "retained_metric_ids": [
+        "RC9-C05-COVERAGE-RMSE20UNION",
+        "RC9-C05-COVERAGE-COS20UNION",
+        "RC9-C05-COVERAGE-RMSE200",
+        "RC9-C05-COVERAGE-COS200",
+        "RC9-C05-COVERAGE-RMSE200UNION",
+        "RC9-C05-COVERAGE-COS200UNION",
+        "RC9-C05-COVERAGE-GEOMRECALL",
+        "RC9-C05-COVERAGE-GEOMAUROC",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS20UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200",
+        "RC9-C05-SUPPORTCOMPOSITION-RMSE200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-COS200UNION",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMRECALL",
+        "RC9-C05-SUPPORTCOMPOSITION-GEOMAUROC",
+        "RC9-A2-GENEPANEL-PCC-CONTROL",
+        "RC9-A2-GENEPANEL-PCC-PERTURBED",
+        "RC9-C05-BIOLOGICALENDPOINT",
+        "RC9-N9-WEIGHT-TECHNICAL-R2"
+      ],
+      "within_candidate_restrictions": {
+        "REFID-LIB-N9-TECHNICALENDPOINT": "Only whole-panel R2 versus weighted R2 technical medians retained in strict matched-target weighting inference; DEG-only target eligibility is not established and its PCC values remain descriptive."
+      },
+      "all_source_counterexamples_retained": [
+        "REFID-SBB-WEIGHTMODELRANK",
+        "REFID-SBB-CALIBRATION",
+        "REFID-SBB-WEIGHTREFERENCE",
+        "REFID-SBB-DISTRIBUTIONAL",
+        "REFID-C05-EXTRAENDPOINTS",
+        "REFID-LIB-N9-TECHNICALENDPOINT"
+      ],
+      "restriction_rule": "Declared question/location identification closure; original experimental context; comparable endpoint for the stated narrow inference; no critical unaccounted target exposure. Diagnostic observed-response targets are not treated as forecast training examples. Numeric completeness assessed separately.",
+      "independent_source_note": "Study/report/metric multiplicity is not independent experimental replication. Shared Norman/Replogle/Frangieh/Adamson screens remain linked; OP3 uses three donors from one compound screen."
+    },
+    {
+      "claim_id": "CORE_DISCRIMINATION",
+      "retained_candidate_ids": [
+        "REFID-LIB-RAFT083-REPRESENTATION",
+        "REFID-LIB-RAFT083-DISTANCE",
+        "REFID-LIB-RAFT083-BINARIZATION",
+        "REFID-SBB-BDS",
+        "REFID-SBB-PDS",
+        "REFID-SBB-CELLSGENES"
+      ],
+      "removed_or_restricted": [
+        "REFID-A2-FUNCTIONAL: classprototypesincludeevaluatedtargets",
+        "REFID-LIB-SUP0400-SEPARABILITY: samecellsincentroidandquery;selection/exposurelimits",
+        "REFID-LIB-SUP0400-REVERSEIDENTITY: modeltrainingexposureunresolved",
+        "REFID-SBB-PERMUTATION: conditionaladaptiveweighttesting"
+      ],
+      "restricted_conclusion": "Observed responses should be checked for discriminability under the actual endpoint and measurement budget. Across-donor OpenProblems contrasts support representation/distance dependence independently of model predictions; SBB describes complementary same-pool technical conditions. Neither normalized rank nor PDS is Top-1 accuracy, and same-pool matching does not define a biological upper bound. Excluding SBB retains the across-donor diagnostic rationale but removes seven-screen weighting-specific quantitative claims; excluding OP3 leaves only technical repeatability evidence for this subgroup.",
+      "undetermined": "Universal exactidentityceiling, fullyindependentprospectivefunctionalrecovery andcompleteSBBpairedmatrix.",
+      "retained_metric_ids": [
+        "REV8-RAFT083-RESPONSEREPRESENTATION-RETRIEVALRANK",
+        "REV8-RAFT083-RETRIEVALDISTANCE-RETRIEVALRANK",
+        "REV8-OCT0675-OBSERVEDDISCRIM-BDS",
+        "REV8-OCT0675-OBSERVEDDISCRIM-PDS",
+        "RC9-OCT0675-CELLSGENES"
+      ],
+      "all_source_counterexamples_retained": [
+        "REFID-A2-FUNCTIONAL",
+        "REFID-LIB-SUP0400-SEPARABILITY",
+        "REFID-LIB-SUP0400-REVERSEIDENTITY",
+        "REFID-SBB-DISTRIBUTIONAL",
+        "REFID-SBB-PERMUTATION"
+      ],
+      "restriction_rule": "Declared question/location identification closure; original experimental context; comparable endpoint for the stated narrow inference; no critical unaccounted target exposure. Diagnostic observed-response targets are not treated as forecast training examples. Numeric completeness assessed separately.",
+      "independent_source_note": "Study/report/metric multiplicity is not independent experimental replication. Shared Norman/Replogle/Frangieh/Adamson screens remain linked; OP3 uses three donors from one compound screen."
+    }
+  ],
+  "independence_note": "A2/A8largelyreusethe same6experimentalcollections;N9/SUP0364/SBBshareNorman/Replogle andrelatedbenchmarkdata. Report,metric,split andpanelmultiplicity never addsindependentexperiments.",
+  "access_log_paths": [
+    "evidence/literature_synthesis/source_scope/reference_identity/sources/fetch_manifest.json",
+    "evidence/literature_synthesis/source_scope/reference_identity/sources/fetch_manifest_2.json",
+    "evidence/literature_synthesis/source_scope/reference_identity/sources/fetch_manifest_systema.json"
+  ],
+  "plan_clarifications_after_reading": [
+    {
+      "recorded_utc": "2026-10-09T07:30:06.154150+00:00",
+      "original_plan_preserved": true,
+      "clarification": "Library title/task registry was inspected without direction filtering; all four selected direct comparator families then read in declared source locations. This is not a claim to have reread every library record or metric-only Liu prior. Fetched helper files are not automatically marked read."
+    }
+  ],
+  "canonical_additions_path": "evidence/literature_synthesis/source_scope/reference_identity_metric_additions.json",
+  "canonical_additions_counts": {
+    "new_metrics": 39,
+    "new_tasks": 17,
+    "effect_rows": 620,
+    "threshold_blocks": 19,
+    "experiment_links": 148,
+    "C05_new_metrics": 16,
+    "C05_all_primary_and_intermediate_native_pairs": 648
+  },
+  "finalized_utc": "2026-10-09T07:30:06.154150+00:00"
+}

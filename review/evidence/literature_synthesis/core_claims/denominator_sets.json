@@ -1,0 +1,32 @@
+{
+  "ordered": 66,
+  "authoritative_restriction_retained": 66,
+  "intersection": 58,
+  "ordered_only": [
+    "A11::UPSTREAMORACLE: Control profile for upstream predictors versus Heldout measured upstream gene-expression values",
+    "E09-SCR0082::MEASURED_KO_EXPOSURE: WT-only fitting (TFdisc); pseudo-KO10%WT label substitution for CPA/GEARS required by their training procedures versus WT+measured Nkx2-1 KO fitting",
+    "N17::TARGETCONTROL: Train on NeurIPS PBMC perturbations; exclude Tahoe cells from training versus Also provide Tahoe control cells as pseudo-treatment during training",
+    "RAFT025::PRIORS: LLM+GO+STRING priors versus LLM+GO orLLMonly priors",
+    "RAFT031::DIVERSITY: Highest training identity diversity versus Lowest training identity diversity",
+    "SUP0005::ORACLE: Propagate inferred perturbation effects through fitted expression models versus Apply identical fitted per-gene models to true observed predictor-gene means from held-out test cells",
+    "SUP0149::STAGEDDATA: Base Qwen model or representation-pretrained stage versus OCellus with additional instruction and perturbation tasks",
+    "SUP0230::PRETRAIN: CGCompass with scCompass-h50M pretraining versus Same model without pretraining"
+  ],
+  "retained_only": [
+    "B14::SOURCESPECIES: Rat source species versus Rabbit or pig source species",
+    "B1::BALANCING: Cell-type and condition-balanced support when estimating delta versus Unbalanced support when estimating delta",
+    "B9::BATCHSOURCE: Controlinputfromsamepatient/batchastarget versus Controlinputfromdifferentpatient/batch",
+    "C05::SUPPORTCOMPOSITION: Random subset of25%,50%,75% training perturbations versus Equal-sized FPS subset of same measured training pool",
+    "N21::ACQUISITION: Randomly acquired perturbations at each measurement budget versus Perturbations acquired by predicted loss in the learned MORPH representation",
+    "N21::BUDGETALLOCATION: Front-load all500 perturbations without active acquisition, or start with300 versus Start with100 perturbations and allocate the remaining400 to later acquisition rounds",
+    "RAFT003::CONDITIONEMBED: GeneCompass condition embeddings versus ESM2 condition embeddings",
+    "SUP0069::TRAIN_STATISTICS: Observed real training cells versus Synthetic independent-gene or correlated scDesign3 training cells"
+  ],
+  "neither": [
+    "A11::GRNPRIOR: Dense or empty TF-target graph versus 10published regulatory/functional prior graphs",
+    "A1::PRETRAIN: Perturbation embedding from independent Replogle cell line versus Perturbation embedding estimated from local training responses",
+    "E09-UPD4784::TRAINENVSTABILITY: A refit omitting one of nine training intervention environments versus Other refits omitting a different training intervention environment (nine refits total; no full-support score reported)"
+  ],
+  "strict_claim_retained": 50,
+  "strict_ordered_retained": 43
+}

@@ -1,0 +1,53 @@
+{
+  "scope_roots": [
+    "source-records/virtual-cell/BIB",
+    "source-records/virtual-cell/projects/virtual_cell_review",
+    "source-records/generalization-review",
+    "source-records/review"
+  ],
+  "file_inventory_count": 4811,
+  "archives_checked": [
+    {
+      "path": "source-records/generalization-review/Auditability_of_virtual_cell_generalization.zip",
+      "member_count": 56,
+      "target_filename_matches": []
+    },
+    {
+      "path": "source-records/virtual-cell/BIB/04_Human_Adjudication/A12_second_reviewer_20260902/A12_second_reviewer_return_ChenMinrui_20260902.zip",
+      "member_count": 4,
+      "target_filename_matches": []
+    },
+    {
+      "path": "source-records/generalization-review/BIB_project/04_Human_Adjudication/A12_second_reviewer_20260902/A12_second_reviewer_return_ChenMinrui_20260902.zip",
+      "member_count": 4,
+      "target_filename_matches": []
+    },
+    {
+      "path": "source-records/review/Replogle_controlled_reanalysis_full_20260921/reference_data/public/upstream_fixed.zip",
+      "member_count": 40,
+      "target_filename_matches": []
+    },
+    {
+      "path": "source-records/review/Replogle_controlled_reanalysis_full_20260921/reference_data/public/systema-v1.0.0.zip",
+      "member_count": 37,
+      "target_filename_matches": []
+    },
+    {
+      "path": "source-records/reanalysis.zip",
+      "member_count": 12036,
+      "target_filename_matches": []
+    }
+  ],
+  "recovered_original_missing_items": 0,
+  "remaining_missing": [
+    "702 duplicate/version-removal item identities and decisions",
+    "2095 initial title/abstract exclusion identities and decisions",
+    "Original platform-specific 16 July 2026 executed query strings and raw exports referenced by surviving S6",
+    "Original 37-record OpenAlex retrieval export and item-level screening record"
+  ],
+  "excluded_near_match": {
+    "directory": "source-records/review/server_handoff_20260924/reproducibility_package/search",
+    "reason": "Different review: histology image to spatial transcriptomics; executed 18 July 2026. Its search/deduplication records cannot repair the single-cell perturbation review."
+  },
+  "interpretation": "Copied files corroborate surviving summaries and limits. They do not recreate or recover the missing historical item-level logs."
+}

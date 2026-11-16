@@ -1,0 +1,21 @@
+{
+  "actual_utc": "2026-10-09T03:57:01.870078+00:00",
+  "review_type": "AI direct original-source eligibility reassessment",
+  "rule": "Existing S1 eligibility excludes spot-level prediction and requires experimentally observed post-intervention single-cell outcomes; single-cell-resolution in silico perturbations without experimental response validation do not establish eligibility.",
+  "exclusions": [
+    {
+      "Study_ID": "RAFT055",
+      "Report_IDs": [
+        "RAFT055-R1"
+      ],
+      "Title": "Celcomen: spatial causal disentanglement for single-cell and tissue perturbation modeling",
+      "Reason": "The reported experimental perturbation-prediction validation uses 10x Visium spots containing 1–30 cells (Perturb-map GSE193460). The single-cell Xenium example is an in silico IFITM3 perturbation evaluated by expected pathway biology, without measured knockout-response targets. These tasks do not satisfy the existing single-cell experimental-response eligibility criterion.",
+      "Source_path": "evidence/literature/source_extraction/root_remaining_reading/RAFT055/fullText.xml",
+      "Source_sha256": "fc705dfa902b4add86ec24b4884b416db420c2d719f8ba204f3e7b4d27f7905a",
+      "Source_locator": "Results Celcomen recapitulates expected immune programs upon interferon perturbation; Results Celcomen spatial perturbation predictions are validated in vivo, Fig. 3; Methods Counterfactual prediction validation via in vivo perturbed lung tumors",
+      "Actual_report_version": "Nature Communications, DOI10.1038/s41467-026-69856-5, online18March2026; PMC13149852.1",
+      "Missing_material_scope": "Inaccessible supplementary figure results are not assumed absent; the documented primary intervention assays and their resolution establish the present exclusion. Reconsider only if a qualifying experimentally measured single-cell validation is recovered.",
+      "Previous_decision": "Historical inclusion and later comparison-source insufficiency retained in the archived baseline; neither is relabelled as a past exclusion."
+    }
+  ]
+}

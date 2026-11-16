@@ -1,0 +1,565 @@
+{
+  "metadata": {
+    "Protocol": "source_qa_protocol_20261009.json",
+    "Sampling_plan": "noncore_stratified_qa_sample.csv",
+    "Reader_type": "AI"
+  },
+  "reviews": [
+    {
+      "Study_ID": "RAFT020",
+      "Status": "Source-insufficient classification confirmed",
+      "Read_scope": "Actual archived publisher response inspected: redirect shell without Methods, Results or substantive figure material. HTTP status alone is not evidence of available full text.",
+      "Original_sources": [
+        "evidence/literature/source_extraction/access_followup/RAFT020/article.html",
+        "evidence/literature/source_extraction/access_followup/RAFT020/manifest.json"
+      ],
+      "Source_version": "No substantive report version available in inspected response",
+      "Completion": "Source assessment only; comparison absence cannot be judged",
+      "Actual_read_utc": "2026-10-08T19:02:39.729635+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_extraction/access_followup/RAFT020/article.html": "dd95fb51390fea1e0138354497292ffd52edad17278bfde91f7ec3e4c9c45664",
+        "evidence/literature/source_extraction/access_followup/RAFT020/manifest.json": "044abf1934069247a2373b28f75d34537b3ea46ff8d1b3efa5f2abf835b73ee9"
+      }
+    },
+    {
+      "Study_ID": "N13",
+      "Status": "Source-insufficient classification confirmed",
+      "Read_scope": "Parsed saved publisher HTML sections. Accessible page contains conclusion, references and back matter; no Methods/Results. Publisher access metadata indicates no access.",
+      "Original_sources": [
+        "evidence/literature/source_extraction/access_followup/N13/article.html"
+      ],
+      "Source_version": "Saved publisher landing/fulltext response; substantive report inaccessible",
+      "Completion": "Source assessment only; not a no-comparison conclusion",
+      "Actual_read_utc": "2026-10-08T19:02:39.730082+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_extraction/access_followup/N13/article.html": "df2d7f2a6fc27f680478f60b24252ae73fdc5d1185a25afa5b547dbd7f701e83"
+      }
+    },
+    {
+      "Study_ID": "SUP0314",
+      "Status": "No qualifying comparison confirmed in assessed report scope",
+      "Read_scope": "Complete available main Methods, Results 3.1/3.2, Figs 1–5 captions, conclusion. No separate unavailable supplementary content assumed read.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0314/primary_0.txt",
+        "evidence/literature/source_retrieval/sources/SUP0314/primary_0.html"
+      ],
+      "Source_version": "Archived original betaVAE primary report",
+      "Scientific_scope": "Kang CD4-naive-T both control and treated excluded in a single OOD setup; architecture/loss model comparisons do not isolate support. Fig2 uses squared Pearson of mean expression; red top-five-DE annotations are not a separately evaluated panel. Dentate-gyrus development does not supply the review's external perturbation task.",
+      "Completion": "No eligible contrast in all accessible main-report sections; full supplement completeness not certified",
+      "Actual_read_utc": "2026-10-08T19:02:39.730232+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0314/primary_0.txt": "edf86cd1140ee28f3d07e03bd3174788a339c43f42ec1f46e3af84fa53a8d0f6",
+        "evidence/literature/source_retrieval/sources/SUP0314/primary_0.html": "89018d2b16570dd731349f3242220ab865fc8302f68a7f70d3892d58dfb56b68"
+      }
+    },
+    {
+      "Study_ID": "RAFT006",
+      "Status": "Error detected: missed qualifying gene-panel comparison; task added",
+      "Read_scope": "Original main single-cell task setup; Appendix C1.3 dataset/split methods, C3.2 metrics, D2 full Table21 and associated Results.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT006/primary_0.txt"
+      ],
+      "Source_version": "arXiv2605.07335v1, 2026-05-08",
+      "Scientific_scope": "Appendix C3.2 explicitly contrasts whole-profile PCC with DE-restricted PCC as two evaluation views. Table21 reports the same model predictions on both. Norman and Papalexi RNA yield opposing named model/dataset directions; retained Mixed. Papalexi protein is outside transcriptomic endpoint scope. Schiebinger is not used for this contrast because the source's cytokine label is not reconciled to the cited experiment.",
+      "Native_result": "Norman CellForge .9846→.8109; CS .9871→.9060. Papalexi RNA CellForge .6935→.6406; CS .8193→.8311. Source ± values retained in task pairs; uncertainty unit unreported here.",
+      "Additional_findings": "Source calls Norman knockout although the underlying canonical Norman experiment uses activation; normalized experiment identity retained with source conflict. Triggered all-20 no-qualifying-status expansion before assessing the other stratum members.",
+      "Completion": "Named gene-panel claim and full table checked; no whole-report exhaustiveness claim",
+      "Actual_read_utc": "2026-10-08T19:02:39.730723+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT006/primary_0.txt": "a4db930263ceb47348d882fd6e398a88693d0dd9490dac5016137031894e5566"
+      }
+    },
+    {
+      "Study_ID": "N25",
+      "Status": "Two prespecified tasks confirmed from original methods and figure pixels",
+      "Read_scope": "Original Results2.6–2.7, Methods4.2.1–4.2.2, SupplementFigs9–14 captions; actual original Fig4 and Fig11 downloaded pixels.",
+      "Original_sources": [
+        "evidence/review_sources/N25/alternative_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N25/graph.png",
+        "evidence/literature/source_extraction/search_remaining_readings/N25/combination.png"
+      ],
+      "Source_version": "Archived original TxPert preprint (original HTML metadata and supplied supplementary figures); corresponding journal report mapped separately",
+      "Scientific_scope": "Fig11 both/one/no singles seen uses GEARS distinct target strata. GEARS and scLAMBDA are higher in no-single than both-single stratum, whereas TxPert is lower: Mixed correctly retained. Fig4A retrains fixed K562 targets after graph rewiring and shows ordinal loss at 100% versus intact; this is biological-prior information rather than new experimental response measurements.",
+      "Native_result": "No newly digitized figure numbers. Ordinal graph and named-stratum direction checked against actual pixels.",
+      "Completion": "Both selected tasks checked; not a claim of exhaustive report extraction",
+      "Actual_read_utc": "2026-10-08T19:05:38.765438+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/review_sources/N25/alternative_0.txt": "56b1af7aa2f10f9a26f003aa989a67f289a488bed1eec02681d8fb89a4582f8b",
+        "evidence/literature/source_extraction/search_remaining_readings/N25/graph.png": "43ef5e5edf156185e77784c3259798990f932bebbd10d2e065437c79ef6a89b6",
+        "evidence/literature/source_extraction/search_remaining_readings/N25/combination.png": "e7ab2e33bec8e79a31f247287fecbd5b53b734aba6eea21c7b043ba8dcee3503"
+      }
+    },
+    {
+      "Study_ID": "RAFT034",
+      "Status": "Source locator errors and conditional-denominator design error corrected",
+      "Read_scope": "Original Methods3.4, complete Results4, AppendixB1–B8 including all Tables1–10, and explicit AUROC/AUPRC definitions; original structured text tables read, not copied from extraction.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT034/primary_0.txt",
+        "evidence/verification/targeted_source_checks/sources/RAFT034/primary_0.html"
+      ],
+      "Source_version": "arXiv2512.00306v1, 2025-11-29 as printed in original HTML header",
+      "Scientific_scope": "Five-to-ten retrieved examples reports response rates only (.64/.67/.60→.87/.87/.88) in Table10, not predictive correctness. Table3 compares AUROC and AUPRC with model ranking reversal. HOPS Table9 accuracy is conditional on answered queries; the support change need not retain identical evaluated targets, so move from fixed-target information to joint conditions.",
+      "Native_result": "HOPS one→three .70/.68/.71→.69/.67/.70; two-hop .72/.65/.70. Table3 Gemini AUROC .51/.42/.47/.46/.52 vs GAT .65/.59/.69/.62/.68; AUPRC Gemini .83/.72/.84/.81/.84 vs GAT .43/.38/.47/.42/.46.",
+      "Additional_findings": "Actual table numbering corrected: HOPS9, EXAMPLES10, AUC3; initial source date month corrected. Original train/test and conditional accuracy limitations retained. Reviewed all fixed-target records for conditional answer-denominator language; RAFT034 HOPS is the only affected additional task located by this diagnostic, not an assertion about unreported denominators.",
+      "Completion": "Selected tasks plus associated methods/tables checked; supplemental unknowns not erased",
+      "Actual_read_utc": "2026-10-08T19:05:38.766034+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT034/primary_0.txt": "82b40f42bc1242cffcfa48cac532cb2a8c6957270834224166ce6cf5d70029da",
+        "evidence/verification/targeted_source_checks/sources/RAFT034/primary_0.html": "15fad131b9b1f411ac123b0b3f894ffa44f5c9584f0dc6da87eee08cc904575b"
+      }
+    },
+    {
+      "Study_ID": "RAFT047",
+      "Status": "Support-tier comparison remains direction-insufficient",
+      "Read_scope": "Original Results2.7/Fig6 caption, complete Methods4.7.9–4.8, and actual Fig6 image pixels.",
+      "Original_sources": [
+        "evidence/literature/source_extraction/root_remaining_reading/RAFT047/readable.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/RAFT047/figure6.jpg"
+      ],
+      "Source_version": "C2S-Scale archived bioRxiv version4,2026-01-01; as version-linked in source manifest",
+      "Scientific_scope": "Three held-out cytokine/exposure/cell-type tiers in Methods are explicit. Fig6B shows qualitative distinct examples, Fig6C pools evaluation conditions; no matched per-tier quantitative matrix. Different target identities prevent causal support-benefit reading. Missing tier values, not absence of prediction evidence, supports Unclear.",
+      "Completion": "Named tier design and figure verified; not exhaustive extraction",
+      "Actual_read_utc": "2026-10-08T19:05:38.766777+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_extraction/root_remaining_reading/RAFT047/readable.txt": "096658b5055ec1a8eea86eb00abf9654cca5385de31f24e29dd7900c68398c5c",
+        "evidence/literature/source_extraction/search_remaining_readings/RAFT047/figure6.jpg": "aaf130398ba93d2209f836fd3c1f418303353c635177e9d63827fb6e144f62e1"
+      }
+    },
+    {
+      "Study_ID": "SUP0034",
+      "Status": "Prespecified scoring and gene-panel records confirmed; numerical coverage remains incomplete",
+      "Read_scope": "Original Methods Choice of DEGs and Counterfactual Prediction; full Supplementary Fig1–4 captions; model tuning and counterfactual training methods surrounding them.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0034/primary_0.txt"
+      ],
+      "Source_version": "bioRxiv 10.1101/2025.06.03.657578 v1,2025-06-06",
+      "Scientific_scope": "Same forecasts evaluated on model genes and top20 DEGs. DEGs are Wilcoxon control-target, ranked by absolute logFC separately within cell type. Raw Pearson versus control-subtracted Pearson keeps predictions/observations while changing reference. Intervention tasks restricted to Kang/Haber; demographic/tissue examples excluded.",
+      "Native_result": "Full arm arrays unavailable in read text/captions; no numerical directions invented. Source caption SD is not biological replicate uncertainty.",
+      "Completion": "Two selected contrast definitions checked; figure values not independently recovered in this QA",
+      "Actual_read_utc": "2026-10-08T19:06:50.762383+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0034/primary_0.txt": "eb67371d09174f13d32aa049a3f7e06fa9df3d65a424e41c0544ba620bc395b7"
+      }
+    },
+    {
+      "Study_ID": "SUP0391",
+      "Status": "Selected task design confirmed; locator unit corrected",
+      "Read_scope": "Original unseen-perturbation and unseen-cell-type Results, Figs1–3 captions, gene-panel Results referring Fig2f/S2; exact training/evaluation identities in context-transfer Methods statements.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0391/primary_0.txt"
+      ],
+      "Source_version": "bioRxiv 10.1101/2024.12.20.629581 v2,2025-01-07",
+      "Scientific_scope": "Context transfer trains K562 and evaluates RPE1 using490 shared perturbations and3144 overlapping expression genes. It is not490 expression genes or a matched support gain. Gene-panel contrast top20/50/100/200/all DEGs is explicit, but complete model×panel numerical arrays unavailable; Unclear retained.",
+      "Completion": "Named two tasks checked; no exhaustive report claim",
+      "Actual_read_utc": "2026-10-08T19:06:50.762615+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0391/primary_0.txt": "3adff8cf27d083ac47f011847fe84d201d77c646531158472740ba2de7705a46"
+      }
+    },
+    {
+      "Study_ID": "SUP0110",
+      "Status": "GRN comparison source and restrictions confirmed",
+      "Read_scope": "Original Results2.2.1 entire section and Methods4.4.1–4.4.5; surrounding model exploration definitions.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0110/primary_0.txt"
+      ],
+      "Source_version": "ReCoN bioRxiv v1,2026-01-22",
+      "Scientific_scope": "ReCoN-grn adds an external RNA/ATAC GRN shared across cell types to receptor-gene prior; both arms omit CCC and alpha tuning. ReCoN-generic/full alpha=.8 test-chosen results are not substituted.206 cytokine×cell-type DEG-filtered profiles from Immune Dictionary; external RNA/ATAC are auxiliary priors, not extra validation experiments.",
+      "Native_result": "Original Mann–Whitney P=.000813 individual-cell-type and .00932 multicellular ranking; reported superiority supplies direction but not AUROC effect size or independent experiment count.",
+      "Completion": "Named alpha-free comparison independently checked; no full-report exhaustiveness claim",
+      "Actual_read_utc": "2026-10-08T19:06:50.762689+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0110/primary_0.txt": "1a37f3d6940f9e8604c1112a8af6d54e04eced69e63e9a81d5bffb10974a31c4"
+      }
+    },
+    {
+      "Study_ID": "SUP0005",
+      "Status": "Oracle exposure and conditional interpretation confirmed",
+      "Read_scope": "Original perturbation-prediction Results around Fig4/ExtendedData6; complete simulation/real-data prediction Methods and Oracle analysis; ExtendedData6 caption.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0005/primary_0.txt"
+      ],
+      "Source_version": "bioRxiv 10.64898/2025.12.30.692369 v1,2025-12-31",
+      "Scientific_scope": "Oracle evaluates identical fitted linear/Lasso models on measured predictor-gene means from the test perturbation, instead of propagated inputs. This is target-response exposure and a propagation diagnostic, not prospective blind prediction. Real data RPE1/K562/HCT116; simulation not counted as another biological experiment. Curves pooled five CV folds and separate up/down DEGs; full curve arrays unavailable.",
+      "Additional_findings": "Even practical real-data model uses observed perturbed-gene initial signal and cross-dataset WT-PC1 response information. No claim that all gene inputs are unseen.",
+      "Completion": "Named oracle contrast verified; full numerical direction still Unclear",
+      "Actual_read_utc": "2026-10-08T19:06:50.762760+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0005/primary_0.txt": "7839b0da27fbbcdc6a0c8dfb19575e8fd718d89de6630246f96c74c856f9120c"
+      }
+    },
+    {
+      "Study_ID": "C10",
+      "Status": "Source-definition contradiction confirmed; no forced direction or fixed-target label",
+      "Read_scope": "Original Methods tasksA–E and MLP protocol; complete perturbation-prediction Results4.5 and Fig7 caption, preceding reconstruction Results for cross-check.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/C10/primary_0.html",
+        "evidence/literature/evidence_validation/source_checks/C10_noncore_original.txt"
+      ],
+      "Source_version": "Archived original CellBench-LS report; source metadata retained in baseline",
+      "Scientific_scope": "Methods defines k=1/3/5/7/9 cell pairs per perturbation; Fig7 caption/results calls it top-k genes. These describe different interventions on the evaluation, so source design remains unresolved and Unclear. Cross-model superiority does not resolve the contradiction.",
+      "Completion": "Selected support record checked against original Methods/Results; no unobserved resolution supplied",
+      "Actual_read_utc": "2026-10-08T19:07:53.739254+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/C10/primary_0.html": "6e610ae915ab64df175098d2b6cd526e63356468d2f1123a50fb65c7b483ce73",
+        "evidence/literature/evidence_validation/source_checks/C10_noncore_original.txt": "60712da9f83fb5f208b63456f38131312e644d0fbd96573d402849fcc78d28cd"
+      }
+    },
+    {
+      "Study_ID": "C14",
+      "Status": "Selected representation and prior comparisons confirmed within source limits",
+      "Read_scope": "Original Methods3.2–3.4; Results4.1–4.3 complete, Tables1–2, and response-space explanation.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/C14/primary_0.html",
+        "evidence/literature/evidence_validation/source_checks/C14_noncore_original.txt"
+      ],
+      "Source_version": "Archived original Stable-Shift report; metadata retained in baseline",
+      "Scientific_scope": "Source reports latent cosine around.59, residual cosine.285 and decoded gene-space cosine.392, with different evaluation spaces. Lower numerical values after changing representation cannot mean worse predictions. Prior graph-only→expression/topology→GO contrast is described but full supplemental arm values absent; keep Unclear, do not fill from model-to-model table.",
+      "Completion": "Two selected task definitions checked; unattached supplementary results not assumed accessible",
+      "Actual_read_utc": "2026-10-08T19:07:53.739604+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/C14/primary_0.html": "5866e0bd5c660fcb02c44a093684552cc361a33ce95d610f25e8c9b4191c558f",
+        "evidence/literature/evidence_validation/source_checks/C14_noncore_original.txt": "11337c45d5146d3857d21d3c82fb2756453a37b1ac1213d9dc8bd39175d40b81"
+      }
+    },
+    {
+      "Study_ID": "RAFT056",
+      "Status": "Prior/architecture and panel interpretation confirmed",
+      "Read_scope": "Original MethodsIII-C Seq2Graph/diffusion, IV-A dataset/split/metrics, IV-B perturbation Results and Fig3 discussion.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT056/primary_0.html",
+        "evidence/literature/evidence_validation/source_checks/RAFT056_noncore_original.txt"
+      ],
+      "Source_version": "Archived original GenoHoption preprint; exact linked version retained in baseline",
+      "Scientific_scope": "GenoHoption adds training-derived coexpression/regulatory graph and changes attention computation. Source says scGPT lower all/nonzero-gene MSE but graph variants better DEG MSE/Pearson: Mixed across endpoints, O not isolated more-measurement benefit. Explicit nonzero versus top20DE evaluation panel exists but complete within-model pairs unavailable.",
+      "Uncertainty": "Five repeats, source says mean and SD; no independent biological replication inferred.",
+      "Completion": "Selected prediction comparisons checked; annotation few-shot experiments excluded",
+      "Actual_read_utc": "2026-10-08T19:07:53.739735+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT056/primary_0.html": "5c5fdca7ecafa6d1ce1d371f22b6bc5cb26884b5da0892c34beca462f0ddb618",
+        "evidence/literature/evidence_validation/source_checks/RAFT056_noncore_original.txt": "6322693eeea9d130dae32a8d64cd8d50a49dff1696a54b449b13894a4537568c"
+      }
+    },
+    {
+      "Study_ID": "N35",
+      "Status": "Prior randomization task confirmed from original methods and actual figure",
+      "Read_scope": "Original Methods4.1.10 full prior feature permutation and metric definitions; actual Fig3D pixels.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/N35/primary_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/N35/figure_F3_1.jpg"
+      ],
+      "Source_version": "Archived original X-Cell preprint; linked version retained in baseline",
+      "Scientific_scope": "Fixed HepG2 test predictions recomputed after flatten-and-permute one of five prior feature sources with model weights and other priors fixed. Gene-semantic mapping destroyed while global feature distribution retained. Fig3D includes negative drops for some source×metric strata, so Mixed overall; external priors are not new measured target responses.",
+      "Native_result": "Ordinal directions independently viewed, not digitized into fictitious exact values. Different metric drop scales remain separate.",
+      "Completion": "Selected permutation task verified; no full-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:07:53.739918+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/N35/primary_0.txt": "99f9bedc39f6d07d85d3033f81b92ae7dd90d6045b577320ac3d05655018d8b3",
+        "evidence/literature/source_extraction/search_remaining_readings/N35/figure_F3_1.jpg": "3c86e0f1bddde4d46ed5f62071fb430b9fe39c996b81e5d89b59f0b4f67eadc1"
+      }
+    },
+    {
+      "Study_ID": "N33",
+      "Status": "Two selected support designs confirmed from source and Fig3 pixels",
+      "Read_scope": "Original PDF Section5 data-scarcity Methods/Results and Fig3 with full caption; actual rendered Fig3 viewed.",
+      "Original_sources": [
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/v1.pdf",
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/v1.txt",
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/Figure3.png"
+      ],
+      "Source_version": "arXiv2603.13051v1,2026-03-13",
+      "Scientific_scope": "Five held-out Tahoe contexts; nested source contexts43/20/10/5. At a fixed adaptation fraction, source-context contrast keeps target perturbations; changing adaptation80%→1% changes test complements and therefore targets. Caption uncertainty is SD across five test contexts, not seeds or biological replicate estimates. C3TL selected-direction records do not claim every baseline behaves the same.",
+      "Native_result": "Figure-only ordinal confirmation; no invented exact curve arrays.",
+      "Completion": "Two selected tasks checked; full-report extraction completeness not certified",
+      "Actual_read_utc": "2026-10-08T19:10:04.349879+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/v1.pdf": "9af929e18f55d8413a38ac2b82fdecb1a10d0f6bf2aa72c61ef1ce722077a3e4",
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/v1.txt": "b2956943db72a2d6b477ad23cdf9d5689af150ddc79e533cf0d3172880bdb746",
+        "evidence/literature/source_extraction/inherited_analyses_reading/N33/Figure3.png": "bf88c5cb36f8b2b1ad8650ee134721b05cf6585944214129745030909ca9e195"
+      }
+    },
+    {
+      "Study_ID": "SUP0631",
+      "Status": "Target-control exposure contrast and native numbers confirmed",
+      "Read_scope": "Original full Methods3.1 and biological experiment Results3.3/Table1/Table3 with metric definition and Discussion exposure limitation.",
+      "Original_sources": [
+        "evidence/screening/search_records/pending_sources/SUP0631/reading_paragraphs.txt"
+      ],
+      "Source_version": "Archived NTNet original full report; version/provenance retained in source archive",
+      "Scientific_scope": "CycleGAN uses in-sample source/target; OutOfSampleCycleGAN adds target-context untreated source cells but not treated target. Same held-out distributions evaluated. Restrict transcriptomic intervention evidence to Lupus IFN-beta and Mouse H.poly; other reported assays are not automatically independent transcriptomic validations.",
+      "Native_result": "MMD without→with target controls: Lupus.115±.008→.189±.027; Mouse.133±.018→.352±.106. Five runs SD. More supplied control information has lower accuracy here; original reverse-arm Higher remains distinguishable from scientific more-information Lower.",
+      "Completion": "Selected support contrast fully checked for declared two experiments; no general failure inference",
+      "Actual_read_utc": "2026-10-08T19:10:04.353264+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/screening/search_records/pending_sources/SUP0631/reading_paragraphs.txt": "63e959661787aa0709315a4aaaae0eef6d09c6a5b89152e19031951a67a2a75b"
+      }
+    },
+    {
+      "Study_ID": "SUP0817",
+      "Status": "Component visibility definition confirmed; direction remains insufficient",
+      "Read_scope": "Original perturbation Results describing unseen0/1/2 and metrics, main Fig3 caption and actual Fig3 pixels.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0817/primary_0.txt",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0817/figure_S2_F3_0.jpg"
+      ],
+      "Source_version": "Archived INFL original report; linked source version retained in baseline",
+      "Scientific_scope": "Unseen0=both single responses measured, unseen1=one, unseen2=neither. These are different target sets. MainFig3 compares model methods with detailed evaluation only unseen2; ablation mini-panel is not full component-stratum matrix for all metrics. No three-stratum direction forced from inter-model superiority.",
+      "Completion": "Selected source definition and actual main figure checked; full numerical component arrays remain unavailable",
+      "Actual_read_utc": "2026-10-08T19:10:04.353310+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0817/primary_0.txt": "0f8717747b59d848e3fb5a222328b7179f2008acc63eeaf07d2bfc703b5ea441",
+        "evidence/literature/source_extraction/search_remaining_readings/SUP0817/figure_S2_F3_0.jpg": "ec7a9f07e8343f69d73be42334cbf3bee40d4f5b9c4a8610ce59befda843bdbd"
+      }
+    },
+    {
+      "Study_ID": "RAFT022",
+      "Status": "Selected component-support and pathway-input tasks confirmed with original complete tables",
+      "Read_scope": "Original Results5.1/Table1, AppendixC/D pathway annotations, E all fourfold target lists/Tables3–4, F full Table6.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT022/primary_0.html",
+        "evidence/literature/source_extraction/raft_readings/RAFT022.txt"
+      ],
+      "Source_version": "Archived PerturbCellRL original arXiv report; cutoff-eligible version retained in baseline",
+      "Scientific_scope": "37 additive double targets versus15 holdout doubles and corresponding singleton removal changes targets and training composition. Source does not remove every other combination involving each component. PerturbCellRL favors additive while GEARS several endpoints favor holdout: Mixed. PROGENy input/loss together change and six/eight endpoint strata oppose; O. Annotations empirically validated on full Norman data, so possible target-response use is retained as quality restriction.",
+      "Native_result": "PROGENy removal single MAE.0197→.0195 (better), PearsonDelta.7323→.7335 (better), pathway.1602→.1509 (worse), DS.8995→.8943(worse). Table6 means four folds; no per-arm SD given.",
+      "Completion": "Two selected task tables/designs checked; pure best-of-N algorithm remains outside independent information comparison",
+      "Actual_read_utc": "2026-10-08T19:10:04.353467+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT022/primary_0.html": "0bd73aac85c408b8940190564ba8a141f8826ea8570edb6829b95a0c968d3be6",
+        "evidence/literature/source_extraction/raft_readings/RAFT022.txt": "4ec7be8da836ebee8cc0134a8d8b710002302f2697c3a2db37b77a83d86b747a"
+      }
+    },
+    {
+      "Study_ID": "B11",
+      "Status": "Two selected sample/support definitions confirmed; interpretation narrowed to computational use of measurements",
+      "Read_scope": "Original Methods2.4–2.5, complete Results3.5/Fig5 caption.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/B11/PMC11076148.xml"
+      ],
+      "Source_version": "PMC11076148 original scPRAM publication",
+      "Scientific_scope": "Attention fraction .001/.005/.01/.05/.1 selects nearest training-control vectors for predicting each target; VAE and available training pool remain. This varies which already-measured supports enter attention, not whether new measurements were acquired.20–100% cell downsampling is within every cell type, including potential target observation pools; no fixed-cell claim. Source qualitative stability is not a statistical equivalence test.",
+      "Completion": "Selected two support contrasts checked; Fig5 numerical arrays not recovered, Unclear retained",
+      "Actual_read_utc": "2026-10-08T19:12:41.230502+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/B11/PMC11076148.xml": "1ab7a90617b2baaf9c012f1b5162ae56b77b0c31f239f29394d0198b5ad02261"
+      }
+    },
+    {
+      "Study_ID": "RAFT042",
+      "Status": "Gene-panel contrast and opposing native metric directions confirmed",
+      "Read_scope": "Original Experiments datasets/implementation/evaluation, actual Table1 structured rows and Table2, related Results discussion.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT042/primary_0.html"
+      ],
+      "Source_version": "Original Departures arXiv report as archived; cutoff-linked version retained in baseline",
+      "Scientific_scope": "Same predictions assessed on retained HVGs versusDE20/40. Adamson5000HVG, SciPlex2000HVG. Energy distance and EMD change differently with dimensionality; expression-activation probability PCC is a distinct endpoint, not mean-expression PCC.",
+      "Native_result": "Departures Adamson E-distance .5955→.5028 and EMD .0356→.0953 (all→DE20). Adamson activation PCC .9910→.9515;SciPlex .9652→.9437. GraphVCI Adamson E-distance1.3182→2.4499 opposes other models. Mixed task is appropriate; no universal endpoint benefit.",
+      "Completion": "Selected panel task, native model rows and metric definitions checked; not exhaustive report extraction",
+      "Actual_read_utc": "2026-10-08T19:12:41.230755+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT042/primary_0.html": "42ad521626bdc9a35ad22afc0c3d46366f294198dc23245b095b8582492fcbc7"
+      }
+    },
+    {
+      "Study_ID": "RAFT031",
+      "Status": "Selected fixed-budget diversity and changed-panel comparisons confirmed with source limitations",
+      "Read_scope": "Original Results5.4; AppendixB1/B6 and C2 complete protocols; Table11–14 headers and original baseControl/baseReg/StateXDiff rows directly inspected.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT031/primary_0.html"
+      ],
+      "Source_version": "Original StateXDiff arXiv report as archived; cutoff-linked version retained in baseline",
+      "Scientific_scope": "Fixed train/test/ood splits and totalN=.7×Train, varying5/50/150/300drugs or5/15/25/35celllines using identity-balanced allocations. This reallocates a fixed budget, not strictly nested more-information; therefore no unified more/less scientific direction. Top5000 can mean all preselected5000HVG rather than5000truly differential genes; dimensionality changes distance scales. Original tables contain formatting/protocol discrepancies already retained as quality restrictions.",
+      "Native_result": "Raw Table11–14 selected model rows independently checked; no claim to have recovered entire table numerically in this QA. Source states diversity discrepancy metrics improve; direction retained for declared model and endpoint only.",
+      "Completion": "Two selected design claims checked; full record arrays not independently replayed",
+      "Actual_read_utc": "2026-10-08T19:12:41.230905+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT031/primary_0.html": "6f9e70ca80fc9fb05ebf385b9c37b8686d10dd75c53f3825fe255ec761e1e049"
+      }
+    },
+    {
+      "Study_ID": "B14",
+      "Status": "Selected gene-panel and source-species definitions confirmed",
+      "Read_scope": "Original cross-species Results/Fig4caption and Methods interpretation; complete original supplementary TablesS15/S16 and captionsS1–S7 from saved PDF.",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/B14/PMC11966612.xml",
+        "evidence/literature/source_extraction/root_remaining_reading/B14/supplements/couplevae_supp_bbaf126.pdf",
+        "evidence/literature/evidence_validation/source_checks/B14_supp_original.txt"
+      ],
+      "Source_version": "CoupleVAE publication DOI10.1093/bib/bbaf126,2025",
+      "Scientific_scope": "All retained genes versus top100DEGs yields model/cell-type opposing directions. Same mouse LPS target predicted using rat/rabbit/pig perturbed source plus control mapping is a source replacement, not more support. Source Fig4a/e rat/rabbit illustrative caption disagreement does not change explicitly listed full source-choice experiment.",
+      "Native_result": "PBMC CoupleVAE CD14Mono .92→.90 decreases whileB.96→.99 increases; COVID scPreGAN secretory.87→.66 vsCoupleVAE.90→.95. These are Pearson r-squared, not sklearn coefficient of determination. Full S15/S16 inspected, Mixed consistent.",
+      "Completion": "Selected two task definitions and panel tables checked; no whole-report exhaustive certification",
+      "Actual_read_utc": "2026-10-08T19:12:41.231807+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/B14/PMC11966612.xml": "449086b3eef843ac0e105e6a694748d4ad79fa9b4209ef4bf9a373b5085dccdf",
+        "evidence/literature/source_extraction/root_remaining_reading/B14/supplements/couplevae_supp_bbaf126.pdf": "542c0b2f2068c4674595b0bb4125a7bf37603bf9b733c4728dd0d6ac46008b65",
+        "evidence/literature/evidence_validation/source_checks/B14_supp_original.txt": "52cfe861ef3f424b1ae6c271d0202e076140201e85c343a3dd1fc2dbccfaa69c"
+      }
+    },
+    {
+      "Study_ID": "N19",
+      "Status": "Declared composite component contrast and Reactome-mask effects confirmed",
+      "Read_scope": "Original Experiments perturbation visibility andFig3caption; full Tables2/3 and ablation Results; ReactomeNet mask discussion.",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/N19/PMC11586784.xml"
+      ],
+      "Source_version": "BioDSNN original publication PMC11586784",
+      "Scientific_scope": "Original inherited reference arm explicitly combines both-seen OR one-seen versus neither-seen. BioDSNN MSE .1491/.1971/.1576 gives opposite signs against those two declared reference strata; Mixed remains correct. If instead only both-versus-neither were declared, it would beLower, but original multi-reference contrast is preserved rather than silently relabeled. Reactome mask changes prior input/attention: all5MSE and3Pearson comparisons favorfull, not independent experiments.",
+      "Native_result": "noMask→full MSE .1587→.1491,.1998→.1971,.1682→.1576,.1304→.1267,.1826→.1764;Pearson .5471→.5545,.3311→.3474,.4983→.5054.",
+      "Completion": "Selected two tasks fully checked against their original declared arms; no exhaustive report claim",
+      "Actual_read_utc": "2026-10-08T19:12:41.247288+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/N19/PMC11586784.xml": "54fd0f7b6420acbc7423e1a0d168fcead74b1e734d59750374f3bbc1afe9028c"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "Study_ID": "RAFT006",
+      "Task_key": "GENEPANEL",
+      "Question": "Endpoint / gene-set definition",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Reference_arm": "PCC across the full evaluated expression profile",
+      "Comparison_arm": "PCC restricted to differentially expressed genes",
+      "Target_set": "Same reported Norman and Papalexi RNA test predictions, separately within each dataset/model; exact split sizes and DEG count not supplied in the cited table",
+      "Available_support": "Identical fitted model predictions within each panel contrast; CellForge versus CS are distinct model strata, not independent experiments",
+      "Model_scope": "CellForge; CellScientist CS-model",
+      "Evidence_locator": "Appendix C1.3, C3.2; Results D2 Table21",
+      "Report_version": "arXiv2605.07335v1, 2026-05-08",
+      "Source_URL": "https://arxiv.org/html/2605.07335v1",
+      "Uncertainty_unit": "Source prints ± for each estimate; unit and replicate count not established in assessed table/method sections",
+      "Limitations": "DEG panel cardinality and source of uncertainty not established. Norman source labels knockout rather than activation. Exclude Papalexi protein and do not use Schiebinger cytokine attribution without resolution. Different gene sets change the scientific endpoint; neither direction implies better model predictions.",
+      "Metrics": [
+        {
+          "key": "PCC",
+          "label": "Whole-profile PCC versus DEG-restricted PCC",
+          "direction": "Mixed",
+          "basis": "Three of four reported in-scope model×dataset contrasts decrease, but CS on Papalexi RNA increases; named subgroup heterogeneity overrides pooled 75%.",
+          "higher_is_better": true,
+          "pairs": [
+            {
+              "stratum": "Norman CellForge",
+              "reference": 0.9846,
+              "comparison": 0.8109,
+              "reference_uncertainty": 0.04,
+              "comparison_uncertainty": 0.01
+            },
+            {
+              "stratum": "Norman CS",
+              "reference": 0.9871,
+              "comparison": 0.906,
+              "reference_uncertainty": 0.04,
+              "comparison_uncertainty": 0.05
+            },
+            {
+              "stratum": "Papalexi RNA CellForge",
+              "reference": 0.6935,
+              "comparison": 0.6406,
+              "reference_uncertainty": 0.2,
+              "comparison_uncertainty": 0.19
+            },
+            {
+              "stratum": "Papalexi RNA CS",
+              "reference": 0.8193,
+              "comparison": 0.8311,
+              "reference_uncertainty": 0.01,
+              "comparison_uncertainty": 0.01
+            }
+          ],
+          "missing": "Full mean values recovered for the declared in-scope two-dataset/two-model contrast; not a full report extraction"
+        }
+      ],
+      "Direction": "Mixed",
+      "Evaluation_experiments": "Norman 2019 CRISPRa K562; Papalexi 2021 ECCITE-seq THP1 RNA",
+      "Target_response_exposure": "Observed test responses define evaluation DEGs; test outcomes are used for evaluation feature selection, not stated as model input here",
+      "Reviewer_type": "AI",
+      "Review_date": "2026-10-09",
+      "Human_confirmation": "Not newly supplied",
+      "Actual_read_utc": "2026-10-08T19:02:39.730803+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {}
+    }
+  ],
+  "record_updates": [
+    {
+      "Direction_ID": "REV8-RAFT034-HOPS-deacc",
+      "Study_ID": "RAFT034",
+      "Evidence_locator": "Appendix B6.2 Table9; Methods3.4 and Results4.5 conditional prediction accuracy",
+      "Report_version": "arXiv2512.00306v1,2025-11-29",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Design_class_basis": "Queried identities fixed, but accuracy is conditional on answered queries and abstention can alter evaluated target set; not fixed evaluation observations",
+      "Test_objects_identical": "Queries fixed; answered/evaluated target subset not established identical",
+      "Actual_read_utc": "2026-10-08T19:05:38.766990+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {}
+    },
+    {
+      "Direction_ID": "REV8-RAFT034-EXAMPLES-deacc",
+      "Study_ID": "RAFT034",
+      "Evidence_locator": "Appendix B8 Table10: Response Rate On Retrieval-set Size Experiment",
+      "Report_version": "arXiv2512.00306v1,2025-11-29",
+      "Actual_read_utc": "2026-10-08T19:05:38.766992+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {}
+    },
+    {
+      "Direction_ID": "REV8-RAFT034-AUC-ranking",
+      "Study_ID": "RAFT034",
+      "Evidence_locator": "Main Table3; Results4.4; AppendixB1.3 AUROC/AUPRC definitions",
+      "Report_version": "arXiv2512.00306v1,2025-11-29",
+      "Actual_read_utc": "2026-10-08T19:05:38.766995+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {}
+    },
+    {
+      "Direction_ID": "REV8-RAFT034-BIOCONTEXT-deacc",
+      "Study_ID": "RAFT034",
+      "Evidence_locator": "Main Tables1/2; AppendixB4 Table8; Methods3.4",
+      "Report_version": "arXiv2512.00306v1,2025-11-29",
+      "Actual_read_utc": "2026-10-08T19:05:38.766997+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {}
+    },
+    {
+      "Direction_ID": "REV8-RAFT034-BIOCONTEXT-diracc",
+      "Study_ID": "RAFT034",
+      "Evidence_locator": "Main Tables1/2; AppendixB4 Table8; Methods3.4",
+      "Report_version": "arXiv2512.00306v1,2025-11-29",
+      "Actual_read_utc": "2026-10-08T19:05:38.766998+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {}
+    },
+    {
+      "Study_ID": "SUP0391",
+      "Direction_ID": "CUR-SUP0391-10",
+      "Evidence_locator": "Original unseen-cell-type transfer Results and Fig3;490 shared perturbations and3144 overlapping expression genes in K562→RPE1",
+      "Actual_read_utc": "2026-10-08T19:06:50.762839+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {}
+    }
+  ]
+}

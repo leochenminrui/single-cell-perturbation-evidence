@@ -1,0 +1,3 @@
+dataset,technical_pool,budget,metric,model_i,model_j,shared_paired_difference,nonshared_paired_difference,paired_difference_change
+rpe1,R1,4,pearson,perturbation_mean,control_mean,0.19954984142579904,0.3426810789214851,0.1431312374956861
+rpe1,R2,4,pearson,perturbation_mean,control_mean,0.19971836899179543,0.3432152474193626,0.14349687842756711

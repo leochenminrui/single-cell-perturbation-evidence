@@ -1,0 +1,129 @@
+{
+  "recorded_utc": "2026-10-09T07:21:45.177536+00:00",
+  "claim_sensitivity": [
+    {
+      "claim_id": "CORE_COMPONENT",
+      "matched_target_retained_candidate_ids": [
+        "CT-B5-FIG4G_DE",
+        "CT-B5-FIG4G_ALL"
+      ],
+      "excluded_from_fixed_target_claim": [
+        "CT-A2-COMPONENTS",
+        "CT-A2-SINGLEDOUBLE",
+        "CT-SUP0760-COMBOIDS",
+        "CT-SUP0760-COMBOCELLS",
+        "CT-B5-COMBOCOVERAGE"
+      ],
+      "included_adverse_related_counterexample": [
+        "CT-B5-FIG4D_LOWDOSE"
+      ],
+      "counterexample_design_limit": "Cross-report fitting/protocol equality unresolved; included asO ratherthanexcludedfromreview",
+      "literature_studies": 1,
+      "independent_named_experimental_source_families": [
+        "A549 combosciplex combination screen"
+      ],
+      "source_count_semantics": "One experimental screen family in this direct-singleton literature contrast; the two metrics are one task. The local Norman analysis is a separate experimental source, outside this source audit.",
+      "after_scope_filter": "Under the descriptive fixed-target filter, the reported chemCPA comparison retains the same nine Panobinostat combinations: removing direct singleton responses lowers all-gene R² from 0.92 to 0.77 and DEG R² from 0.85 to 0.38, while training size also changes. This filter does not require completed source-range verification; chemCPA is excluded from the stricter completed-scope synthesis. Systema/GEARS-style support strata compare different target sets.",
+      "after_removing_key_source": "Removing B5 leaves no directly verified singleton-removal literature experiment within these declared locations. The independent local Norman experiment remains, but is not a literature replication.",
+      "strict_exposure_judgment": "The same nine target combinations are held out; chemical priors remain. This is not a claim that the missing singleton is unseen in all representations or that sample-count effects have been isolated.",
+      "conclusion": "The reported chemCPA A549 comparison provides descriptive evidence that constituent responses can aid fixed-target joint-expression prediction when training size also changes. The separate local Norman analysis assesses this measurement question under its own design; it does not complete the chemCPA literature scope.",
+      "strict_completion_retained_candidate_ids": [],
+      "strict_completion_excluded_candidate_ids": [
+        "CT-B5-FIG4G_DE",
+        "CT-B5-FIG4G_ALL",
+        "CT-B5-FIG4D_LOWDOSE"
+      ],
+      "after_strict_completion_filter": "No literature candidate is retained after requiring completion of the declared source range, comparable conditions and no unresolved critical exposure: the relevant chemCPA appendix is inaccessible. Its reported fixed-target contrast remains descriptive evidence (all-gene R² 0.92 to 0.77; DEG R² 0.85 to 0.38 after singleton-response removal, with training size also changed). The separate Norman analysis does not complete this literature scope.",
+      "scope_filter_definition": "Descriptive comparison on fixed targets; completed declared-source verification is not required. The two endpoint candidates describe one task.",
+      "do_not_split_scope_posthoc": "Do not split Fig4G into a new complete scope merely to retain it in the strict-completion sensitivity."
+    },
+    {
+      "claim_id": "CORE_DONOR",
+      "matched_target_retained_candidate_ids": [
+        "CT-SUP0294-FIXED",
+        "CT-B4-SOURCECELLTYPES",
+        "CT-B1-SOURCECELLTYPES",
+        "CT-N4-TARGETCONTROL",
+        "CT-B6-CONTEXT",
+        "CT-N17-TARGETCONTROL",
+        "CT-SUP0631-TARGETCONTROL",
+        "CT-RAFT021-CONTROLCOUNT",
+        "CT-SUP0223-TARGETCONTROL",
+        "CT-N33-SOURCECOUNT",
+        "CT-C05-SOURCECELLS",
+        "CT-C05-RNAREFERENCE"
+      ],
+      "nonnested_related_candidate_ids": [
+        "CT-B9-CONTROLINPUT",
+        "CT-B1-SPECIES",
+        "CT-B1-BALANCING"
+      ],
+      "unresolved_candidate_ids": [
+        "CT-N21-ADAPT",
+        "CT-SUP0294-OTHERBASELINES",
+        "CT-SUP0223-TARGETCONTROL"
+      ],
+      "excluded_from_clean_ranking": [
+        "CT-SUP0294-IDENTITY"
+      ],
+      "strict_outcome_blind_excluded_candidate_ids": [
+        "CT-SUP0294-FIXED",
+        "CT-B4-SOURCECELLTYPES",
+        "CT-N17-TARGETCONTROL",
+        "CT-B6-CONTEXT"
+      ],
+      "strict_filter_reason": "Confirmed whole-cohort input-feature selection inCellFlow andPrePR-CT;scVIDR feature boundary unresolved at target-blind level;CellOT IID deliberately includes target-response-context cells. These are specific prospective-use restrictions, not deletion from descriptive review.",
+      "retained_under_named_restriction_filter": [
+        "CT-B1-SOURCECELLTYPES",
+        "CT-N4-TARGETCONTROL",
+        "CT-SUP0631-TARGETCONTROL",
+        "CT-RAFT021-CONTROLCOUNT",
+        "CT-N33-SOURCECOUNT",
+        "CT-C05-SOURCECELLS",
+        "CT-C05-RNAREFERENCE"
+      ],
+      "strict_unresolved": [
+        "CT-SUP0223-TARGETCONTROL",
+        "CT-N21-ADAPT"
+      ],
+      "strict_certification_caution": "Retained under this named-restriction removal is not blanket certification that every remaining pipeline was independently outcome-blind; preserve each record-specific boundary.",
+      "main_positive_demonstration_sources": [
+        "Parse10M PBMC cytokine screen",
+        "Kang2018 IFN-betaPBMC"
+      ],
+      "additional_counterexample_sources": [
+        "Kang2018 IFN-betaPBMC",
+        "Haber2017intestinal"
+      ],
+      "experimental_dependence": "scVIDR,scGen,PertDiffBench,CellOT andNTNet reuseKang;CellOT/scDisInFact reuseGBM family;othercontextbenchmarks shareReplogle/Nadig orTahoe. Do not countmodels,donors,budgetdraws,metrics orpapers ononeatlas asindependentexperiments.",
+      "after_scope_filter": "CellFlow positive1→80 information-gain curve survives conditionally at fixed preprocessing;thezeroarmremainsmissing andthefive-model savedmeans do notsupport a cleancommon-target ranking. scVIDRfixedB-celltarget supports contextcoverage;NTNetshows addingtargetcontrols canworsenMMD;PertDiffBench mostlystablecontrols prevent universalmonotoneclaim.",
+      "after_removing_key_source": "Removing Parse/CellFlow removes the quantitative positive1→80 donor-response curve but leaves mixed source/control findings onKang/Haber andcontextcoverage onTahoe. RemovingKang aswell leaves no independent replication of the specific scVIDR B-cell result;the broader claim must remain conditional.",
+      "after_strict_outcome_blind_filter": "The central positive Parse and scVIDR examples no longer establish a strict outcome-blind prospective pipeline gain. Conditional measurement-use evidence and explicit neutral/unfavorable controls remain; universal additional-data benefit is unsupported.",
+      "conclusion": "Which baseline and treated responses are supplied matters, but their value depends on target alignment, source identity, preprocessing and model. Neither extra controls nor every extra measured condition guarantees improvement.",
+      "strict_completion_retained_candidate_ids": [
+        "CT-B4-SOURCECELLTYPES",
+        "CT-B1-SOURCECELLTYPES",
+        "CT-N4-TARGETCONTROL",
+        "CT-N17-TARGETCONTROL",
+        "CT-RAFT021-CONTROLCOUNT",
+        "CT-N33-SOURCECOUNT",
+        "CT-C05-SOURCECELLS",
+        "CT-C05-RNAREFERENCE"
+      ],
+      "strict_completion_and_named_exposure_retained_candidate_ids": [
+        "CT-B1-SOURCECELLTYPES",
+        "CT-N4-TARGETCONTROL",
+        "CT-RAFT021-CONTROLCOUNT",
+        "CT-N33-SOURCECOUNT",
+        "CT-C05-SOURCECELLS",
+        "CT-C05-RNAREFERENCE"
+      ],
+      "after_strict_completion_and_named_exposure_filter": "Six candidate locations retain conditional, heterogeneous source/control-information evidence after completion of their declared ranges and the named comparability/exposure restrictions. The CellFlow curve and NTNet counterexample remain descriptive because their source ranges are incomplete; scVIDR, PrePR-CT and CellOT are removed by the named exposure restrictions. The retained evidence concerns its stated source composition, representation and endpoints, without a blanket outcome-blind prospective-pipeline certification.",
+      "after_strict_completion_filter": "The CellFlow quantitative donor curve and the specific NTNet counterexample remain descriptively registered but are not retained by the completed-whole-declared-range filter. Completed named context ranges provide conditional, heterogeneous information-use evidence, without validating the removed Parse result on another independent screen.",
+      "strict_filter_note": "Completeness, comparability and exposure are separate filters. A complete source range does not mean all numeric arms recovered or all preprocessing outcome-blind. Partial sources stay in the review with specific limitations."
+    }
+  ],
+  "scope_count": 18,
+  "candidate_count": 56,
+  "numeric_completion_is_separate": true
+}

@@ -1,0 +1,17 @@
+{
+  "prepared_source_manifest_hashes_verified": true,
+  "score_max_absolute_error": 1.7763568394002505e-15,
+  "technical_pools": [
+    "R1",
+    "R2"
+  ],
+  "replayed_draws": [
+    0,
+    99,
+    199
+  ],
+  "budget_per_stratum_per_reference": 4,
+  "all_200_draw_reference_membership_and_disjointness_checked": true,
+  "previous_complete_five_budget_replay": "results/rpe1_replay/verification.json; preserved, not re-executed",
+  "biological_replicate_inference": false
+}

@@ -1,0 +1,15 @@
+{
+  "phase": "confirmation",
+  "realizations": 1280,
+  "certified_metric_budget_comparisons": 8536,
+  "heldout_frequency_minimum": 0.943,
+  "heldout_upper95_below_0_95": 0,
+  "near_tie_false_resolution": {
+    "2": 0,
+    "4": 0,
+    "8": 0,
+    "16": 0,
+    "32": 3
+  },
+  "common_only_accuracy": 0.125
+}

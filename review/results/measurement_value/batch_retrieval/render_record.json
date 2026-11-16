@@ -1,0 +1,12 @@
+{
+  "completed_utc": "2026-10-09T05:00:49.024242+00:00",
+  "summary_rows": 24,
+  "direction_rows": 12,
+  "rendered": [
+    "batch_matching.pdf",
+    "batch_matching.svg",
+    "batch_matching.png"
+  ],
+  "methods_include": "batch_matching_methods.tex",
+  "figure_include": "batch_matching_figure.tex"
+}

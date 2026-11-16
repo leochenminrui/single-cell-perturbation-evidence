@@ -1,0 +1,177 @@
+{
+  "recorded_utc": "2026-10-09T06:46:47.058323+00:00",
+  "reader": "AI assistant",
+  "task": "Finite extraction completeness for reference, weighting and observed discrimination core judgments",
+  "status": "Plan recorded before this-round detailed primarysource reading; prior results and source mappings already known; not preregistration",
+  "literature_cutoff": "2026-07-16",
+  "neutral_candidate_rule": "Enumerate every comparison in the declared locations that changes reference/control pairing, score normalization/calibration, gene weighting/set, endpoint aggregation, response discrimination/candidate definition, or explicitly contrasts profile accuracy with identity/functional recovery. Retain favorable, adverse, tied, null and model-dependent contrasts. Screening uses intervention/task/design relevance, never a favorable direction or significance. Same model comparisons without changed information/scoring are contextual rather than separate extraction tasks. Pure simulations/proofs are mechanistic context, not independent experimental comparisons. Multiple endpoints/plots/versions of the same contrast link as redundant, not independent studies. Unavailable material is unresolved, not evidence of absence.",
+  "scopes": [
+    {
+      "scope_id": "REFID-A2",
+      "study_id": "A2",
+      "version": "Systema VOR DOI10.1038/s41587-025-02777-8, published2025-08-25; issueJune2026",
+      "claim_ids": [
+        "CORE_REFERENCE",
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "declared_locations": [
+        "Main Results and Figs1\u20134 including all panel captions",
+        "Methods: evaluation, references, baseline definitions, functional discrimination, systematic variation",
+        "Supplementary Figures1\u201337 caption inventory; inspect all panels directly relevant to reference/gene weighting/discrimination candidates identified by those captions",
+        "Saved evaluation implementation and notebook cells relevant to those definitions; no fitting executed"
+      ],
+      "source_paths": [
+        "evidence/literature/source_extraction/systema/article_layout.txt",
+        "evidence/literature/source_extraction/systema/supplement.txt",
+        "evidence/literature/source_extraction/systema/supplement.pdf",
+        "evidence/literature/source_extraction/systema/eval_utils.py",
+        "evidence/literature/source_extraction/systema/benchmark_all.ipynb"
+      ]
+    },
+    {
+      "scope_id": "REFID-A8",
+      "study_id": "A8",
+      "version": "Nicol bioRxiv v1 posted2026-05-12 DOI10.64898/2026.05.07.723486; V2Aug11 outsidecutoff. Auxiliary officialcode commit56b3fd7d0a0ffd447425830bf46fcbdb3b6f1f06 June13 evaluated separately.",
+      "claim_ids": [
+        "CORE_REFERENCE"
+      ],
+      "declared_locations": [
+        "Entire archived v1 Results/Methods/derivation and all figure captions",
+        "All cells and outputs of pinned single-split and multifold evaluation notebooks"
+      ],
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+        "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb"
+      ]
+    },
+    {
+      "scope_id": "REFID-SBB",
+      "study_id": "OCT0675",
+      "version": "SBB bioRxivv1 posted2026-04-22 DOI10.64898/2026.04.20.719650; auxiliarycode commitd5b291419343ffd6dc35c24f228a1da47194dd31 June22 separately",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION",
+        "CORE_REFERENCE"
+      ],
+      "declared_locations": [
+        "All main Results and relevant Methods defining baselines, calibration, gene weighting, technicalduplicates, BDS/PDS",
+        "All mainfigurecaptions plus appendices referenced by these definitions; directly relevant availablefigurepanels",
+        "Pinned README and discrimination plotting code to locate complete resultseries versus absentexternalarrays"
+      ],
+      "source_paths": [
+        "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+        "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py"
+      ]
+    },
+    {
+      "scope_id": "REFID-C05",
+      "study_id": "C05",
+      "version": "Tabular Foundation Models bioRxiv10.64898/2026.06.28.735106v2 July2; v3July19 excluded",
+      "claim_ids": [
+        "CORE_WEIGHTING",
+        "CORE_DISCRIMINATION"
+      ],
+      "declared_locations": [
+        "Main Methods3 and Results4; all main/appendix figure/table captions",
+        "AppendicesA.2,A.4,A.5,B.10,C,D.1\u2013D.4,F,G.1,G.2 for endpoint/input/exposure conditions and candidatecomparisons",
+        "Complete pinned supportset numerical CSV across all datasets,subsets,endpoints; no selectionbydirection"
+      ],
+      "source_paths": [
+        "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+        "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv"
+      ]
+    }
+  ],
+  "source_inventory": [
+    {
+      "study_id": "A2",
+      "path": "evidence/literature/source_extraction/systema/article_layout.txt",
+      "available": true,
+      "sha256": "b7656a1545e5912c2cde5542cbe7d7bc21b32b9a4cc332e06c9434c73499f44b"
+    },
+    {
+      "study_id": "A2",
+      "path": "evidence/literature/source_extraction/systema/supplement.txt",
+      "available": true,
+      "sha256": "3421a03846406cfc2240f3eb1b04005cb3f8c48fb7ab8ecf649bcf194a707e79"
+    },
+    {
+      "study_id": "A2",
+      "path": "evidence/literature/source_extraction/systema/supplement.pdf",
+      "available": true,
+      "sha256": "55c620635c686d72b1c932d91ce7ae4a7dd83a76aa9900d55de1fd561159a436"
+    },
+    {
+      "study_id": "A2",
+      "path": "evidence/literature/source_extraction/systema/eval_utils.py",
+      "available": true,
+      "sha256": "ab8f33653d52bb2f5df1d59a10d70d3ab4e8146333d8151266191526def9a544"
+    },
+    {
+      "study_id": "A2",
+      "path": "evidence/literature/source_extraction/systema/benchmark_all.ipynb",
+      "available": true,
+      "sha256": "0dd1335fe8e2ffd7e1f691a62f8cc915e5b8d606487a3d4f8d5f10bdf8a5bded"
+    },
+    {
+      "study_id": "A8",
+      "path": "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt",
+      "available": true,
+      "sha256": "dd81ae38e202e83e505d174e913c3ce2da6dd49c867cb30d5808f625aab156ea"
+    },
+    {
+      "study_id": "A8",
+      "path": "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control.ipynb",
+      "available": true,
+      "sha256": "6e8189a20b52dae78662d097a671c2405e65b89dc2197176a8767d904b72ba93"
+    },
+    {
+      "study_id": "A8",
+      "path": "evidence/literature_synthesis/core_claims/sources/Nicol/exported/split_control/eval_split_control_multifold.ipynb",
+      "available": true,
+      "sha256": "6248f870527506bce364f6941ae6761cab62cd758e8dc791095008f0f3954471"
+    },
+    {
+      "study_id": "OCT0675",
+      "path": "evidence/screening/search_records/pending_sources/UPD-0675/reading_paragraphs.txt",
+      "available": true,
+      "sha256": "ce5f8b791f05384e44e2ce3e36eb71220a0e96da5c9a319379a813ee2b43e2aa"
+    },
+    {
+      "study_id": "OCT0675",
+      "path": "evidence/literature_synthesis/core_claims/sources/SBB/exported/README.md",
+      "available": true,
+      "sha256": "f692098adbd6dc7f07547231176a1bd16ee4926f766ae04ad4b6f9f6e1e31438"
+    },
+    {
+      "study_id": "OCT0675",
+      "path": "evidence/literature_synthesis/core_claims/sources/SBB/exported/analyses/perturbation_discrimination/visualize_results.py",
+      "available": true,
+      "sha256": "6f50429eebda31ba2f19cd89d1fe8b59ca282687f5029e1e61a8570748358de0"
+    },
+    {
+      "study_id": "C05",
+      "path": "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+      "available": true,
+      "sha256": "ce0517e7e2901afa129b8d559da28703aa9c7cf487fa611f27df65e2aab47241"
+    },
+    {
+      "study_id": "C05",
+      "path": "evidence/literature/source_extraction/inherited_analyses_reading/C05/body.txt",
+      "available": true,
+      "sha256": "51e24509f2a45a4ef2a78d0bbf14e2346acdc08bdffef569a103ab6ca1d79fb9"
+    },
+    {
+      "study_id": "C05",
+      "path": "evidence/verification/statistical_checks/C05_supportset_ablation_raw.csv",
+      "available": true,
+      "sha256": "f77e594f6fad18b994573098a85d7c15c961f686e2533444cb289477181c82a9"
+    }
+  ],
+  "library_extension_rule": "Read the existing current scoring/reference/identity task registry without direction filtering to identify directly relevant condition/counterexample families. Declare explicit additional report/version/location scopes before judging a newly selected primary source, retaining rejected/duplicate/unresolved library candidates. Not an unrestricted new literature search or whole-library completion claim.",
+  "sensitivity_rule": "For each core claim retain only candidates whose declared relevant-location identification is complete, endpoints/designs are comparable for the claim, and no critical target-exposure ambiguity affects the comparison. Numerical completeness is a separate flag; source-complete qualitative contrasts cannot supply missing effects. Report removed families and what remains; do not treat metrics/reports as independent experiments or infer a common pooled effect."
+}

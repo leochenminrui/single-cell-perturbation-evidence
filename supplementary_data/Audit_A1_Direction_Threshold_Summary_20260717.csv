@@ -1,7 +1,0 @@
-"Setting","Metric_worse","Metric_better","Metric_mixed","Metric_unclear","Mechanism_worse","Mechanism_better","Mechanism_mixed","Mechanism_unclear"
-"Original coding with heterogeneity guard","31","1","9","9","21","1","6","9"
-"60%","35","1","5","9","23","1","4","9"
-"70%","33","1","7","9","22","1","5","9"
-"75%","32","1","8","9","22","1","5","9"
-"80%","31","1","9","9","21","1","6","9"
-"Unanimous only","25","1","15","9","17","1","10","9"

@@ -1,0 +1,16 @@
+Item,Old_value,Revised_value,Impact,Evidence,Confirmation_status
+A12 inclusion,Absent from included and exclusion ledgers,Included once as A12,Included studies 151 to 152; SWiM unchanged,audit/wong_adjudication.md,Confirmed by independent second reviewer; D2 closed by final adjudicator
+PRESCIENT,Not in full-text exclusion ledger,Sixteenth full-text exclusion,Full texts assessed 168; excluded 16,audit/prescient_fulltext_exclusion_record.csv,Recorded
+Wong versions,Preprint and journal not linked in study ledger,Merged; journal DOI canonical,One study/report family,audit/report_to_study_version_map.csv,Confirmed by independent second reviewer; D2 closed by final adjudicator
+N31 status,2024 preprint,2025 peer-reviewed AAAI paper,Year/status strata,audit/report_to_study_version_map.csv,Verified
+RAFT055 status,2024 preprint,2026 peer-reviewed journal article,Year/status strata,audit/report_to_study_version_map.csv,Verified
+RAFT011 status,Peer reviewed,Preprint/posted content,Publication-status strata,audit/report_to_study_version_map.csv,Verified
+RAFT015 status and code,Peer reviewed; GEARS baseline repository coded as study code,Preprint; study code not recoverable,Code clearly available decreases by one,RAFT015 full text and code audit,Verified
+SCOPUS_FT01 DOI,Scopus landing-page URL,https://doi.org/10.52202/079017-3301,Bibliographic integrity,audit/report_to_study_version_map.csv,Verified
+N7 code/data,Article DOI coded as code and data availability,Neither code nor identifiable result-data repository recoverable,Code and source-data counts each decrease by one,N7 full report and audit,Verified
+Overall credibility,One overall rating per study,Column deleted; five domains retained,Avoids compressing heterogeneous domains,Revision decision,Applied
+Final reporting counts,86 code and 34 source data after simple A12 addition,66 baselines; 84 code; 33 source data out of 152,All manuscript denominators regenerate from S1,Refrozen S1,Validated by build assertions
+A12 D2 SWiM role,Primary and second reviewer disagreed on Contextual/support eligibility,Rule remained ambiguous; conservative research-level-only closure,"SWiM unchanged at 35 studies, 37 mechanism rows and 50 metric-family rows",audit/a12_final_adjudication_20260902.md,Final and binding; no further reviewer
+C14/RAFT070 report identity,Two provisional independent study rows,Two included reports mapped to controlled Study_ID C14; RAFT070 retained as C14-R2 report alias,152 included reports represent 151 independent studies; SWiM unchanged,audit/c14_raft070_final_adjudication_20260902.md; completed human adjudication,Final human decision; high confidence; no further reviewer
+C14 merged extraction,Two inconsistent study-level extractions including STATE/generic K562 and a cell-context flag,Canonical later-report extraction with Replogle and Norman families; no cell-context holdout; repeats/uncertainty reported,"Regenerates design, dataset, code, baseline and uncertainty counts",audit/c14_raft070_dependency_impact_20260902.csv,Applied under controlled merge
+Final 151-study reporting counts,66 baselines; 84 code; 33 source data out of 152,65 baselines; 83 code; 33 source data out of 151,All study-level manuscript denominators regenerate from merged S1,Final merged S1 and build assertions,Validated by build assertions

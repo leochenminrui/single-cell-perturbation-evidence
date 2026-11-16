@@ -1,0 +1,44 @@
+{
+  "source": "OpenAlex",
+  "field": "title",
+  "cutoff": "2026-07-16",
+  "queries": [
+    {
+      "query_number": 0,
+      "filter": "title.search:single-cell,title.search:perturbation,to_publication_date:2026-07-16",
+      "reported_count": 437,
+      "exported_count": 437,
+      "complete": true
+    },
+    {
+      "query_number": 1,
+      "filter": "title.search:single-cell,title.search:drug,to_publication_date:2026-07-16",
+      "reported_count": 1590,
+      "exported_count": 1591,
+      "complete": false
+    },
+    {
+      "query_number": 2,
+      "filter": "title.search:single-cell,title.search:chemical,to_publication_date:2026-07-16",
+      "reported_count": 454,
+      "exported_count": 454,
+      "complete": true
+    },
+    {
+      "query_number": 3,
+      "filter": "title.search:single-cell,title.search:stimulation,to_publication_date:2026-07-16",
+      "reported_count": 683,
+      "exported_count": 683,
+      "complete": true
+    },
+    {
+      "query_number": 4,
+      "filter": "title.search:single-cell,title.search:prediction,to_publication_date:2026-07-16",
+      "reported_count": 551,
+      "exported_count": 551,
+      "complete": true
+    }
+  ],
+  "exported_count": 3716,
+  "complete": false
+}

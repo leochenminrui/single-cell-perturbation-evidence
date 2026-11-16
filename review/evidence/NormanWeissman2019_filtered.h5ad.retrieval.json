@@ -1,0 +1,11 @@
+{
+  "name": "NormanWeissman2019_filtered.h5ad",
+  "url": "https://zenodo.org/api/records/13350497/files/NormanWeissman2019_filtered.h5ad/content",
+  "expected_bytes": 698680199,
+  "expected_checksum": "md5:c870e6967d91c017d9da827bab183cd6",
+  "started_utc": "2026-09-29T03:00:51.251469+00:00",
+  "status": "verified",
+  "bytes": 698680199,
+  "sha256": "efde6f5301fe256725dce1d980f37bd96a13481a9a16135515897368e631affc",
+  "finished_utc": "2026-09-29T03:02:24.290537+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "report_study_linkage": {
+    "passed": true,
+    "distinct_reports": 246,
+    "report_study_relations": 248,
+    "all_relation_keys_valid": true,
+    "all_report_encoded_study_sets_equal_relation_table": true,
+    "local_linkage_or_current_source_records_checked": 56,
+    "current_report_source_files_checked": 89,
+    "inherited_relation_rows": 207,
+    "multi_study_reports": {
+      "E09-R-SCR0997": {
+        "study_ids": [
+          "N27",
+          "OCT1968",
+          "SUP0002"
+        ],
+        "source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0997.json",
+        "source_relations": [
+          {
+            "Study_ID": "OCT1968",
+            "chapter": "4"
+          },
+          {
+            "Study_ID": "SUP0002",
+            "chapter": "5"
+          },
+          {
+            "Study_ID": "N27",
+            "chapter": "6"
+          }
+        ]
+      }
+    },
+    "unit_note": "A thesis can report multiple already counted studies. Reports are counted once; relations are counted separately. Source checks do not claim new full-text reading or recovery of historical gaps."
+  },
+  "passed": true,
+  "studies": 230,
+  "reports": 246,
+  "comparative_studies": 196,
+  "study_tasks": 458,
+  "metric_records_or_explicit_endpoint_blocks": 952,
+  "recodeable_records": 218,
+  "restrictions": 68,
+  "unit_note": "Counts distinguish studies, reports, tasks, endpoint blocks and source-native effects. These checks do not assert full text completeness or convert split runs into independent experiments."
+}

@@ -1,0 +1,9 @@
+Field,Population,Denominator,Documented_or_inherited_value,Partial_mapping,Source_insufficient,Field_not_extracted,Unit,Scope
+Target_support,All retained studies,230,220,0,10,0,Study-field; a multi-task profile remains one study,Comparative Target_support/Task values summarize extracted comparisons only; completeness of every study task is not implied
+Target_support,Comparative studies,196,196,0,0,0,Study-field; a multi-task profile remains one study,Comparative Target_support/Task values summarize extracted comparisons only; completeness of every study task is not implied
+Task,All retained studies,230,221,0,9,0,Study-field; a multi-task profile remains one study,Comparative Target_support/Task values summarize extracted comparisons only; completeness of every study task is not implied
+Task,Comparative studies,196,196,0,0,0,Study-field; a multi-task profile remains one study,Comparative Target_support/Task values summarize extracted comparisons only; completeness of every study task is not implied
+Biological_system,All retained studies,230,218,8,4,0,Study-field; a multi-task profile remains one study,Comparative Target_support/Task values summarize extracted comparisons only; completeness of every study task is not implied
+Biological_system,Comparative studies,196,188,8,0,0,Study-field; a multi-task profile remains one study,Comparative Target_support/Task values summarize extracted comparisons only; completeness of every study task is not implied
+Intervention,All retained studies,230,228,0,2,0,Study-field; a multi-task profile remains one study,Comparative Target_support/Task values summarize extracted comparisons only; completeness of every study task is not implied
+Intervention,Comparative studies,196,196,0,0,0,Study-field; a multi-task profile remains one study,Comparative Target_support/Task values summarize extracted comparisons only; completeness of every study task is not implied

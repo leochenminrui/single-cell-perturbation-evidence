@@ -1,0 +1,846 @@
+[
+  {
+    "key": "campbell2020swim",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1136/bmj.l6"
+  },
+  {
+    "key": "clopper1934",
+    "bib": "1934",
+    "type": "journal-article",
+    "volume": "26",
+    "issue": "4",
+    "dates": {
+      "published": [
+        [
+          1934
+        ]
+      ],
+      "published-print": [
+        [
+          1934
+        ]
+      ],
+      "issued": [
+        [
+          1934
+        ]
+      ]
+    }
+  },
+  {
+    "key": "lotfollahi2021review",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1016/j.cels"
+  },
+  {
+    "key": "monfort2025review",
+    "bib": "2025",
+    "type": "journal-article",
+    "volume": "27",
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2025,
+          1,
+          1
+        ]
+      ],
+      "published-online": [
+        [
+          2025,
+          3,
+          1
+        ]
+      ],
+      "published-print": [
+        [
+          2025,
+          1,
+          1
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "key": "norman2019",
+    "bib": "2019",
+    "type": "journal-article",
+    "volume": "365",
+    "issue": "6455",
+    "dates": {
+      "published": [
+        [
+          2019,
+          8,
+          23
+        ]
+      ],
+      "published-print": [
+        [
+          2019,
+          8,
+          23
+        ]
+      ],
+      "issued": [
+        [
+          2019,
+          8,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "key": "page2021prisma",
+    "bib": "2021",
+    "type": "journal-article",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2021,
+          3,
+          29
+        ]
+      ],
+      "published-online": [
+        [
+          2021,
+          3,
+          29
+        ]
+      ],
+      "issued": [
+        [
+          2021,
+          3,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "key": "replogle2022",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1016/j.cell"
+  },
+  {
+    "key": "scperturb2024",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1038/s41592"
+  },
+  {
+    "key": "scperturbdata",
+    "error": "404 Client Error: Not Found for url: https://api.crossref.org/works/10.5281/zenodo.1335049"
+  },
+  {
+    "key": "studyA1",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1038/s41592"
+  },
+  {
+    "key": "studyA11",
+    "bib": "2025",
+    "type": "journal-article",
+    "volume": "26",
+    "issue": "1",
+    "dates": {
+      "published": [
+        [
+          2025,
+          11,
+          17
+        ]
+      ],
+      "published-online": [
+        [
+          2025,
+          11,
+          17
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          11,
+          17
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyA2",
+    "bib": "2025",
+    "type": "journal-article",
+    "volume": "44",
+    "issue": "6",
+    "dates": {
+      "published": [
+        [
+          2025,
+          8,
+          25
+        ]
+      ],
+      "published-online": [
+        [
+          2025,
+          8,
+          25
+        ]
+      ],
+      "published-print": [
+        [
+          2026,
+          6
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          8,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyA3",
+    "bib": "2025",
+    "type": "journal-article",
+    "volume": "23",
+    "issue": "2",
+    "dates": {
+      "published": [
+        [
+          2025,
+          12,
+          11
+        ]
+      ],
+      "published-online": [
+        [
+          2025,
+          12,
+          11
+        ]
+      ],
+      "published-print": [
+        [
+          2026,
+          2
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          12,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyA4",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1101/2024.1"
+  },
+  {
+    "key": "studyA8",
+    "bib": "2026",
+    "type": "posted-content",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2026,
+          5,
+          12
+        ]
+      ],
+      "issued": [
+        [
+          2026,
+          5,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyA9",
+    "bib": "2026",
+    "type": "posted-content",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2026,
+          2,
+          17
+        ]
+      ],
+      "issued": [
+        [
+          2026,
+          2,
+          17
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyB12",
+    "bib": "2025",
+    "type": "journal-article",
+    "volume": "21",
+    "issue": "8",
+    "dates": {
+      "published": [
+        [
+          2025,
+          7,
+          10
+        ]
+      ],
+      "published-online": [
+        [
+          2025,
+          7,
+          10
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          7,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyB13",
+    "bib": "2025",
+    "type": "journal-article",
+    "volume": "41",
+    "issue": "Supplement_1",
+    "dates": {
+      "published": [
+        [
+          2025,
+          7,
+          1
+        ]
+      ],
+      "published-online": [
+        [
+          2025,
+          7,
+          15
+        ]
+      ],
+      "published-print": [
+        [
+          2025,
+          7,
+          1
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyB5",
+    "bib": "2023",
+    "type": "journal-article",
+    "volume": "19",
+    "issue": "6",
+    "dates": {
+      "published": [
+        [
+          2023,
+          5,
+          8
+        ]
+      ],
+      "published-online": [
+        [
+          2023,
+          5,
+          8
+        ]
+      ],
+      "published-print": [
+        [
+          2023,
+          6,
+          12
+        ]
+      ],
+      "issued": [
+        [
+          2023,
+          5,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyB6",
+    "bib": "2023",
+    "type": "journal-article",
+    "volume": "20",
+    "issue": "11",
+    "dates": {
+      "published": [
+        [
+          2023,
+          9,
+          28
+        ]
+      ],
+      "published-online": [
+        [
+          2023,
+          9,
+          28
+        ]
+      ],
+      "published-print": [
+        [
+          2023,
+          11
+        ]
+      ],
+      "issued": [
+        [
+          2023,
+          9,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyB7",
+    "bib": "2023",
+    "type": "journal-article",
+    "volume": "42",
+    "issue": "6",
+    "dates": {
+      "published": [
+        [
+          2023,
+          8,
+          17
+        ]
+      ],
+      "published-online": [
+        [
+          2023,
+          8,
+          17
+        ]
+      ],
+      "published-print": [
+        [
+          2024,
+          6
+        ]
+      ],
+      "issued": [
+        [
+          2023,
+          8,
+          17
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyB8",
+    "bib": "2024",
+    "type": "journal-article",
+    "volume": "42",
+    "issue": "11",
+    "dates": {
+      "published": [
+        [
+          2024,
+          1,
+          15
+        ]
+      ],
+      "published-online": [
+        [
+          2024,
+          1,
+          15
+        ]
+      ],
+      "published-print": [
+        [
+          2024,
+          11
+        ]
+      ],
+      "issued": [
+        [
+          2024,
+          1,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyB9",
+    "bib": "2024",
+    "type": "journal-article",
+    "volume": "15",
+    "issue": "1",
+    "dates": {
+      "published": [
+        [
+          2024,
+          1,
+          30
+        ]
+      ],
+      "published-online": [
+        [
+          2024,
+          1,
+          30
+        ]
+      ],
+      "issued": [
+        [
+          2024,
+          1,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyC05",
+    "bib": "2026",
+    "type": "posted-content",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2026,
+          7,
+          1
+        ]
+      ],
+      "issued": [
+        [
+          2026,
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyN18",
+    "bib": "2024",
+    "type": "posted-content",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2024,
+          12,
+          8
+        ]
+      ],
+      "issued": [
+        [
+          2024,
+          12,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyN19",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1093/bib/bb"
+  },
+  {
+    "key": "studyN21",
+    "bib": "2025",
+    "type": "posted-content",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2025,
+          7,
+          2
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          7,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyN22",
+    "bib": "2025",
+    "type": "journal-article",
+    "volume": "6",
+    "issue": "1",
+    "dates": {
+      "published": [
+        [
+          2025,
+          10,
+          3
+        ]
+      ],
+      "published-online": [
+        [
+          2025,
+          10,
+          3
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          10,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyN23",
+    "bib": "2024",
+    "type": "journal-article",
+    "volume": "15",
+    "issue": "1",
+    "dates": {
+      "published": [
+        [
+          2024,
+          10,
+          26
+        ]
+      ],
+      "published-online": [
+        [
+          2024,
+          10,
+          26
+        ]
+      ],
+      "issued": [
+        [
+          2024,
+          10,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyN26",
+    "bib": "2026",
+    "type": "journal-article",
+    "volume": "8",
+    "issue": "6",
+    "dates": {
+      "published": [
+        [
+          2026,
+          6,
+          1
+        ]
+      ],
+      "published-online": [
+        [
+          2026,
+          6,
+          1
+        ]
+      ],
+      "issued": [
+        [
+          2026,
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyN34",
+    "bib": "2026",
+    "type": "posted-content",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2026,
+          4,
+          27
+        ]
+      ],
+      "issued": [
+        [
+          2026,
+          4,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyN4",
+    "bib": "2026",
+    "type": "posted-content",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2026,
+          6,
+          13
+        ]
+      ],
+      "issued": [
+        [
+          2026,
+          6,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "key": "studyRAFT033",
+    "bib": "2026",
+    "type": "posted-content",
+    "volume": null,
+    "issue": null,
+    "dates": {
+      "published": [
+        [
+          2026,
+          3,
+          18
+        ]
+      ],
+      "issued": [
+        [
+          2026,
+          3,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "key": "tian2021",
+    "bib": "2021",
+    "type": "journal-article",
+    "volume": "24",
+    "issue": "7",
+    "dates": {
+      "published": [
+        [
+          2021,
+          5,
+          24
+        ]
+      ],
+      "published-online": [
+        [
+          2021,
+          5,
+          24
+        ]
+      ],
+      "published-print": [
+        [
+          2021,
+          7
+        ]
+      ],
+      "issued": [
+        [
+          2021,
+          5,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "key": "wong2025simplecontrols",
+    "bib": "2025",
+    "type": "journal-article",
+    "volume": "41",
+    "issue": "6",
+    "dates": {
+      "published": [
+        [
+          2025,
+          5,
+          23
+        ]
+      ],
+      "published-online": [
+        [
+          2025,
+          5,
+          23
+        ]
+      ],
+      "published-print": [
+        [
+          2025,
+          6,
+          2
+        ]
+      ],
+      "issued": [
+        [
+          2025,
+          5,
+          23
+        ]
+      ]
+    }
+  }
+]

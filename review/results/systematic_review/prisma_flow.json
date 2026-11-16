@@ -1,0 +1,19 @@
+{
+  "identified": 2965,
+  "database_preprint": 2650,
+  "other_methods": 315,
+  "removed": 702,
+  "screened": 2263,
+  "abstract_exclusions": 2095,
+  "assessed": 168,
+  "excluded": 16,
+  "reports": 152,
+  "studies": 151,
+  "fulltext_yes": 123,
+  "fulltext_no": 28,
+  "comparison_studies": 35,
+  "mechanisms": 37,
+  "metric_rows": 50,
+  "source_cases": 4,
+  "contextual": 31
+}

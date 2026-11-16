@@ -1,0 +1,77 @@
+{
+  "generated_utc": "2026-10-08T20:32:28.569949+00:00",
+  "baseline_unique_records": 7846,
+  "baseline_unread": 6287,
+  "actual_title_abstract_records_read": 6287,
+  "remaining_unread": 0,
+  "new_title_abstract_decisions": {
+    "Exclude at title/abstract": 6075,
+    "Full text required": 176,
+    "Potential report linkage": 22,
+    "Additional source required": 14
+  },
+  "automatic_QA_records_read": 194,
+  "automatic_QA_planned": 194,
+  "QA_rules_escalated": [],
+  "new_fulltext_queue_records": 217,
+  "frozen_priority31_source": "inputs/ai_priority_reading_decisions.csv",
+  "prior29_followup": "fulltext/prior29_followup.csv",
+  "priority4_followup": "fulltext/priority4_followup.csv",
+  "all_current_state_counts": {
+    "Linked prior study": 123,
+    "Include": 67,
+    "Exclude": 30,
+    "Exclude at title": 284,
+    "Unresolved eligibility": 6,
+    "Exclude at abstract": 86,
+    "Linked report version": 13,
+    "Exclude at title/abstract": 6264,
+    "Exclude after full text": 160,
+    "Automated title/abstract exclusion": 760,
+    "Unresolved: source unavailable": 42,
+    "Exclude after abstract recovery": 1,
+    "Exclude at full text": 10
+  },
+  "reading_complete": true,
+  "fulltext_decision_records": 250,
+  "fulltext_decisions": {
+    "Exclude after full text": 159,
+    "Unresolved: source unavailable": 45,
+    "Linked report version": 7,
+    "Include": 31,
+    "Unresolved eligibility": 7,
+    "Exclude after abstract recovery": 1
+  },
+  "prior29_current_counts": {
+    "Unresolved: source unavailable": 17,
+    "Include": 5,
+    "Unresolved eligibility": 5,
+    "Linked report version": 1,
+    "Exclude after full text": 1
+  },
+  "prior29_source_assessments_recorded": 29,
+  "second_AI_QA_records_read": 658,
+  "second_AI_QA_escalations": [
+    "UPD-2545",
+    "UPD-2740",
+    "UPD-5224",
+    "UPD-6511",
+    "UPD-5190"
+  ],
+  "new_fulltext_remaining_assessment": 0,
+  "screening_complete": true,
+  "completion_caution": "Complete means every assigned title/abstract record and escalated/prior candidate has an actual final source/eligibility assessment. Unavailable sources and unresolved endpoint/version eligibility remain explicit final states, not exclusions or inferred absent evidence. Reviews were AI-assisted; no independent human double screening is claimed.",
+  "priority4_source_assessments_recorded": 4,
+  "priority4_current_counts": {
+    "Unresolved: source unavailable": 2,
+    "Unresolved eligibility": 2
+  },
+  "new_fulltext_current_counts": {
+    "Exclude after full text": 158,
+    "Include": 26,
+    "Unresolved: source unavailable": 26,
+    "Exclude after abstract recovery": 1,
+    "Linked report version": 6
+  },
+  "prior29_linked_october_records": 23
+}

@@ -1,0 +1,13 @@
+model,contrast,n_targets,mean_mse_difference,target_bootstrap_q025,target_bootstrap_q975,targets_higher_mse,targets_lower_mse,targets_equal
+ridge,support_0 minus support_2,23,0.0006693815881594479,0.00017450333931052963,0.001209109991013469,15,8,0
+ridge,support_1 minus support_2,23,0.00027849197687943483,4.1617534145379726e-05,0.000522830052997873,15,8,0
+ridge,support_0 minus size_control_2,23,0.0006648401546519477,0.00016818633013859842,0.0012067544359034184,15,8,0
+ridge,support_1 minus size_control_1,23,0.00027623049533811734,4.1321827423969394e-05,0.0005219382216621142,15,8,0
+available_component_additive,support_0 minus support_2,23,0.015599488257553463,0.010562291603017407,0.020521216625299238,20,3,0
+available_component_additive,support_1 minus support_2,23,0.003188088150098765,0.00032294392865172313,0.005995845121464685,18,5,0
+available_component_additive,support_0 minus size_control_2,23,0.015599488257553463,0.010562291603017407,0.020521216625299238,20,3,0
+available_component_additive,support_1 minus size_control_1,23,0.003188088150098765,0.00032294392865172313,0.005995845121464685,18,5,0
+zero_response,support_0 minus support_2,23,0.0,0.0,0.0,0,0,23
+zero_response,support_1 minus support_2,23,0.0,0.0,0.0,0,0,23
+zero_response,support_0 minus size_control_2,23,0.0,0.0,0.0,0,0,23
+zero_response,support_1 minus size_control_1,23,0.0,0.0,0.0,0,0,23

@@ -1,0 +1,5 @@
+dose_nM,IS_mean,IS_SD,OOS_mean,OOS_SD,delta_OOS_minus_IS,drugs_per_dose,source,paired_covariance
+10,0.882,0.185,0.864,0.197,-0.018,9,N26 Table1,Not available
+100,0.905,0.124,0.931,0.058,0.026,9,N26 Table1,Not available
+1000,0.905,0.093,0.878,0.118,-0.027,9,N26 Table1,Not available
+10000,0.974,0.026,0.527,0.311,-0.447,9,N26 Table1,Not available

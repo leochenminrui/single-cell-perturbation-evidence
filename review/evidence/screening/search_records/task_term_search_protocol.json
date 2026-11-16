@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-10-08T14:12:17.584455+00:00",
+  "eligibility_cutoff": "2026-07-16",
+  "query": "(TITLE_ABS:perturb* OR TITLE_ABS:CRISPR OR TITLE_ABS:stimulat* OR TITLE_ABS:chemical* OR TITLE_ABS:drug*) AND (TITLE_ABS:predict* OR TITLE_ABS:forecast* OR TITLE_ABS:counterfactual) AND (TITLE_ABS:transcriptional OR TITLE_ABS:transcriptomic) AND TITLE_ABS:respons* AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+  "reason": "Sensitivity check revealed a genuine vocabulary omission: some eligible report abstracts do not contain single-cell terminology (Systema). This supplemental task-expression query removes the single-cell prerequisite, retains neutral transcriptomic-response forecasting terminology, and screens assay type subsequently. Plural response terms are explicitly stemmed. Selection does not require results or direction words.",
+  "sentinel_specific_queries": "DOI lookup used only to diagnose failed term coverage; it is logged separately and not counted as successful sentinel recovery or general search return."
+}

@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-10-08T14:04:05.437927+00:00",
+  "completed_utc": "2026-10-08T14:04:40.680194+00:00",
+  "mode": "all",
+  "python": "3.12.14",
+  "code_sha256": "eba174ace4033c27097f9d4402c23790cd2072e1a04ad967d31943a9ad55e51d",
+  "plan_sha256": "8a02cbf06023c77a94a2b21dda05c0d58372661c4d0465f73287f53e9f4465fa",
+  "reproduction": "python review/scripts/analysis_extension_20261008.py --data-dir /path/to/verified/h5ad --mode all"
+}

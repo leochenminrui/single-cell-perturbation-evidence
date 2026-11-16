@@ -1,0 +1,2951 @@
+[
+  {
+    "Study_ID": "A3",
+    "doi_url": "https://doi.org/10.1038/s41592-025-02980-0",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s41592-025-02980-0\""
+        },
+        "utc": "2026-09-30T07:29:50.700531+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs41592-025-02980-0%22",
+        "bytes": 20528,
+        "path": "evidence/literature/source_retrieval/sources/A3/epmc.json",
+        "sha256": "7aa21bd709dc58cd14c68bec54cf737cf7b946c0cbb31e345757f78637ef5ccc"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41592-025-02980-0",
+        "params": null,
+        "utc": "2026-09-30T07:29:54.209090+00:00",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/s41592-025-02980-0",
+        "bytes": 505169,
+        "path": "evidence/literature/source_retrieval/sources/A3/primary_0.html",
+        "sha256": "03708c8c5abfa160a70bdf9e58b1f9b20363b171c874f333178b402e5370f88e"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/A3/primary_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "A4",
+    "doi_url": "https://doi.org/10.1101/2024.12.23.630036",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2024.12.23.630036\""
+        },
+        "utc": "2026-09-30T07:29:50.700733+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2024.12.23.630036%22",
+        "bytes": 4729,
+        "path": "evidence/literature/source_retrieval/sources/A4/epmc.json",
+        "sha256": "793db555139ad3739b86eb34483866c0406cbdd1c4b61bbeb29c48e2971998e1"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.23.630036",
+        "params": null,
+        "utc": "2026-09-30T07:29:54.176210+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.23.630036",
+        "bytes": 7343,
+        "path": "evidence/literature/source_retrieval/sources/A4/biorxiv.json",
+        "sha256": "25527179292d73466cdc214c57576ae12fcfaf0b435927dd7a5e8d62fbf3bb42"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2024.12.23.630036v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:29:55.313963+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2024.12.23.630036v2.full",
+        "bytes": 452740,
+        "path": "evidence/literature/source_retrieval/sources/A4/primary_0.html",
+        "sha256": "0c8e7717224f77b27fc47bcc487425d456d40e0fc72b2b7a82ae225ecd1e63a9"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/A4/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2024-12-23",
+        "title": "A Systematic Comparison of Single-Cell Perturbation Response Prediction Models",
+        "jatsxml": "https://www.biorxiv.org/content/early/2024/12/23/2024.12.23.630036.source.xml",
+        "published": "10.1126/sciadv.aed3414"
+      },
+      {
+        "version": "2",
+        "date": "2025-09-16",
+        "title": "A Systematic Comparison of Single-Cell Perturbation Response Prediction Models",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/09/16/2024.12.23.630036.source.xml",
+        "published": "10.1126/sciadv.aed3414"
+      },
+      {
+        "version": "3",
+        "date": "2026-08-03",
+        "title": "A Systematic Comparison of Single-Cell Perturbation Response Prediction Models",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/08/03/2024.12.23.630036.source.xml",
+        "published": "10.1126/sciadv.aed3414"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2025-09-16",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "A5",
+    "doi_url": "https://doi.org/10.1101/2024.10.02.616248",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2024.10.02.616248\""
+        },
+        "utc": "2026-09-30T07:29:50.701060+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2024.10.02.616248%22",
+        "bytes": 4945,
+        "path": "evidence/literature/source_retrieval/sources/A5/epmc.json",
+        "sha256": "355bbe2134e3fea639d53b2d2a8eb110130e9ee2464d2c7f931a9b0a20f3d9d9"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.10.02.616248",
+        "params": null,
+        "utc": "2026-09-30T07:29:54.256208+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.10.02.616248",
+        "bytes": 3557,
+        "path": "evidence/literature/source_retrieval/sources/A5/biorxiv.json",
+        "sha256": "841f9f4a03de61e6d988cde0c86bde69149e98f891866b48e76a9343de8b7059"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2024.10.02.616248v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:29:55.577698+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2024.10.02.616248v2.full",
+        "bytes": 451430,
+        "path": "evidence/literature/source_retrieval/sources/A5/primary_0.html",
+        "sha256": "d864f324c7dd104788e48f36761351ca742850046648dd71928aeddd2f453953"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/A5/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2024-10-03",
+        "title": "PertEval-scFM: Benchmarking Single-Cell Foundation Models for Perturbation Effect Prediction",
+        "jatsxml": "https://www.biorxiv.org/content/early/2024/10/03/2024.10.02.616248.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2025-05-01",
+        "title": "PertEval-scFM: Benchmarking Single-Cell Foundation Models for Perturbation Effect Prediction",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/05/01/2024.10.02.616248.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2025-05-01",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "A8",
+    "doi_url": "https://doi.org/10.64898/2026.05.07.723486",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.05.07.723486\""
+        },
+        "utc": "2026-09-30T07:29:50.700899+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.05.07.723486%22",
+        "bytes": 2257,
+        "path": "evidence/literature/source_retrieval/sources/A8/epmc.json",
+        "sha256": "9313ecf9705997b9605ccddf66781ef328c48bd24c8d4651b8ffb2db8c58e4c4"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13192888/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:29:54.213322+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13192888/fullTextXML",
+        "bytes": 86357,
+        "path": "evidence/literature/source_retrieval/sources/A8/PMC13192888.xml",
+        "sha256": "c66f920e729151a6f75493127429af9ef3341fdb0e98d4651fb939259104ec63"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.07.723486",
+        "params": null,
+        "utc": "2026-09-30T07:30:00.115199+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.07.723486",
+        "bytes": 2795,
+        "path": "evidence/literature/source_retrieval/sources/A8/biorxiv.json",
+        "sha256": "f36c60a49a55afa1256f1e48a298e7ddd6a61301a4db01b0da31df45ceec4297"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/A8/PMC13192888.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-05-12",
+        "title": "Spurious correlation inflates performance in single-cell perturbation prediction",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/05/12/2026.05.07.723486.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-08-11",
+        "title": "Spurious correlation inflates performance in single-cell perturbation prediction",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/08/11/2026.05.07.723486.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-05-12",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "A9",
+    "doi_url": "https://doi.org/10.64898/2026.02.14.705879",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.02.14.705879\""
+        },
+        "utc": "2026-09-30T07:29:50.700961+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.02.14.705879%22",
+        "bytes": 3205,
+        "path": "evidence/literature/source_retrieval/sources/A9/epmc.json",
+        "sha256": "8d8cf9b208da1ef6e6fdda8129e2a8174f3f76d3770423bcb99776eaf8fbd135"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.14.705879",
+        "params": null,
+        "utc": "2026-09-30T07:29:54.281799+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.14.705879",
+        "bytes": 2084,
+        "path": "evidence/literature/source_retrieval/sources/A9/biorxiv.json",
+        "sha256": "9854b3c80c54361dfc0c57a2f204a9c13f8a40d80a7e02e639c9ca70895a939f"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.02.14.705879v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:29:55.289317+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.02.14.705879v1.full",
+        "bytes": 295758,
+        "path": "evidence/literature/source_retrieval/sources/A9/primary_0.html",
+        "sha256": "7d375e03012e139db95dd8fe516058ece3b0d79cfeec9c7ffcfab69cc28c5225"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/A9/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-02-17",
+        "title": "Evaluating Single-Cell Perturbation Response Models Is Far from Straightforward",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/02/17/2026.02.14.705879.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-02-17",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "A11",
+    "doi_url": "https://doi.org/10.1186/s13059-025-03840-y",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1186/s13059-025-03840-y\""
+        },
+        "utc": "2026-09-30T07:29:50.701269+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1186%2Fs13059-025-03840-y%22",
+        "bytes": 7352,
+        "path": "evidence/literature/source_retrieval/sources/A11/epmc.json",
+        "sha256": "8385644f335b24aeee0d7a5aba505b997ccea16ce1882f1d9f603d5545c057cb"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12621394/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:29:54.253827+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12621394/fullTextXML",
+        "bytes": 224488,
+        "path": "evidence/literature/source_retrieval/sources/A11/PMC12621394.xml",
+        "sha256": "28cb128e87f6ecfc6c64f0b8084ea3345e42278ff4cd1ba43246fcac16102ac1"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/A11/PMC12621394.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "B5",
+    "doi_url": "https://doi.org/10.15252/msb.202211517",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.15252/msb.202211517\""
+        },
+        "utc": "2026-09-30T07:29:56.165597+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.15252%2Fmsb.202211517%22",
+        "bytes": 12126,
+        "path": "evidence/literature/source_retrieval/sources/B5/epmc.json",
+        "sha256": "84c4c4cc3a875d6ec009b84d9df4961d52578c6c198f20c6f2d11a0ebf4ef73f"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10258562/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:29:57.762471+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10258562/fullTextXML",
+        "bytes": 263654,
+        "path": "evidence/literature/source_retrieval/sources/B5/PMC10258562.xml",
+        "sha256": "ade660126b3122b3941c24cd2689d058c0c09a8f853b30dfe9a8b82fc5abf09c"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/B5/PMC10258562.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "B6",
+    "doi_url": "https://doi.org/10.1038/s41592-023-01969-x",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s41592-023-01969-x\""
+        },
+        "utc": "2026-09-30T07:29:57.139528+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs41592-023-01969-x%22",
+        "bytes": 9105,
+        "path": "evidence/literature/source_retrieval/sources/B6/epmc.json",
+        "sha256": "126e0949791e9bde5678cf4b6b504bbbeaf2999f81902665c1c6a35e51aaf9f6"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10630137/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:29:58.854032+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10630137/fullTextXML",
+        "bytes": 218369,
+        "path": "evidence/literature/source_retrieval/sources/B6/PMC10630137.xml",
+        "sha256": "37adccb5c57a48e421036a0af87011be46b9da0e615f2711692c688e60ae9707"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/B6/PMC10630137.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "B7",
+    "doi_url": "https://doi.org/10.1038/s41587-023-01905-6",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s41587-023-01905-6\""
+        },
+        "utc": "2026-09-30T07:29:58.518722+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs41587-023-01905-6%22",
+        "bytes": 6222,
+        "path": "evidence/literature/source_retrieval/sources/B7/epmc.json",
+        "sha256": "47b36701e34462f491f038a796d9b9af22f839c5f711d397e17b069cdc214b3f"
+      }
+    ],
+    "text_candidates": [
+      "evidence/review_sources/B7/alternative_1.txt",
+      "evidence/review_sources/B7/alternative_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "B8",
+    "doi_url": "https://doi.org/10.1038/s41587-023-02079-x",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s41587-023-02079-x\""
+        },
+        "utc": "2026-09-30T07:29:58.996135+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs41587-023-02079-x%22",
+        "bytes": 5629,
+        "path": "evidence/literature/source_retrieval/sources/B8/epmc.json",
+        "sha256": "4b5342f0a97a90164348de40c18d0eac548bc84bec1e599740377420b0fa60c5"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11554562/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:30:00.778014+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11554562/fullTextXML",
+        "bytes": 157471,
+        "path": "evidence/literature/source_retrieval/sources/B8/PMC11554562.xml",
+        "sha256": "102f7b734b7fd6aa3416658eca947823b4686cdcc88a06388bf5d3319c870aec"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/B8/PMC11554562.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "B9",
+    "doi_url": "https://doi.org/10.1038/s41467-024-45227-w",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s41467-024-45227-w\""
+        },
+        "utc": "2026-09-30T07:30:00.263970+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs41467-024-45227-w%22",
+        "bytes": 7284,
+        "path": "evidence/literature/source_retrieval/sources/B9/epmc.json",
+        "sha256": "d59b16824b5ec81881071a758e1940a62a87d88b08e346fd5461bb55a88e1f4f"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10827746/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:30:01.934145+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10827746/fullTextXML",
+        "bytes": 197863,
+        "path": "evidence/literature/source_retrieval/sources/B9/PMC10827746.xml",
+        "sha256": "b2b258f4502d45e369b9ea3096d2701f265d2ad023b5721cde487ad499194459"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/B9/PMC10827746.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "B12",
+    "doi_url": "https://doi.org/10.1038/s44320-025-00131-3",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s44320-025-00131-3\""
+        },
+        "utc": "2026-09-30T07:30:01.048969+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs44320-025-00131-3%22",
+        "bytes": 7683,
+        "path": "evidence/literature/source_retrieval/sources/B12/epmc.json",
+        "sha256": "38f1ad3655c562d8be20fb4c7954e30a564990840a8c231b79d9d17e96cde6fc"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12322087/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:30:02.873540+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12322087/fullTextXML",
+        "bytes": 228943,
+        "path": "evidence/literature/source_retrieval/sources/B12/PMC12322087.xml",
+        "sha256": "9bdb5d64114d89c11c790a7222015bb45eb5605c82ef8cbbb2edd02236fd5dfb"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/B12/PMC12322087.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "B13",
+    "doi_url": "https://doi.org/10.1093/bioinformatics/btaf253",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1093/bioinformatics/btaf253\""
+        },
+        "utc": "2026-09-30T07:30:02.179835+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1093%2Fbioinformatics%2Fbtaf253%22",
+        "bytes": 6735,
+        "path": "evidence/literature/source_retrieval/sources/B13/epmc.json",
+        "sha256": "8592868b24d992755c9edf4b2f2f137fd9e0e9d30175d798991ed7f0bae307b5"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12261427/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:30:04.192253+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12261427/fullTextXML",
+        "bytes": 161349,
+        "path": "evidence/literature/source_retrieval/sources/B13/PMC12261427.xml",
+        "sha256": "3d520388a52fae8d5b7f0178b2a0ffbae4a64f57d40378cc111671866b243e2b"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/B13/PMC12261427.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "B17",
+    "doi_url": "https://doi.org/10.1371/journal.pcbi.1014054",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1371/journal.pcbi.1014054\""
+        },
+        "utc": "2026-09-30T07:30:03.089898+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1371%2Fjournal.pcbi.1014054%22",
+        "bytes": 7338,
+        "path": "evidence/literature/source_retrieval/sources/B17/epmc.json",
+        "sha256": "9a1036ec57eece3f29e01e09619f6f8c952912b7e15c2bd09294c893376483e2"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12998955/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:30:04.792231+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12998955/fullTextXML",
+        "bytes": 208080,
+        "path": "evidence/literature/source_retrieval/sources/B17/PMC12998955.xml",
+        "sha256": "91f4884b9cba63cd6dd293dac44250201bb1613abc1d61d4111cae41a4fe5df7"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/B17/PMC12998955.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "C05",
+    "doi_url": "https://doi.org/10.64898/2026.06.28.735106",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.06.28.735106\""
+        },
+        "utc": "2026-09-30T07:30:03.616442+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.06.28.735106%22",
+        "bytes": 3477,
+        "path": "evidence/literature/source_retrieval/sources/C05/epmc.json",
+        "sha256": "c70791e36b5baf6c485e82b635b471816c321064c57b4fe2490a6a102286b385"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.28.735106",
+        "params": null,
+        "utc": "2026-09-30T07:30:05.421911+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.28.735106",
+        "bytes": 6302,
+        "path": "evidence/literature/source_retrieval/sources/C05/biorxiv.json",
+        "sha256": "b8e2fd70ce75949542e70aae9c54b7c5b426b227a14528316d2aa16d895e27d8"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.06.28.735106v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:06.331231+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.06.28.735106v2.full",
+        "bytes": 361234,
+        "path": "evidence/literature/source_retrieval/sources/C05/primary_0.html",
+        "sha256": "ce0517e7e2901afa129b8d559da28703aa9c7cf487fa611f27df65e2aab47241"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/C05/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-07-01",
+        "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/07/01/2026.06.28.735106.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-07-02",
+        "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/07/02/2026.06.28.735106.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "3",
+        "date": "2026-07-19",
+        "title": "Tabular Foundation Models Are Competitive Cellular Perturbation Predictors Across Biological Scales",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/07/19/2026.06.28.735106.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2026-07-02",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "C10",
+    "doi_url": "https://doi.org/10.64898/2026.04.01.714123",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.04.01.714123\""
+        },
+        "utc": "2026-09-30T07:30:05.140366+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.04.01.714123%22",
+        "bytes": 2888,
+        "path": "evidence/literature/source_retrieval/sources/C10/epmc.json",
+        "sha256": "8b645a68ea76f9c1348668261c9982d4afb3c4d13f673e4d497b1264da1b7a98"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.01.714123",
+        "params": null,
+        "utc": "2026-09-30T07:30:09.720099+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.01.714123",
+        "bytes": 3490,
+        "path": "evidence/literature/source_retrieval/sources/C10/biorxiv.json",
+        "sha256": "39e2e435fab43f6d7873b2d72aa32eb402ebcc4d5d9e2ed80f11524816cca79a"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.04.01.714123v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:10.660841+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.04.01.714123v1.full",
+        "bytes": 275889,
+        "path": "evidence/literature/source_retrieval/sources/C10/primary_0.html",
+        "sha256": "6e610ae915ab64df175098d2b6cd526e63356468d2f1123a50fb65c7b483ce73"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/C10/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-04-05",
+        "title": "CellBench-LS: Benchmark Evaluation of Single-cell Foundation Models for Low-supervision Scenarios",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/04/05/2026.04.01.714123.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-08-21",
+        "title": "Task-dependent Performance of Single-cell Foundation Models under Low Supervision",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/08/21/2026.04.01.714123.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-04-05",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "C12",
+    "doi_url": "https://doi.org/10.48550/arxiv.2412.13478",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.48550/arxiv.2412.13478\""
+        },
+        "utc": "2026-09-30T07:30:07.751461+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.48550%2Farxiv.2412.13478%22",
+        "bytes": 196,
+        "path": "evidence/literature/source_retrieval/sources/C12/epmc.json",
+        "sha256": "ab7181c7fab7c4b45ffcfe8f867069cde92b4b62f5cbfd827ba6b93b32288748"
+      },
+      {
+        "url": "https://arxiv.org/html/2412.13478v1",
+        "params": null,
+        "utc": "2026-09-30T07:30:09.500627+00:00",
+        "status": 200,
+        "resolved_url": "https://arxiv.org/html/2412.13478v1",
+        "bytes": 220385,
+        "path": "evidence/literature/source_retrieval/sources/C12/primary_0.html",
+        "sha256": "a5e847aca4325f49ac1089e96c23ac835031a8cb93469972833db693f1d4dc61"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/C12/primary_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "C13",
+    "doi_url": "https://doi.org/10.64898/2026.06.15.731445",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.06.15.731445\""
+        },
+        "utc": "2026-09-30T07:30:10.736040+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.06.15.731445%22",
+        "bytes": 5518,
+        "path": "evidence/literature/source_retrieval/sources/C13/epmc.json",
+        "sha256": "2a74c0d3e3ff51cc5f3340d4edce1ef07f2c4df8f72a373e03ae08c992dc1c9b"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.15.731445",
+        "params": null,
+        "utc": "2026-09-30T07:30:12.413578+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.15.731445",
+        "bytes": 3391,
+        "path": "evidence/literature/source_retrieval/sources/C13/biorxiv.json",
+        "sha256": "883fcc4d55dd6823fc55a056e8cdee097d2acfa2b628f378564aef98a76a48d6"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.06.15.731445v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:13.301822+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.06.15.731445v1.full",
+        "bytes": 367476,
+        "path": "evidence/literature/source_retrieval/sources/C13/primary_0.html",
+        "sha256": "c938f67ebd0783917dbbb35ffd5f502677620b1acd9248a1979677c27c32d41a"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/C13/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-06-18",
+        "title": "Benchmarking gene expression reconstruction from single-cell latent representations",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/06/18/2026.06.15.731445.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-06-18",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N1",
+    "doi_url": "https://doi.org/10.48550/arxiv.2408.10609",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.48550/arxiv.2408.10609\""
+        },
+        "utc": "2026-09-30T07:30:12.128160+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.48550%2Farxiv.2408.10609%22",
+        "bytes": 196,
+        "path": "evidence/literature/source_retrieval/sources/N1/epmc.json",
+        "sha256": "defe7c8c7e5a4e2f18ba13c1b04259b400c2a31eccc00d481315edda2c6acf1b"
+      },
+      {
+        "url": "https://arxiv.org/html/2408.10609v1",
+        "params": null,
+        "utc": "2026-09-30T07:30:13.786861+00:00",
+        "status": 200,
+        "resolved_url": "https://arxiv.org/html/2408.10609v1",
+        "bytes": 476188,
+        "path": "evidence/literature/source_retrieval/sources/N1/primary_0.html",
+        "sha256": "5c4804565dd9faa17a11853a79e9847dcb6da73715b4c91f62e5b274cc79f186"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N1/primary_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N4",
+    "doi_url": "https://doi.org/10.64898/2026.06.13.732013",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.06.13.732013\""
+        },
+        "utc": "2026-09-30T07:30:12.635925+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.06.13.732013%22",
+        "bytes": 3802,
+        "path": "evidence/literature/source_retrieval/sources/N4/epmc.json",
+        "sha256": "22cab406ef47e8d7b708e186980ec7794117b435f15a8e9ff83cbcf7b9c950e2"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.13.732013",
+        "params": null,
+        "utc": "2026-09-30T07:30:14.337756+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.13.732013",
+        "bytes": 2687,
+        "path": "evidence/literature/source_retrieval/sources/N4/biorxiv.json",
+        "sha256": "42722925d1fa360a04c87202b079849f6aabe4c920291b4336dcdb10e2ff5766"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.06.13.732013v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:15.216800+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.06.13.732013v1.full",
+        "bytes": 267192,
+        "path": "evidence/literature/source_retrieval/sources/N4/primary_0.html",
+        "sha256": "1df4f7a3daa3cd0271e91e5ead56e4ace63704735fd21da094ddfd9cc634251e"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N4/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-06-13",
+        "title": "PertDiffBench: Benchmarking Diffusion Models for Single-Cell Perturbation Response Prediction",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/06/13/2026.06.13.732013.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-06-13",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N6",
+    "doi_url": "https://doi.org/10.14293/pr2199.003579.v2",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.14293/pr2199.003579.v2\""
+        },
+        "utc": "2026-09-30T07:30:12.780321+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.14293%2Fpr2199.003579.v2%22",
+        "bytes": 3731,
+        "path": "evidence/literature/source_retrieval/sources/N6/epmc.json",
+        "sha256": "69c8ffbec29dfec22359e7944d6ad1b9ff26621e4a2bd7cdc461fbf2f90f984d"
+      }
+    ],
+    "text_candidates": [],
+    "retrieval_status": "no_fulltext_retrieved"
+  },
+  {
+    "Study_ID": "N11/C07",
+    "doi_url": "https://doi.org/10.48550/arxiv.2604.27646",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.48550/arxiv.2604.27646\""
+        },
+        "utc": "2026-09-30T07:30:13.130445+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.48550%2Farxiv.2604.27646%22",
+        "bytes": 196,
+        "path": "evidence/literature/source_retrieval/sources/N11_C07/epmc.json",
+        "sha256": "6e887900d9a80b3db97e5a6de6ebffc0d56940ccc5b024f8793e4655e722f9f3"
+      },
+      {
+        "url": "https://arxiv.org/html/2604.27646v1",
+        "params": null,
+        "utc": "2026-09-30T07:30:15.236939+00:00",
+        "status": 200,
+        "resolved_url": "https://arxiv.org/html/2604.27646v1",
+        "bytes": 276258,
+        "path": "evidence/literature/source_retrieval/sources/N11_C07/primary_0.html",
+        "sha256": "0ae98354fa5e9996d14d459f1cb2829a7987db92492669f5c7dea65b55c5f499"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N11_C07/primary_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N18",
+    "doi_url": "https://doi.org/10.1101/2024.12.04.626878",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2024.12.04.626878\""
+        },
+        "utc": "2026-09-30T07:30:13.622503+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2024.12.04.626878%22",
+        "bytes": 3271,
+        "path": "evidence/literature/source_retrieval/sources/N18/epmc.json",
+        "sha256": "5797e96036d6ef81f2e727d8c83ab5e31b4e2f1782672c99c952abf02102df71"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.04.626878",
+        "params": null,
+        "utc": "2026-09-30T07:30:15.215091+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.04.626878",
+        "bytes": 2179,
+        "path": "evidence/literature/source_retrieval/sources/N18/biorxiv.json",
+        "sha256": "170cbd9ef5fe497d423eeed49ad8b67e9ad06e63871a319f8d2fccf1459d39e7"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2024.12.04.626878v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:16.116921+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2024.12.04.626878v1.full",
+        "bytes": 263949,
+        "path": "evidence/literature/source_retrieval/sources/N18/primary_0.html",
+        "sha256": "85e2cfd88ccab3838a913dbe965b6f15ca6a2e35afa7d815e161a0f730faef40"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N18/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2024-12-08",
+        "title": "Modeling and predicting single-cell multi-gene perturbation responses with scLAMBDA",
+        "jatsxml": "https://www.biorxiv.org/content/early/2024/12/08/2024.12.04.626878.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2024-12-08",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N19",
+    "doi_url": "https://doi.org/10.1093/bib/bbae617",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1093/bib/bbae617\""
+        },
+        "utc": "2026-09-30T07:30:14.629894+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1093%2Fbib%2Fbbae617%22",
+        "bytes": 6646,
+        "path": "evidence/literature/source_retrieval/sources/N19/epmc.json",
+        "sha256": "fcf7dbdb72abf5d559bca65265922e4b8f7edaf721ee126fc343019efbe1c002"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11586784/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:30:16.475819+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11586784/fullTextXML",
+        "bytes": 154303,
+        "path": "evidence/literature/source_retrieval/sources/N19/PMC11586784.xml",
+        "sha256": "54fd0f7b6420acbc7423e1a0d168fcead74b1e734d59750374f3bbc1afe9028c"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N19/PMC11586784.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N21",
+    "doi_url": "https://doi.org/10.1101/2025.06.27.661992",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.06.27.661992\""
+        },
+        "utc": "2026-09-30T07:30:15.244100+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.06.27.661992%22",
+        "bytes": 2878,
+        "path": "evidence/literature/source_retrieval/sources/N21/epmc.json",
+        "sha256": "5619b6657044490ff24345fb113493604e662dde19381ccb4e49c6cad2c6145a"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.27.661992",
+        "params": null,
+        "utc": "2026-09-30T07:30:16.964791+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.27.661992",
+        "bytes": 3611,
+        "path": "evidence/literature/source_retrieval/sources/N21/biorxiv.json",
+        "sha256": "2327e2b9c628e7c3a61ec877f116a5dd420637fe9365152d228e67fb0d05c462"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.06.27.661992v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:17.940894+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.06.27.661992v2.full",
+        "bytes": 478747,
+        "path": "evidence/literature/source_retrieval/sources/N21/primary_0.html",
+        "sha256": "107e1558f45a0e057d5dbf346a485778608054392d2d57897340791dda108e12"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N21/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-07-02",
+        "title": "MORPH Predicts the Single-Cell Outcome of Genetic Perturbations Across Conditions and Data Modalities",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/07/02/2025.06.27.661992.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-07-01",
+        "title": "MORPH Predicts the Single-Cell Outcome of Genetic Perturbations Across Conditions and Data Modalities",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/07/01/2025.06.27.661992.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2026-07-01",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N22",
+    "doi_url": "https://doi.org/10.1038/s43588-025-00887-6",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s43588-025-00887-6\""
+        },
+        "utc": "2026-09-30T07:30:15.878324+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs43588-025-00887-6%22",
+        "bytes": 8149,
+        "path": "evidence/literature/source_retrieval/sources/N22/epmc.json",
+        "sha256": "d9e4460f8e75cae41c167a21bb4c37787b285f15fd92e403ae914a4c51314902"
+      },
+      {
+        "url": "https://www.nature.com/articles/s43588-025-00887-6",
+        "params": null,
+        "utc": "2026-09-30T07:30:17.735287+00:00",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/s43588-025-00887-6",
+        "bytes": 372625,
+        "path": "evidence/literature/source_retrieval/sources/N22/primary_0.html",
+        "sha256": "0120301d2a50af6b58c785575c394b652844328bfa607d212844311f3323026d"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N22/primary_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N23",
+    "doi_url": "https://doi.org/10.1038/s41467-024-53457-1",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s41467-024-53457-1\""
+        },
+        "utc": "2026-09-30T07:30:16.020586+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs41467-024-53457-1%22",
+        "bytes": 9710,
+        "path": "evidence/literature/source_retrieval/sources/N23/epmc.json",
+        "sha256": "2b88665316366c77ddfce2d1cc376956ce0762ce350d7903b859e189914cb415"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11513139/fullTextXML",
+        "params": null,
+        "utc": "2026-09-30T07:30:17.687008+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11513139/fullTextXML",
+        "bytes": 258820,
+        "path": "evidence/literature/source_retrieval/sources/N23/PMC11513139.xml",
+        "sha256": "bf653e9ac41e35dc0110e55bd8754f51a5f09fda6218c5cc506db9f5e5ea100a"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N23/PMC11513139.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N26",
+    "doi_url": "https://doi.org/10.1038/s42256-026-01242-8",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1038/s42256-026-01242-8\""
+        },
+        "utc": "2026-09-30T07:30:16.236330+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1038%2Fs42256-026-01242-8%22",
+        "bytes": 197,
+        "path": "evidence/literature/source_retrieval/sources/N26/epmc.json",
+        "sha256": "85cfdd92532c1b3beb43cc075f61127943cc9c1d04ecd0d37337ce4c6cd309dd"
+      },
+      {
+        "url": "https://www.nature.com/articles/s42256-026-01242-8",
+        "params": null,
+        "utc": "2026-09-30T07:30:18.248640+00:00",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/s42256-026-01242-8",
+        "bytes": 455785,
+        "path": "evidence/literature/source_retrieval/sources/N26/primary_0.html",
+        "sha256": "616e6dfa9a724f71c3cc9cea17d66f55af80b22d0f08cc81b33caabff193aad9"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N26/primary_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N29",
+    "doi_url": "https://doi.org/10.1101/2025.09.30.679477",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.09.30.679477\""
+        },
+        "utc": "2026-09-30T07:30:18.533934+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.09.30.679477%22",
+        "bytes": 3517,
+        "path": "evidence/literature/source_retrieval/sources/N29/epmc.json",
+        "sha256": "a36abc6db0d1080fb8cd9aab5906d0df66cc32ea162afa0c3a30e04124fbf6d6"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.30.679477",
+        "params": null,
+        "utc": "2026-09-30T07:30:25.276801+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.30.679477",
+        "bytes": 2265,
+        "path": "evidence/literature/source_retrieval/sources/N29/biorxiv.json",
+        "sha256": "722ea25cc8f18bcb3d522688278ba0ebef5dc22373e1447e87d8bc93f52d80a0"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.09.30.679477v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:26.209058+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.09.30.679477v1.full",
+        "bytes": 241378,
+        "path": "evidence/literature/source_retrieval/sources/N29/primary_0.html",
+        "sha256": "092a0c0c9d2a6b52fc62e4f587b5f28c38a1896b2710f29d1494b734f249e897"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N29/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-10-01",
+        "title": "scRGP: Prediction of Single-cell Genetic Perturbation Transcriptional Responses based on Rank in Multiple Scenarios",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/10/01/2025.09.30.679477.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2025-10-01",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N33",
+    "doi_url": "https://doi.org/10.48550/arxiv.2603.13051",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.48550/arxiv.2603.13051\""
+        },
+        "utc": "2026-09-30T07:30:20.845452+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.48550%2Farxiv.2603.13051%22",
+        "bytes": 196,
+        "path": "evidence/literature/source_retrieval/sources/N33/epmc.json",
+        "sha256": "a141087721ca280feae2c5825ce5ce3f5a2b36d7b6a22620a4f4f1bb08e49643"
+      }
+    ],
+    "text_candidates": [
+      "evidence/review_sources/N33/alternative_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N34",
+    "doi_url": "https://doi.org/10.64898/2026.04.23.720505",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.04.23.720505\""
+        },
+        "utc": "2026-09-30T07:30:21.469630+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.04.23.720505%22",
+        "bytes": 2732,
+        "path": "evidence/literature/source_retrieval/sources/N34/epmc.json",
+        "sha256": "25586129b7fbb0e4ad5261363ca781d5ba5cd1df1d50b4508575f0cb3c456212"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.23.720505",
+        "params": null,
+        "utc": "2026-09-30T07:30:25.358919+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.23.720505",
+        "bytes": 1777,
+        "path": "evidence/literature/source_retrieval/sources/N34/biorxiv.json",
+        "sha256": "3cdebe6fb190e20e8cadbd6e1970025f88286926ba3dab79384dffd140212f0f"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.04.23.720505v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:26.247531+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.04.23.720505v1.full",
+        "bytes": 330220,
+        "path": "evidence/literature/source_retrieval/sources/N34/primary_0.html",
+        "sha256": "d4b19c026f1926d1aa1ce4c59e001a434a6e56c3290462a55e36921e0a6f427b"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N34/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-04-27",
+        "title": "HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/04/27/2026.04.23.720505.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-04-27",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "N35",
+    "doi_url": "https://doi.org/10.64898/2026.03.18.712807",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.03.18.712807\""
+        },
+        "utc": "2026-09-30T07:30:22.053059+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.03.18.712807%22",
+        "bytes": 6806,
+        "path": "evidence/literature/source_retrieval/sources/N35/epmc.json",
+        "sha256": "b9c5ba86c5f76d2781743f4606b9e0c6bbcef259f0f40d4c1883ed92ad9bfc97"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.18.712807",
+        "params": null,
+        "utc": "2026-09-30T07:30:25.166257+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.18.712807",
+        "bytes": 3401,
+        "path": "evidence/literature/source_retrieval/sources/N35/biorxiv.json",
+        "sha256": "de672a2a969daae7bdbd50733b583307a786be22c5c2e1450aac6e556ee228f2"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:26.036911+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807v1.full",
+        "bytes": 699803,
+        "path": "evidence/literature/source_retrieval/sources/N35/primary_0.html",
+        "sha256": "e3b8bd8ed62514e1f759541602338b4e9b30c1073fd464a34d01fa9fed14de61"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/N35/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-03-20",
+        "title": "X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/03/20/2026.03.18.712807.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-03-20",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT001",
+    "doi_url": "https://doi.org/10.64898/2026.04.24.720560",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.04.24.720560\""
+        },
+        "utc": "2026-09-30T07:30:22.359409+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.04.24.720560%22",
+        "bytes": 3535,
+        "path": "evidence/literature/source_retrieval/sources/RAFT001/epmc.json",
+        "sha256": "2c9755b6fa734356e544c387b3a838f33896f4b34d4cb82adea8baff4c096975"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.24.720560",
+        "params": null,
+        "utc": "2026-09-30T07:30:25.220804+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.24.720560",
+        "bytes": 2335,
+        "path": "evidence/literature/source_retrieval/sources/RAFT001/biorxiv.json",
+        "sha256": "57fa9d3647b076ea8c937988445fa134fa936067a1eb09abc0a9ca983ae6e4c1"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.04.24.720560v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:26.141571+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.04.24.720560v1.full",
+        "bytes": 369924,
+        "path": "evidence/literature/source_retrieval/sources/RAFT001/primary_0.html",
+        "sha256": "524dedef16a88ebeea8c4b546a2418d5e447479ae8d2aa893bfbad29e77842d6"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT001/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-04-28",
+        "title": "A Multi-modal LLM-Knowledge Fusion Framework for Predicting Single-cell Genetic Perturbation Effects",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/04/28/2026.04.24.720560.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-04-28",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT009",
+    "doi_url": "https://doi.org/10.64898/2026.02.17.704943",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.02.17.704943\""
+        },
+        "utc": "2026-09-30T07:30:22.386328+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.02.17.704943%22",
+        "bytes": 3527,
+        "path": "evidence/literature/source_retrieval/sources/RAFT009/epmc.json",
+        "sha256": "1990d8eb545d32487566a91ad799b38a953d00195b7c0306a4ad617f36e3456b"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.17.704943",
+        "params": null,
+        "utc": "2026-09-30T07:30:25.407015+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.17.704943",
+        "bytes": 2449,
+        "path": "evidence/literature/source_retrieval/sources/RAFT009/biorxiv.json",
+        "sha256": "133cfcc9e5877c3486efac1396b1e614f97b2787eb06abbd191dd8c6702610aa"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.02.17.704943v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:26.312822+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.02.17.704943v1.full",
+        "bytes": 390570,
+        "path": "evidence/literature/source_retrieval/sources/RAFT009/primary_0.html",
+        "sha256": "6af5e9762988e8ab09edf10e39be4a1eb0aa320fff6ff62ce118e150d385fb87"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT009/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-02-18",
+        "title": "CLM-X: A multimodal single-cell foundation model with flexible multi-way Transformer for unified scRNA-seq and scATAC-seq analysis",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/02/18/2026.02.17.704943.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-02-18",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT011",
+    "doi_url": "https://doi.org/10.2139/ssrn.6951013",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.2139/ssrn.6951013\""
+        },
+        "utc": "2026-09-30T07:30:25.215591+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.2139%2Fssrn.6951013%22",
+        "bytes": 191,
+        "path": "evidence/literature/source_retrieval/sources/RAFT011/epmc.json",
+        "sha256": "c38ed09630ca151d2dda8684f4a096822bc9d46473e343ba3a42836b189cdd15"
+      }
+    ],
+    "text_candidates": [],
+    "retrieval_status": "no_fulltext_retrieved"
+  },
+  {
+    "Study_ID": "RAFT013",
+    "doi_url": "https://doi.org/10.64898/2026.04.19.719532",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.04.19.719532\""
+        },
+        "utc": "2026-09-30T07:30:26.843460+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.04.19.719532%22",
+        "bytes": 3108,
+        "path": "evidence/literature/source_retrieval/sources/RAFT013/epmc.json",
+        "sha256": "3a1825756518e933cd31a12b26e83d6be058c269763cc30b7864bb934f6e4587"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.19.719532",
+        "params": null,
+        "utc": "2026-09-30T07:30:28.347727+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.19.719532",
+        "bytes": 2202,
+        "path": "evidence/literature/source_retrieval/sources/RAFT013/biorxiv.json",
+        "sha256": "d7df7dd8c0b6f42346a43ba319d85a3dfde0e01b2f8a646ed0f932839130d31b"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.04.19.719532v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:29.253211+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.04.19.719532v1.full",
+        "bytes": 279451,
+        "path": "evidence/literature/source_retrieval/sources/RAFT013/primary_0.html",
+        "sha256": "6e863767ef707d57a029bbe872921c48fd82218a9310758cf15ef2a4ba7468bf"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT013/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-04-22",
+        "title": "Integrating virtual cell modeling with patient-derived transcriptomics to uncover target signals in rheumatoid arthritis",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/04/22/2026.04.19.719532.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-04-22",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT018",
+    "doi_url": "https://doi.org/10.64898/2026.02.25.708091",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.02.25.708091\""
+        },
+        "utc": "2026-09-30T07:30:27.274604+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.02.25.708091%22",
+        "bytes": 3845,
+        "path": "evidence/literature/source_retrieval/sources/RAFT018/epmc.json",
+        "sha256": "accee303d761f4fc2e7906cabab068f5e20fb1f187cd34e75403493586b47ca3"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.25.708091",
+        "params": null,
+        "utc": "2026-09-30T07:30:28.829532+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.25.708091",
+        "bytes": 2474,
+        "path": "evidence/literature/source_retrieval/sources/RAFT018/biorxiv.json",
+        "sha256": "30f50d84028e3373bde80fa376645f5e614ba113305719de513a020b0ab80cb1"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.02.25.708091v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:29.786885+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.02.25.708091v1.full",
+        "bytes": 418093,
+        "path": "evidence/literature/source_retrieval/sources/RAFT018/primary_0.html",
+        "sha256": "da41aa6d0fd52701d13f76c654561ec7eb1cd93da776b42b5744ed1fa550ec7a"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT018/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-02-27",
+        "title": "MAP: A Knowledge-driven Framework for Predicting Single-cell Responses for Unprofiled Drugs",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/02/27/2026.02.25.708091.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-02-27",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT020",
+    "doi_url": "https://doi.org/10.1016/j.cels.2026.101591",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1016/j.cels.2026.101591\""
+        },
+        "utc": "2026-09-30T07:30:28.637699+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1016%2Fj.cels.2026.101591%22",
+        "bytes": 6677,
+        "path": "evidence/literature/source_retrieval/sources/RAFT020/epmc.json",
+        "sha256": "71c9b20e1bf707f930a32035b973ee296f64d0f91ab4ea657e625a8b79709388"
+      }
+    ],
+    "text_candidates": [],
+    "retrieval_status": "no_fulltext_retrieved"
+  },
+  {
+    "Study_ID": "RAFT024",
+    "doi_url": "https://doi.org/10.1007/978-981-92-3492-9_41",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1007/978-981-92-3492-9_41\""
+        },
+        "utc": "2026-09-30T07:30:28.659961+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1007%2F978-981-92-3492-9_41%22",
+        "bytes": 199,
+        "path": "evidence/literature/source_retrieval/sources/RAFT024/epmc.json",
+        "sha256": "e16dd7c613f601add76e659938448f58c54d585330ff54e49958253b9df2ef9d"
+      }
+    ],
+    "text_candidates": [],
+    "retrieval_status": "no_fulltext_retrieved"
+  },
+  {
+    "Study_ID": "RAFT025",
+    "doi_url": "https://doi.org/10.64898/2026.01.08.698172",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.01.08.698172\""
+        },
+        "utc": "2026-09-30T07:30:29.094703+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.01.08.698172%22",
+        "bytes": 3113,
+        "path": "evidence/literature/source_retrieval/sources/RAFT025/epmc.json",
+        "sha256": "bdf58f45309e6f8671b1ab273d8bd157391a74296907726be22c20ad06d4503c"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.08.698172",
+        "params": null,
+        "utc": "2026-09-30T07:30:30.739153+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.08.698172",
+        "bytes": 2327,
+        "path": "evidence/literature/source_retrieval/sources/RAFT025/biorxiv.json",
+        "sha256": "d98ea03d7d39090d78470b8dd9cb81cc15fdc30baeeed0a73de0e9af0bf5dcad"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.01.08.698172v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:31.619035+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.01.08.698172v1.full",
+        "bytes": 199003,
+        "path": "evidence/literature/source_retrieval/sources/RAFT025/primary_0.html",
+        "sha256": "20fe61250f62eb051ec63526bf9097a3eb4355f103beea3cca232ca32e15862e"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT025/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-01-08",
+        "title": "Predicting single-cell responses to novel genetic perturbations with optimal transport",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/01/08/2026.01.08.698172.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-01-08",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT027",
+    "doi_url": "https://doi.org/10.64898/2026.03.17.712536",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.03.17.712536\""
+        },
+        "utc": "2026-09-30T07:30:30.740612+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.03.17.712536%22",
+        "bytes": 3588,
+        "path": "evidence/literature/source_retrieval/sources/RAFT027/epmc.json",
+        "sha256": "2c1850e067063a24befacba2992cf2035618f94f4f68a5cda23f6ea1d6dc4ab4"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.17.712536",
+        "params": null,
+        "utc": "2026-09-30T07:30:32.562415+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.17.712536",
+        "bytes": 4774,
+        "path": "evidence/literature/source_retrieval/sources/RAFT027/biorxiv.json",
+        "sha256": "c8fedd2a1baf99b3559950c9ddd5d9ca73b84b0911a96ed24b36160f977040b6"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.03.17.712536v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:34.149472+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.03.17.712536v1.full",
+        "bytes": 281371,
+        "path": "evidence/literature/source_retrieval/sources/RAFT027/primary_0.html",
+        "sha256": "e68711ada463f39580cb34f0548a7fbf4541a06067808add56f6dffeefe94e05"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT027/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-03-20",
+        "title": "SCALE: Scalable Conditional Atlas-Level Endpoint transport for virtual cell perturbation prediction",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/03/20/2026.03.17.712536.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-09-03",
+        "title": "SCALE: Scalable Conditional Atlas-Level Endpoint transport for virtual cell perturbation prediction",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/09/03/2026.03.17.712536.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-03-20",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT033",
+    "doi_url": "https://doi.org/10.64898/2026.03.14.711710",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.03.14.711710\""
+        },
+        "utc": "2026-09-30T07:30:31.578931+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.03.14.711710%22",
+        "bytes": 3694,
+        "path": "evidence/literature/source_retrieval/sources/RAFT033/epmc.json",
+        "sha256": "c6204fd38176747a40bcf2bc885000258526b6d7b8a1b2a2b7d162c515dde9b2"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.14.711710",
+        "params": null,
+        "utc": "2026-09-30T07:30:33.279996+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.14.711710",
+        "bytes": 5037,
+        "path": "evidence/literature/source_retrieval/sources/RAFT033/biorxiv.json",
+        "sha256": "2a269e3054e39408896651cac1dbbd0972a9a0eec1868147c3a8bfa7d9959b2f"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.03.14.711710v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:34.246009+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.03.14.711710v2.full",
+        "bytes": 353758,
+        "path": "evidence/literature/source_retrieval/sources/RAFT033/primary_0.html",
+        "sha256": "c753b4564c3d9dfc00c26090a99fad7a2ec015e8331293b9f223b0d9a773603f"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT033/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-03-18",
+        "title": "TRAILBLAZER: generative multicellular perturbation model of biology",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/03/18/2026.03.14.711710.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-03-23",
+        "title": "TRAILBLAZER: generative multicellular perturbation model of biology",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/03/23/2026.03.14.711710.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2026-03-23",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT040",
+    "doi_url": "https://doi.org/10.1101/2025.11.08.686890",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.11.08.686890\""
+        },
+        "utc": "2026-09-30T07:30:31.717894+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.11.08.686890%22",
+        "bytes": 3213,
+        "path": "evidence/literature/source_retrieval/sources/RAFT040/epmc.json",
+        "sha256": "59d3970e06643411a22b1bfad241780cf9667d7a94c4cb863bd2602981aadb1e"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.08.686890",
+        "params": null,
+        "utc": "2026-09-30T07:30:34.252063+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.08.686890",
+        "bytes": 4437,
+        "path": "evidence/literature/source_retrieval/sources/RAFT040/biorxiv.json",
+        "sha256": "756488b3979780121149028cc4924746e53ec76b48fdcba7c05924f8a06f7df0"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.11.08.686890v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:36.231340+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.11.08.686890v2.full",
+        "bytes": 432743,
+        "path": "evidence/literature/source_retrieval/sources/RAFT040/primary_0.html",
+        "sha256": "6a69343cfdcd1da9f25ea596e63f500a3e46da821e9675c242cb15fdf5d0a071"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT040/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-11-10",
+        "title": "CONCERT predicts niche-aware perturbation responses in spatial transcriptomics",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/11/10/2025.11.08.686890.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2025-11-20",
+        "title": "CONCERT predicts niche-aware perturbation responses in spatial transcriptomics",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/11/20/2025.11.08.686890.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2025-11-20",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT041",
+    "doi_url": "https://doi.org/10.1101/2025.04.24.650458",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.04.24.650458\""
+        },
+        "utc": "2026-09-30T07:30:31.894298+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.04.24.650458%22",
+        "bytes": 4240,
+        "path": "evidence/literature/source_retrieval/sources/RAFT041/epmc.json",
+        "sha256": "428c4b997d9010ad38574b1a45ef19239555771cb29e1dbcf5c54fd62b730c62"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.24.650458",
+        "params": null,
+        "utc": "2026-09-30T07:30:33.735881+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.24.650458",
+        "bytes": 5284,
+        "path": "evidence/literature/source_retrieval/sources/RAFT041/biorxiv.json",
+        "sha256": "4ad05ce62fb02131079652c7e33819f1c1b874fcd6c7b7d40765fddd6525bcff"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.04.24.650458v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:34.674949+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.04.24.650458v2.full",
+        "bytes": 383151,
+        "path": "evidence/literature/source_retrieval/sources/RAFT041/primary_0.html",
+        "sha256": "7790bab772761740b81213719cd3ff7f9096270f6df82980bdfb461e3f3fe8de"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT041/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-04-26",
+        "title": "Deep dynamical models of single-cell multiomic velocities predict loss-of-function and rescue perturbations in B cells",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/04/26/2025.04.24.650458.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-06-24",
+        "title": "Deep dynamical models of single-cell multiomic velocities predict loss-of-function and rescue perturbations in B cells",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/06/24/2025.04.24.650458.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2026-06-24",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT047",
+    "doi_url": "https://doi.org/10.1101/2025.04.14.648850",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.04.14.648850\""
+        },
+        "utc": "2026-09-30T07:30:32.383586+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.04.14.648850%22",
+        "bytes": 5694,
+        "path": "evidence/literature/source_retrieval/sources/RAFT047/epmc.json",
+        "sha256": "8a7f6397195c5c897adc52737c2e94f5cc10e22b9c69f4e307725ba8d82f5422"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+        "params": null,
+        "utc": "2026-09-30T07:30:34.331269+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+        "bytes": 9618,
+        "path": "evidence/literature/source_retrieval/sources/RAFT047/biorxiv.json",
+        "sha256": "c865cd9652ab5334dc0d1c5b87e1756f9d3b8b643386574969ecf044b446cf59"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v4.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:35.254132+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v4.full",
+        "bytes": 571528,
+        "path": "evidence/literature/source_retrieval/sources/RAFT047/primary_0.html",
+        "sha256": "ef0a0e6d2344a39f87fab41619c0589a93f9f765f2211541ebf16301f01a597a"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT047/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-04-17",
+        "title": "Scaling Large Language Models for Next-Generation Single-Cell Analysis",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/04/17/2025.04.14.648850.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2025-10-11",
+        "title": "Scaling Large Language Models for Next-Generation Single-Cell Analysis",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/10/11/2025.04.14.648850.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "3",
+        "date": "2025-10-26",
+        "title": "Scaling Large Language Models for Next-Generation Single-Cell Analysis",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/10/26/2025.04.14.648850.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "4",
+        "date": "2026-01-01",
+        "title": "Scaling Large Language Models for Next-Generation Single-Cell Analysis",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/01/01/2025.04.14.648850.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "4",
+    "selected_version_date": "2026-01-01",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT051",
+    "doi_url": "https://doi.org/10.1101/2025.11.21.689783",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.11.21.689783\""
+        },
+        "utc": "2026-09-30T07:30:34.408415+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.11.21.689783%22",
+        "bytes": 3211,
+        "path": "evidence/literature/source_retrieval/sources/RAFT051/epmc.json",
+        "sha256": "9d9815ae91f55cb4b6c4930219dff24d86876bbb0f2d3bf1f78ebd00c4299245"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.21.689783",
+        "params": null,
+        "utc": "2026-09-30T07:30:36.085556+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.21.689783",
+        "bytes": 7182,
+        "path": "evidence/literature/source_retrieval/sources/RAFT051/biorxiv.json",
+        "sha256": "1b0dc6e88ab668d87ea1b84c7e08851054cbbe5369dbc56dba2628b994c54767"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.11.21.689783v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:36.987407+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.11.21.689783v2.full",
+        "bytes": 375027,
+        "path": "evidence/literature/source_retrieval/sources/RAFT051/primary_0.html",
+        "sha256": "18c09f641dfaf7785fff106dc0142b5c260a53211c35639dd68cc0e8758bd76a"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT051/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-11-24",
+        "title": "Single-cell disentangled representations for perturbation modeling and treatment effect estimation",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/11/24/2025.11.21.689783.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-02-07",
+        "title": "Single-cell disentangled representations for perturbation modeling and treatment effect estimation",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/02/07/2025.11.21.689783.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "3",
+        "date": "2026-08-17",
+        "title": "scDRP: Disentangled representation learning for predicting single-cell responses to perturbations and estimating individual treatment effects",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/08/17/2025.11.21.689783.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2026-02-07",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT052",
+    "doi_url": "https://doi.org/10.64898/2025.11.30.691355",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2025.11.30.691355\""
+        },
+        "utc": "2026-09-30T07:30:36.232802+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2025.11.30.691355%22",
+        "bytes": 3091,
+        "path": "evidence/literature/source_retrieval/sources/RAFT052/epmc.json",
+        "sha256": "b31ef49c1c853da129bf0c036e2592f1d05b4f49487c858cf8988f67c5b98f47"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.11.30.691355",
+        "params": null,
+        "utc": "2026-09-30T07:30:38.070313+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.11.30.691355",
+        "bytes": 2210,
+        "path": "evidence/literature/source_retrieval/sources/RAFT052/biorxiv.json",
+        "sha256": "62eaad315f57ca62d99f72f82d66ebc6797ab2dad3674c1c3a3ae43881586cc9"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2025.11.30.691355v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:39.026368+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2025.11.30.691355v1.full",
+        "bytes": 234068,
+        "path": "evidence/literature/source_retrieval/sources/RAFT052/primary_0.html",
+        "sha256": "86f19c500e9910a242722b781fdb214e1fd28077727cc5a5d257132e7c84d6a2"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT052/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-12-02",
+        "title": "SpatialProp: tissue perturbation modeling with spatially resolved single-cell transcriptomics",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/12/02/2025.11.30.691355.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2025-12-02",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT053",
+    "doi_url": "https://doi.org/10.1101/2025.10.23.683759",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.10.23.683759\""
+        },
+        "utc": "2026-09-30T07:30:36.604141+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.10.23.683759%22",
+        "bytes": 4132,
+        "path": "evidence/literature/source_retrieval/sources/RAFT053/epmc.json",
+        "sha256": "f362d02298c89480146cdd45c68babe06441ff9b83dadb2b49c54f1725bd7007"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.10.23.683759",
+        "params": null,
+        "utc": "2026-09-30T07:30:38.298900+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.10.23.683759",
+        "bytes": 2440,
+        "path": "evidence/literature/source_retrieval/sources/RAFT053/biorxiv.json",
+        "sha256": "68951deafca5f4fbefc6788352744ab447d588cec70676bd1b877d39b64b7d99"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.10.23.683759v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:39.170371+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.10.23.683759v1.full",
+        "bytes": 364145,
+        "path": "evidence/literature/source_retrieval/sources/RAFT053/primary_0.html",
+        "sha256": "e6a8f1d063f8ae1b10ffa26ce6ee492b6829ee8991772b63bdee35afaef3dcf7"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT053/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-10-23",
+        "title": "Tahoe-x1: Scaling Perturbation-Trained Single-CellFoundation Models to 3 Billion Parameters",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/10/23/2025.10.23.683759.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2025-10-23",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT062",
+    "doi_url": "https://doi.org/10.64898/2026.05.02.722054",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.05.02.722054\""
+        },
+        "utc": "2026-09-30T07:30:37.764776+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.05.02.722054%22",
+        "bytes": 3006,
+        "path": "evidence/literature/source_retrieval/sources/RAFT062/epmc.json",
+        "sha256": "142bd428b4faded3b96c4d32f916983d55374b6ff9632eb4f94e6f4b6497f7f3"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.02.722054",
+        "params": null,
+        "utc": "2026-09-30T07:30:39.449184+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.02.722054",
+        "bytes": 2003,
+        "path": "evidence/literature/source_retrieval/sources/RAFT062/biorxiv.json",
+        "sha256": "cecc792976f25ad8a827620f8efaeb7a2679d1aaa5869df45471332a02bda76a"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.05.02.722054v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:40.343964+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.05.02.722054v1.full",
+        "bytes": 328971,
+        "path": "evidence/literature/source_retrieval/sources/RAFT062/primary_0.html",
+        "sha256": "e8776e89d442b170a95a3914dd98bebf5cdd9158492f4c9303b98bd9f03ced3d"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT062/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-05-04",
+        "title": "DoFormer: Causal Transformer for Gene Perturbation",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/05/04/2026.05.02.722054.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-05-04",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT066",
+    "doi_url": "https://arxiv.org/abs/2601.21092",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"https://arxiv.org/abs/2601.21092\""
+        },
+        "utc": "2026-09-30T07:30:37.843141+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%22https%3A%2F%2Farxiv.org%2Fabs%2F2601.21092%22",
+        "bytes": 203,
+        "path": "evidence/literature/source_retrieval/sources/RAFT066/epmc.json",
+        "sha256": "63f1526723d4b03c5d55d8bcc2bb050f0e95d700d26912dd3e7d0d611ae927ff"
+      },
+      {
+        "url": "https://arxiv.org/html/2601.21092v1",
+        "params": null,
+        "utc": "2026-09-30T07:30:39.732819+00:00",
+        "status": 200,
+        "resolved_url": "https://arxiv.org/html/2601.21092v1",
+        "bytes": 422289,
+        "path": "evidence/literature/source_retrieval/sources/RAFT066/primary_0.html",
+        "sha256": "f12f14cfb3305f1f6e572d0d7d18b100e610631d808163346bf257a85f18dc46"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT066/primary_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT067",
+    "doi_url": "https://doi.org/10.64898/2026.03.12.711379",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.03.12.711379\""
+        },
+        "utc": "2026-09-30T07:30:39.027489+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.03.12.711379%22",
+        "bytes": 4340,
+        "path": "evidence/literature/source_retrieval/sources/RAFT067/epmc.json",
+        "sha256": "bde804b445ea2d1e9e72e00dfd285c21691b22526361f58a0125118f73af76fd"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.12.711379",
+        "params": null,
+        "utc": "2026-09-30T07:30:41.198977+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.12.711379",
+        "bytes": 2416,
+        "path": "evidence/literature/source_retrieval/sources/RAFT067/biorxiv.json",
+        "sha256": "0ee3e12032ea7524bc32c0d62133d3c25fbfacfa34060bfbd117e2ec4cfb0321"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.03.12.711379v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:42.114629+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.03.12.711379v1.full",
+        "bytes": 346311,
+        "path": "evidence/literature/source_retrieval/sources/RAFT067/primary_0.html",
+        "sha256": "2f51a56b1d05178d99253c36ab1af46a7857aa39be90f81dc6ed3734a8572d2f"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT067/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-03-16",
+        "title": "pertTF: context-aware AI modeling for genome-scale and cross-system perturbation prediction",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/03/16/2026.03.12.711379.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-03-16",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT071",
+    "doi_url": "https://doi.org/10.64898/2026.06.30.735555",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.64898/2026.06.30.735555\""
+        },
+        "utc": "2026-09-30T07:30:39.875815+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.64898%2F2026.06.30.735555%22",
+        "bytes": 3831,
+        "path": "evidence/literature/source_retrieval/sources/RAFT071/epmc.json",
+        "sha256": "a4d4c6a9daaa47892d731ed1acd566c7277953338c4cac8eaaeb8f15bccde134"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.30.735555",
+        "params": null,
+        "utc": "2026-09-30T07:30:41.656129+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.30.735555",
+        "bytes": 2165,
+        "path": "evidence/literature/source_retrieval/sources/RAFT071/biorxiv.json",
+        "sha256": "e48f17a24f68479f2755f2f2d54bc4a0056415f9b695549970e56a4a7c5dc69e"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.06.30.735555v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:42.564214+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.06.30.735555v1.full",
+        "bytes": 400670,
+        "path": "evidence/literature/source_retrieval/sources/RAFT071/primary_0.html",
+        "sha256": "81e330704a743fd274562365c4a19dda156b7b48ffa5617eb539483190100cea"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT071/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-07-04",
+        "title": "Unbalanced Perturbation Dynamics For Cell Fate Design",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/07/04/2026.06.30.735555.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2026-07-04",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT073",
+    "doi_url": "https://doi.org/10.1109/bddm68348.2025.11442158",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1109/bddm68348.2025.11442158\""
+        },
+        "utc": "2026-09-30T07:30:39.938005+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1109%2Fbddm68348.2025.11442158%22",
+        "bytes": 202,
+        "path": "evidence/literature/source_retrieval/sources/RAFT073/epmc.json",
+        "sha256": "7ffa328fee6b42e5445e1b2d756cbd3d5fa284153fbf38ff9f2f5b06ebcaaeb0"
+      }
+    ],
+    "text_candidates": [],
+    "retrieval_status": "no_fulltext_retrieved"
+  },
+  {
+    "Study_ID": "RAFT076",
+    "doi_url": "https://doi.org/10.1101/2025.09.12.675826",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.09.12.675826\""
+        },
+        "utc": "2026-09-30T07:30:41.200408+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.09.12.675826%22",
+        "bytes": 2703,
+        "path": "evidence/literature/source_retrieval/sources/RAFT076/epmc.json",
+        "sha256": "ff6de4cb8bcce5f2a7597b82af6140e7aec356ab0d8ffb8c0f65ac60d010439c"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.12.675826",
+        "params": null,
+        "utc": "2026-09-30T07:30:42.995818+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.12.675826",
+        "bytes": 1833,
+        "path": "evidence/literature/source_retrieval/sources/RAFT076/biorxiv.json",
+        "sha256": "dc04729178d3bef842ed965c66683e7863d9931fd2b77d673f700b13c7414cfb"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675826v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:44.344138+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675826v1.full",
+        "bytes": 183277,
+        "path": "evidence/literature/source_retrieval/sources/RAFT076/primary_0.html",
+        "sha256": "61c28f9034e6b2706aa5a55bbc3d2d71d9416a1e45af32910a8702364e4ba760"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT076/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-09-17",
+        "title": "DELPHAI, AI Agent for Predicting Drug Response and Resistance",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/09/17/2025.09.12.675826.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2025-09-17",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT079",
+    "doi_url": "https://doi.org/10.1101/2025.06.26.661135",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.06.26.661135\""
+        },
+        "utc": "2026-09-30T07:30:41.553610+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.06.26.661135%22",
+        "bytes": 5466,
+        "path": "evidence/literature/source_retrieval/sources/RAFT079/epmc.json",
+        "sha256": "9cac045de04f0f6568f2796b896fdc8b07992d6023729692ad16ec962d37a033"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.26.661135",
+        "params": null,
+        "utc": "2026-09-30T07:30:43.425692+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.26.661135",
+        "bytes": 4623,
+        "path": "evidence/literature/source_retrieval/sources/RAFT079/biorxiv.json",
+        "sha256": "045278a4ef7a3cb3418a7423ce0c284f01de79b91a6df26a48c24a4fd3f0acf9"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.06.26.661135v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:44.353691+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.06.26.661135v2.full",
+        "bytes": 737339,
+        "path": "evidence/literature/source_retrieval/sources/RAFT079/primary_0.html",
+        "sha256": "81a98a4498ea9e29fd753a8dfd914affe2bcae73d45df41a42fd7637403af7cd"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT079/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-06-27",
+        "title": "Predicting cellular responses to perturbation across diverse contexts with STATE",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/06/27/2025.06.26.661135.source.xml",
+        "published": "10.1016/j.cell.2026.07.052"
+      },
+      {
+        "version": "2",
+        "date": "2025-07-10",
+        "title": "Predicting cellular responses to perturbation across diverse contexts with STATE",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/07/10/2025.06.26.661135.source.xml",
+        "published": "10.1016/j.cell.2026.07.052"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2025-07-10",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT080",
+    "doi_url": "https://doi.org/10.1101/2025.09.08.674873",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.09.08.674873\""
+        },
+        "utc": "2026-09-30T07:30:41.758962+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.09.08.674873%22",
+        "bytes": 5213,
+        "path": "evidence/literature/source_retrieval/sources/RAFT080/epmc.json",
+        "sha256": "f44bc9fcccb386c482127eb6e4b602fd8192d322f7f424ee8495b06f2a67220e"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.08.674873",
+        "params": null,
+        "utc": "2026-09-30T07:30:43.593268+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.08.674873",
+        "bytes": 2759,
+        "path": "evidence/literature/source_retrieval/sources/RAFT080/biorxiv.json",
+        "sha256": "a7b2de66038d4fe6b13a375f091dfaf96a7ddb70a1c465a1b9bb0e6418ce535a"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.09.08.674873v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:44.487122+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.09.08.674873v1.full",
+        "bytes": 223431,
+        "path": "evidence/literature/source_retrieval/sources/RAFT080/primary_0.html",
+        "sha256": "721cdfcddf5b05b7a1dcfa48bf63abbc161a9b447141ccb8a9a06bc8c512da99"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT080/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-09-09",
+        "title": "ScAPE: A lightweight multitask learning baseline method to predict transcriptomic responses to perturbations",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/09/09/2025.09.08.674873.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2025-09-09",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT081",
+    "doi_url": "https://doi.org/10.1101/2025.11.13.688367",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.11.13.688367\""
+        },
+        "utc": "2026-09-30T07:30:41.874436+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.11.13.688367%22",
+        "bytes": 3990,
+        "path": "evidence/literature/source_retrieval/sources/RAFT081/epmc.json",
+        "sha256": "512a36883c26805f3434b10ae29d10559e66574e4674cf65814b1baa3a8923df"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.13.688367",
+        "params": null,
+        "utc": "2026-09-30T07:30:43.678459+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.13.688367",
+        "bytes": 4894,
+        "path": "evidence/literature/source_retrieval/sources/RAFT081/biorxiv.json",
+        "sha256": "bbbae0dcf454079cd2591c4c36b5f33986b260cf3f9806188b02285d44baaf20"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.11.13.688367v2.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:46.775257+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.11.13.688367v2.full",
+        "bytes": 442364,
+        "path": "evidence/literature/source_retrieval/sources/RAFT081/primary_0.html",
+        "sha256": "7043490dd1ab6dbfba377ca1b1a235d7596a5bb455b8a390c25bfe1ae03b2f14"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT081/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-11-14",
+        "title": "Unified modeling of cellular responses to diverse perturbation types",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/11/14/2025.11.13.688367.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2026-01-24",
+        "title": "Unified multimodal learning enables generalized cellular response prediction to diverse perturbations",
+        "jatsxml": "https://www.biorxiv.org/content/early/2026/01/24/2025.11.13.688367.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "2",
+    "selected_version_date": "2026-01-24",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT082",
+    "doi_url": "https://doi.org/10.1101/2025.09.07.674681",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2025.09.07.674681\""
+        },
+        "utc": "2026-09-30T07:30:42.997067+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2025.09.07.674681%22",
+        "bytes": 3093,
+        "path": "evidence/literature/source_retrieval/sources/RAFT082/epmc.json",
+        "sha256": "86079aa99aab80bb13489badb827af44554da886ea1996fa77695fec7d32a062"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.07.674681",
+        "params": null,
+        "utc": "2026-09-30T07:30:44.833961+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.07.674681",
+        "bytes": 1734,
+        "path": "evidence/literature/source_retrieval/sources/RAFT082/biorxiv.json",
+        "sha256": "d80271575a4cd4046d4ce0fa909738e02259c956e8ccedaa3099a52392e50f10"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.09.07.674681v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:45.680961+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.09.07.674681v1.full",
+        "bytes": 298133,
+        "path": "evidence/literature/source_retrieval/sources/RAFT082/primary_0.html",
+        "sha256": "560d7a651cec3856288cb199823ade7099b68a525b2467d0f15c0156230ba3de"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT082/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2025-09-17",
+        "title": "Unify: Learning Cellular Evolution with Universal Multimodal Embeddings",
+        "jatsxml": "https://www.biorxiv.org/content/early/2025/09/17/2025.09.07.674681.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2025-09-17",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT086",
+    "doi_url": "https://doi.org/10.1101/2024.12.06.627290",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2024.12.06.627290\""
+        },
+        "utc": "2026-09-30T07:30:45.171434+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2024.12.06.627290%22",
+        "bytes": 2155,
+        "path": "evidence/literature/source_retrieval/sources/RAFT086/epmc.json",
+        "sha256": "b617de473b704d5ca49f152d113e60887e49c5efd69feadff6e7835a2de49d9f"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.06.627290",
+        "params": null,
+        "utc": "2026-09-30T07:30:47.449270+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.06.627290",
+        "bytes": 1105,
+        "path": "evidence/literature/source_retrieval/sources/RAFT086/biorxiv.json",
+        "sha256": "10e65e858eeae20d541de9d07f095e5ca4a8ce5cf0a970a6f987d37a861685b9"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2024.12.06.627290v1.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:48.385238+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2024.12.06.627290v1.full",
+        "bytes": 146874,
+        "path": "evidence/literature/source_retrieval/sources/RAFT086/primary_0.html",
+        "sha256": "a2547e0f0cd2afcaaf3c4079bcc06fe14a49092e605e2fbedd6a20e414b9363e"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT086/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2024-12-10",
+        "title": "Scouter: Predicting Transcriptional Responses to Genetic Perturbations with LLM embeddings",
+        "jatsxml": "https://www.biorxiv.org/content/early/2024/12/10/2024.12.06.627290.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "1",
+    "selected_version_date": "2024-12-10",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "RAFT087",
+    "doi_url": "https://doi.org/10.1101/2024.06.12.598655",
+    "historical_fulltext": "No",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1101/2024.06.12.598655\""
+        },
+        "utc": "2026-09-30T07:30:45.316077+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1101%2F2024.06.12.598655%22",
+        "bytes": 3012,
+        "path": "evidence/literature/source_retrieval/sources/RAFT087/epmc.json",
+        "sha256": "2c7a88da94db5ebf332d5be2b5a26f3418de1c910a6f6feba94b488355b77d22"
+      },
+      {
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.06.12.598655",
+        "params": null,
+        "utc": "2026-09-30T07:30:47.015645+00:00",
+        "status": 200,
+        "resolved_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.06.12.598655",
+        "bytes": 5024,
+        "path": "evidence/literature/source_retrieval/sources/RAFT087/biorxiv.json",
+        "sha256": "9bbcdfc551137b2261acd3dab86f75ce0e6020d36e92c774187acce3b48f3535"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2024.06.12.598655v3.full",
+        "params": null,
+        "utc": "2026-09-30T07:30:47.947036+00:00",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2024.06.12.598655v3.full",
+        "bytes": 639407,
+        "path": "evidence/literature/source_retrieval/sources/RAFT087/primary_0.html",
+        "sha256": "9f563f237749dc9716d0a886247fe7bbd514999e34217fb37b1b53193278f2d3"
+      }
+    ],
+    "text_candidates": [
+      "evidence/literature/source_retrieval/sources/RAFT087/primary_0.txt"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2024-06-14",
+        "title": "TDC-2: Multimodal Foundation for Therapeutic Science",
+        "jatsxml": "https://www.biorxiv.org/content/early/2024/06/14/2024.06.12.598655.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "2",
+        "date": "2024-06-21",
+        "title": "TDC-2: Multimodal Foundation for Therapeutic Science",
+        "jatsxml": "https://www.biorxiv.org/content/early/2024/06/21/2024.06.12.598655.source.xml",
+        "published": "NA"
+      },
+      {
+        "version": "3",
+        "date": "2024-11-12",
+        "title": "Signals in the Cells: Multimodal and Contextualized Machine Learning Foundations for Therapeutics",
+        "jatsxml": "https://www.biorxiv.org/content/early/2024/11/12/2024.06.12.598655.source.xml",
+        "published": "NA"
+      }
+    ],
+    "selected_version": "3",
+    "selected_version_date": "2024-11-12",
+    "retrieval_status": "substantive_source_candidate"
+  },
+  {
+    "Study_ID": "SCOPUS_FT05",
+    "doi_url": "https://doi.org/10.1371/journal.pcbi.1013194",
+    "historical_fulltext": "Yes",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "format": "json",
+          "resultType": "core",
+          "query": "DOI:\"10.1371/journal.pcbi.1013194\""
+        },
+        "utc": "2026-09-30T07:30:45.395108+00:00",
+        "status": 200,
+        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A%2210.1371%2Fjournal.pcbi.1013194%22",
+        "bytes": 8384,
+        "path": "evidence/literature/source_retrieval/sources/SCOPUS_FT05/epmc.json",
+        "sha256": "95b07f6d0a31cabd87cf3ab70c41d802168d75896e6074445160e82a17e29481"
+      }
+    ],
+    "text_candidates": [
+      "evidence/review_sources/SCOPUS_FT05/alternative_0.txt"
+    ],
+    "retrieval_status": "substantive_source_candidate"
+  }
+]

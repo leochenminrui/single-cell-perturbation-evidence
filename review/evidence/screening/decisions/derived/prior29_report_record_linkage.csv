@@ -1,0 +1,24 @@
+screen_id,prior_screen_id,decision,source_decision_file
+UPD-0016,SCR-0219,Unresolved eligibility,fulltext/decisions/search/SCR-0219.json
+UPD-0046,SCR-0403,Include,fulltext/decisions/search/SCR-0403.json
+UPD-0056,SCR-0504,Include,fulltext/decisions/search/SCR-0504.json
+UPD-0137,SCR-0275,Unresolved: source unavailable,fulltext/decisions/search/SCR-0275.json
+UPD-0262,SCR-0250,Unresolved eligibility,fulltext/decisions/search/SCR-0250.json
+UPD-0369,SCR-0446,Unresolved eligibility,fulltext/decisions/search/SCR-0446.json
+UPD-1793,SCR-0326,Include,fulltext/decisions/search/SCR-0326.json
+UPD-4907,SCR-0964,Unresolved: source unavailable,fulltext/decisions/search/SCR-0964.json
+UPD-4910,SCR-0965,Unresolved: source unavailable,fulltext/decisions/search/SCR-0965.json
+UPD-4913,SCR-0966,Unresolved: source unavailable,fulltext/decisions/search/SCR-0966.json
+UPD-4920,SCR-0897,Unresolved eligibility,fulltext/decisions/search/SCR-0897.json
+UPD-4931,SCR-0970,Unresolved: source unavailable,fulltext/decisions/search/SCR-0970.json
+UPD-4948,SCR-0972,Unresolved: source unavailable,fulltext/decisions/search/SCR-0972.json
+UPD-4977,SCR-0982,Unresolved: source unavailable,fulltext/decisions/search/SCR-0982.json
+UPD-5009,SCR-0003,Unresolved: source unavailable,fulltext/decisions/search/SCR-0003.json
+UPD-5011,SCR-0997,Linked report version,fulltext/decisions/search/SCR-0997.json
+UPD-5013,SCR-0998,Exclude after full text,fulltext/decisions/search/SCR-0998.json
+UPD-5028,SCR-1004,Unresolved: source unavailable,fulltext/decisions/search/SCR-1004.json
+UPD-5033,SCR-1014,Unresolved: source unavailable,fulltext/decisions/search/SCR-1014.json
+UPD-5036,SCR-1009,Unresolved: source unavailable,fulltext/decisions/search/SCR-1009.json
+UPD-5060,SCR-1020,Unresolved: source unavailable,fulltext/decisions/search/SCR-1020.json
+UPD-5093,SCR-0946,Unresolved: source unavailable,fulltext/decisions/search/SCR-0946.json
+UPD-5147,SCR-1073,Unresolved: source unavailable,fulltext/decisions/search/SCR-1073.json

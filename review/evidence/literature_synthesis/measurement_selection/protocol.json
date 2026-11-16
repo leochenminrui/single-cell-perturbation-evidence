@@ -1,0 +1,41 @@
+{
+  "recorded_at_utc": "2026-10-09T03:43:26.073717+00:00",
+  "actor": "AI assistant /root/presentation_audit",
+  "purpose": "Post-result scientific synthesis of fixed-target comparison conditions, native effects, information roles, heterogeneity and actual experimental sources; no new effect testing and no preregistration claim",
+  "cutoff": "2026-07-16",
+  "inputs": [
+    {
+      "path": "review_tables/review/results/systematic_review/fixed_target_scientific_directions_current.csv",
+      "sha256": "34521747da4e696eaa1e791796797765f40f43a989e639282734543640e4dff4"
+    },
+    {
+      "path": "review_tables/review/results/systematic_review/comparisons_current.csv",
+      "sha256": "d329f3a05a1e9c69004602f073c51aae84df61e138a49deb09b0f32bf6ae1ba7"
+    },
+    {
+      "path": "review_tables/review/results/systematic_review/mechanisms_current.csv",
+      "sha256": "f053a05392ffc2ce2e6f2798680291905162674c2e8dbad3f9202c5d87ccaa8e"
+    },
+    {
+      "path": "review_tables/review/results/systematic_review/recovered_effects_current.csv",
+      "sha256": "7cedaec91487daad880c7e96e05297ab155eaf6731f3c62ac51805c1b63d94c5"
+    },
+    {
+      "path": "review_tables/review/results/systematic_review/comparison_experiments_current.csv",
+      "sha256": "1a2d7f6456a16c5653911a7c4607d17db83307a8f7669a8d6bbac687f8571e25"
+    },
+    {
+      "path": "review_tables/review/results/systematic_review/core_restriction_flags_current.csv",
+      "sha256": "112a4d94486b9d707455817a7b46d144afb8a0202198ea0e2f133178dcff525a"
+    },
+    {
+      "path": "review_tables/review/results/systematic_review/studies_current.csv",
+      "sha256": "e6513a961b1c8e685c46a9516f7fc4c48fcc9345016a3d653fbd13dbc34cb354"
+    },
+    {
+      "path": "review_tables/review/results/systematic_review/excluded_comparisons_current.csv",
+      "sha256": "7b4fe390ff9c3f73cd1c1afad91da175b621ff71155ec6bf2a7bcf15b7be10e6"
+    }
+  ],
+  "exclusions": "Purely simulated comparison B9 MATRIXSUPPORT excluded by root from current experiment synthesis; retained in excluded comparison source record. Sources and support replacements remain outside ordered more-versus-less denominator."
+}

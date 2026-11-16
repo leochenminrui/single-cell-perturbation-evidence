@@ -1,0 +1,23 @@
+[
+  {
+    "query_name": "response",
+    "query": "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND ((TITLE_ABS:\"transcriptional response\" OR TITLE_ABS:\"transcriptomic response\" OR TITLE_ABS:\"perturbation response\") AND (TITLE_ABS:predict* OR TITLE_ABS:forecast* OR TITLE_ABS:counterfactual)) AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+    "reported_count": 86,
+    "exported_count": 86,
+    "complete": true
+  },
+  {
+    "query_name": "counterfactual",
+    "query": "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND ((TITLE_ABS:\"gene expression\" OR TITLE_ABS:transcriptom* OR TITLE_ABS:\"cell state\") AND (TITLE_ABS:forecast* OR TITLE_ABS:counterfactual)) AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+    "reported_count": 151,
+    "exported_count": 151,
+    "complete": true
+  },
+  {
+    "query_name": "dose_time",
+    "query": "(TITLE_ABS:\"single cell\" OR TITLE_ABS:\"single-cell\" OR TITLE_ABS:\"scRNA-seq\") AND ((TITLE_ABS:\"dose-dependent\" OR TITLE_ABS:\"dose-response\" OR TITLE_ABS:\"time-dependent\" OR TITLE_ABS:\"time-resolved\" OR TITLE_ABS:\"time course\") AND (TITLE_ABS:predict* OR TITLE_ABS:generative OR TITLE_ABS:forecast*)) AND FIRST_PDATE:[1900-01-01 TO 2026-07-16]",
+    "reported_count": 409,
+    "exported_count": 409,
+    "complete": true
+  }
+]

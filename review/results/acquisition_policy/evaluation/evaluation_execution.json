@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-10-09T03:39:42.593516+00:00",
+  "completed_utc": "2026-10-09T03:39:43.267971+00:00",
+  "plan_sha256": "1a8174880ea26321673aa63be429d3569e770af0e18b2c185e5a2790524dd979",
+  "choices_sha256": "c048c7815a565ad9b90a235d51790545e208208dd52713b7a9286fe208967f7d",
+  "choices_completed_utc": "2026-10-09T03:39:28.879297+00:00",
+  "script_sha256": "eb0bd1f469e7a77f85c49ee818d2898fb34f27d8be87c9f11bc64d24607d23f3",
+  "independent_original_arm_refits": 108,
+  "max_prediction_error": 1.7763568394002505e-15,
+  "selection_preceded_outcome_access": true,
+  "unit": "One fixed source experiment; separate target-specific acquisition decisions, not a shared-budget campaign."
+}

@@ -1,0 +1,60 @@
+{
+  "axes": [
+    "budget",
+    "draw",
+    "test_target",
+    "metric",
+    "model",
+    "combo"
+  ],
+  "models": [
+    "control_mean",
+    "perturbation_mean",
+    "ridge",
+    "knn"
+  ],
+  "metrics": [
+    "pearson",
+    "cosine"
+  ],
+  "combos": [
+    "AA",
+    "BB",
+    "AB",
+    "BA"
+  ],
+  "targets": [
+    "MAOA",
+    "TTBK2",
+    "CCR5",
+    "EGR2",
+    "PDGFA",
+    "GSTP1",
+    "PRNP",
+    "XIAP",
+    "GBX2",
+    "CPS1",
+    "ATM",
+    "DAPL1",
+    "CSMD1",
+    "HDAC9",
+    "GABRG3",
+    "NTRK1",
+    "NR2F2",
+    "CDC42EP3",
+    "SLC2A3",
+    "TFAM"
+  ],
+  "budgets": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "reference_sampling": "nested prefixes of disjoint A/B groups; coupled budgets",
+  "source_keys": "keys.json",
+  "completed_utc": "2026-09-29T03:09:14.632318+00:00",
+  "excluded_model": "MLP: failed numerical convergence; details in original fitting.json and optimizer amendment",
+  "family_size_retained": 200
+}

@@ -1,0 +1,15 @@
+{
+  "phase": "development",
+  "realizations": 384,
+  "certified_metric_budget_comparisons": 2346,
+  "heldout_frequency_minimum": 0.965,
+  "heldout_upper95_below_0_95": 0,
+  "near_tie_false_resolution": {
+    "2": 0,
+    "4": 0,
+    "8": 0,
+    "16": 0,
+    "32": 0
+  },
+  "common_only_accuracy": 0.125
+}

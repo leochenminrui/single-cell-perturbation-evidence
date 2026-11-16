@@ -1,0 +1,336 @@
+[
+  {
+    "panel": 1000,
+    "model": "ridge",
+    "params": {
+      "alpha": 0.1
+    },
+    "validation_mse": 0.0056232079778112485,
+    "warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "ridge",
+    "params": {
+      "alpha": 1
+    },
+    "validation_mse": 0.005552511536063682,
+    "warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "ridge",
+    "params": {
+      "alpha": 10
+    },
+    "validation_mse": 0.005344700070069748,
+    "warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "ridge",
+    "params": {
+      "alpha": 100
+    },
+    "validation_mse": 0.006461451667038393,
+    "warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "ridge",
+    "selected": {
+      "alpha": 10
+    },
+    "refit_warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "knn",
+    "params": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    },
+    "validation_mse": 0.007720364326004129,
+    "warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "knn",
+    "params": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    },
+    "validation_mse": 0.008608822966116956,
+    "warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "knn",
+    "params": {
+      "n_neighbors": 10,
+      "weights": "distance"
+    },
+    "validation_mse": 0.010111070075654495,
+    "warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "knn",
+    "selected": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    },
+    "refit_warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "mlp",
+    "params": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 0.01,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "validation_mse": 0.009687628964862773,
+    "warnings": []
+  },
+  {
+    "panel": 1000,
+    "model": "mlp",
+    "params": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "validation_mse": 0.006328041267108147,
+    "warnings": [
+      "lbfgs failed to converge after 695 iteration(s) (status=2):\nABNORMAL: \n\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    ]
+  },
+  {
+    "panel": 1000,
+    "model": "mlp",
+    "params": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 0.01,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "validation_mse": 0.010058628713591226,
+    "warnings": [
+      "lbfgs failed to converge after 1000 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1000).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    ]
+  },
+  {
+    "panel": 1000,
+    "model": "mlp",
+    "params": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "validation_mse": 0.0054875186402354205,
+    "warnings": [
+      "lbfgs failed to converge after 1000 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1000).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    ]
+  },
+  {
+    "panel": 1000,
+    "model": "mlp",
+    "selected": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "refit_warnings": [
+      "lbfgs failed to converge after 727 iteration(s) (status=2):\nABNORMAL: \n\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    ]
+  },
+  {
+    "panel": 2000,
+    "model": "ridge",
+    "params": {
+      "alpha": 0.1
+    },
+    "validation_mse": 0.003978568236979194,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "ridge",
+    "params": {
+      "alpha": 1
+    },
+    "validation_mse": 0.003934236050669331,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "ridge",
+    "params": {
+      "alpha": 10
+    },
+    "validation_mse": 0.003807432351754668,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "ridge",
+    "params": {
+      "alpha": 100
+    },
+    "validation_mse": 0.00450106073186759,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "ridge",
+    "selected": {
+      "alpha": 10
+    },
+    "refit_warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "knn",
+    "params": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    },
+    "validation_mse": 0.005281301610622102,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "knn",
+    "params": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    },
+    "validation_mse": 0.005807233769152467,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "knn",
+    "params": {
+      "n_neighbors": 10,
+      "weights": "distance"
+    },
+    "validation_mse": 0.006798986593929746,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "knn",
+    "selected": {
+      "n_neighbors": 3,
+      "weights": "distance"
+    },
+    "refit_warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "mlp",
+    "params": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 0.01,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "validation_mse": 0.005443204638112685,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "mlp",
+    "params": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "validation_mse": 0.004063730052058276,
+    "warnings": []
+  },
+  {
+    "panel": 2000,
+    "model": "mlp",
+    "params": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 0.01,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "validation_mse": 0.008262176028747013,
+    "warnings": [
+      "lbfgs failed to converge after 1000 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1000).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    ]
+  },
+  {
+    "panel": 2000,
+    "model": "mlp",
+    "params": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "validation_mse": 0.00353084194761376,
+    "warnings": [
+      "lbfgs failed to converge after 1000 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=1000).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    ]
+  },
+  {
+    "panel": 2000,
+    "model": "mlp",
+    "selected": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20260929
+    },
+    "refit_warnings": [
+      "lbfgs failed to converge after 483 iteration(s) (status=2):\nABNORMAL: \n\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+    ]
+  }
+]

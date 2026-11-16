@@ -1,0 +1,10 @@
+Search_phase,Stage,Records,Archive_coverage,Source_file
+Initial,Identified,2965,Search source counts,search_records_current.csv
+Initial,Duplicate/version removals,702,Aggregate count; individual events not retained,PRISMA_fulltext_reconciliation.md
+Initial,Screened,2263,Aggregate count,PRISMA_fulltext_reconciliation.md
+Initial,Title/abstract exclusions,2095,Aggregate count; individual events not retained,PRISMA_fulltext_reconciliation.md
+Initial,Reports assessed,168,Eligibility-stage summary,PRISMA_fulltext_reconciliation.md
+Initial,Full-text exclusions,16,Individual exclusion records,Supplementary_Table_S4_Fulltext_Exclusions_16_refrozen.csv
+Supplementary,Returned,1908,Individual returned records,all_returned_records.csv
+Supplementary,Duplicate returns,829,Return-to-record mapping,all_returned_records.csv
+Supplementary,Screened,1079,Individual screening decisions,supplementary_screening.csv

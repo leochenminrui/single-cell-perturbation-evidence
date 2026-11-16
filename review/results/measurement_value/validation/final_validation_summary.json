@@ -1,0 +1,145 @@
+{
+  "completed_utc": "2026-10-08T18:42:48.417169+00:00",
+  "checks": {
+    "ridge_replay_validation.json": {
+      "independent_implementation": "Centered ridge normal equations via scipy.linalg.solve, no sklearn estimator",
+      "fits": 567,
+      "original_alpha1_refits": 189,
+      "alpha1_prediction_max_absolute_error": 1.1102230246251565e-15,
+      "joint_additive_residual_squared_error_max_difference": 3.469446951953614e-18,
+      "all_arm_identity_counts_and_cell_counts_recomputed": true,
+      "both_one_component_choices_checked": true,
+      "deterministic_unrelated_singleton_selection_checked": true,
+      "populations": {
+        "all_27": 27,
+        "exposure_defined_23": 23
+      },
+      "matching_cell_difference_min": -79,
+      "matching_cell_difference_max": 503
+    },
+    "raw_training_boundary_validation.json": {
+      "source_sha256": "efde6f5301fe256725dce1d980f37bd96a13481a9a16135515897368e631affc",
+      "all_original_raw_cells_visited": 111445,
+      "feature_cells": 57841,
+      "feature_panel_recovered_exactly": true,
+      "no_test_or_removed_component_singleton_in_feature_selection": true,
+      "training_and_test_response_rows_recovered": 236,
+      "response_max_absolute_error": 1.021405182655144e-14,
+      "measured_stratum_matched_additive_max_absolute_error": 3.5388358909926865e-15,
+      "output_basis": "No PCA or learned output projection; 2000 normalized-log expression coordinates",
+      "penalty_choice": "Fixed before sensitivity results; no test-response alpha selection",
+      "normalized_from_raw_counts": true
+    },
+    "matching_replay_validation.json": {
+      "norman": {
+        "all_200_splits_disjoint_and_target_strata_checked": true,
+        "genes_candidates_and_control_pool_match": true,
+        "raw_reconstructed_draws": [
+          0,
+          199
+        ],
+        "raw_centroid_max_error": 1.0604127798075069e-07,
+        "raw_paired_accuracy_max_error": 1.1102230246251565e-16,
+        "random_label_mean_max_error": 9.020562075079397e-17,
+        "control_mean_max_error": 2.220446049250313e-15,
+        "independent_biological_replicates": false
+      },
+      "tian": {
+        "all_200_splits_disjoint_and_target_strata_checked": true,
+        "genes_candidates_and_control_pool_match": true,
+        "raw_reconstructed_draws": [
+          0,
+          199
+        ],
+        "raw_centroid_max_error": 5.6183729224557055e-08,
+        "raw_paired_accuracy_max_error": 0.0,
+        "random_label_mean_max_error": 1.3877787807814457e-17,
+        "control_mean_max_error": 1.7763568394002505e-15,
+        "independent_biological_replicates": false
+      }
+    },
+    "reference_replay_validation.json": {
+      "norman": {
+        "score_max_absolute_error": 2.4424906541753444e-15,
+        "metrics": [
+          "pearson",
+          "cosine"
+        ],
+        "replayed_draws": [
+          0,
+          99,
+          199
+        ],
+        "budgets": [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "all_reference_sample_identity_disjointness_checked": true,
+        "interpretation": "Fixed predictions, targets and finite control pool; no training or biological resampling"
+      },
+      "tian": {
+        "score_max_absolute_error": 2.1094237467877974e-15,
+        "metrics": [
+          "pearson",
+          "cosine"
+        ],
+        "replayed_draws": [
+          0,
+          99,
+          199
+        ],
+        "budgets": [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "all_reference_sample_identity_disjointness_checked": true,
+        "interpretation": "Fixed predictions, targets and finite control pool; no training or biological resampling"
+      }
+    },
+    "rpe1_reference_replay_validation.json": {
+      "prepared_source_manifest_hashes_verified": true,
+      "score_max_absolute_error": 1.7763568394002505e-15,
+      "technical_pools": [
+        "R1",
+        "R2"
+      ],
+      "replayed_draws": [
+        0,
+        99,
+        199
+      ],
+      "budget_per_stratum_per_reference": 4,
+      "all_200_draw_reference_membership_and_disjointness_checked": true,
+      "previous_complete_five_budget_replay": "results/rpe1_replay/verification.json; preserved, not re-executed",
+      "biological_replicate_inference": false
+    }
+  },
+  "source_files": {
+    "scripts/validate_analysis_20261009.py": "2dbdfe7959aebf5d750951d079ea5f00bc71d456451e96a46194d880ab77bc05",
+    "scripts/render_analysis_validation_20261009.py": "16a08e45b2e4f9ee230f5e60eaeeb330ef916ecc095dd030f4728ab87e926f51",
+    "evidence/measurement_value/validation/analysis_plan.json": "00c3e3a08230c4902c736f82db24c4c075f716481d8163a4cfdc57ac8c4869e5"
+  },
+  "figure_validation": {
+    "standalone_all_three_viewed": true,
+    "S5_compilation_passed": true,
+    "S5_pages": 21,
+    "new_and_adjacent_pages_viewed": [
+      12,
+      13,
+      14,
+      20,
+      21
+    ],
+    "overfull_or_unresolved_reference_diagnostics": 0,
+    "final_table_header_repeat_changed_after_initial_render": "Population headers repeated and final page14 re-rendered and viewed; no overlap or clipping",
+    "fonts_verified": "embedded Helvetica Neue/Helvetica Neue Bold/STIX General; production RGB600dpi Arial/Times New Roman LZW",
+    "isolated_S5_pdf_sha256": "d54ddb23094c6dce4b64f46c817fe9d32c524ae87c4099cfbc1e1ba9236ab715"
+  },
+  "immutable_numeric_inputs_unchanged": true
+}

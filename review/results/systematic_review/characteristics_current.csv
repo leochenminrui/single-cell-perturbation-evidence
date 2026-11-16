@@ -1,0 +1,63 @@
+Dimension,Category,Studies,Denominator,Basis
+Report year,Before 2019,1,230,Primary retained study record; separate report map retains multiple versions
+Report year,2019–2022,12,230,Primary retained study record; separate report map retains multiple versions
+Report year,2023,11,230,Primary retained study record; separate report map retains multiple versions
+Report year,2024,34,230,Primary retained study record; separate report map retains multiple versions
+Report year,2025,76,230,Primary retained study record; separate report map retains multiple versions
+Report year,2026,96,230,Primary retained study record; separate report map retains multiple versions
+Report status,Journal/conference,78,230,Primary retained study record
+Report status,Preprint/posted,152,230,Primary retained study record
+Intervention,Genetic,148,230,Overlapping explicitly documented source categories; field scope and unknowns retained
+Intervention,Chemical/drug,113,230,Overlapping explicitly documented source categories; field scope and unknowns retained
+Intervention,Stimulation/environment,61,230,Overlapping explicitly documented source categories; field scope and unknowns retained
+Intervention,Combination,82,230,Overlapping explicitly documented source categories; field scope and unknowns retained
+Intervention,Dose,22,230,Overlapping explicitly documented source categories; field scope and unknowns retained
+Intervention,Time,26,230,Overlapping explicitly documented source categories; field scope and unknowns retained
+Intervention,Source insufficient for this field,2,230,Missing-value category retains the exact field-specific source state; absence of a reported characteristic is not inferred
+Field status: Intervention,Inherited documented field; not independently re-extracted in this field update,185,230,230 study-field units; state does not count tasks or metric records
+Field status: Intervention,Documented within named source scope,17,230,230 study-field units; state does not count tasks or metric records
+Field status: Intervention,Source insufficient for this field,2,230,230 study-field units; state does not count tasks or metric records
+Field status: Intervention,Documented in retained source decision; not independently re-extracted in this field update,26,230,230 study-field units; state does not count tasks or metric records
+Endpoint,Not documented,0,230,No missing values in the retained field extraction; this does not certify whole-study extraction completeness
+Field status: Endpoint,Inherited documented field; not independently re-extracted in this field update,191,230,230 study-field units; state does not count tasks or metric records
+Field status: Endpoint,Documented in retained source decision; not independently re-extracted in this field update,39,230,230 study-field units; state does not count tasks or metric records
+Biological_system,Source insufficient for this field,4,230,Missing-value category retains the exact field-specific source state; absence of a reported characteristic is not inferred
+Field status: Biological_system,Inherited documented field; not independently re-extracted in this field update,156,230,230 study-field units; state does not count tasks or metric records
+Field status: Biological_system,Documented within named source scope,31,230,230 study-field units; state does not count tasks or metric records
+Field status: Biological_system,Partial: source identity or cell-system mapping incomplete,8,230,230 study-field units; state does not count tasks or metric records
+Field status: Biological_system,Source insufficient for this field,4,230,230 study-field units; state does not count tasks or metric records
+Field status: Biological_system,Documented in retained source decision; not independently re-extracted in this field update,31,230,230 study-field units; state does not count tasks or metric records
+Task,Source insufficient for this field,9,230,Missing-value category retains the exact field-specific source state; absence of a reported characteristic is not inferred
+Field status: Task,Documented within extracted comparisons,196,230,230 study-field units; state does not count tasks or metric records
+Field status: Task,Documented in retained source decision; not independently re-extracted in this field update,21,230,230 study-field units; state does not count tasks or metric records
+Field status: Task,Source insufficient for this field,9,230,230 study-field units; state does not count tasks or metric records
+Field status: Task,Documented within named source scope,4,230,230 study-field units; state does not count tasks or metric records
+Target_support,Source insufficient for this field,10,230,Missing-value category retains the exact field-specific source state; absence of a reported characteristic is not inferred
+Field status: Target_support,Documented within extracted comparisons,196,230,230 study-field units; state does not count tasks or metric records
+Field status: Target_support,Source insufficient for this field,10,230,230 study-field units; state does not count tasks or metric records
+Field status: Target_support,Inherited documented field; not independently re-extracted in this field update,10,230,230 study-field units; state does not count tasks or metric records
+Field status: Target_support,Documented within named source scope,4,230,230 study-field units; state does not count tasks or metric records
+Field status: Target_support,Documented in retained source decision; not independently re-extracted in this field update,10,230,230 study-field units; state does not count tasks or metric records
+Endpoint,Expression level/state,229,230,Overlapping explicitly documented source endpoints
+Endpoint,Control-relative expression/signature,140,230,Overlapping explicitly documented source endpoints
+Endpoint,Expression/program distribution,128,230,Overlapping explicitly documented source endpoints
+Design,Perturbation holdout — Documented,152,230,Field-specific extraction; missing does not mean absent
+Design,Perturbation holdout — Source unavailable,6,230,Field-specific extraction; missing does not mean absent
+Design,Perturbation holdout — Confirmed absent,28,230,Field-specific extraction; missing does not mean absent
+Design,Perturbation holdout — Not reported / insufficient detail,10,230,Field-specific extraction; missing does not mean absent
+Design,Perturbation holdout — Field not extracted from available source scope,33,230,Field-specific extraction; missing does not mean absent
+Design,Perturbation holdout — Source insufficient for this field,1,230,Field-specific extraction; missing does not mean absent
+Design,Cell-context transfer — Not reported / insufficient detail,62,230,Field-specific extraction; missing does not mean absent
+Design,Cell-context transfer — Documented,92,230,Field-specific extraction; missing does not mean absent
+Design,Cell-context transfer — Source unavailable,8,230,Field-specific extraction; missing does not mean absent
+Design,Cell-context transfer — Not applicable,22,230,Field-specific extraction; missing does not mean absent
+Design,Cell-context transfer — Confirmed absent,10,230,Field-specific extraction; missing does not mean absent
+Design,Cell-context transfer — Field not extracted from available source scope,35,230,Field-specific extraction; missing does not mean absent
+Design,Cell-context transfer — Source insufficient for this field,1,230,Field-specific extraction; missing does not mean absent
+Design,Donor transfer — Not applicable,91,230,Field-specific extraction; missing does not mean absent
+Design,Donor transfer — Not reported / insufficient detail,61,230,Field-specific extraction; missing does not mean absent
+Design,Donor transfer — Source unavailable,13,230,Field-specific extraction; missing does not mean absent
+Design,Donor transfer — Documented,21,230,Field-specific extraction; missing does not mean absent
+Design,Donor transfer — Confirmed absent,5,230,Field-specific extraction; missing does not mean absent
+Design,Donor transfer — Field not extracted from available source scope,38,230,Field-specific extraction; missing does not mean absent
+Design,Donor transfer — Source insufficient for this field,1,230,Field-specific extraction; missing does not mean absent

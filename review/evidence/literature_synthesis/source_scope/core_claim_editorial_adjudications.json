@@ -1,0 +1,32 @@
+{
+  "actual_utc": "2026-10-09T07:26:12.753084+00:00",
+  "actor": "AI-assisted synthesis from the three dated source inventories",
+  "rows": {
+    "CORE_COMPONENT": {
+      "Key_native_values": "chemCPA: the same nine Panobinostat combinations have median all-gene R² 0.92 with the singleton versus 0.77 without it; DEG R² 0.85 versus 0.38; training size changes concurrently. Systema 0/1/2-seen strata change target pairs (39/147/39 target×run occurrences). Related chemCPA low-dose comparison is adverse (all-gene 0.79→0.74; DEG 0.62→0.41) but changes the external fitting protocol.",
+      "Missing_result_scope": "Nine paired target values and uncertainty unavailable. Relevant chemCPA appendix remains inaccessible; the source range is partial and excluded from the strict completed-scope literature subset. Main Fig. 4G results and adverse Fig. 4D comparison remain in descriptive synthesis.",
+      "Supported_judgment": "Reported fixed-target chemCPA results and the separate Norman analysis support the value of constituent measurements under their tested conditions. The chemCPA result is descriptive; its literature source is excluded from the strict completed-scope subset because the relevant appendix is inaccessible."
+    },
+    "CORE_DONOR": {
+      "Supported_judgment": "Target-donor treated support improves the saved CellFlow curve over 1–80 non-test cytokine conditions at fixed targets and preprocessing, with one adverse adjacent step. A clean outcome-blind prospective pipeline gain remains undetermined.",
+      "Design_and_endpoint_boundary": "Fixed ten-cytokine by twelve-donor CellFlow curve. Training 100-PC basis fitted on other 11 donors; whole-cohort 2000-HVG selection restricts prospective interpretation. Evaluation 30-PC/DEG/label references define endpoint. The separate donor-count experiment changes evaluated donors.",
+      "Missing_result_scope": "C16 original zero-to-positive R² and energy comparisons remain unpaired. C33 preserves 40 positive means: 8 fixed-target CellFlow, 24 nominally target-matched baselines with score-based deduplication unresolved, 8 identity values on another 12 cytokines (3 overlap). Code b93f5d4 dated 2025-10-14 is later than report v1; raw pair arrays and uncertainties absent."
+    },
+    "CORE_WEIGHTING": {
+      "Supported_judgment": "Gene sets, weighting and biological endpoints specify different distinctions in the response and can alter model ordering. They should be chosen for the experimental question.",
+      "Design_and_endpoint_boundary": "Changing weighting can also change calibration and eligible perturbation subsets. The strict common-target interpretation requires matched target intersections, unavailable for the complete SBB grid. C05 and Systema retain endpoint dependence without treating different scales as one effect."
+    },
+    "CORE_ACQUISITION": {
+      "Supported_judgment": "Fixed-target same-budget comparisons identify useful acquisition policies for particular endpoints in Replogle K562. Learning curves alone establish the value of expanding support; they do not choose its members.",
+      "Key_native_values": "IterPert 100→600: MSE20 0.115269985→0.085072626; Pearson Δ 0.111788498→0.271860822. At round 5, all-prior MSE20 0.085072626 versus random 0.092660359, while wrong-direction fraction 0.331302083 versus 0.327083333. All named curves and prior reversals retained. Figures/arrays have differing run counts, recorded per comparison."
+    },
+    "CORE_COMPOSITION": {
+      "Supported_judgment": "One joint response calibrates cell-state composition in the tested PBMC drug-dose system. This reported gain is conditional on the response-informed program representation; the strict prospective information-effect subset is empty."
+    },
+    "CORE_DOWNSTREAM": {
+      "Supported_judgment": "Generated profiles can retain drug-response information in the report-v1 sciPlex3 pipeline. Its utility depends on model and phenotype-learner training; expression fit alone does not select the useful configuration.",
+      "Missing_result_scope": "Report-v1 downstream arm matrices and nested fold linkage unrecovered. Eligible author notebook b855563 (2026-06-22) additionally displays predicted McFarland results and Systema-reference scores; native CSVs/upstream fold assignments are missing and retrieval plot/code scale conflicts remain. This extension is unresolved, not absent and not clean independent confirmation.",
+      "Removal_sensitivity": "Removing sciPlex3 removes the verified report-v1 conditional generated-profile example. McFarland code extension remains unresolved. Under the strict nested-pipeline restriction, independent generated-profile utility and isolated training-procedure effects are undetermined."
+    }
+  }
+}

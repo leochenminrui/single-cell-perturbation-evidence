@@ -1,0 +1,4 @@
+split,count,mean,std,mean_difference_vs_random,uncertainty
+drug_split,5,0.9686362756,0.0072003641440219306,0.00690206179999997,SD across five reported folds; paired variance across strategies not identified
+pathway_split,5,0.9704357786,0.005866557554362846,0.00870156479999995,SD across five reported folds; paired variance across strategies not identified
+random_split,5,0.9617342138,0.003397634719960745,0.0,SD across five reported folds; paired variance across strategies not identified

@@ -1,0 +1,7 @@
+{
+  "basis": "Frozen pre-adjudication finite-scope library; exact plan input SHA recovered from parent round backup. Later authority integration must not expand this finite scope on rebuild.",
+  "files": {
+    "comparisons_scope_baseline.csv": "2251ca236a72ae7556d9c45be56ed482336b2eaf879c44050cbb3e0c55041222",
+    "mechanisms_scope_baseline.csv": "30704c87ad43de4dcd861cb573f7311f72d3a2a5578c04b1b7c267b0be810b5d"
+  }
+}

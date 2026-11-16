@@ -1,0 +1,7 @@
+{
+  "actual_read_and_adjudication_completion_utc": "2026-10-09T07:21:45.177536+00:00",
+  "reader_type": "AI",
+  "record_created_utc": "2026-10-09T07:18:39.166190+00:00",
+  "note": "Source reading occurred in the tool calls preceding this timestamp. Rebuilding derived tables does not claim a new source read.",
+  "late_read_note": "Final direct reread of B5P33\u201335 and full inherited dose record resolved Fig4D as eligible adverse Ocontrast, not eligibility-uncertain."
+}

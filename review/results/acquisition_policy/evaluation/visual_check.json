@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-10-09T03:50:24.690932+00:00",
+  "reader": "AI",
+  "actual_image_view": "decision_case.png at 240 dpi, both panels and all 27 labels",
+  "initial_issues": "Annotation overlaps with axes labels; random mean label crossed whisker.",
+  "resolution": "Moved axes and bottom note; removed redundant random annotation to caption; offset random mean label. Re-rendered and inspected complete final PNG.",
+  "final_issues": [],
+  "figure_pdf_sha256": "0354fc898a8032323db8f1c94cc479bacca1844b844c359faa9a327dc34115ca",
+  "plot_contains_all27": true,
+  "limits_contain_all_points": true
+}

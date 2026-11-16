@@ -1,0 +1,39 @@
+{
+  "status": "Post hoc influence decomposition; all 23 primary targets retained; no model refit or new policy selection.",
+  "primary_n": 23,
+  "saved_total_n": 27,
+  "experimental_source_count": 1,
+  "mean_mse": {
+    "random_expected_mse": 0.004013203608727704,
+    "variance_mse": 0.003831488983054639,
+    "coverage_mse": 0.003830617996134185
+  },
+  "net_summed_gain": 0.004179436390480481,
+  "mean_gain": 0.0001817146256730644,
+  "percent_lower_mean_mse": 4.527919422724558,
+  "positive_gain_sum": 0.00625196513048492,
+  "negative_gain_sum": -0.0020725287400044376,
+  "targets_with_positive_gain": 12,
+  "targets_with_negative_gain": 11,
+  "gain_quantiles": {
+    "0": -0.0007833284262305654,
+    "0.25": -9.822194232640019e-05,
+    "0.5": 2.0305457028844433e-06,
+    "0.75": 0.00030760684781427016,
+    "1": 0.0016614485887675914
+  },
+  "named_targets": [
+    "ZC3HAV1_CEBPE",
+    "AHR_FEV"
+  ],
+  "named_summed_gain": 0.0032058232206996773,
+  "named_share_of_signed_net_gain_percent": 76.70467788435765,
+  "named_share_of_positive_gains_only_percent": 51.27704895646187,
+  "other_21_summed_gain": 0.0009736131697808039,
+  "variance_coverage_choice_agreement": 22,
+  "variance_lower_error_choice_count": 12,
+  "denominator_definition": "Sum of random expected MSE minus variance-rule MSE over all 23 targets, including negative contributions; not a positive-only sum, absolute gain sum, or count of successful choices.",
+  "decision_unit": "Each target has its own starting set of 207 training identities; one singleton acquisition raises it to 208. Not a shared global acquisition budget or equal cell/cost budget.",
+  "selection_timing": "Response-free selection interface; retrospective case specified after existing support-ablation results were known, with choices frozen before the separate case evaluation.",
+  "influence_timing": "This named-pair concentration and full distribution were calculated after the selection-case outcomes were known. No target is excluded from the primary estimate."
+}

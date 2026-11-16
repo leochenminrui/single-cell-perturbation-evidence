@@ -1,0 +1,2595 @@
+{
+  "generated_utc": "2026-10-08T20:37:04.901738+00:00",
+  "status": "Completed source decisions mapped; study/report units verified separately",
+  "studies": [
+    {
+      "Study_ID": "E09-UPD4758",
+      "Screen_ID": "UPD-4758",
+      "Proposed_study_key": "CLSB",
+      "Title": "Correlational Lagrangian Schrödinger Bridge: Learning Dynamics with Population-Level Regularization",
+      "Year": 2024,
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2402.10227",
+      "Publication_status": "preprint",
+      "Prediction_outcome": "Predicted expression distributions at unmeasured doses",
+      "Dataset_names": "sciPlex 3 cancer-cell lines, dose-dependent chemical single-cell RNA-seq",
+      "Target_support_current": "Intermediate dose cells held out; full gene-panel/preprocessing boundary not specified in read source",
+      "Holdout_unit_current": "Intermediate dose cells held out; full gene-panel/preprocessing boundary not specified in read source",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4758.json",
+      "Read_scope": "Complete main Section 4.1–4.2 with Table 2 and Figure 2; dose-generation methods, model input and evaluation definitions; Appendix C co-expression stability. Raw independent source data and implementation not inspected.",
+      "Report_version": "arXiv:2402.10227v1 [cs.LG] 4 Feb 2024; exact original v1 PDF retrieved; no later-version findings imported",
+      "Limitations": "Original arXiv v1 only. No assumptions of leakage-free feature selection or independent experimental replicates beyond report. Narrow task scope and target-exposure limitations retained.",
+      "Actual_recorded_at_utc": "2026-10-08T20:05:12.246395+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD4770",
+      "Screen_ID": "UPD-4770",
+      "Proposed_study_key": "GenKI Yang2023; thesis is a reprinted report of same study",
+      "Title": "Deciphering Cell Systems: Machine Learning Perspectives And Approaches For The Analysis Of Single-Cell Data",
+      "Year": 2024,
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2409.19482",
+      "Publication_status": "preprint",
+      "Prediction_outcome": "Predicted KO-responsive gene set assessed against measured differential-expression sets/enrichment",
+      "Dataset_names": "WT and KO scRNA-seq: Trem2 microglia GSE130627, Nkx2-1 AT1 GSE129628, Hnf4a/Smad4 enterocytes GSE112946",
+      "Target_support_current": "WT-only model inputs stated; actual KO cells used for expression-derived evaluation; full preprocessing/selection exposure unresolved",
+      "Holdout_unit_current": "WT-only model inputs stated; actual KO cells used for expression-derived evaluation; full preprocessing/selection exposure unresolved",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4770.json",
+      "Read_scope": "Actual thesis Chapter3 Methods3.2.2–3.2.3,3.2.6–3.2.10; Results3.3.1–3.3.6 and relevant Figure3.1/3.3–3.6 captions; full AppendixTableB.1 andB.9; Chapter4 data/preprocessing/evaluation and temporal protein Results. Reprinted-paper attribution onp27 verified. Original NAR2023 report metadata, ranking method and complete Results Are KO-responsive genes more likely to be differentially expressed? read after retrieval. No claim that every thesis appendix was read.",
+      "Report_version": "Yongjian Yang thesis, arXiv2409.19482v1 (2024-09-28), Chapter3 reprinted from NAR2023 gkad450; original NAR online2023-05-29 / issue2023-07-21 metadata verified",
+      "Limitations": "Narrow derived-expression endpoint inclusion under established review scope, not expression-value prediction. Thesis reprints NAR2023; do not count thesis and journal as independent studies. Entire thesis is not a new independent experiment. GenKI explicitly states response genes need not be DE genes.",
+      "Actual_recorded_at_utc": "2026-10-08T20:14:20.658966+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD4784",
+      "Screen_ID": "UPD-4784",
+      "Proposed_study_key": "Distributional Instrumental Variable",
+      "Title": "Distributional Instrumental Variable Method",
+      "Year": 2025,
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2502.07641",
+      "Publication_status": "preprint",
+      "Prediction_outcome": "One gene expression from nine measured target-cell gene covariates",
+      "Dataset_names": "Experimental CRISPR single-cell gene-expression dataset, original accession not given in read section; cites Shen2023Section6",
+      "Target_support_current": "Held-out intervention environments; measured target predictors required; top50 selected by observed10-gene shift",
+      "Holdout_unit_current": "Held-out intervention environments; measured target predictors required; top50 selected by observed10-gene shift",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4784.json",
+      "Read_scope": "Complete Section6.2, Tables4–5 and stability equation, together with actual experiment input/output specification. General IV mathematical proofs not audited for eligibility.",
+      "Report_version": "arXiv:2502.07641v1 [stat.ME] 11 Feb 2025; exact original v1 PDF retrieved; no later-version findings imported",
+      "Limitations": "Original arXiv v1 only. No assumptions of leakage-free feature selection or independent experimental replicates beyond report. Narrow task scope and target-exposure limitations retained.",
+      "Actual_recorded_at_utc": "2026-10-08T20:05:12.247039+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD4869",
+      "Screen_ID": "UPD-4869",
+      "Proposed_study_key": "scFM time-conditioned flow matching",
+      "Title": "From Snapshots to Trajectories: Learning Single-Cell Gene Expression Dynamics via Conditional Flow Matching",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2605.22340",
+      "Publication_status": "preprint",
+      "Prediction_outcome": "Held-time expression distributions under reprogramming",
+      "Dataset_names": "Schiebinger2019 induced MEF reprogramming scRNA-seq",
+      "Target_support_current": "Timepoints held out; 2000HVG/PCA/VAE fitting boundaries not fully specified",
+      "Holdout_unit_current": "Timepoints held out; 2000HVG/PCA/VAE fitting boundaries not fully specified",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4869.json",
+      "Read_scope": "Complete Section5.1–5.4, Tables1–2, Figures3–5, and model loss definitions immediately before Section5. Data/holdout setup and native SC rows recovered.",
+      "Report_version": "arXiv:2605.22340v1 [cs.LG] 21 May 2026; exact original v1 PDF retrieved; no later-version findings imported",
+      "Limitations": "Original arXiv v1 only. No assumptions of leakage-free feature selection or independent experimental replicates beyond report. Narrow task scope and target-exposure limitations retained.",
+      "Actual_recorded_at_utc": "2026-10-08T20:05:12.247426+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD4871",
+      "Screen_ID": "UPD-4871",
+      "Proposed_study_key": "AutoScientists-generated per-gene Ridge",
+      "Title": "AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2605.28655",
+      "Publication_status": "preprint",
+      "Prediction_outcome": "DE profile: signed-log10p clipped[-4,4], MRRMSE",
+      "Dataset_names": "Open Problems PBMC chemical perturbation RNA screen",
+      "Target_support_current": "B/myeloid test labels outside agent workspace; development20%within-type and leave-one-outCV",
+      "Holdout_unit_current": "B/myeloid test labels outside agent workspace; development20%within-type and leave-one-outCV",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4871.json",
+      "Read_scope": "Complete main Section4.1–4.2; AppendixF.2.3 single-cell task definitions, task-specific modeling section and TableS7 single-cell rows; adjacent task definitions read to distinguish non-RNA applications.",
+      "Report_version": "arXiv:2605.28655v1 [cs.AI] 27 May 2026; exact original v1 PDF retrieved; no later-version findings imported",
+      "Limitations": "Original arXiv v1 only. No assumptions of leakage-free feature selection or independent experimental replicates beyond report. Narrow task scope and target-exposure limitations retained.",
+      "Actual_recorded_at_utc": "2026-10-08T20:05:12.247979+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD7544",
+      "Screen_ID": "UPD-7544",
+      "Proposed_study_key": "Markelova2024_stVAE_pericarditis",
+      "Title": "Prediction of expression changes in single cell RNA using style transfer variational autoencoder",
+      "Year": 2024,
+      "DOI_URL": "https://doi.org/https://doi.org/10.18699/bgrs2024-1.2-18",
+      "Publication_status": "conference-paper",
+      "Prediction_outcome": "Cell-type and patient-specific treatment gene expression",
+      "Dataset_names": "PBMC scRNA-seq from pericarditis patients, IL1β blocker treatment",
+      "Target_support_current": "Held-out cells and held-out cell types explicitly reported; allocation sizes and detailed exposure boundary not reported",
+      "Holdout_unit_current": "Held-out cells and held-out cell types explicitly reported; allocation sizes and detailed exposure boundary not reported",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7544.json",
+      "Read_scope": "Complete two-page extended abstract including Motivation, Methods and Algorithms, Results, Conclusion and references.",
+      "Report_version": "BGRS/SB-2024 proceedings, pp139–140; DOI10.18699/bgrs2024-1.2-18",
+      "Limitations": "Conference extended abstract. stVAE architecture cites Russkikh2020; report/study mapping needs check against existing inventory. Mean R²≥.93 all genes and ≥.87 monocyte DEGs lack condition-resolved exact estimates; no comparison direction inferred.",
+      "Actual_recorded_at_utc": "2026-10-08T19:28:55.576993+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD7547",
+      "Screen_ID": "UPD-7547",
+      "Proposed_study_key": "Hitomi2025_DMD",
+      "Title": "Gene Expression Prediction in Single Cells via Data-Driven Discrete Dynamical Systems",
+      "Year": 2025,
+      "DOI_URL": "https://doi.org/https://doi.org/10.7490/f1000research.1120401.1",
+      "Publication_status": "other",
+      "Prediction_outcome": "Cluster pseudobulk gene expression one/multiple steps ahead",
+      "Dataset_names": "Schiebinger2019 MEF doxycycline reprogramming and 2i/serum scRNA time course",
+      "Target_support_current": "C1training/C2testing stated; target-state availability in OT pairing and feature selection insufficiently described",
+      "Holdout_unit_current": "C1training/C2testing stated; target-state availability in OT pairing and feature selection insufficiently described",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7547.json",
+      "Read_scope": "Complete original poster including Methods equations, all Results plots/captions, Discussion and references; visual check at2300px plus text extraction.",
+      "Report_version": "Hitomi and Kato, F1000Research 2025;14:1287 poster version1, published2025-11-21; DOI10.7490/f1000research.1120401.1",
+      "Limitations": "Poster not peer reviewed; cluster count and two panel conditions not fully labeled; no numeric effect or significance inferred from unlabeled plot differences.",
+      "Actual_recorded_at_utc": "2026-10-08T19:34:15.853112+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD7556",
+      "Screen_ID": "UPD-7556",
+      "Proposed_study_key": "scConCRL_Dong_2025",
+      "Title": "Conditional Causal Representation Learning for Heterogeneous Single-cell RNA Data Integration and Prediction",
+      "Year": 2025,
+      "DOI_URL": "https://doi.org/https://doi.org/10.24963/ijcai.2025/822",
+      "Publication_status": "conference-paper",
+      "Prediction_outcome": "Stimulated single-cell expression / mean expression on top100DEGs",
+      "Dataset_names": "Human PBMC scRNA-seq, control and IFN-beta stimulation, seven cell types",
+      "Target_support_current": "Held-out stimulated cell type; original report claims train on other cell types",
+      "Holdout_unit_current": "Held-out stimulated cell type; original report claims train on other cell types",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7556.json",
+      "Read_scope": "Complete main9-page proceedings, Methods3.1–3.4, experiments4.1–4.5, all Figures1–4 and Tables1–4. Linked repository README and listing checked; cited AppendixA–F not present in downloaded main PDF or repository root.",
+      "Report_version": "IJCAI-25 proceedings, pp7392–7400, DOI10.24963/ijcai.2025/822 (2025)",
+      "Limitations": "Appendix with adjusted-R2 definition was not recovered; preprocessing leakage boundaries need source/code confirmation. Repository README alternatively names ComGRN, requiring alias deduplication before assigning a new independent study.",
+      "Actual_recorded_at_utc": "2026-10-08T19:22:10.047255+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD7672",
+      "Screen_ID": "UPD-7672",
+      "Proposed_study_key": "Meslin2025_Dynhaemics",
+      "Title": "Study and prediction of clonal trajectories of chemoresistance through temporal inference of transcriptomic signatures in single cells in acute myeloid leukemias",
+      "Year": 2025,
+      "DOI_URL": "",
+      "Publication_status": "dissertation",
+      "Prediction_outcome": "H0→H24 RNA distribution/change/covariance/DEG",
+      "Dataset_names": "Dynhaemics prospective AML chemotherapy cohort;10x3prime scRNA;41patients554244cells in source",
+      "Target_support_current": "60/20/20 split and additional held-outpatient OOD described; exact membership/feature-boundary not fully specified in Methods read",
+      "Holdout_unit_current": "60/20/20 split and additional held-outpatient OOD described; exact membership/feature-boundary not fully specified in Methods read",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7672.json",
+      "Read_scope": "Title/deposit/date and contents; complete Methods printedpp63–76; clinical Results printedpp86–114 including Figures17–34 and Tables4–5. Later interpretation/appendices not yet read for comparison extraction.",
+      "Report_version": "Paul-Arthur Meslin doctoral thesis, UniversitéParisCité, defended2025-11-03; HALtel-05651838v1 deposited2026-06-10",
+      "Limitations": "Thesis report. Do not interpret negative NubOT performance as universal forecast failure. Source Fig17caption says40patients vs text41; distribution metric changes scale with normalization; no cross-normalization effect pooling.",
+      "Actual_recorded_at_utc": "2026-10-08T19:34:15.853488+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "UPD-0225",
+      "Title": "scMTG reconstructs single-cell temporal dynamics with Markov transition generators",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.06.04.730241",
+      "Publication_status": "Preprint/posted content",
+      "Model_type": "Temporal generative model",
+      "Primary_model_or_scope": "scMTG",
+      "Perturbation_type": "Induced reprogramming; Time",
+      "Prediction_outcome": "Population gene-expression distribution at held-out intermediate time points",
+      "Dataset_names": "Induced MEF reprogramming Schiebinger2019 Serum",
+      "Target_support_current": "Unseen intermediate Serum RNA populations are removed before interpolation training; original-feature MMD/SCC/LISI are evaluated. Restrict inclusion to experimentally induced Schiebinger reprogramming; natural-development datasets do not establish review eligibility.",
+      "Holdout_unit_current": "Experimental time-point population",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0225.json",
+      "Study_ID": "E09-UPD0225",
+      "Screen_ID": "UPD-0225",
+      "Read_scope": "Complete main Results including interpolation/Figs1–2 and gene-program analysis; complete Methods for autoencoder, Markov generator/GAN, training, growth weighting, evaluation, transition analysis and data availability.",
+      "Report_version": "bioRxiv 10.64898/2026.06.04.730241v1; posted 2026-06-06",
+      "Limitations": "Inspected eligible experiment compares methods under one specified support setup. Parallel metrics alone do not establish an evaluation-construction comparison; computational growth prior has no isolated ablation in the read main report. Supplement not independently read.",
+      "Actual_recorded_at_utc": "2026-10-08T20:27:49.286066+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "UPD-0234",
+      "Title": "Inferring Cell Fate Trajectories in Time-Resolved Metabolic RNA Labeling data",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.06.11.731638",
+      "Publication_status": "Preprint/posted content",
+      "Model_type": "Temporal generative model",
+      "Primary_model_or_scope": "FLOWSTATE",
+      "Perturbation_type": "Chemical; Stimulation; Time",
+      "Prediction_outcome": "Held-out final-time RNA population distribution in globally projected PCA space",
+      "Dataset_names": "A549 DEX sci-fate; primary mouse cortical neuron activity scNT-seq",
+      "Target_support_current": "Final10h A549 DEX and120min stimulated-neuron distributions withheld as reported. Same target snapshot assessed with lambda0 versus0.25 labeled-RNA supervision; lambda selected from reported test performance and global preprocessing is used.",
+      "Holdout_unit_current": "Experimental time-point population",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0234.json",
+      "Study_ID": "E09-UPD0234",
+      "Screen_ID": "UPD-0234",
+      "Read_scope": "Complete main Results and all main captions, Online Methods datasets, labeled-RNA/degradation reconstruction, preprocessing, full training/lambda selection and evaluation sections. Supplementary-material request HTTP429; FigS2–S3 numeric grids not read.",
+      "Report_version": "bioRxiv 10.64898/2026.06.11.731638v1; posted 2026-06-15",
+      "Limitations": "One explicit labeled-measurement comparison recovered; source prose supports endpoint direction, numeric full grid unavailable. Source primary Methods list0/2/6/8h for A549 training while Results also lists4h. Natural-development transition validation and full-data HCT116 case interpretation are not counted as independent perturbation forecast evidence.",
+      "Actual_recorded_at_utc": "2026-10-08T20:27:49.286066+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "UPD-0252",
+      "Title": "Integrating Single-Cell Experiments and Stochastic Models to Understand and Predict Glucocorticoid Receptor Transport and DUSP1 mRNA Expression Dynamics",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.07.01.735884",
+      "Publication_status": "Preprint/posted content",
+      "Model_type": "Stochastic chemical master equation",
+      "Primary_model_or_scope": "GR/DUSP1 stochastic model",
+      "Perturbation_type": "Chemical; Dose; Time",
+      "Prediction_outcome": "Single-cell DUSP1 transcript-count distribution and transcription-site activity",
+      "Dataset_names": "Ron2026 HeLa Kyoto Dex/TPL smiFISH and GR immunocytochemistry",
+      "Target_support_current": "RNA at1/10nM held out from100nM RNA fit; GR auxiliary data at1/10/100nM seen. TPL assay after Dex has a calibrated inhibition parameter and subsequent predictive comparison.",
+      "Holdout_unit_current": "RNA dose and intervention/time condition, with low-dose GR protein auxiliary observations retained",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0252.json",
+      "Study_ID": "E09-UPD0252",
+      "Screen_ID": "UPD-0252",
+      "Read_scope": "All main Results/Figs2–4 captions; complete experimental Methods and stochastic-model Methods (GR transport, DUSP1 CME, likelihood/FSP inference and prediction). Original v1 title and posting date verified in HTML metadata.",
+      "Report_version": "bioRxiv10.64898/2026.07.01.735884v1; 2026-07-03",
+      "Limitations": "Main Methods drug section prints5mM TPL whereas Results/model describe5μM; preserve source inconsistency rather than choose silently. Supplementary exact score arrays not yet recovered.",
+      "Actual_recorded_at_utc": "2026-10-08T19:46:41.681458+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "UPD-2508",
+      "Title": "Dynamical modeling of proliferative-invasive plasticity and IFNγ signaling in melanoma reveals mechanisms of PD-L1 expression heterogeneity",
+      "Year": 2023,
+      "DOI_URL": "https://doi.org/10.1136/jitc-2023-006766",
+      "Publication_status": "Published journal article",
+      "Model_type": "Mechanistic gene-regulatory model",
+      "Primary_model_or_scope": "RACIPE melanoma network",
+      "Perturbation_type": "Genetic; Stimulation; Time",
+      "Prediction_outcome": "Proliferative/invasive RNA program and PD-L1 response after SOX10 knockdown",
+      "Dataset_names": "GSE134432 melanoma SOX10 knockdown; auxiliary bulk/qPCR",
+      "Target_support_current": "Independent published GSE134432; MM057/MM074/MM087 at24/48/72h. Literature-informed GRN and qualitative selected programs.",
+      "Holdout_unit_current": "Independent published RNA perturbation experiment; qualitative selected response/program validation",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2508.json",
+      "Study_ID": "E09-UPD2508",
+      "Screen_ID": "UPD-2508",
+      "Read_scope": "Main RACIPE/SOX10/SOX9/PD-L1 and cytokine Results/Figs2–5; complete Methods including equations, RACIPE repeats, gene scores, scRNA preprocessing and in-vitro assays.",
+      "Report_version": "Journal for ImmunoTherapy of Cancer VOR 10.1136/jitc-2023-006766;2023-09-07",
+      "Limitations": "MAGIC imputation/AUCell; bulk SOX9-overexpression and qPCR not additional single-cell validation. Mathematical supplement not independently read.",
+      "Actual_recorded_at_utc": "2026-10-08T19:59:27.339660+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "UPD-3332",
+      "Title": "Macrogenomic engineering via modulation of the scaling of chromatin packing density",
+      "Year": 2017,
+      "DOI_URL": "https://doi.org/10.1038/s41551-017-0153-2",
+      "Publication_status": "Published journal article",
+      "Model_type": "Analytical physical model",
+      "Primary_model_or_scope": "Chromatin packing/transcription model",
+      "Perturbation_type": "Chemical",
+      "Prediction_outcome": "Change in intercellular transcript variance and program-level transcriptional entropy",
+      "Dataset_names": "MDA-MB-231 paclitaxel scRNA-seq SRP040309; auxiliary microarray and PWS",
+      "Target_support_current": "Theory derived from molecular/physical parameters; Fig6 checks qualitative predicted direction in independent published paclitaxel RNA data.",
+      "Holdout_unit_current": "Independent published RNA perturbation experiment; qualitative selected response/program validation",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3332.json",
+      "Study_ID": "E09-UPD3332",
+      "Screen_ID": "UPD-3332",
+      "Read_scope": "Recovered NCBI BioC main model/Results and all main Methods; Fig3/6 captions and data availability.",
+      "Report_version": "Nature Biomedical Engineering10.1038/s41551-017-0153-2 VOR;2017",
+      "Limitations": "Only five RNA cells/replicates in paclitaxel condition; no transcriptome forecast accuracy grid. Digoxin GSE35126 assay granularity not independently confirmed and not counted as independent single-cell validation. Supplementary mathematical proofs not fully read.",
+      "Actual_recorded_at_utc": "2026-10-08T19:59:27.344568+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD0067",
+      "Screen_ID": "UPD-0067",
+      "Proposed_study_key": "Nup98_memory_PascualGarcia_2020",
+      "Title": "Nup98-dependent transcriptional memory is established independently of transcription",
+      "Year": 2020,
+      "DOI_URL": "https://doi.org/10.1101/2020.10.12.336073",
+      "Publication_status": "Preprint",
+      "Prediction_outcome": "Single-cell nascent transcription activity distribution, E74 only",
+      "Dataset_names": "Drosophila S2, ecdysone with dsWhite or dsNup98, E74 smFISH",
+      "Target_support_current": "Two-state rates from separate bulkqPCR; smFISH distributions at1/2/4h supply test; four-state fits those test distributions",
+      "Holdout_unit_current": "Two-state rates from separate bulkqPCR; smFISH distributions at1/2/4h supply test; four-state fits those test distributions",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0067.json",
+      "Read_scope": "Results5–6; Methods mRNA accumulation/production and Monte Carlo fitting in full; Figures4–7/S4/S5 captions, original PDF Figure6 page49 inspected as pixels. Earlier mechanistic context read; no exhaustive all-report extraction claim.",
+      "Report_version": "bioRxiv version1, posted 2020-10-12, DOI 10.1101/2020.10.12.336073",
+      "Limitations": "Single gene/assay-specific; bulk measurements of same conditions supply rates. Four-state search uses smFISH outcomes; mixed training exposure and architecture. Independently measured RNA is distinct from an unseen intervention. Later validation inFigure7 is bulkqPCR, not new single-cell validation.",
+      "Actual_recorded_at_utc": "2026-10-08T19:36:58.462155+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD0097",
+      "Screen_ID": "UPD-0097",
+      "Proposed_study_key": "scTimeBench_Osakwe_2026",
+      "Title": "scTimeBench: A streamlined benchmarking platform for single-cell time-series analysis",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.03.16.712069",
+      "Publication_status": "Preprint",
+      "Prediction_outcome": "Held-out response-time expression distributions",
+      "Dataset_names": "Schiebinger2019 mouseembryonicfibroblast inducedreprogramming scRNAseq",
+      "Target_support_current": "Held-out timepoints; interpolation/extrapolation/combinedsplits; exact timeindices not in report",
+      "Holdout_unit_current": "Held-out timepoints; interpolation/extrapolation/combinedsplits; exact timeindices not in report",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0097.json",
+      "Read_scope": "Complete Methods and Results, supplementS1 andTablesS1–S3; original PDFFigure2A/page4 andSupplementFigureS1/page9 visually inspected.",
+      "Report_version": "bioRxiv version1, posted 2026-03-18, DOI 10.64898/2026.03.16.712069",
+      "Limitations": "Only relative model ranks are reported in figures, not absolute errors or sampling uncertainty. Target time identities/sizes need code configuration; no causal value of added information inferred. Natural development panels excluded.",
+      "Actual_recorded_at_utc": "2026-10-08T19:36:58.464630+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD0735",
+      "Screen_ID": "UPD-0735",
+      "Proposed_study_key": "Kim_Yoo_LDM_2026",
+      "Title": "Predicting condition-aware drug-induced transcriptional responses via a latent diffusion model.",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.1093/bioinformatics/btag173",
+      "Publication_status": "Research Support, Non-U.S. Gov't; research-article; Journal Article",
+      "Prediction_outcome": "Predicted expression and cellline×compound mean profiles",
+      "Dataset_names": "Sci-plex3 chemicalperturbation scRNAseq,3celllines",
+      "Target_support_current": "Unseencompound/unseenpathway splits; modelscGPTadaptedwithMolFormer,dose/time inputs",
+      "Holdout_unit_current": "Unseencompound/unseenpathway splits; modelscGPTadaptedwithMolFormer,dose/time inputs",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0735.json",
+      "Read_scope": "MainMethods/Results3.1–3.2; allofficialSupplementaryMethods1–9 andTablesS1–S7, particularlyMethods3/TableS5.",
+      "Report_version": "Published original report; DOI 10.1093/bioinformatics/btag173",
+      "Limitations": "L1000ablationTableS4 is outside scope. Cov_compoundR2 averages expression withincellline×compound; ordinaryR2reportednegative but unquantified. ±values unit notexplicitlydefined forS5; folds not independentbiologicalreplicates.",
+      "Actual_recorded_at_utc": "2026-10-08T20:19:40.674297+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD0886",
+      "Screen_ID": "UPD-0886",
+      "Proposed_study_key": "GenePT_revisited_Hedley_2026",
+      "Title": "GenePT Revisited: Do Better Text Embeddings Make Better Gene Embeddings?",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.04.16.718976",
+      "Publication_status": "Preprint",
+      "Prediction_outcome": "MeanΔRNA fromcontrol; top20/50/100DE Pearson andallgeneRMAE",
+      "Dataset_names": "Replogle2022K562/RPE1 andNadig2025HEPG2 CRISPRiscRNAseq",
+      "Target_support_current": "9foldunseenperturbationcrossvalidation; uncertaintySDacrossfolds",
+      "Holdout_unit_current": "9foldunseenperturbationcrossvalidation; uncertaintySDacrossfolds",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0886.json",
+      "Read_scope": "Methods2 and Experiments3.1–3.4; Table2caption; AppendixC andconclusion checkedto distinguishRNA task fromPCA-matched nonRNA tasks.",
+      "Report_version": "bioRxiv version1 posted 2026-04-20; DOI 10.64898/2026.04.16.718976",
+      "Limitations": "ExactTable2cells unavailable: fullPDF/tableexpansion429, /T2genericlandingpage. Text suppliesrelativeeffects andrankingexceptions. Geneembeddingdimensionsvary; PCAmatchedcontrols do notcoverTask4.",
+      "Actual_recorded_at_utc": "2026-10-08T20:19:40.678734+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Study_ID": "E09-UPD0915",
+      "Screen_ID": "UPD-0915",
+      "Proposed_study_key": "RABC_promoter_responsiveness_2026",
+      "Title": "Intrinsic promoter responsiveness dictates sensitivity to transcriptional activation by enhancers",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.06.25.734173",
+      "Publication_status": "Preprint",
+      "Prediction_outcome": "RNAeffectsize afterenhancerperturbation, single genes at6loci",
+      "Dataset_names": "K562 CRISPRiFlowFISH quantitativeRNA; MPRApromoters/enhancers",
+      "Target_support_current": "MPRA-derived responsiveness evaluatedagainstseparateendogenousFlowFISHmeasurements",
+      "Holdout_unit_current": "MPRA-derived responsiveness evaluatedagainstseparateendogenousFlowFISHmeasurements",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0915.json",
+      "Read_scope": "Results promoterresponsiveness/genomicenhancereffects; Methods comparisonwithCRISPRscreens andResponsivenessABC; Figure4allpanels.",
+      "Report_version": "bioRxiv version1 posted 2026-06-26; DOI 10.64898/2026.06.25.734173",
+      "Limitations": "Reportcounts conflict: text1606pairs vsFigure4caption25+1627=1652. MPRAenhanceractivity rescalesABCinputsandmodel changesexponent, so notisolatedmeasurementaddition. BinarylinkAUPRCretainedascontext, notcountedRNAendpoint.",
+      "Actual_recorded_at_utc": "2026-10-08T20:19:40.680237+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-0082",
+      "Title": "A novel in silico transcription factor perturbation simulator uncovers diverse genetic architecture of brain disorders",
+      "Year": 2024,
+      "DOI_URL": "https://doi.org/10.21203/rs.3.rs-5290734/v1",
+      "Publication_status": "Preprint/posted content",
+      "Model_type": "TFdisc",
+      "Primary_model_or_scope": "TFdisc",
+      "Perturbation_type": "Genetic; Combination",
+      "Prediction_outcome": "Post-perturbation gene expression/state; Expression change relative to control",
+      "Dataset_names": "GSE129628; GSE90063; GSE112946; E-MTAB-7325/7324",
+      "Target_support_current": "See fulltext decision and comparison addendum",
+      "Holdout_unit_current": "Perturbation/combination; random-cell auxiliary test",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0082.json",
+      "Study_ID": "E09-SCR0082",
+      "Screen_ID": "SCR-0082",
+      "Read_scope": "All Results/Methods; mainFigures1–5 and SupplementaryFigures1–10 captions; SupplementaryNotes1–6; Figure2 pixels.",
+      "Report_version": "Research Square DOI10.21203/rs.3.rs-5290734/v1, posted2024-10-31",
+      "Limitations": "Comparative extraction recorded separately; inclusion does not imply unbiased model selection.",
+      "Actual_recorded_at_utc": "2026-10-08T19:11:56.745513+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-0292",
+      "Title": "A deep generative model for deciphering cellular dynamics and in silico drug discovery in complex diseases",
+      "Year": 2025,
+      "DOI_URL": "https://doi.org/10.1038/s41551-025-01423-7",
+      "Publication_status": "Journal article",
+      "Model_type": "UNAGI",
+      "Primary_model_or_scope": "UNAGI",
+      "Perturbation_type": "Chemical",
+      "Prediction_outcome": "Post-perturbation gene expression/state; Expression change relative to control",
+      "Dataset_names": "Human precision-cut lung slices: control/fibrosis/nifedipine/nintedanib",
+      "Target_support_current": "Drug response matrix held out; top10 drug-response markers supplied",
+      "Holdout_unit_current": "Drug response matrix held out; top10 drug-response markers supplied",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0292.json",
+      "Study_ID": "E09-SCR0292",
+      "Screen_ID": "SCR-0292",
+      "Read_scope": "Mainframework; PCLSresponseResults/Fig6allcaption; completebenchmarkResults/Fig8caption; Methods predictingpost-treatmentgeneexpressionchanges, drugscreensimulation andablationdesign; mainDiscussion. Supplementretrieval failed twice, not read.",
+      "Report_version": "NatureBiomedicalEngineeringVOR10.1038/s41551-025-01423-7online2025-06-20",
+      "Limitations": "This is target-response-informed prediction, not an unmeasured-drug zero-shot test. Fig8reported modelcomparisons combine architectures and supervision. Simulation-onlydrugscreen and embeddingablations not treated as experimentalRNAresponsecomparisons.",
+      "Actual_recorded_at_utc": "2026-10-08T19:35:36.765950+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-0326",
+      "Title": "Large-scale foundation model on single-cell transcriptomics",
+      "Year": 2024,
+      "DOI_URL": "https://doi.org/10.1038/s41592-024-02305-7",
+      "Publication_status": "Journal article",
+      "Model_type": "scFoundation",
+      "Primary_model_or_scope": "scFoundation",
+      "Perturbation_type": "Genetic; Combination",
+      "Prediction_outcome": "Post-perturbation gene expression/state; Expression change relative to control",
+      "Dataset_names": "Adamson2016; Dixit2016; Norman2019",
+      "Target_support_current": "Perturbation/combination held out",
+      "Holdout_unit_current": "Perturbation/combination held out",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0326.json",
+      "Study_ID": "E09-SCR0326",
+      "Screen_ID": "SCR-0326",
+      "Read_scope": "Preprint perturbation Results pp10–13, Figure5 including pixels, Methods pp14–20; VOR supplement figure captions/tables and relevant notes. Main VOR restricted preview, not claimed fully read.",
+      "Report_version": "bioRxiv10.1101/2023.05.29.542705, PDF dateline June15,2023 (version number not printed); Nature Methods10.1038/s41592-024-02305-7 onlineJune6,2024 supplementary material",
+      "Limitations": "Pretraining benchmark overlap exclusions not established. Preprint and VOR versions distinguished; xTrimoGene SUP0763 shares model/evaluation family, not independent Norman validation. The source uses ±5% of true mean and an expected10% line without a clearly recovered calibration formula; do not silently reinterpret as45th–55th percentile.",
+      "Actual_recorded_at_utc": "2026-10-08T19:45:35.785099+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-0403",
+      "Title": "BioML-bench: Evaluation of AI Agents for End-to-End Biomedical ML",
+      "Year": 2025,
+      "DOI_URL": "https://doi.org/10.1101/2025.09.01.673319",
+      "Publication_status": "Preprint/posted content",
+      "Model_type": "BioML-bench",
+      "Primary_model_or_scope": "BioML-bench",
+      "Perturbation_type": "Chemical",
+      "Prediction_outcome": "Post-perturbation gene expression/state; Expression change relative to control",
+      "Dataset_names": "OpenProblems2023 PBMC144compounds/3donors",
+      "Target_support_current": "Compound×celltype combinations held out",
+      "Holdout_unit_current": "Compound×celltype combinations held out",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0403.json",
+      "Study_ID": "E09-SCR0403",
+      "Screen_ID": "SCR-0403",
+      "Read_scope": "EntiremainMethods3.1–3.4,Results4.1–4.4,Discussion/limitationsandfigurecaptions; completeofficialperturbationtaskdescription. SeparateTable3/4requestsfailed, notnumericallyread.",
+      "Report_version": "bioRxiv10.1101/2025.09.01.673319v1posted2025-09-04; officialrepo673f3d8d3462fc6cdcbbd9695fba612b9332ca65dated2025-09-14",
+      "Limitations": "Repo taskcarddate islater thanv1 but beforeeligibilitycutoff; exactalignmentwithv1 individualtaskrows unresolved. Aggregateall-domain rankings are not independently attributable toperturbationprediction. Taskcardprose saysgenewiseRMSE but embeddedactualcodecomputesrowwiseRMSE, retained conflict.",
+      "Actual_recorded_at_utc": "2026-10-08T19:35:36.766081+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-0504",
+      "Title": "MultiCPA: Multimodal Compositional Perturbation Autoencoder",
+      "Year": 2022,
+      "DOI_URL": "https://doi.org/10.1101/2022.07.08.499049",
+      "Publication_status": "Preprint/posted content",
+      "Model_type": "MultiCPA",
+      "Primary_model_or_scope": "MultiCPA",
+      "Perturbation_type": "Genetic; Combination",
+      "Prediction_outcome": "Post-perturbation gene expression/state; Expression change relative to control",
+      "Dataset_names": "Wessels2022 Cas13 THP-1; Papalexi2021 THP-1",
+      "Target_support_current": "See fulltext decision and comparison addendum",
+      "Holdout_unit_current": "Perturbation/combination; random-cell auxiliary test",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0504.json",
+      "Study_ID": "E09-SCR0504",
+      "Screen_ID": "SCR-0504",
+      "Read_scope": "Entire main Introduction/Methods2.1–2.3/Results3.1–3.3/Discussion; all4figure captions; Figure4 pixels.",
+      "Report_version": "bioRxiv DOI10.1101/2022.07.08.499049v1, posted2022-07-10",
+      "Limitations": "Comparative extraction recorded separately; inclusion does not imply unbiased model selection.",
+      "Actual_recorded_at_utc": "2026-10-08T19:11:56.745513+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-UPD0440",
+      "Title": "Optimal-transport analysis of single-cell gene expression identifies developmental trajectories in reprogramming",
+      "Year": 2019,
+      "DOI_URL": "https://doi.org/10.1016/j.cell.2019.01.006",
+      "Publication_status": "Peer-reviewed author manuscript",
+      "Model_type": "Waddington-OT",
+      "Primary_model_or_scope": "Waddington-OT",
+      "Perturbation_type": "Induced reprogramming; time",
+      "Prediction_outcome": "Held-out intermediate-time RNA distribution, Wasserstein-2 distance in local30PC space",
+      "Dataset_names": "Schiebinger2019 induced MEF reprogramming",
+      "Target_support_current": "Observed earlier and later timepoint RNA; estimated proliferation/apoptosis rates",
+      "Holdout_unit_current": "Intermediate time point",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0440.json",
+      "Study_ID": "E09-UPD0440",
+      "Screen_ID": "UPD-0440",
+      "Read_scope": "2017 v1 relevant Results and mathematical Appendix; 2019 complete relevant Results, Fig2J and FigS1 captions, STAR Methods data processing/variable genes/local PCA/Validation by geodesic interpolation, and Quantification and statistical analysis/Analyzing stability of optimal transport. Supplement caption and embedded table read; separate downloadable Methods S1 not newly recovered.",
+      "Report_version": "Cell final-edited publication 2019-01-31, doi10.1016/j.cell.2019.01.006; PMC6402800 author manuscript available2020-02-07; linked bioRxiv10.1101/191056v1 (2017)",
+      "Limitations": "SD from different combinations of source batches, not independent new experiments. Time-interval protocols may change target timepoint set. Downsampling explicitly affects each timepoint, so fixed evaluation observations are not established.",
+      "Actual_recorded_at_utc": "2026-10-08T20:31:23.106969+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-UPD0601",
+      "Title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.06.09.731197",
+      "Publication_status": "Preprint",
+      "Model_type": "Rhaister / Rhaister-O",
+      "Primary_model_or_scope": "Rhaister / Rhaister-O",
+      "Perturbation_type": "Chemical; Stimulation; Genetic",
+      "Prediction_outcome": "RNA response summary statistics",
+      "Dataset_names": "Tahoe100M;ParsePBMC;Replogle-Nadig four contexts",
+      "Target_support_current": "Panel perturbations or baseline-only query RNA; reference context responses",
+      "Holdout_unit_current": "Fixed non-panel perturbations in query contexts",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0601.json",
+      "Study_ID": "E09-UPD0601",
+      "Screen_ID": "UPD-0601",
+      "Read_scope": "Complete main Methods/Results and Figures1–4 captions, data definitions, six metrics, half-sample reference. Figure3/4 raster requests429; no pixel curve values claimed. Supplemental permutation Methods read but supplemental result unavailable.",
+      "Report_version": "bioRxivv1 posted2026-06-12; DOI10.64898/2026.06.09.731197",
+      "Limitations": "",
+      "Actual_recorded_at_utc": "2026-10-08T20:09:21.202194+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-UPD0634",
+      "Title": "MVCBench: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.04.22.720110",
+      "Publication_status": "Preprint",
+      "Model_type": "MVCBench",
+      "Primary_model_or_scope": "MVCBench",
+      "Perturbation_type": "Chemical",
+      "Prediction_outcome": "RNA response summary statistics",
+      "Dataset_names": "Tahoe100M/Tahoe_mini; bulkLINCS as transfertraining only",
+      "Target_support_current": "Baseline query expression and compound representation; frozen pretrained embeddings",
+      "Holdout_unit_current": "Heldout compound/plate/domain",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0634.json",
+      "Study_ID": "E09-UPD0634",
+      "Screen_ID": "UPD-0634",
+      "Read_scope": "Complete main RNA Results/Figs1–2,4 captions; full Methods representations,datasets,metrics,preprocessing,training/evaluation; morphology/multimodal sections read to distinguish their bulkL1000 endpoint. Supplement captions read; raw supplements unavailable.",
+      "Report_version": "bioRxivv1 April2026; DOI10.64898/2026.04.22.720110",
+      "Limitations": "",
+      "Actual_recorded_at_utc": "2026-10-08T20:09:21.202378+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-UPD0705",
+      "Title": "Autoregressive forecasting of future single-cell state transitions",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.02.08.704720",
+      "Publication_status": "Preprint",
+      "Model_type": "CellTempo-Pert",
+      "Primary_model_or_scope": "CellTempo-Pert",
+      "Perturbation_type": "Chemical",
+      "Prediction_outcome": "RNA expression",
+      "Dataset_names": "Tahoe100M",
+      "Target_support_current": "Pretrained90Mcells-derived trajectories; Tahoe control/perturbed training pairs and UniMol2SMILES,dose,plate,cellline",
+      "Holdout_unit_current": "Disjoint unseen-cellline versus unseen-drug test sets",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0705.json",
+      "Study_ID": "E09-UPD0705",
+      "Screen_ID": "UPD-0705",
+      "Read_scope": "Main Methods/Results of trajectory pretraining and chemicalforecasting; Fig5/S4 captions; exactchemicalsplit,traininginput and sixmetric definitions. Natural developmental reconstructions and unvalidated longtermdrugtraj not counted as independent perturbation validation.",
+      "Report_version": "bioRxivv1URL/citation date2026-02-10; returned title differs from originalsearch metadata",
+      "Limitations": "Independent test is described; pretraining overlap not fully audited. Exact original reportversion identified by requestedv1 and citationdate.",
+      "Actual_recorded_at_utc": "2026-10-08T20:15:00.819094+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-UPD0714",
+      "Title": "Harnessing AI to Build Virtual Cells",
+      "Year": 2026,
+      "DOI_URL": "https://doi.org/10.64898/2026.04.11.717183",
+      "Publication_status": "Preprint",
+      "Model_type": "VCHarness",
+      "Primary_model_or_scope": "VCHarness",
+      "Perturbation_type": "Genetic",
+      "Prediction_outcome": "RNA-derived DEG classification",
+      "Dataset_names": "ReplogleK562/RPE1 and NadigHepG2/Jurkat Essential screens",
+      "Target_support_current": "Pretrained DNA/RNA/protein/cell/PPI representations plus permitted perturbation training labels",
+      "Holdout_unit_current": "Heldout CRISPR perturbations from Essential benchmark; validation-guided model search",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0714.json",
+      "Study_ID": "E09-UPD0714",
+      "Screen_ID": "UPD-0714",
+      "Read_scope": "Main Results3/Methods4/Figs1–3; fullAppendixA.1 Essential fourcellline benchmarks and A.2 MPRA read separately; model pseudocode image links noted but raw pixels not inspected.",
+      "Report_version": "bioRxivv1 posted2026-04-14",
+      "Limitations": "Independent test is described; pretraining overlap not fully audited. Exact original reportversion identified by requestedv1 and citationdate.",
+      "Actual_recorded_at_utc": "2026-10-08T20:15:00.818899+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-UPD1969",
+      "Title": "Epiregulon: Inference of single-cell transcription factor activity to dissect mechanisms of lineage plasticity and drug response",
+      "Year": 2023,
+      "DOI_URL": "https://doi.org/10.1101/2023.11.27.568955",
+      "Publication_status": "Preprint/posted content;laterjournal",
+      "Model_type": "Epiregulon",
+      "Primary_model_or_scope": "Epiregulon narrowindependentGRNexpression-changevalidation",
+      "Perturbation_type": "Genetic; Stimulation",
+      "Prediction_outcome": "Expression change relative tocontrol",
+      "Dataset_names": "LNCaPReprogramSeq;independentdoxNKX2-1/eGFPvalidation",
+      "Target_support_current": "MeasuredconstitutiveTFoverexpressionmultiomeGRN; independentinducibleTFcondition",
+      "Holdout_unit_current": "Independentengineeredcelllineexperiment",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-1969.json",
+      "Study_ID": "E09-UPD1969",
+      "Screen_ID": "UPD-1969",
+      "Read_scope": "Full Results/Fig1–6 and captions; Methods GRN input/weights/activity and benchmarking; engineered dox-inducible line and single-cellRNA protocols; embeddedS1–S4captions; Figure2pixels. Chemical synthesis not required for scope.",
+      "Report_version": "bioRxiv10.1101/2023.11.27.568955v1 posted2023-11-28",
+      "Limitations": "Source assay section groups experiments without an explicit per-sample mapping of doxvalidation toRNA library; quantitative prediction is narrowGRNweight-vslogFCcorrelation, not full calibrated transcriptome. VOR omits this separate validation, so claim tiedto2023v1. Most other evaluations are excluded observed-input activity classification.",
+      "Actual_recorded_at_utc": "2026-10-08T19:51:09.182212+00:00",
+      "Reviewer_type": "AI"
+    },
+    {
+      "Proposed_study_key": "SCR-UPD2194",
+      "Title": "A transcriptional cycling model recapitulates chromatin-dependent features of noisy inducible transcription",
+      "Year": 2022,
+      "DOI_URL": "https://doi.org/10.1101/2022.05.03.490387",
+      "Publication_status": "Preprint",
+      "Model_type": "Three-state transcriptional cycling model",
+      "Primary_model_or_scope": "Bullock transcriptional cycling",
+      "Perturbation_type": "Stimulation; Genetic",
+      "Prediction_outcome": "RNA distribution summaries",
+      "Dataset_names": "Wong2018 Jurkat HIV clones",
+      "Target_support_current": "Feedback-blocked stimulated RNA and promoter/chromatin constraints",
+      "Holdout_unit_current": "Feedback condition",
+      "source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-2194.json",
+      "Study_ID": "E09-UPD2194",
+      "Screen_ID": "UPD-2194",
+      "Read_scope": "Results initialmodel and experimentalHIV sections/Figures5–7; complete Methods/model fitting; supplemental legendsS1–S6. Raw supplementalfigurepixels not yet read.",
+      "Report_version": "bioRxiv10.1101/2022.05.03.490387v1 May2022",
+      "Limitations": "Feedback parameter selection may use prior experimental knowledge; no prospective validation; exact observed RNA assay detail inherited from cited source not re-read here.",
+      "Actual_recorded_at_utc": "2026-10-08T20:02:07.559078+00:00",
+      "Reviewer_type": "AI"
+    }
+  ],
+  "reports": [
+    {
+      "Report_ID": "E09-R-UPD4735",
+      "Study_IDs": [
+        "SUP0396"
+      ],
+      "Screen_ID": "UPD-4735",
+      "Title": "Therapeutic algebra of immunomodulatory drug responses at single-cell resolution",
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2208.10661",
+      "Report_version": "arXiv:2208.10661v1 [q-bio.GN] 23 Aug 2022; exact original v1 PDF retrieved; no later-version findings imported",
+      "Report_type": "preprint",
+      "Read_scope": "Actual introduction, initial activation/screen Results; D-SPIN network construction and Figures 1–2; complete drug-combination Results and Figure 4; complete dose-titration Results and Figure 5. Separate SI referenced by report was not available in the downloaded v1 PDF.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4735.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:02:34.923271+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD4758",
+      "Study_IDs": [
+        "E09-UPD4758"
+      ],
+      "Screen_ID": "UPD-4758",
+      "Title": "Correlational Lagrangian Schrödinger Bridge: Learning Dynamics with Population-Level Regularization",
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2402.10227",
+      "Report_version": "arXiv:2402.10227v1 [cs.LG] 4 Feb 2024; exact original v1 PDF retrieved; no later-version findings imported",
+      "Report_type": "preprint",
+      "Read_scope": "Complete main Section 4.1–4.2 with Table 2 and Figure 2; dose-generation methods, model input and evaluation definitions; Appendix C co-expression stability. Raw independent source data and implementation not inspected.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4758.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:05:12.246395+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD4770",
+      "Study_IDs": [
+        "E09-UPD4770"
+      ],
+      "Screen_ID": "UPD-4770",
+      "Title": "Deciphering Cell Systems: Machine Learning Perspectives And Approaches For The Analysis Of Single-Cell Data",
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2409.19482",
+      "Report_version": "Yongjian Yang thesis, arXiv2409.19482v1 (2024-09-28), Chapter3 reprinted from NAR2023 gkad450; original NAR online2023-05-29 / issue2023-07-21 metadata verified",
+      "Report_type": "preprint",
+      "Read_scope": "Actual thesis Chapter3 Methods3.2.2–3.2.3,3.2.6–3.2.10; Results3.3.1–3.3.6 and relevant Figure3.1/3.3–3.6 captions; full AppendixTableB.1 andB.9; Chapter4 data/preprocessing/evaluation and temporal protein Results. Reprinted-paper attribution onp27 verified. Original NAR2023 report metadata, ranking method and complete Results Are KO-responsive genes more likely to be differentially expressed? read after retrieval. No claim that every thesis appendix was read.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4770.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:14:20.658966+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD4784",
+      "Study_IDs": [
+        "E09-UPD4784"
+      ],
+      "Screen_ID": "UPD-4784",
+      "Title": "Distributional Instrumental Variable Method",
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2502.07641",
+      "Report_version": "arXiv:2502.07641v1 [stat.ME] 11 Feb 2025; exact original v1 PDF retrieved; no later-version findings imported",
+      "Report_type": "preprint",
+      "Read_scope": "Complete Section6.2, Tables4–5 and stability equation, together with actual experiment input/output specification. General IV mathematical proofs not audited for eligibility.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4784.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:05:12.247039+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD4869",
+      "Study_IDs": [
+        "E09-UPD4869"
+      ],
+      "Screen_ID": "UPD-4869",
+      "Title": "From Snapshots to Trajectories: Learning Single-Cell Gene Expression Dynamics via Conditional Flow Matching",
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2605.22340",
+      "Report_version": "arXiv:2605.22340v1 [cs.LG] 21 May 2026; exact original v1 PDF retrieved; no later-version findings imported",
+      "Report_type": "preprint",
+      "Read_scope": "Complete Section5.1–5.4, Tables1–2, Figures3–5, and model loss definitions immediately before Section5. Data/holdout setup and native SC rows recovered.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4869.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:05:12.247426+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD4871",
+      "Study_IDs": [
+        "E09-UPD4871"
+      ],
+      "Screen_ID": "UPD-4871",
+      "Title": "AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation",
+      "DOI_URL": "https://doi.org/10.48550/arxiv.2605.28655",
+      "Report_version": "arXiv:2605.28655v1 [cs.AI] 27 May 2026; exact original v1 PDF retrieved; no later-version findings imported",
+      "Report_type": "preprint",
+      "Read_scope": "Complete main Section4.1–4.2; AppendixF.2.3 single-cell task definitions, task-specific modeling section and TableS7 single-cell rows; adjacent task definitions read to distinguish non-RNA applications.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4871.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:05:12.247979+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD5837",
+      "Study_IDs": [
+        "E09-UPD1969"
+      ],
+      "Screen_ID": "UPD-5837",
+      "Title": "Abstract 3141: Epiregulon infers single-cell transcription factor activity to dissect mechanisms of lineage plasticity and drug response",
+      "DOI_URL": "https://doi.org/10.1158/1538-7445.am2023-3141",
+      "Report_version": "AACR2023 Abstract3141, Cancer Research83(7_Supplement), published2023-04-04; doi10.1158/1538-7445.am2023-3141",
+      "Report_type": "conference-abstract",
+      "Read_scope": "Complete publisher-deposited conference abstract and citation/author metadata, recovered through Crossref. No unavailable poster or full Methods/Results claimed.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5837.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:51:10.480890+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD7544",
+      "Study_IDs": [
+        "E09-UPD7544"
+      ],
+      "Screen_ID": "UPD-7544",
+      "Title": "Prediction of expression changes in single cell RNA using style transfer variational autoencoder",
+      "DOI_URL": "https://doi.org/10.18699/bgrs2024-1.2-18",
+      "Report_version": "BGRS/SB-2024 proceedings, pp139–140; DOI10.18699/bgrs2024-1.2-18",
+      "Report_type": "conference-paper",
+      "Read_scope": "Complete two-page extended abstract including Motivation, Methods and Algorithms, Results, Conclusion and references.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7544.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:28:55.576993+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD7547",
+      "Study_IDs": [
+        "E09-UPD7547"
+      ],
+      "Screen_ID": "UPD-7547",
+      "Title": "Gene Expression Prediction in Single Cells via Data-Driven Discrete Dynamical Systems",
+      "DOI_URL": "https://doi.org/10.7490/f1000research.1120401.1",
+      "Report_version": "Hitomi and Kato, F1000Research 2025;14:1287 poster version1, published2025-11-21; DOI10.7490/f1000research.1120401.1",
+      "Report_type": "other",
+      "Read_scope": "Complete original poster including Methods equations, all Results plots/captions, Discussion and references; visual check at2300px plus text extraction.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7547.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:34:15.853112+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD7556",
+      "Study_IDs": [
+        "E09-UPD7556"
+      ],
+      "Screen_ID": "UPD-7556",
+      "Title": "Conditional Causal Representation Learning for Heterogeneous Single-cell RNA Data Integration and Prediction",
+      "DOI_URL": "https://doi.org/10.24963/ijcai.2025/822",
+      "Report_version": "IJCAI-25 proceedings, pp7392–7400, DOI10.24963/ijcai.2025/822 (2025)",
+      "Report_type": "conference-paper",
+      "Read_scope": "Complete main9-page proceedings, Methods3.1–3.4, experiments4.1–4.5, all Figures1–4 and Tables1–4. Linked repository README and listing checked; cited AppendixA–F not present in downloaded main PDF or repository root.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7556.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:22:10.047255+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD7672",
+      "Study_IDs": [
+        "E09-UPD7672"
+      ],
+      "Screen_ID": "UPD-7672",
+      "Title": "Study and prediction of clonal trajectories of chemoresistance through temporal inference of transcriptomic signatures in single cells in acute myeloid leukemias",
+      "DOI_URL": "",
+      "Report_version": "Paul-Arthur Meslin doctoral thesis, UniversitéParisCité, defended2025-11-03; HALtel-05651838v1 deposited2026-06-10",
+      "Report_type": "dissertation",
+      "Read_scope": "Title/deposit/date and contents; complete Methods printedpp63–76; clinical Results printedpp86–114 including Figures17–34 and Tables4–5. Later interpretation/appendices not yet read for comparison extraction.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7672.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:34:15.853488+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0225",
+      "Study_IDs": [
+        "E09-UPD0225"
+      ],
+      "Screen_ID": "UPD-0225",
+      "Title": "scMTG reconstructs single-cell temporal dynamics with Markov transition generators",
+      "DOI_URL": "https://doi.org/10.64898/2026.06.04.730241",
+      "Report_version": "bioRxiv 10.64898/2026.06.04.730241v1; posted 2026-06-06",
+      "Report_type": "Preprint/posted content",
+      "Read_scope": "Complete main Results including interpolation/Figs1–2 and gene-program analysis; complete Methods for autoencoder, Markov generator/GAN, training, growth weighting, evaluation, transition analysis and data availability.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0225.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:27:49.286066+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0234",
+      "Study_IDs": [
+        "E09-UPD0234"
+      ],
+      "Screen_ID": "UPD-0234",
+      "Title": "Inferring Cell Fate Trajectories in Time-Resolved Metabolic RNA Labeling data",
+      "DOI_URL": "https://doi.org/10.64898/2026.06.11.731638",
+      "Report_version": "bioRxiv 10.64898/2026.06.11.731638v1; posted 2026-06-15",
+      "Report_type": "Preprint/posted content",
+      "Read_scope": "Complete main Results and all main captions, Online Methods datasets, labeled-RNA/degradation reconstruction, preprocessing, full training/lambda selection and evaluation sections. Supplementary-material request HTTP429; FigS2–S3 numeric grids not read.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0234.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:27:49.286066+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0252",
+      "Study_IDs": [
+        "E09-UPD0252"
+      ],
+      "Screen_ID": "UPD-0252",
+      "Title": "Integrating Single-Cell Experiments and Stochastic Models to Understand and Predict Glucocorticoid Receptor Transport and DUSP1 mRNA Expression Dynamics",
+      "DOI_URL": "https://doi.org/10.64898/2026.07.01.735884",
+      "Report_version": "bioRxiv10.64898/2026.07.01.735884v1; 2026-07-03",
+      "Report_type": "Preprint/posted content",
+      "Read_scope": "All main Results/Figs2–4 captions; complete experimental Methods and stochastic-model Methods (GR transport, DUSP1 CME, likelihood/FSP inference and prediction). Original v1 title and posting date verified in HTML metadata.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0252.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:46:41.681458+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD2508",
+      "Study_IDs": [
+        "E09-UPD2508"
+      ],
+      "Screen_ID": "UPD-2508",
+      "Title": "Dynamical modeling of proliferative-invasive plasticity and IFNγ signaling in melanoma reveals mechanisms of PD-L1 expression heterogeneity",
+      "DOI_URL": "https://doi.org/10.1136/jitc-2023-006766",
+      "Report_version": "Journal for ImmunoTherapy of Cancer VOR 10.1136/jitc-2023-006766;2023-09-07",
+      "Report_type": "Published journal article",
+      "Read_scope": "Main RACIPE/SOX10/SOX9/PD-L1 and cytokine Results/Figs2–5; complete Methods including equations, RACIPE repeats, gene scores, scRNA preprocessing and in-vitro assays.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2508.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:59:27.339660+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD2726",
+      "Study_IDs": [
+        "E09-UPD2508"
+      ],
+      "Screen_ID": "UPD-2726",
+      "Title": "Dynamical modelling of proliferative-invasive plasticity and IFNγ signaling in melanoma reveals mechanisms of PD-L1 expression heterogeneity",
+      "DOI_URL": "https://doi.org/10.1101/2023.01.09.523355",
+      "Report_version": "bioRxiv10.1101/2023.01.09.523355v1;2023-01-10",
+      "Report_type": "Preprint",
+      "Read_scope": "RACIPE/SOX10/SOX9/PD-L1 Results and complete model/scRNA Methods; corresponding main figure captions.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2726.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:59:27.340087+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD3332",
+      "Study_IDs": [
+        "E09-UPD3332"
+      ],
+      "Screen_ID": "UPD-3332",
+      "Title": "Macrogenomic engineering via modulation of the scaling of chromatin packing density",
+      "DOI_URL": "https://doi.org/10.1038/s41551-017-0153-2",
+      "Report_version": "Nature Biomedical Engineering10.1038/s41551-017-0153-2 VOR;2017",
+      "Report_type": "Published journal article",
+      "Read_scope": "Recovered NCBI BioC main model/Results and all main Methods; Fig3/6 captions and data availability.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3332.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:59:27.344568+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0067",
+      "Study_IDs": [
+        "E09-UPD0067"
+      ],
+      "Screen_ID": "UPD-0067",
+      "Title": "Nup98-dependent transcriptional memory is established independently of transcription",
+      "DOI_URL": "https://doi.org/10.1101/2020.10.12.336073",
+      "Report_version": "bioRxiv version1, posted 2020-10-12, DOI 10.1101/2020.10.12.336073",
+      "Report_type": "Preprint",
+      "Read_scope": "Results5–6; Methods mRNA accumulation/production and Monte Carlo fitting in full; Figures4–7/S4/S5 captions, original PDF Figure6 page49 inspected as pixels. Earlier mechanistic context read; no exhaustive all-report extraction claim.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0067.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:36:58.462155+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0097",
+      "Study_IDs": [
+        "E09-UPD0097"
+      ],
+      "Screen_ID": "UPD-0097",
+      "Title": "scTimeBench: A streamlined benchmarking platform for single-cell time-series analysis",
+      "DOI_URL": "https://doi.org/10.64898/2026.03.16.712069",
+      "Report_version": "bioRxiv version1, posted 2026-03-18, DOI 10.64898/2026.03.16.712069",
+      "Report_type": "Preprint",
+      "Read_scope": "Complete Methods and Results, supplementS1 andTablesS1–S3; original PDFFigure2A/page4 andSupplementFigureS1/page9 visually inspected.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0097.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:36:58.464630+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0735",
+      "Study_IDs": [
+        "E09-UPD0735"
+      ],
+      "Screen_ID": "UPD-0735",
+      "Title": "Predicting condition-aware drug-induced transcriptional responses via a latent diffusion model.",
+      "DOI_URL": "https://doi.org/10.1093/bioinformatics/btag173",
+      "Report_version": "Published original report; DOI 10.1093/bioinformatics/btag173",
+      "Report_type": "Research Support, Non-U.S. Gov't; research-article; Journal Article",
+      "Read_scope": "MainMethods/Results3.1–3.2; allofficialSupplementaryMethods1–9 andTablesS1–S7, particularlyMethods3/TableS5.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0735.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:19:40.674297+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0886",
+      "Study_IDs": [
+        "E09-UPD0886"
+      ],
+      "Screen_ID": "UPD-0886",
+      "Title": "GenePT Revisited: Do Better Text Embeddings Make Better Gene Embeddings?",
+      "DOI_URL": "https://doi.org/10.64898/2026.04.16.718976",
+      "Report_version": "bioRxiv version1 posted 2026-04-20; DOI 10.64898/2026.04.16.718976",
+      "Report_type": "Preprint",
+      "Read_scope": "Methods2 and Experiments3.1–3.4; Table2caption; AppendixC andconclusion checkedto distinguishRNA task fromPCA-matched nonRNA tasks.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0886.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:19:40.678734+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0915",
+      "Study_IDs": [
+        "E09-UPD0915"
+      ],
+      "Screen_ID": "UPD-0915",
+      "Title": "Intrinsic promoter responsiveness dictates sensitivity to transcriptional activation by enhancers",
+      "DOI_URL": "https://doi.org/10.64898/2026.06.25.734173",
+      "Report_version": "bioRxiv version1 posted 2026-06-26; DOI 10.64898/2026.06.25.734173",
+      "Report_type": "Preprint",
+      "Read_scope": "Results promoterresponsiveness/genomicenhancereffects; Methods comparisonwithCRISPRscreens andResponsivenessABC; Figure4allpanels.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/root/UPD-0915.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:19:40.680237+00:00"
+    },
+    {
+      "Report_ID": "E09-R-SCR0082",
+      "Study_IDs": [
+        "E09-SCR0082"
+      ],
+      "Screen_ID": "SCR-0082",
+      "Title": "A novel in silico transcription factor perturbation simulator uncovers diverse genetic architecture of brain disorders",
+      "DOI_URL": "https://doi.org/10.21203/rs.3.rs-5290734/",
+      "Report_version": "Research Square DOI10.21203/rs.3.rs-5290734/v1, posted2024-10-31",
+      "Report_type": "Preprint/posted content",
+      "Read_scope": "All Results/Methods; mainFigures1–5 and SupplementaryFigures1–10 captions; SupplementaryNotes1–6; Figure2 pixels.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0082.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:11:56.745513+00:00"
+    },
+    {
+      "Report_ID": "E09-R-SCR0292",
+      "Study_IDs": [
+        "E09-SCR0292"
+      ],
+      "Screen_ID": "SCR-0292",
+      "Title": "A deep generative model for deciphering cellular dynamics and in silico drug discovery in complex diseases",
+      "DOI_URL": "https://doi.org/10.1038/s41551-025-01423-7",
+      "Report_version": "NatureBiomedicalEngineeringVOR10.1038/s41551-025-01423-7online2025-06-20",
+      "Report_type": "Journal article",
+      "Read_scope": "Mainframework; PCLSresponseResults/Fig6allcaption; completebenchmarkResults/Fig8caption; Methods predictingpost-treatmentgeneexpressionchanges, drugscreensimulation andablationdesign; mainDiscussion. Supplementretrieval failed twice, not read.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0292.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:35:36.765950+00:00"
+    },
+    {
+      "Report_ID": "E09-R-SCR0326",
+      "Study_IDs": [
+        "E09-SCR0326"
+      ],
+      "Screen_ID": "SCR-0326",
+      "Title": "Large-scale foundation model on single-cell transcriptomics",
+      "DOI_URL": "https://doi.org/10.1038/s41592-024-02305-7",
+      "Report_version": "bioRxiv10.1101/2023.05.29.542705, PDF dateline June15,2023 (version number not printed); Nature Methods10.1038/s41592-024-02305-7 onlineJune6,2024 supplementary material",
+      "Report_type": "Journal article",
+      "Read_scope": "Preprint perturbation Results pp10–13, Figure5 including pixels, Methods pp14–20; VOR supplement figure captions/tables and relevant notes. Main VOR restricted preview, not claimed fully read.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0326.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:45:35.785099+00:00"
+    },
+    {
+      "Report_ID": "E09-R-SCR0403",
+      "Study_IDs": [
+        "E09-SCR0403"
+      ],
+      "Screen_ID": "SCR-0403",
+      "Title": "BioML-bench: Evaluation of AI Agents for End-to-End Biomedical ML",
+      "DOI_URL": "https://doi.org/10.1101/2025.09.01.673319",
+      "Report_version": "bioRxiv10.1101/2025.09.01.673319v1posted2025-09-04; officialrepo673f3d8d3462fc6cdcbbd9695fba612b9332ca65dated2025-09-14",
+      "Report_type": "Preprint/posted content",
+      "Read_scope": "EntiremainMethods3.1–3.4,Results4.1–4.4,Discussion/limitationsandfigurecaptions; completeofficialperturbationtaskdescription. SeparateTable3/4requestsfailed, notnumericallyread.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0403.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:35:36.766081+00:00"
+    },
+    {
+      "Report_ID": "E09-R-SCR0504",
+      "Study_IDs": [
+        "E09-SCR0504"
+      ],
+      "Screen_ID": "SCR-0504",
+      "Title": "MultiCPA: Multimodal Compositional Perturbation Autoencoder",
+      "DOI_URL": "https://doi.org/10.1101/2022.07.08.499049",
+      "Report_version": "bioRxiv DOI10.1101/2022.07.08.499049v1, posted2022-07-10",
+      "Report_type": "Preprint/posted content",
+      "Read_scope": "Entire main Introduction/Methods2.1–2.3/Results3.1–3.3/Discussion; all4figure captions; Figure4 pixels.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0504.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:11:56.745513+00:00"
+    },
+    {
+      "Report_ID": "E09-R-SCR0997",
+      "Study_IDs": [
+        "OCT1968",
+        "SUP0002",
+        "N27"
+      ],
+      "Screen_ID": "SCR-0997",
+      "Title": "DingBai MBZUAI PhD thesis April2026; repository issued2026-04-30, available2026-06-17; DOI10.82419/461",
+      "DOI_URL": "https://doi.org/10.82419/461",
+      "Report_version": "DingBai MBZUAI PhD thesis April2026; repository issued2026-04-30, available2026-06-17; DOI10.82419/461",
+      "Report_type": "See actual report version",
+      "Read_scope": "Cover/author declaration/references1–3; chapter4 Methods3 and Results4.4 pp41–46; chapter5 perturbation Results5.3.1–5.3.2; chapter6 input/methods pp72–75 and Results6.4.3–6.4.5 pp84–86; chapter7 integrated comparison pp88–92/Table7.2. Remaining thesis pages not claimed read.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/SCR-0997.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:45:35.785552+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0440",
+      "Study_IDs": [
+        "E09-UPD0440"
+      ],
+      "Screen_ID": "UPD-0440",
+      "Title": "Optimal-transport analysis of single-cell gene expression identifies developmental trajectories in reprogramming",
+      "DOI_URL": "https://doi.org/10.1016/j.cell.2019.01.006",
+      "Report_version": "Cell final-edited publication 2019-01-31, doi10.1016/j.cell.2019.01.006; PMC6402800 author manuscript available2020-02-07; linked bioRxiv10.1101/191056v1 (2017)",
+      "Report_type": "Peer-reviewed author manuscript",
+      "Read_scope": "2017 v1 relevant Results and mathematical Appendix; 2019 complete relevant Results, Fig2J and FigS1 captions, STAR Methods data processing/variable genes/local PCA/Validation by geodesic interpolation, and Quantification and statistical analysis/Analyzing stability of optimal transport. Supplement caption and embedded table read; separate downloadable Methods S1 not newly recovered.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0440.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:31:23.106969+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0601",
+      "Study_IDs": [
+        "E09-UPD0601"
+      ],
+      "Screen_ID": "UPD-0601",
+      "Title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "DOI_URL": "https://doi.org/10.64898/2026.06.09.731197",
+      "Report_version": "bioRxivv1 posted2026-06-12; DOI10.64898/2026.06.09.731197",
+      "Report_type": "Preprint",
+      "Read_scope": "Complete main Methods/Results and Figures1–4 captions, data definitions, six metrics, half-sample reference. Figure3/4 raster requests429; no pixel curve values claimed. Supplemental permutation Methods read but supplemental result unavailable.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0601.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:09:21.202194+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0634",
+      "Study_IDs": [
+        "E09-UPD0634"
+      ],
+      "Screen_ID": "UPD-0634",
+      "Title": "MVCBench: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes",
+      "DOI_URL": "https://doi.org/10.64898/2026.04.22.720110",
+      "Report_version": "bioRxivv1 April2026; DOI10.64898/2026.04.22.720110",
+      "Report_type": "Preprint",
+      "Read_scope": "Complete main RNA Results/Figs1–2,4 captions; full Methods representations,datasets,metrics,preprocessing,training/evaluation; morphology/multimodal sections read to distinguish their bulkL1000 endpoint. Supplement captions read; raw supplements unavailable.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0634.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:09:21.202378+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0705",
+      "Study_IDs": [
+        "E09-UPD0705"
+      ],
+      "Screen_ID": "UPD-0705",
+      "Title": "Autoregressive forecasting of future single-cell state transitions",
+      "DOI_URL": "https://doi.org/10.64898/2026.02.08.704720",
+      "Report_version": "bioRxivv1URL/citation date2026-02-10; returned title differs from originalsearch metadata",
+      "Report_type": "Preprint",
+      "Read_scope": "Main Methods/Results of trajectory pretraining and chemicalforecasting; Fig5/S4 captions; exactchemicalsplit,traininginput and sixmetric definitions. Natural developmental reconstructions and unvalidated longtermdrugtraj not counted as independent perturbation validation.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0705.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:15:00.819094+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD0714",
+      "Study_IDs": [
+        "E09-UPD0714"
+      ],
+      "Screen_ID": "UPD-0714",
+      "Title": "Harnessing AI to Build Virtual Cells",
+      "DOI_URL": "https://doi.org/10.64898/2026.04.11.717183",
+      "Report_version": "bioRxivv1 posted2026-04-14",
+      "Report_type": "Preprint",
+      "Read_scope": "Main Results3/Methods4/Figs1–3; fullAppendixA.1 Essential fourcellline benchmarks and A.2 MPRA read separately; model pseudocode image links noted but raw pixels not inspected.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-0714.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:15:00.818899+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD1167",
+      "Study_IDs": [
+        "E09-UPD1969"
+      ],
+      "Screen_ID": "UPD-1167",
+      "Title": "Epiregulon: Single-cell transcription factor activity inference to predict drug response and drivers of cell states",
+      "DOI_URL": "https://doi.org/10.1038/s41467-025-62252-5",
+      "Report_version": "NatureCommunications10.1038/s41467-025-62252-5,2025",
+      "Report_type": "article",
+      "Read_scope": "AllmainResults/captions1–7 and Discussion; Methods throughGRNactivity Eq2 and PBMC/ReprogramSeq/AR benchmarks plusmodel-specific methods. Supplementalrawfiguresnotread.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-1167.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:51:09.182513+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD1969",
+      "Study_IDs": [
+        "E09-UPD1969"
+      ],
+      "Screen_ID": "UPD-1969",
+      "Title": "Epiregulon: Inference of single-cell transcription factor activity to dissect mechanisms of lineage plasticity and drug response",
+      "DOI_URL": "https://doi.org/10.1101/2023.11.27.568955",
+      "Report_version": "bioRxiv10.1101/2023.11.27.568955v1 posted2023-11-28",
+      "Report_type": "Preprint/posted content;laterjournal",
+      "Read_scope": "Full Results/Fig1–6 and captions; Methods GRN input/weights/activity and benchmarking; engineered dox-inducible line and single-cellRNA protocols; embeddedS1–S4captions; Figure2pixels. Chemical synthesis not required for scope.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-1969.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T19:51:09.182212+00:00"
+    },
+    {
+      "Report_ID": "E09-R-UPD2194",
+      "Study_IDs": [
+        "E09-UPD2194"
+      ],
+      "Screen_ID": "UPD-2194",
+      "Title": "A transcriptional cycling model recapitulates chromatin-dependent features of noisy inducible transcription",
+      "DOI_URL": "https://doi.org/10.1101/2022.05.03.490387",
+      "Report_version": "bioRxiv10.1101/2022.05.03.490387v1 May2022",
+      "Report_type": "Preprint",
+      "Read_scope": "Results initialmodel and experimentalHIV sections/Figures5–7; complete Methods/model fitting; supplemental legendsS1–S6. Raw supplementalfigurepixels not yet read.",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/search/UPD-2194.json",
+      "Already_retained": false,
+      "Evidence_role": "Primary or linked original report",
+      "Retained_for_synthesis": true,
+      "Actual_recorded_at_utc": "2026-10-08T20:02:07.559078+00:00"
+    },
+    {
+      "Report_ID": "E09-R-LINK64ec11df3706",
+      "Study_IDs": [
+        "E09-UPD4770"
+      ],
+      "Screen_ID": "LINK-64ec11df3706",
+      "Title": "Gene knockout inference with variational graph autoencoder learning single-cell gene regulatory networks",
+      "DOI_URL": "https://doi.org/10.1093/nar/gkad450",
+      "Report_version": "Nucleic Acids Research version of record, online2023-05-29; issue2023-07-21",
+      "Report_type": "journal article",
+      "Source_decision": "evidence/screening/decisions/fulltext/analyses_additional_comparisons.json",
+      "Read_scope": "Original journal metadata/date, complete Methods Determination of the rank of KO-responsive genes and complete Results Are KO-responsive genes more likely to be differentially expressed?, including Figure6 caption; detailed full methods/results and TableB9 read in explicitly reprinted thesisChapter3. No claim of complete original raw supplement reading.",
+      "Already_retained": false,
+      "Evidence_role": "Linked original report",
+      "Retained_for_synthesis": true
+    },
+    {
+      "Report_ID": "E09-R-LINKc6f5223b746b",
+      "Study_IDs": [
+        "E09-SCR0326"
+      ],
+      "Screen_ID": "LINK-c6f5223b746b",
+      "Title": "Large-scale foundation model on single-cell transcriptomics",
+      "DOI_URL": "https://doi.org/10.1101/2023.05.29.542705",
+      "Report_version": "Author-hosted bioRxiv preprint PDF dateline2023-06-15; exact revision index notprinted",
+      "Report_type": "Linked original report",
+      "Source_decision": "evidence/screening/decisions/fulltext/new_included_studies_search.json",
+      "Read_scope": "Preprint distinctreport of same scFoundation study; VOR DOI10.1038/s41592-024-02305-7 retainedprimary. Earlier experiment/results explicitlyseparated.",
+      "Already_retained": false,
+      "Evidence_role": "Linked original report",
+      "Retained_for_synthesis": true
+    },
+    {
+      "Report_ID": "E09-R-LINK315b22dd9884",
+      "Study_IDs": [
+        "E09-UPD0440"
+      ],
+      "Screen_ID": "LINK-315b22dd9884",
+      "Title": "Reconstruction of developmental landscapes by optimal-transport analysis of single-cell gene expression sheds light on cellular reprogramming",
+      "DOI_URL": "https://doi.org/10.1101/191056",
+      "Report_version": "bioRxiv191056v1,2017; earlier report; 2019validation not retroactively attributed to it",
+      "Report_type": "Linked original report",
+      "Source_decision": "evidence/screening/decisions/fulltext/new_included_studies_search.json",
+      "Read_scope": "Same authors, Waddington-OT method and expanded reprogramming study; earlier report mapped rather than counted as independent experimental evidence.",
+      "Already_retained": false,
+      "Evidence_role": "Linked original report",
+      "Retained_for_synthesis": true
+    }
+  ],
+  "aliases": {
+    "N36": "N36",
+    "N35": "N35",
+    "SUP0817": "SUP0817",
+    "N18": "N18",
+    "N32": "N32",
+    "SUP0391": "SUP0391",
+    "OCT1968": "OCT1968",
+    "SUP0577": "SUP0577",
+    "RAFT043": "RAFT043",
+    "SUP0186": "SUP0186",
+    "RAFT075": "RAFT075",
+    "SUP0178": "SUP0178",
+    "SUP0255": "SUP0255",
+    "SUP0736": "SUP0736",
+    "RAFT056": "RAFT056",
+    "B9": "B9",
+    "N31": "N31",
+    "SUP0372": "SUP0372",
+    "A10": "A10",
+    "N23": "N23",
+    "A4": "A4",
+    "C10": "C10",
+    "RAFT050": "RAFT050",
+    "RAFT028": "RAFT028",
+    "SCOPUS_FT06": "SCOPUS_FT06",
+    "B15": "B15",
+    "N25": "N25",
+    "B17": "B17",
+    "RAFT033": "RAFT033",
+    "RAFT030": "RAFT030",
+    "RAFT074": "RAFT074",
+    "ACM_FT01": "ACM_FT01",
+    "C12": "C12",
+    "RAFT029": "RAFT029",
+    "OCT0675": "OCT0675",
+    "A8": "A8",
+    "N9": "N9",
+    "RAFT015": "RAFT015",
+    "N30": "N30",
+    "SUP0226": "SUP0226",
+    "SUP0760": "SUP0760",
+    "N22": "N22",
+    "B7": "B7",
+    "C08": "C08",
+    "B6": "B6",
+    "A12": "A12",
+    "RAFT003": "RAFT003",
+    "RAFT079": "RAFT079",
+    "SUP0149": "SUP0149",
+    "RAFT006": "RAFT006",
+    "RAFT001": "RAFT001",
+    "A5": "A5",
+    "SUP0631": "SUP0631",
+    "C11": "C11",
+    "RAFT082": "RAFT082",
+    "RAFT053": "RAFT053",
+    "SUP0936": "SUP0936",
+    "N33": "N33",
+    "SUP0069": "SUP0069",
+    "RAFT078": "RAFT078",
+    "RAFT031": "RAFT031",
+    "SUP0002": "SUP0002",
+    "RAFT008": "RAFT008",
+    "SUP0314": "SUP0314",
+    "SUP0294": "SUP0294",
+    "B18": "B18",
+    "A11": "A11",
+    "B16": "B16",
+    "RAFT076": "RAFT076",
+    "RAFT080": "RAFT080",
+    "RAFT026": "RAFT026",
+    "B3": "B3",
+    "RAFT010": "RAFT010",
+    "RAFT042": "RAFT042",
+    "SUP0753": "SUP0753",
+    "B13": "B13",
+    "SUP0828": "SUP0828",
+    "RAFT073": "RAFT073",
+    "B4": "B4",
+    "RAFT049": "RAFT049",
+    "B1": "B1",
+    "N3": "N3",
+    "SUP0364": "SUP0364",
+    "SUP0433": "SUP0433",
+    "N29": "N29",
+    "RAFT048": "RAFT048",
+    "RAFT062": "RAFT062",
+    "RAFT087": "RAFT087",
+    "OCT1960": "OCT1960",
+    "SUP0053": "SUP0053",
+    "C13": "C13",
+    "RAFT004": "RAFT004",
+    "SUP0775": "SUP0775",
+    "N8": "N8",
+    "RAFT060": "RAFT060",
+    "SUP0349": "SUP0349",
+    "RAFT025": "RAFT025",
+    "SUP0396": "SUP0396",
+    "SUP0400": "SUP0400",
+    "RAFT077": "RAFT077",
+    "SUP1006": "SUP1006",
+    "N1": "N1",
+    "SUP0144": "SUP0144",
+    "RAFT017": "RAFT017",
+    "B11": "B11",
+    "SUP0005": "SUP0005",
+    "OCT2367": "OCT2367",
+    "RAFT044": "RAFT044",
+    "B8": "B8",
+    "SUP0380": "SUP0380",
+    "SUP0757": "SUP0757",
+    "RAFT086": "RAFT086",
+    "A9": "A9",
+    "C14": "C14",
+    "RAFT066": "RAFT066",
+    "N10": "N10",
+    "N15": "N15",
+    "A2": "A2",
+    "B5": "B5",
+    "RAFT055": "RAFT055",
+    "RAFT084": "RAFT084",
+    "SUP0163": "SUP0163",
+    "RAFT068": "RAFT068",
+    "SCOPUS_FT01": "SCOPUS_FT01",
+    "SUP0763": "SUP0763",
+    "N4": "N4",
+    "SUP0309": "SUP0309",
+    "SUP0126": "SUP0126",
+    "RAFT069": "RAFT069",
+    "B14": "B14",
+    "N24": "N24",
+    "SUP0223": "SUP0223",
+    "RAFT022": "RAFT022",
+    "SUP0408": "SUP0408",
+    "RAFT081": "RAFT081",
+    "RAFT061": "RAFT061",
+    "RAFT027": "RAFT027",
+    "SCOPUS_FT02": "SCOPUS_FT02",
+    "SUP0230": "SUP0230",
+    "SUP0034": "SUP0034",
+    "A7": "A7",
+    "B12": "B12",
+    "N34": "N34",
+    "SUP0988": "SUP0988",
+    "A1": "A1",
+    "RAFT054": "RAFT054",
+    "RAFT085": "RAFT085",
+    "RAFT019": "RAFT019",
+    "N11/C07": "N11/C07",
+    "RAFT002": "RAFT002",
+    "N17": "N17",
+    "RAFT034": "RAFT034",
+    "RAFT016": "RAFT016",
+    "SUP0218": "SUP0218",
+    "N13": "N13",
+    "RAFT020": "RAFT020",
+    "SUP0010": "SUP0010",
+    "RAFT071": "RAFT071",
+    "A6": "A6",
+    "RAFT047": "RAFT047",
+    "A3": "A3",
+    "B10": "B10",
+    "RAFT046": "RAFT046",
+    "SUP0147": "SUP0147",
+    "SUP0800": "SUP0800",
+    "RAFT007": "RAFT007",
+    "N27": "N27",
+    "SUP0401": "SUP0401",
+    "SUP0260": "SUP0260",
+    "RAFT009": "RAFT009",
+    "RAFT021": "RAFT021",
+    "RAFT083": "RAFT083",
+    "SUP0067": "SUP0067",
+    "N14": "N14",
+    "RAFT032": "RAFT032",
+    "C05": "C05",
+    "RAFT023": "RAFT023",
+    "RAFT067": "RAFT067",
+    "SUP0765": "SUP0765",
+    "RAFT018": "RAFT018",
+    "RAFT005": "RAFT005",
+    "RAFT057": "RAFT057",
+    "RAFT059": "RAFT059",
+    "N19": "N19",
+    "N26": "N26",
+    "N5": "N5",
+    "C15": "C15",
+    "B2": "B2",
+    "OCT0900": "OCT0900",
+    "SCOPUS_FT05": "SCOPUS_FT05",
+    "SUP0110": "SUP0110",
+    "N7": "N7",
+    "N21": "N21",
+    "SUP0754": "SUP0754",
+    "SUP0528": "SUP0528",
+    "SUP0097": "SUP0097",
+    "RAFT064": "RAFT064",
+    "RAFT012": "RAFT012",
+    "RAFT089": "RAFT089",
+    "N16": "N16",
+    "UPD-4758": "E09-UPD4758",
+    "CLSB": "E09-UPD4758",
+    "UPD-4770": "E09-UPD4770",
+    "GenKI Yang2023; thesis is a reprinted report of same study": "E09-UPD4770",
+    "UPD-4784": "E09-UPD4784",
+    "Distributional Instrumental Variable": "E09-UPD4784",
+    "UPD-4869": "E09-UPD4869",
+    "scFM time-conditioned flow matching": "E09-UPD4869",
+    "UPD-4871": "E09-UPD4871",
+    "AutoScientists-generated per-gene Ridge": "E09-UPD4871",
+    "UPD-7544": "E09-UPD7544",
+    "Markelova2024_stVAE_pericarditis": "E09-UPD7544",
+    "UPD-7547": "E09-UPD7547",
+    "Hitomi2025_DMD": "E09-UPD7547",
+    "UPD-7556": "E09-UPD7556",
+    "scConCRL_Dong_2025": "E09-UPD7556",
+    "UPD-7672": "E09-UPD7672",
+    "Meslin2025_Dynhaemics": "E09-UPD7672",
+    "UPD-0225": "E09-UPD0225",
+    "UPD-0234": "E09-UPD0234",
+    "UPD-0252": "E09-UPD0252",
+    "UPD-2508": "E09-UPD2508",
+    "UPD-3332": "E09-UPD3332",
+    "UPD-0067": "E09-UPD0067",
+    "Nup98_memory_PascualGarcia_2020": "E09-UPD0067",
+    "UPD-0097": "E09-UPD0097",
+    "scTimeBench_Osakwe_2026": "E09-UPD0097",
+    "UPD-0735": "E09-UPD0735",
+    "Kim_Yoo_LDM_2026": "E09-UPD0735",
+    "UPD-0886": "E09-UPD0886",
+    "GenePT_revisited_Hedley_2026": "E09-UPD0886",
+    "UPD-0915": "E09-UPD0915",
+    "RABC_promoter_responsiveness_2026": "E09-UPD0915",
+    "SCR-0082": "E09-SCR0082",
+    "SCR-0292": "E09-SCR0292",
+    "SCR-0326": "E09-SCR0326",
+    "SCR-0403": "E09-SCR0403",
+    "SCR-0504": "E09-SCR0504",
+    "UPD-0440": "E09-UPD0440",
+    "SCR-UPD0440": "E09-UPD0440",
+    "UPD-0601": "E09-UPD0601",
+    "SCR-UPD0601": "E09-UPD0601",
+    "UPD-0634": "E09-UPD0634",
+    "SCR-UPD0634": "E09-UPD0634",
+    "UPD-0705": "E09-UPD0705",
+    "SCR-UPD0705": "E09-UPD0705",
+    "UPD-0714": "E09-UPD0714",
+    "SCR-UPD0714": "E09-UPD0714",
+    "UPD-1969": "E09-UPD1969",
+    "SCR-UPD1969": "E09-UPD1969",
+    "UPD-2194": "E09-UPD2194",
+    "SCR-UPD2194": "E09-UPD2194"
+  },
+  "related_unresolved": [
+    {
+      "Screen_ID": "UPD-5326",
+      "Decision": "Linked report version",
+      "Linked_report_id": "doi:10.1038/s43588-022-00352-8",
+      "Reason": "Primary-study eligibility/linkage not yet established in current included inventory",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5326.json"
+    },
+    {
+      "Screen_ID": "UPD-5371",
+      "Decision": "Linked report version",
+      "Linked_report_id": "doi:10.1186/s12916-023-03182-1",
+      "Reason": "Primary-study eligibility/linkage not yet established in current included inventory",
+      "Source_decision": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5371.json"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "evidence/screening/decisions/fulltext/analyses_additional_comparisons.json",
+      "sha256": "08f860fa12932ed710b3ba5f419eff5ec305265441f35324b6e2d6ceecbf3348"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/new_included_studies_evidence.json",
+      "sha256": "6a7896789be7a8560e60dc30d9dd6f600f00041665c8d9b8883af42883d21a24"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/new_included_studies_search.json",
+      "sha256": "583a4ced82a1434af6da13da6be45e048743440a01fee155d73cf149fc4249f9"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3806.json",
+      "sha256": "1f9954d762211796949e0b7e3476a24003d18281c28a8e8edb5778c33285ac1c"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3844.json",
+      "sha256": "b1884ee77606f8bdddcae4183d0ffb379cbddd8889bb348546347b1fd4c0b085"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3882.json",
+      "sha256": "f487690541108c89aa2420fcd6c016866cefb183fbd259852b9e3eefbb90ee39"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3894.json",
+      "sha256": "a5abec448197aae9c1baccc821660e712409c3b1337c14530dfcc5c49bddbb7e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3897.json",
+      "sha256": "f2c4fd5f2817244dded9bc8ef4d6699a369f76bb283a029df404a157ae6a36a9"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3916.json",
+      "sha256": "fa66ea2a3dbb8beb658b6af8656940c2b0ccdfa17e54b523e8e9db35690defaa"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3945.json",
+      "sha256": "f7f99eec42b85cff9a368ce57d6648e978c83a587db4e8cce4c83670f0d4fd22"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3972.json",
+      "sha256": "8c00e6526e1930225a21fe3907d05eefe5db7574d36d48497f5b73b08f1a78d3"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-3995.json",
+      "sha256": "c99af2558cd5285c7063eef9e32582b7613be980e5b40431f3ffed1898c7e4d8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4048.json",
+      "sha256": "78f2a24346531eb6079969a5ea3c7b63b414d6f9c49127d43cd075b4c39051db"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4123.json",
+      "sha256": "b5bead75bb5f961b40d1a85007c709985c59bafaf65507797b7be04b089e4688"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4214.json",
+      "sha256": "40eef17acc91dd5cb6dcf14d69b08c4a2271927f8f834f46e6ae347f11238357"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4264.json",
+      "sha256": "38b6bf9f87314b54a2004d84dac69dfc64f9154a3d8f636aa6e32643c8c4445b"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4301.json",
+      "sha256": "b35d99ff8d2a86ccb0d718c440f3f9908bb0a3659d3c4583b1134d7e3dece84e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4380.json",
+      "sha256": "78ca65d580a23d5e27835ff24a8bfec1709b8f03a742fda124a2a61ae924b266"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4424.json",
+      "sha256": "2ff712f197db428941694a480afb0f92353a38debb8f3f9a9c6a6db966ea98de"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4428.json",
+      "sha256": "97de34c28c4d0d3b51e902cb2df9264e4e5914c3fb68b27ce01296e5c6faa271"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4532.json",
+      "sha256": "c1a556536dec96cbc7212dd695a5251b6207111f5a1fe152f4ada7759e832ab8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4665.json",
+      "sha256": "1f6557f176544095ec8ebc78910e3b5c8301534ce2d3bd53f82bbb1c944e3378"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4735.json",
+      "sha256": "f6639f9763cda712da023e2bce1da3c08899c1a7e3ea043399dcf9cd592af526"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4738.json",
+      "sha256": "7bd77f6a190f5908f1469769ac06f7619b03d8c9ae49a6dcaecee25a9166cef5"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4748.json",
+      "sha256": "42638eb503a8e7db29c0246d2104e1cdf9af4a4ed48dad42925b4faa3ebb9cc7"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4758.json",
+      "sha256": "f6ca71d5e7edf0fa5ed4a5cc240009d333992b4fcb09310022617fe151c803f0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4767.json",
+      "sha256": "6fff77060471031892d1c25639490e0e3f888245e6a2697e8d1bdd0eb2d2a748"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4768.json",
+      "sha256": "fa21ae5cfba8b655884c326557a23deec86f51441e02c4c66456de3b8226745b"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4770.json",
+      "sha256": "1a81f486b9d27089fd227719db23c0b1c438caccfc87643a30e214829b7757f5"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4777.json",
+      "sha256": "b21b7cd21f40b3c2f6a139ea131a95b5499bfa7830b57912b458d313e12f9ac6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4784.json",
+      "sha256": "623b641b711fd4f011a691947a3232118f7b2b8c74c031d4388aae3c26a919b0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4789.json",
+      "sha256": "3fcb0d5cf106ea28a3ce74391b7fbc1ecb32e9b8623ab0c545700854fad1e814"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4821.json",
+      "sha256": "c2f8afd5ae99c6a8822bb802e22025c1da70e1aa8c09c8f52b784129dfb9e4c8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4869.json",
+      "sha256": "f6e460f2fbb193f953ba796fa0bec3ec1bb94c0e9d07a76c9c0cd9c257c566d5"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-4871.json",
+      "sha256": "4b902060031ee78c0b6444ebcaad8812c761b173ba2eadbf5689537de63a396c"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5101.json",
+      "sha256": "561b97974152a0aabc4a8052bbe1ddf681ebab3be4c47536e61164beadc4b03d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5205.json",
+      "sha256": "1fbfdee4a1ae5732dcc9b8761ad49e9d61104b704abb9873341b94602e678a7e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5219.json",
+      "sha256": "82672229065b97fba6ca65c1ecc51dc773e312780b0927f19734bc1d82cb73b6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5224.json",
+      "sha256": "e3ccdde5117d4bde4c04d8ff4c2b552f6b3e5ace17c17fb7077a2ef1e0fcfb2e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5316.json",
+      "sha256": "9f35c4fc974dd0eba7ee6f02e671ec42ac559cfab15a092da89294328e68ff09"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5326.json",
+      "sha256": "f9c912ba5a10f975e9d26616c311b380605b092d8fb2393632561988881fd37d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5371.json",
+      "sha256": "b75d24452b40fa9c09a0bd1b30cc5fad3c506226b8a607c922d7cc0c68c792f1"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5384.json",
+      "sha256": "4f22ed4d750b1ef38de9b6750738e7a222acb6e769e99d5f2de49c2fcadc8924"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5439.json",
+      "sha256": "9ecd2c9ff68ee3746bbfdac1d7dc471cace64d944d3c45d590629ffe187654fa"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5445.json",
+      "sha256": "1dd356a172b14cae498fe66fa84c1762e654e25a8490ca8d1675dc17d07135b5"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5488.json",
+      "sha256": "2ed823dd4d7123c0f04eea886e43e671e1d7b0cbd7a0a65fb5d53b32b27f8ae9"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5508.json",
+      "sha256": "ea70de0cc9093adfe27240ac87fc8067ed191d759915bd1dd616dd93ce37f9f5"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5552.json",
+      "sha256": "f24417413f76dc850d0cf946080a2d699b54c99af60d1428f84d73149ae20b5a"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5578.json",
+      "sha256": "8e0265418ab35bc480f501fff95bc32223cf55aa06766e02720a79224069e5d3"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5586.json",
+      "sha256": "52219e7cd72e4883d82fbdd790bfc1873846306d5327fb79e9079b3a514fb906"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5603.json",
+      "sha256": "a75bb63d40987709e580ef2f03bcbdb538e24f3c3f1349149ee292e44206de32"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5620.json",
+      "sha256": "d593cff973dc6f8e56b73d30645fe33b185281121dd686d1c93cbd73abdf0072"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5672.json",
+      "sha256": "28492eabe2e31d50d977ef3570ed658e3323c8c64cc1a266d1b42feacc6ff8e0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5724.json",
+      "sha256": "571138f84369b8741d81f683cafacbac2a06ab6d87eb7b7ea6e2899ea6d596eb"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5750.json",
+      "sha256": "72202c466ad9a31bcbac7b0d8e4df2189647ca1d5f1674e1d2ad68e03ad8f3f4"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5760.json",
+      "sha256": "6add9b814b47053c8cae5cc8f796a5b78a1b634edac15b14f5bc367ab7a01641"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5772.json",
+      "sha256": "5fcc2c1d079a6445473a2a16d306df46398b2accdead8c4717e413ff39ccc841"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5776.json",
+      "sha256": "75bbcc995c88c845829e4af0dec72d8e06827b1a8cc1b11cd4d017a8a73b9899"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5811.json",
+      "sha256": "d073352fd06165722b6ba20f6e6df2950e4f20648b3c855af2d162f21c3cb362"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5813.json",
+      "sha256": "49ee0cea110e2f9fbc47cf91f935e8ab141bf6190b1fd48b8968b247a488ec91"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5822.json",
+      "sha256": "db1a81b841c4d1db29e182d6db8087b26faf0ffc3f4d7128c305c7e2d741ff58"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5829.json",
+      "sha256": "c4b006ea14dc692a924f69260c81f76009405db60f8ef44aef23deb291a5c6b9"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5830.json",
+      "sha256": "5e0c8d5e7479b02d86290ecdfdedc6d6387e4212e7ba6b5699f1221f8961a267"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5837.json",
+      "sha256": "a9d0e8bcde566e4cbefa0ee835d2f2a8d45b1db27146677afc487f0c018f5e20"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5838.json",
+      "sha256": "6b3b54b0a83d1e4fd8e1faef6ecd75472e52e0d66c3d5053c7914c4bebb8fb78"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5839.json",
+      "sha256": "06bcb605d9f889101d39de6640f7226985971bf94a82fe2635ff9ddf515ec9a0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5841.json",
+      "sha256": "f5a931857cdf534cf6d6502c5b3dc5098fe0795afece453c85105fa256e2a0a0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5844.json",
+      "sha256": "abecaa4d26d8387a748550d47c42c2cd0f024f6ce1e7ff08282a7e21989a4964"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5846.json",
+      "sha256": "571d84649c45e445f2175890e7d60ccaab5cc16816b7f2d50e6f426ee2b753a1"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5848.json",
+      "sha256": "aa55aac20546cb6e83a79a8e5b8285cff569ea5aa4b1e17a9683c7f5fdc5afd5"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5850.json",
+      "sha256": "a98c9a372afdb52c89d0cc8e881e631173dcbf4dff53ec83bedc68554c4e3103"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5855.json",
+      "sha256": "35dc9f343e7ff59ad1fe5a4ff9fda8d7a1dacb61325da4640efdcfd1cd6adcd3"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5856.json",
+      "sha256": "dda98f1f74bd3fbb6084ac0368284b6f351979b207fae501e136edfa2f80433d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5858.json",
+      "sha256": "3a5d29b630968ff936c7384f5c3d0052c1066330cf6c5f2f6334903af1308a42"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-5914.json",
+      "sha256": "eb6762e506dde276f129a6160003b2990e7661707d396d7398a7a8ef5a9097d4"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6008.json",
+      "sha256": "a3c290eb94b8a5df9d63953a68ce4a317fb1ae1bc82e747001802fa7a8bd4c82"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6016.json",
+      "sha256": "13e522f57027935071170bcb818e585fd5e2490418f113a2c276842d5139a212"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6055.json",
+      "sha256": "647fe5020f55a2ff6bc57ea26563d78b2fa004c5e05f240a497ed727565aa129"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6326.json",
+      "sha256": "bb90af3c8b53c2e8aa54459ea19c34bf06be845e9c82ce8fc9a9e58930c3e3bd"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6511.json",
+      "sha256": "cd468aeb431efd41b0248adf273a6766fe2cd6fece639d06110bb5278dc8169c"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6515.json",
+      "sha256": "2d13e7fef9e5c949d28fae7655df79d216d25cb25e2958d0669dadc06334afdc"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6644.json",
+      "sha256": "fc94871ed3a1a7032e65ff1b0f262d97dbe4daff8efe1be3e041cd7433d5282a"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6839.json",
+      "sha256": "9c6edb911b4bd2f2a0a1f6629d4133f7b256a2bb4df59e1a3a73725f69609047"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6904.json",
+      "sha256": "12adba226bcb2e4a460f447356623a607190466a505e0809153b40427bab4217"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-6937.json",
+      "sha256": "40b8abf8b1d14ac60fa03c458493e1c9376d2640bcdaa325088870b525a8f343"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7161.json",
+      "sha256": "b24878abdc7c7c8904e1f10244fd6079512fdcf0b770b0b0c27271f9a90452f1"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7170.json",
+      "sha256": "83c08db78b30a8b5e1140d40e627d36a00b9274245ee904fd37f30d0de575aa8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7458.json",
+      "sha256": "ebd9c56a3c6dd8fda7007c86b1ca03ca8e3763d8a769290af6f277199677d851"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7463.json",
+      "sha256": "f72085fbefc0a4242302a1b53bc0a0c4db6c42586f0057a5e4faffe6de0b909d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7481.json",
+      "sha256": "02291133e63b359eae510291fa13f79d0f227ecdb179b9673c3b919aa91fd273"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7487.json",
+      "sha256": "f3245fc768026801b32415472749268be9de2daa6df7625ba44ce97542701aac"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7498.json",
+      "sha256": "a99fb3954e8a143528f8d322c4d845e8c2745b6cff082b6e06ab529e5bb558d7"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7530.json",
+      "sha256": "3b6a4026b75d9c0f9dcf963634c6b4505cd9a8fb90f0fd967a32bcbc8474ecb3"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7544.json",
+      "sha256": "14cf4750ff1b002c8f9ea12bb1e54dafd79141d93a9e182fb470d59d1463c4e0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7545.json",
+      "sha256": "522a27e1ad4379929e9a787951985f827a55f39a01a99e608e7e4d5ce64004c8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7547.json",
+      "sha256": "23dc03a514a2e978a55d8693aa62ed3724a0baf708d18c987f12c30390e14369"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7556.json",
+      "sha256": "b0a003be395759f634ea8780c5ceced7aea737285e2dc281826192edf90317f4"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7560.json",
+      "sha256": "23dd0b1dc3630d145e2502933d0a57517a747fc9203d79d56caa42a8b1c3fdd4"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7584.json",
+      "sha256": "82ac11936eaa728b95f06d5b456874933636c3d5efaf683939d10ede55fec4ed"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7609.json",
+      "sha256": "7c82c6709b6e962c7b16e30d36ab2aef3b876588ceacceb402e29949393b2e9d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7672.json",
+      "sha256": "589b8d3d95fc10adccf8275dab8201f84fdba301d0fcbbce054ff13098f98860"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7692.json",
+      "sha256": "6505c0e6827e75c1a272d6a63ccb0c884eca2aed890f8c107f3513e88d4c1f94"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/analyses/UPD-7744.json",
+      "sha256": "4aa0f219a822852bbe5cd6e3041bd54abf8b534392c253ea4fa05ebf2146bfb6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0225.json",
+      "sha256": "5cc53f580b04840d46d7a6abf09642affe34960ec619f10b517d06fbacf0ab79"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0234.json",
+      "sha256": "3990ff6a2f35b258a33fe7eee9ee3defd56cb0def30e319a6507d75e44a528ed"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0244.json",
+      "sha256": "004c78a6921dc7e9460f198b78699635136dafd849f4bd214a4e5209e05aa6e5"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0252.json",
+      "sha256": "4c1edf6164a696af5009d299b9b8c7e1b9d44d568c29f983d56cf5c523457d80"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0256.json",
+      "sha256": "c81ec349372746261ce779a0cc93cc6f08f65bb818ae1c03e39f35be68c70e98"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0280.json",
+      "sha256": "e6206951fc1d8ef2aa526a7730da7fe0c7a3c8c4ba9d504a7b35a811ef08c837"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0298.json",
+      "sha256": "e337b066830e931277718c1ec432dc7a3840f2957031c8a175a77bbee91ab535"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0340.json",
+      "sha256": "8ba9e40d7fdbae76bab620c85d5beeb2b48a0c7eae0615ab4896fb5a545f18fb"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0398.json",
+      "sha256": "10645dd1ffd6d72268a8395fdc2d36c460436bcddc7d8314f11b146535a82fd0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0399.json",
+      "sha256": "ad956b6d8183eadb9dc78d24dc65bed976f437625ecf22c0843cf91a73ede8e6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0417.json",
+      "sha256": "40303d25da99dda502f14b104189c904fb7f1575a64ac106c98ebb5fd74bf155"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-0469.json",
+      "sha256": "2cf681e45f26e06c7602411dcdc311dd2cc95f0de361fa6c3bdc28e9e95ec519"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2508.json",
+      "sha256": "52500f4631859e7caf9e3f2706fc6544d5ebe35f715021a74e26370706ff049e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2545.json",
+      "sha256": "8bb4e1d8d5eedda91e7942d999f89af63cb8b60bd595bc6fde314fc5a4c3f992"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2665.json",
+      "sha256": "d8f11ea08760caffe288fd426b867dfc86b6abfc50df5e75822c318d9e25ec01"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2688.json",
+      "sha256": "7da5872ac531a86a9d88428750bfcf40669bd0127c64580d1fb5b9b31d90748f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2726.json",
+      "sha256": "a37d2fa8186956080826335d6de3048708b9172632c15d0932e3f4a3d85402d1"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2728.json",
+      "sha256": "97a9cb87281960685dd0c63768e02e04bfcf87c59060260a4ee939e91e6acf7c"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2740.json",
+      "sha256": "abe69e386b96abdfa39048190993ca86ae5f26588ebf9c0b4b68761a0fb09a61"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2760.json",
+      "sha256": "3573085c2e6dd6fb5d6aff56f7a34bc78fd7cded29f8f0343e63f037964909fb"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2842.json",
+      "sha256": "791003f27dd4238943b439a0b2dbeb717bba9e9736bb1d3082f50ac199bf5986"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2846.json",
+      "sha256": "3e84f01dd4fa8f3cea56b0300b8f5f63befe9093bfffb63f099619e7d66ba39c"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2905.json",
+      "sha256": "03a83a321a08bcb8d057175efd3b706f815b4b6ab89a8219ae897a17888e6ffd"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2912.json",
+      "sha256": "c47723318e5fc8f82d1874ca349dbfc42fe4fb462f3352468c36c5d54e7dc4a7"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2958.json",
+      "sha256": "12f40742cd0bf1b02158fe7ed23b0a5725494d5492f884fde6950ced476a4bc3"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-2970.json",
+      "sha256": "6e44f99959eef8d0efe9e09199a661bf3006571c7dd601662ca160579d407e43"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3017.json",
+      "sha256": "6cc3dc28642f371c312d219d29e3c34ab08ba3a544b2aa81ac66d34ad25ef987"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3053.json",
+      "sha256": "5823477faf0676b8d3856876d2bc2e12c59bd373d6e25d63df556739364151a7"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3091.json",
+      "sha256": "6643b39b7a930b741279b797b333bd8b4eca0ea23112a873efbfb1cdbd036632"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3105.json",
+      "sha256": "28a0abeae689949fe0f984051ec5377532f7f1791e886b4416fe566940328a67"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3145.json",
+      "sha256": "22cb92980ba305677cf91bdbbc0c56c2d0cc8182a96ba300c85351a3bf000b12"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3169.json",
+      "sha256": "85288378f240a6e5f2914ece6fa9ed6e7276b520fa883c5dec83ff6d5a76133a"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3245.json",
+      "sha256": "81ef9ab7f96b518b0e9e82080b2f443ee25b3ff727005d8b80050d0d8f2dc195"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3308.json",
+      "sha256": "a8f141dbd16cffe379a03daeb351bbbe06cfbfd4a7fa5864620349e66d9fe54b"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3325.json",
+      "sha256": "bf77f8e867a62ed3ea9fb23199bb7890a1ca22cf3a4def9a6c05cd0415332d3f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3332.json",
+      "sha256": "b8a79e7631f9b407429c62ea32ff0fb7c3ced29e240fc9c0d621af8501429538"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3344.json",
+      "sha256": "6b8d6237d0c313fa502c7d4b9520951bc292825c51f9308d5c5522eebd3272b9"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3444.json",
+      "sha256": "2c56785f62f66a438e339cab0e96a7b9ded66d2f1cfd7f9548c8b5f36267d297"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3445.json",
+      "sha256": "884053b7ebd7c6baf55f992b310cb164db42618c67983621bd740f0afbdf60c8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3481.json",
+      "sha256": "794cdff958ade6f66fca63b25fe971b04873b4c62d8bc8ab4410928df5c89915"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3499.json",
+      "sha256": "a73f1c68f51b6b692da904d02a68236a82d7491876253dff46aed027862f0d34"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3567.json",
+      "sha256": "0ba387b1c6cc449246022ff2adf8b284a0d4a3d411376f68fd9fea0cc86b485f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3681.json",
+      "sha256": "3e24e9fa90c75c4ad63638f89a02bfa9a73c0eead5eace9742dfc228cb2f0c80"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3694.json",
+      "sha256": "140839ae46b8c49146c8a43ac8a664a4135bc30d7bffad04398923e86975105d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3796.json",
+      "sha256": "0d600938cb94e9c2490bc25cd04ef31008c885d99b4342665284b9ea585a6e6b"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/evidence/UPD-3803.json",
+      "sha256": "f66bba6614714ef6f90b46500310a5fb05734eb8b7c83c61356dc01569d4aea3"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0054.json",
+      "sha256": "ab2181f5d5fd5d1337a0ae6f9e3e48dd8e900e5682a5f5575ef1b2480f5008f0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0067.json",
+      "sha256": "b608a1a22d37277e1a7c3bceb52103270669af0e2d1f4a356c4563db1cc1d92e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0068.json",
+      "sha256": "7b751768f2f4c194318779564b12181327cf3591c03e66464eeb566ef4ab29c4"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0073.json",
+      "sha256": "84685ce0cf4c0472637141a4115b8cb6e353ad5f468f3bfd4f99464487eef00d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0085.json",
+      "sha256": "eef2e24014d62308abacc3ea30f993e0877ae490cad56863d155a606856d3c82"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0088.json",
+      "sha256": "79838f2da6325fdf238bd8bf950172fdfa1a32a0cc0b857fb992828609d4bf74"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0093.json",
+      "sha256": "1181df2c5e28e0f7064e5ea576fb6320b5d53dc6a1c7d45f57e4f744c2071e03"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0097.json",
+      "sha256": "f33bcf8f0db022f6cc7719756b2cde72d7313052baaf843b5a585eb3895d1256"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0106.json",
+      "sha256": "46afab524d33b3bc0f42ac2c83574e4726cac8077b04770af3cc0005332872fa"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0107.json",
+      "sha256": "9460a92d2311910ddf0ffb7f86a950765d79535643e26421fbe188a36cd35c86"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0108.json",
+      "sha256": "259b8285f78af16db4611645876f5e918d32ceb4d65474d4c5f30153a167ec04"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0491.json",
+      "sha256": "1621a3ff56a77e3c712c61ebf13afc0e51da253996bceb6cd60c72c9e535d945"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0503.json",
+      "sha256": "0a3ca32e8de1ca5e4a4e0d73a0dc9bb3510fb29821c6b7708d29092b0ae50bca"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0509.json",
+      "sha256": "9bc3af318f9164575cb7c09bfe1efc448ad804dd97b7305f9d59de822a579335"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0686.json",
+      "sha256": "32c96ac1da170e81452da522703b34ac8325f8c6981cccf35aefca0500821ebd"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0732.json",
+      "sha256": "af39a6b6c4b0f926cf6e3ff380b77a13ecfc11c1f9dbcdc315341d5380511fa8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0735.json",
+      "sha256": "431f35e6ecd1628015df3496b6977ef4a8394f6d206fdb8757e5b486d38bf3b6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0748.json",
+      "sha256": "670905ff5fb5bf8df6df7b3f0dea6e3591c1c8ee72c60b199b9ae5f4e64af0fb"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0760.json",
+      "sha256": "e078f399e4440274556e12c5741b1b6fa6af48cc9374b6f4514ca933c89ea1cb"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0812.json",
+      "sha256": "67268fa46b897f8c2143d028129a48de4b694a8b2cff4f18a57019c618172167"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0886.json",
+      "sha256": "1aeda2bde6ce7cc684cb3086d6028f61ed2da746ab6cf5829ebc733a12d6ac31"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0915.json",
+      "sha256": "d16953ab47a1f1114dfa90a3eba902f1da4f4f5a260db2f7ddb9494a942753db"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0992.json",
+      "sha256": "0349465007db2375504ac341ae559785dc9812b3010a2daf8d434be29d2735f0"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-0994.json",
+      "sha256": "49f616ab96e1ea9632df4338547127689c2109d595266835a84237146a06574f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-1199.json",
+      "sha256": "29e26f90afd27afe8f7e3a3204bcb6bfcb27840674e22d2850a2f95ef2cb1b23"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-1205.json",
+      "sha256": "b9c2ad139e5cf40c799f9e7d772497a5299a49642256dcac109d5a9edb7e69ae"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-1288.json",
+      "sha256": "c37be7246f4cc9f3a2cf8ec45e2ccc6a127a657035bc1f6c04f1995e31d6e1b3"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-1428.json",
+      "sha256": "dfa85cae82aa48ddaf5e78383da4b116cfdf322cdf967f041bec7e719db95749"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-1547.json",
+      "sha256": "71543cac85592d9145bdb831fa17a7fcafc87e24fcfd6e0a1c8c0b57ef2d31b1"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/root/UPD-1557.json",
+      "sha256": "a44449ebc131697991087c2fc78bf0d5aaf769d39ba0f4426faa68d8636bcbb6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0003.json",
+      "sha256": "2e6d5619fdd5773fa8453d4c098e44dd601101ca156d47043961c0a2f3f09715"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0082.json",
+      "sha256": "44081f9ca293d1e068f15306163b8b7ca70be7a34424d968200127aaacb64566"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0096.json",
+      "sha256": "80b868c7dff97c7370f894c165650763881c95be2b48668df836a71b160461de"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0187.json",
+      "sha256": "e15a8438c388dafa789a9cb4a50c82b5077d3e78621a8a570ae27efd55a2e6d6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0206.json",
+      "sha256": "db6e49fcbce427c29787cb81e3cc87712f710dfed5320612ddf4d74762b165d7"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0219.json",
+      "sha256": "898eb23b986e395af91ffc017268e1b0457fff56d1755660d528772c2b1e4e1d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0240.json",
+      "sha256": "d3b86858d1d3d685cb424c5d74310721a8d96983028ad38d3b959e5e46df8b37"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0250.json",
+      "sha256": "76ccb9435a5b188bfd027c749359318affed140d28af0618546b22ed4295091e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0275.json",
+      "sha256": "b74db7e281ae92eea72a3e4f131d6d866a7ca48c53302188cab20f77bb579dea"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0292.json",
+      "sha256": "b331ecc912d37794350a4344217788ca0507cb2f498eafb7987851b56fd62b2f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0326.json",
+      "sha256": "04f1dc9be928f08cb2a61d4fdbf120ea6b7036d765547352b2f4916b0ba1cd8b"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0403.json",
+      "sha256": "8de511e402eadb560dc40f81ac80cbdb13041017e36cceec723a7b67c8786f3a"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0446.json",
+      "sha256": "87f5f77be292e1a2db078b6fccd9529e2c8beed6e094f14ce646b99ec12cfb1d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0504.json",
+      "sha256": "2cf48f345013de9ac79879ec4cf84a53b55d9a7c0f46cb48689be55dada3ec17"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0897.json",
+      "sha256": "13c3e2b969917a1a29759428fc09888db1d41f3523240e5d5f09d3142daa2fd1"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0946.json",
+      "sha256": "98e9b143f5b9de89dc687655c843b4019f673a3202cb1a77091d85247bdcf8f8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0964.json",
+      "sha256": "8111c84e0088df72dfaade5468203e1251f587ce0e49022e2d6a6ad1e8f06ff7"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0965.json",
+      "sha256": "00b755eb29b0e7dad8add78f4435c9d6555c428ba2588a1ad284b962b57c88c1"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0966.json",
+      "sha256": "ce4dd5cb3c70fc481e33e1848a4ddc1a77d22f9cc6063f8b1afb8f76b8386c0e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0970.json",
+      "sha256": "7b910e5f70356c05f064017f8685cb5af41dcb8807da52a842b8bca9fcaef1fd"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0972.json",
+      "sha256": "2de3ca69552583b09fd98b7565991a1aa0427e9d21d77a04532879cf722c5a12"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0982.json",
+      "sha256": "2dfe15d784ec384656a5e30183a37b0103e24336b3594bc7ecaa81585a011e81"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0997.json",
+      "sha256": "7a027bb3691eeac154eed0df85d3ca313729a05f15eacc9882b04b9acaad92c2"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-0998.json",
+      "sha256": "e8da707c450d96cfc8e0070e4ecf7d7e93233edb83f117cd64e0d0fcb02459a6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-1004.json",
+      "sha256": "b9ae99eceac4ad9a64db7b40a304d3dacb4d9664d018235d708c9ac33eacac99"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-1009.json",
+      "sha256": "ab2c05e7c47966c5af41c822fffa27deec97449cbf106cd824e6a6afb90c7b1f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-1014.json",
+      "sha256": "efcf36a167c25cb1714843160a3de49c5d6a4c5379bd96360b73546a20f5bd60"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-1020.json",
+      "sha256": "cbd157643ad209e634f3dffbb067fa345f872809b415ed680fcbd960a1302c7d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/SCR-1073.json",
+      "sha256": "51d4083c9e5c26bfff45254dc15c99cd6ee70b68d74c0d3333dacd470fbfee4f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0071.json",
+      "sha256": "7c3bdd81e5bd961ae1e71013bebf61a09297a7c3d88eccd9008f06d0a1625906"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0104.json",
+      "sha256": "c27c8cbb01d5bd05b9e130258e0a183d88af6654e07a4fda57e21a7ee30e87ce"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0283.json",
+      "sha256": "5b7645fc837256720b7f64b9e448c914413396242514442d049537eb19eaac02"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0363.json",
+      "sha256": "06dfdf894f49c2783ed911ee13536f05057b9164de9754f4b58ebdd26c453fba"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0392.json",
+      "sha256": "32c70ba920e988c45137647dddf4ec6288ac88419bd93b2efb67e245127b851e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0402.json",
+      "sha256": "a44ac5901d1807e37c35110286a2d07afd5197b1d2931a6002c272be3e93d36c"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0433.json",
+      "sha256": "8ad703a2ef65ad8b2ecc32bdc2f01910ab28b4443b9f3b55061619ac0d0d97d2"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0440.json",
+      "sha256": "959f7aed3f722f7a00caad1d57611cef849c2bf8f2979336f44baaaeb233b0e9"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0545.json",
+      "sha256": "84bd1d98b2dcbec7f5d25339f5a16f12c14abc8369c2bcd6111e528f765015ad"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0601.json",
+      "sha256": "be27985ae40a2432bbc84f3cddac8ff901e2711c51d87e20f7e14031cea6454a"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0634.json",
+      "sha256": "060c8d84be3c12ec6aef06b44b1cd802fc64189ef23be79d6ed74441f07f89a6"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0687.json",
+      "sha256": "25786c02a09d10c59b41419c8bb4d4e0e2cff17f7d29f4d948046030fe3d0f87"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0704.json",
+      "sha256": "02393f9570c08d00aa267f4b8ac1fc86346c42a71bf241e637d1399a3b8df66f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0705.json",
+      "sha256": "a3dafc33b45534fe829b67521efa398891e157e7ed95c97c324894b8a9c7171c"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0714.json",
+      "sha256": "e463f2825789dc426191998befdee3ae160fe33f71cb3d0b4a39d7506edcde3a"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0724.json",
+      "sha256": "c0b324c84dfeb2f3172c1e5f76c2bd6e1ca0640f80c64023e7711ca1f12f5cd7"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0839.json",
+      "sha256": "a46aa338d2636e860bf08d8d3dd1467aa11d450fd7f1c6e3e9bd2e422965d85a"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-0934.json",
+      "sha256": "84da336905dd879ddc2a25b573f13cff059657e794b8f3df9960451266d4b202"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1159.json",
+      "sha256": "c30d061256a84430c23a4b0dc00a9191402290bb3d624a97496e811015e1f70b"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1167.json",
+      "sha256": "7e83ea21cdc55a92aca0bd802a4c7d719bdda4c067016337583aaa6cec5782be"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1240.json",
+      "sha256": "b0f45a9907c7806659936bf8999dcdf1f951a7f5b02e1a33af7f5a34b3554b87"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1332.json",
+      "sha256": "52e1b23056c2013e5ae3cc33908397851520d00a7264f95b90f5055b0a700502"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1600.json",
+      "sha256": "0a72357d19b8b0a21c555b2c30122ccb0b9e38fb5bfff08a4d4da67c713edab5"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1626.json",
+      "sha256": "2fd27dbcce29f90a6efe7b39cf7e632099ce3a9a7de5a11a38502aa82f24783f"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1668.json",
+      "sha256": "7dc0549cd451b39ae3285be3ceb9a3ba424f65a66204d5796e7fd4e41f212721"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1736.json",
+      "sha256": "3b34de7f617089bd146f343865102cb8808f77e936579a0a7256e3e8679c01ea"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1816.json",
+      "sha256": "71c41fcd1d5d73bcf2744cff86945614c6030980629ff0378d5985539f089edd"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1839.json",
+      "sha256": "f7520921c7ff70245e3c0d8743ffed8f1f245d33245751332224e02e40240019"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1945.json",
+      "sha256": "8aa971049959c4723bd146768088b6392ab50ad07991c29cbace9ba888bdc919"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1965.json",
+      "sha256": "bb2dc0a34e71f80e2f19355887f4b87014cc37a1d552b978b547af83612b2cb4"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1969.json",
+      "sha256": "255a0069d0f510ec03c8db98c2751894b31017934fd4e6789a851d8ba3f5e696"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-1972.json",
+      "sha256": "168a0c533bc49c6a08b7beb85c7b4e71dc81946c77e86384e8f3b32986a32593"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2074.json",
+      "sha256": "1f53832685473c8b858aa86c42635246b5f5585802dc6b6d98d1fdfc6ffcf31e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2085.json",
+      "sha256": "a6d13c4393353bfd41575e76b3b9a6affaf3bbcbf0c75760ba084afcd05e2e90"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2094.json",
+      "sha256": "3744c1c063d40acd5fcaebfdbe9c9756c14c0915fdca1539a9c45a27161adc28"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2194.json",
+      "sha256": "44d3673c21fff1c845895843e5a8c2510a082bffb2e744c6c1efba686aead069"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2197.json",
+      "sha256": "3e306b5428374b99d982c3b47aa2e1c0a46c2798dbfea2513277073e00a9f55e"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2204.json",
+      "sha256": "cd05748935f071e1de88c6bf5ce262a75a8b16fd6fee13b26aab68fa62003be1"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2324.json",
+      "sha256": "8c7c7fb9bd502785dfb6787a9ad76d3be2ddbe7d621eb65a15d8eff9576be3d8"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2326.json",
+      "sha256": "6c639450ae5d54a6d985d17b7343e38cec441013cc1fbf8d174e7caa35708404"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2352.json",
+      "sha256": "2d86175dea68d5408055642927e0da5dce8cbc47082af8a194515d05b3973262"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2409.json",
+      "sha256": "c5045ac69b3d180baa581c828a9675bcbe89525ea521634dd48f6585fb4b5096"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-2475.json",
+      "sha256": "6d88bdde501519a08dc9f630c3a68a36e6d23842cd63fa3d3a6e61004105e1ff"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-5190.json",
+      "sha256": "63865e7174a3d28036c5d677985ec22eeafae7a9aa3d6df404c5ffd491b2d00d"
+    },
+    {
+      "path": "evidence/screening/decisions/fulltext/decisions/search/UPD-7591.json",
+      "sha256": "c2a8b503d693720c4b0101ead0eb13e7e8d716e1b5043a55bc79f2d4e860de32"
+    }
+  ],
+  "unit_rule": "Study is research project; report is distinct original publication/preprint. Same DOI version updates do not create independent studies. Multi-study thesis is one report linked to all represented studies. Secondary briefings/corrections are linked context, not additional included original reports."
+}

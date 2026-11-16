@@ -1,0 +1,47 @@
+{
+  "actor": "Codex AI subagent presentation_audit",
+  "actual_declared_utc": "2026-10-09T06:43:19.606168+00:00",
+  "purpose": "Finite core-source coverage, declared after existing review results; not preregistration or whole-report certification",
+  "eligibility_cutoff": "2026-07-16",
+  "claims": [
+    "CORE_ACQUISITION",
+    "CORE_COMPOSITION",
+    "CORE_DOWNSTREAM"
+  ],
+  "neutral_selection_rule": "Enumerate every comparison within declared relevant Results/Methods/figure/supplement ranges that changes measurements, their acquisition/selection, training information or prediction evaluation endpoint; retain negative, mixed, no-improvement and unclear contrasts. Model-only benchmarks without information/endpoint change are catalogued as excluded. Link repeated figure/text/notebook displays as redundant, not new evidence. Source gaps remain unresolved; no direction-based selection. Direct Table 1 comparables include equal-budget response-informed selection and dose-coverage tests regardless of direction.",
+  "declared_scopes": [
+    {
+      "study_id": "SCOPUS_FT06",
+      "version": "IterPert bioRxiv v1 2023-12-13",
+      "locations": "Results section4/Figs3\u20134; acquisition/prior Methods3.3; AppendicesA\u2013D including Fig6 and experimental settings; official archived numerical outputs"
+    },
+    {
+      "study_id": "N21",
+      "version": "MORPH bioRxiv v2 posted2026-07-01",
+      "locations": "Complete Results adaptive experimental design, Fig4 all panels; Methods adaptive design/evaluation and relevant supplementary acquisition figures"
+    },
+    {
+      "study_id": "SUP0396",
+      "version": "D-SPIN bioRxiv v6 posted2025-12-23",
+      "locations": "Results nonlinear combinatorial-drug response, Fig7 all panels; Methods2.14/2.17; FigS7 all relevant panels"
+    },
+    {
+      "study_id": "OCT0900",
+      "version": "Brouwer bioRxiv v1 posted2025-12-11",
+      "locations": "Results15\u201326; Methods45\u201378; main Figures1\u20133 and referenced supplement for generated-profile expression/drug-sensitivity validation; official evaluation/figure notebooks"
+    },
+    {
+      "study_id": "C05",
+      "version": "Eligible bioRxiv v2",
+      "locations": "Results support selection; AppendixG.1, Fig12, Table11 and all corresponding RPE1 support-selection arms"
+    },
+    {
+      "study_id": "CMonge",
+      "version": "Eligible original report and supplement to resolve from library",
+      "locations": "Dose-coverage Results/Methods and corresponding dose holdout/support panels, including counterexamples"
+    }
+  ],
+  "restriction_rule": "A candidate supports the strict claim-sensitive subset only if declared source scope complete, targets/arms comparable for that claim, and no critical outcome/representation exposure issue; numeric completeness recorded separately. Auxiliary response priors must be explicit. Experimental source families not biological replications.",
+  "whole_report_certification": false,
+  "no_canonical_edits": true
+}

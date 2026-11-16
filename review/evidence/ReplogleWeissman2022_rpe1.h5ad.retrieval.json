@@ -1,0 +1,11 @@
+{
+  "name": "ReplogleWeissman2022_rpe1.h5ad",
+  "url": "https://zenodo.org/api/records/13350497/files/ReplogleWeissman2022_rpe1.h5ad/content",
+  "expected_bytes": 1236886900,
+  "expected_checksum": "md5:cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+  "started_utc": "2026-09-29T03:00:51.251808+00:00",
+  "status": "verified",
+  "bytes": 1236886900,
+  "sha256": "12d6a0cf9378c4f09411e27f0ce07b59f1d97731bd576d6fadf112f6f088d1a4",
+  "finished_utc": "2026-09-29T03:03:45.744377+00:00"
+}

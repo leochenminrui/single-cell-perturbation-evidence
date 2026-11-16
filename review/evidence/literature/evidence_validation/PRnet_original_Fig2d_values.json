@@ -1,0 +1,33 @@
+{
+  "source": "../reference_data/literature_sources/workbooks/literature/source_retrieval/sources/N23/source_data/1.source data for all figures.xlsx",
+  "sheet": "Figure 2d",
+  "model": "PRnet",
+  "values": {
+    "random_split": [
+      0.965239735,
+      0.9588547,
+      0.965203472,
+      0.961295005,
+      0.958078157
+    ],
+    "pathway_split": [
+      0.97514996,
+      0.97360243,
+      0.965549312,
+      0.975145613,
+      0.962731578
+    ],
+    "drug_split": [
+      0.956982204,
+      0.972041682,
+      0.966562613,
+      0.974890942,
+      0.972703937
+    ]
+  },
+  "means": {
+    "random_split": 0.9617342138,
+    "pathway_split": 0.9704357786,
+    "drug_split": 0.9686362756
+  }
+}

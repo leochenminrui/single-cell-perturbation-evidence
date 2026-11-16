@@ -1,0 +1,1262 @@
+[
+  {
+    "screen_id": "SCR-0003",
+    "candidate_id": "SUP0003",
+    "title": "scVAEAT: An Integrative Attention-Augmented Variational Autoencoder for Predicting Single-Cell Perturbation Responses.",
+    "doi": "10.1109/tcbbio.2026.3710792",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC (2 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:22.578251+00:00",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.1109/tcbbio.2026.3710792",
+        "started_utc": "2026-10-08T14:04:20.534246+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11597887/",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0003/source_00.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:22.578067+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0003/manifest.json; original literature/source_retrieval/sources/SUP0003/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0082",
+    "candidate_id": "SUP0082",
+    "title": "A novel in silico transcription factor perturbation simulator uncovers diverse genetic architecture of brain disorders",
+    "doi": "10.21203/rs.3.rs-5290734/v1",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:26.826242+00:00",
+    "attempts": [
+      {
+        "url": "https://www.researchsquare.com/article/rs-5290734/v1",
+        "started_utc": "2026-10-08T14:04:20.534534+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.researchsquare.com/article/rs-5290734/v1",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0082/source_00.raw",
+        "sha256": "f28d5b12a516081a6707ead573b2010d1d1410e06cf32cafb8bc22b6286d00a6",
+        "bytes": 64314,
+        "finished_utc": "2026-10-08T14:04:21.933411+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0082/source_00.txt",
+        "text_chars": 2485
+      },
+      {
+        "url": "https://www.researchsquare.com/article/rs-5290734/v1.html",
+        "started_utc": "2026-10-08T14:04:21.935051+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.researchsquare.com/article/rs-5290734/v1.html",
+        "content_type": "text/html;charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0082/source_01.raw",
+        "sha256": "102e3dcf6bd8406e9a932790cdbb81e5f619ee89c74880db55d884f25a972980",
+        "bytes": 2220,
+        "finished_utc": "2026-10-08T14:04:23.172090+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0082/source_01.txt",
+        "text_chars": 1584
+      },
+      {
+        "url": "https://doi.org/10.21203/rs.3.rs-5290734/v1",
+        "started_utc": "2026-10-08T14:04:23.172377+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.researchsquare.com/article/rs-5290734/v1",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0082/source_02.raw",
+        "sha256": "f28d5b12a516081a6707ead573b2010d1d1410e06cf32cafb8bc22b6286d00a6",
+        "bytes": 64314,
+        "finished_utc": "2026-10-08T14:04:26.825357+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0082/source_02.txt",
+        "text_chars": 2485
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0082/manifest.json; original literature/source_retrieval/sources/SUP0082/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0096",
+    "candidate_id": "SUP0096",
+    "title": "scVDM: A Diffusion Model Integrated With Conditional VAE for Generative Single-Cell Tasks.",
+    "doi": "10.1109/jbhi.2025.3585960",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, publisher/DOI route (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:25.671693+00:00",
+    "attempts": [
+      {
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11071380",
+        "started_utc": "2026-10-08T14:04:20.534569+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11071380/;jsessionid=0856479355D00EC0D35CD95275AC4531",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0096/source_00.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:23.671020+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1109/jbhi.2025.3585960",
+        "started_utc": "2026-10-08T14:04:23.671195+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11071380/",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0096/source_01.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:25.671518+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0096/manifest.json; original literature/source_retrieval/sources/SUP0096/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0110",
+    "candidate_id": "SUP0110",
+    "title": "Modelling multicellular coordination by bridging cell-cell communication and intracellular regulation through multilayer networks",
+    "doi": "10.64898/2026.01.20.700561",
+    "prior_status": "Unresolved eligibility",
+    "prior_reason": "The experimental cytokine DEG-ranking endpoint is relevant, but the displayed alpha is selected for maximum AUROC on those outcomes. An independently evaluated fixed-alpha or alpha-free primary-method arm has not been established.",
+    "retrieval_utc": "2026-10-08T14:04:22.632037+00:00",
+    "attempts": [
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.01.20.700561v1.full",
+        "started_utc": "2026-10-08T14:04:20.533967+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.64898/2026.01.20.700561v1.full",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0110/source_00.raw",
+        "sha256": "d85d18a07df1006f9d61242504704fbe9b016f3a051ef34fe6b32ec3712a629b",
+        "bytes": 365690,
+        "finished_utc": "2026-10-08T14:04:22.628260+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0110/source_00.txt",
+        "text_chars": 97767
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "SUP0110 P25\u201332; Fig2; P42 (observational heart failure); P45\u201350 (spatial spots)"
+  },
+  {
+    "screen_id": "SCR-0187",
+    "candidate_id": "SUP0187",
+    "title": "IC2: interventional dynamical causality under latent confounders.",
+    "doi": "10.1098/rsif.2025.1289",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, publisher/DOI route (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:23.612967+00:00",
+    "attempts": [
+      {
+        "url": "https://royalsocietypublishing.org/rsif/article-pdf/doi/10.1098/rsif.2025.1289/6152652/rsif20251289.pdf",
+        "started_utc": "2026-10-08T14:04:20.534783+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0187/source_00.raw",
+        "sha256": "5c3f4e2158229b0708edf82494fed58464eefe510ccac5cc94be3d28b9ec5250",
+        "bytes": 5749,
+        "finished_utc": "2026-10-08T14:04:21.635944+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1098/rsif.2025.1289",
+        "started_utc": "2026-10-08T14:04:21.636084+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0187/source_01.raw",
+        "sha256": "317e3304e5e4958b470e50990667d65cf4d375b1d85f398bb23a5dad26358a5d",
+        "bytes": 5806,
+        "finished_utc": "2026-10-08T14:04:23.612851+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0187/manifest.json; original literature/source_retrieval/sources/SUP0187/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0206",
+    "candidate_id": "SUP0206",
+    "title": "RegVelo: Gene-regulatory-informed dynamics of single cells.",
+    "doi": "10.1016/j.cell.2026.04.022",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, bioRxiv, publisher/DOI route (5 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:24.876289+00:00",
+    "attempts": [
+      {
+        "url": "https://push-zb.helmholtz-munich.de/deliver.php?id=45667",
+        "started_utc": "2026-10-08T14:04:20.535287+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": null,
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
+        "path": "evidence/screening/search_records/pending_sources/SUP0206/source_00.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:21.267580+00:00"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S0092867426004575?httpAccept=text/xml",
+        "started_utc": "2026-10-08T14:04:21.267786+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://api.elsevier.com/content/article/PII:S0092867426004575?httpAccept=text/xml",
+        "content_type": "text/xml;charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0206/source_01.raw",
+        "sha256": "01aa96a141cf3f28f79fe68d8dca1e6dfb81e483a0720a21113e907d2944caf4",
+        "bytes": 1977,
+        "finished_utc": "2026-10-08T14:04:23.092440+00:00"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S0092867426004575?httpAccept=text/plain",
+        "started_utc": "2026-10-08T14:04:23.092568+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 400,
+        "error": "HTTP Error 400: Bad Request",
+        "path": "evidence/screening/search_records/pending_sources/SUP0206/source_02.raw",
+        "sha256": "20332b7f504e84c1bbbc7570f8728d79b2c2db445b3365e667a37eac42f06bdc",
+        "bytes": 159,
+        "finished_utc": "2026-10-08T14:04:24.876153+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0206/manifest.json; original literature/source_retrieval/sources/SUP0206/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0219",
+    "candidate_id": "SUP0219",
+    "title": "Explainable modeling of single-cell perturbation data using attention and sparse dictionary learning.",
+    "doi": "10.1016/j.cels.2025.101245",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:28.399071+00:00",
+    "attempts": [
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S240547122500078X?httpAccept=text/xml",
+        "started_utc": "2026-10-08T14:04:20.535246+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://api.elsevier.com/content/article/PII:S240547122500078X?httpAccept=text/xml",
+        "content_type": "text/xml;charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0219/source_00.raw",
+        "sha256": "a7c0426d15517a738283a581ececbe2cc7c4ebe5a6fd610fde0c98f68644b166",
+        "bytes": 1837,
+        "finished_utc": "2026-10-08T14:04:22.326147+00:00"
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S240547122500078X?httpAccept=text/plain",
+        "started_utc": "2026-10-08T14:04:22.326276+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 400,
+        "error": "HTTP Error 400: Bad Request",
+        "path": "evidence/screening/search_records/pending_sources/SUP0219/source_01.raw",
+        "sha256": "20332b7f504e84c1bbbc7570f8728d79b2c2db445b3365e667a37eac42f06bdc",
+        "bytes": 159,
+        "finished_utc": "2026-10-08T14:04:23.844093+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.cels.2025.101245",
+        "started_utc": "2026-10-08T14:04:23.844226+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://linkinghub.elsevier.com/retrieve/pii/S240547122500078X",
+        "content_type": "text/html;charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0219/source_02.raw",
+        "sha256": "abefb06aed45c34ba65bb250404bedf662bf1e5217080b7b5ae5d01cec38bcd5",
+        "bytes": 3013,
+        "finished_utc": "2026-10-08T14:04:28.398747+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0219/source_02.txt",
+        "text_chars": 72
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0219/manifest.json; original literature/source_retrieval/sources/SUP0219/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0240",
+    "candidate_id": "SUP0240",
+    "title": "CellDuality: Unlocking Biological Reasoning in LLMs with Self-Supervised RLVR.",
+    "doi": "",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Europe PMC (2 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:20.534723+00:00",
+    "attempts": [],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0240/manifest.json; original literature/source_retrieval/sources/SUP0240/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0250",
+    "candidate_id": "SUP0250",
+    "title": "Attention-Based Hierarchical Graph Autoencoder for Dose-Specific Single-Cell Resistance Dynamics",
+    "doi": "10.21203/rs.3.rs-8240360/v1",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:25.911085+00:00",
+    "attempts": [
+      {
+        "url": "https://www.researchsquare.com/article/rs-8240360/v1",
+        "started_utc": "2026-10-08T14:04:20.535548+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.researchsquare.com/article/rs-8240360/v1",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0250/source_00.raw",
+        "sha256": "33fdcfc0557cc8d578b05ec6b27f8c19bf3800c9e725443069b419f4a5d0ec45",
+        "bytes": 82833,
+        "finished_utc": "2026-10-08T14:04:22.102464+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0250/source_00.txt",
+        "text_chars": 3411
+      },
+      {
+        "url": "https://www.researchsquare.com/article/rs-8240360/v1.html",
+        "started_utc": "2026-10-08T14:04:22.103428+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.researchsquare.com/article/rs-8240360/v1.html",
+        "content_type": "text/html;charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0250/source_01.raw",
+        "sha256": "e9d2eafb7e2d69b0a2e4f5a60c1d34094cf63ca4fc9fff23412d0dfa4f2e6d65",
+        "bytes": 2862,
+        "finished_utc": "2026-10-08T14:04:23.215273+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0250/source_01.txt",
+        "text_chars": 2175
+      },
+      {
+        "url": "https://doi.org/10.21203/rs.3.rs-8240360/v1",
+        "started_utc": "2026-10-08T14:04:23.215522+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.researchsquare.com/article/rs-8240360/v1",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0250/source_02.raw",
+        "sha256": "33fdcfc0557cc8d578b05ec6b27f8c19bf3800c9e725443069b419f4a5d0ec45",
+        "bytes": 82833,
+        "finished_utc": "2026-10-08T14:04:25.910039+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0250/source_02.txt",
+        "text_chars": 3411
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0250/manifest.json; original literature/source_retrieval/sources/SUP0250/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0260",
+    "candidate_id": "SUP0260",
+    "title": "PertSpectra: Interpretable Matrix Factorization for Predicting Functional Impact of Genetic Perturbation Experiments.",
+    "doi": "10.1142/9789819824755_0033",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC (2 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:28.683950+00:00",
+    "attempts": [
+      {
+        "url": "https://psb.stanford.edu/psb-online/proceedings/psb26/chang_s.pdf",
+        "started_utc": "2026-10-08T14:04:22.578921+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://psb.stanford.edu/psb-online/proceedings/psb26/chang_s.pdf",
+        "content_type": "application/pdf",
+        "path": "evidence/screening/search_records/pending_sources/SUP0260/source_00.raw",
+        "sha256": "23d2bbe7251e612e4a8978290db3714243ffd53a6a681b344e17aaac47507ea5",
+        "bytes": 2015715,
+        "finished_utc": "2026-10-08T14:04:26.495728+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0260/source_00.txt",
+        "text_chars": 37516
+      },
+      {
+        "url": "https://doi.org/10.1142/9789819824755_0033",
+        "started_utc": "2026-10-08T14:04:26.649345+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0260/source_01.raw",
+        "sha256": "c1118acdd3abe85f105b8a17d33d2e43d2aa5abbf3e8617f39bf4a0b09b8a596",
+        "bytes": 5611,
+        "finished_utc": "2026-10-08T14:04:28.683819+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0260/manifest.json; original literature/source_retrieval/sources/SUP0260/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0270",
+    "candidate_id": "SUP0270",
+    "title": "Deep-learning-based de novo discovery and design of therapeutics that reverse disease-associated transcriptional phenotypes.",
+    "doi": "10.1016/j.cell.2026.02.016",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:30.265190+00:00",
+    "attempts": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13041732/",
+        "started_utc": "2026-10-08T14:04:22.632661+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13041732/",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0270/source_00.raw",
+        "sha256": "7ed06d3ebf5946c7f094701f3e4a5f0533a2fb3f11409f5f0d5604f5d8d4e558",
+        "bytes": 420338,
+        "finished_utc": "2026-10-08T14:04:27.065207+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0270/source_00.txt",
+        "text_chars": 168224
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S0092867426002230?httpAccept=text/xml",
+        "started_utc": "2026-10-08T14:04:27.070059+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://api.elsevier.com/content/article/PII:S0092867426002230?httpAccept=text/xml",
+        "content_type": "text/xml;charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0270/source_01.raw",
+        "sha256": "550f4e1735d1c14896b072774122aff665c39b7d0f46b9048aadec1bf0049cea",
+        "bytes": 2018,
+        "finished_utc": "2026-10-08T14:04:28.700145+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0270/source_01.txt",
+        "text_chars": 421
+      },
+      {
+        "url": "https://api.elsevier.com/content/article/PII:S0092867426002230?httpAccept=text/plain",
+        "started_utc": "2026-10-08T14:04:28.700757+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 400,
+        "error": "HTTP Error 400: Bad Request",
+        "path": "evidence/screening/search_records/pending_sources/SUP0270/source_02.raw",
+        "sha256": "20332b7f504e84c1bbbc7570f8728d79b2c2db445b3365e667a37eac42f06bdc",
+        "bytes": 159,
+        "finished_utc": "2026-10-08T14:04:30.265051+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0270/manifest.json; original literature/source_retrieval/sources/SUP0270/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0275",
+    "candidate_id": "SUP0275",
+    "title": "Leveraging Biological Networks for Robust Gene Perturbation Prediction",
+    "doi": "10.20944/preprints202511.1380.v1",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC (2 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:26.850870+00:00",
+    "attempts": [
+      {
+        "url": "https://www.preprints.org/manuscript/202511.1380/v1/download",
+        "started_utc": "2026-10-08T14:04:23.613471+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0275/source_00.raw",
+        "sha256": "f721354d9a0ee77ea7cc27837891e33271575b7fec99a0503cc7fa5a54504a76",
+        "bytes": 421,
+        "finished_utc": "2026-10-08T14:04:24.770826+00:00"
+      },
+      {
+        "url": "https://doi.org/10.20944/preprints202511.1380.v1",
+        "started_utc": "2026-10-08T14:04:24.770980+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0275/source_01.raw",
+        "sha256": "d1234d7d64b3972ecd2c93225cd89cfee8577a101caa096c8d07c3435ddcb7ed",
+        "bytes": 408,
+        "finished_utc": "2026-10-08T14:04:26.850794+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0275/manifest.json; original literature/source_retrieval/sources/SUP0275/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0292",
+    "candidate_id": "SUP0292",
+    "title": "A deep generative model for deciphering cellular dynamics and in silico drug discovery in complex diseases.",
+    "doi": "10.1038/s41551-025-01423-7",
+    "prior_status": "Unresolved eligibility",
+    "prior_reason": "The ex vivo drug prediction uses ten treatment DEGs as perturbation inputs and scores 100 treatment DEGs. Whether marker discovery and final evaluation used disjoint outcomes remains unstated; absence of raw treated-cell encoder input does not answer this.",
+    "retrieval_utc": "2026-10-08T14:04:31.481838+00:00",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.1038/s41551-025-01423-7",
+        "started_utc": "2026-10-08T14:04:24.876555+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/s41551-025-01423-7?error=cookies_not_supported&code=0881ace7-6c9b-45ef-bc21-abe1d41e32ab",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0292/source_00.raw",
+        "sha256": "1f8923780c624419517d1fad44cd3d2e9eaebfd6d003f21b379770c89af18d9e",
+        "bytes": 987559,
+        "finished_utc": "2026-10-08T14:04:31.472122+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0292/source_00.txt",
+        "text_chars": 193060
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "SUP0292 P54\u201355,P61; Fig8o"
+  },
+  {
+    "screen_id": "SCR-0326",
+    "candidate_id": "SUP0326",
+    "title": "Large-scale foundation model on single-cell transcriptomics.",
+    "doi": "10.1038/s41592-024-02305-7",
+    "prior_status": "Unresolved eligibility",
+    "prior_reason": "Public journal supplement now establishes quantitative Adamson/Dixit/Norman holdout prediction (Section5, FigS6). Its relationship to the already included xTrimoGene architecture study remains unresolved at study-entity level: same core authors/backbone and GEARS tasks, but scFoundation adds read-depth-aware pretraining. Full journal Methods and checkpoint/result lineage are needed before counting another independent study.",
+    "retrieval_utc": "2026-10-08T14:04:49.578343+00:00",
+    "attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41592-024-02305-7",
+        "started_utc": "2026-10-08T14:04:25.672502+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/s41592-024-02305-7?error=cookies_not_supported&code=81a7c9b7-e670-4367-b89f-9769cd0c20bb",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0326/source_00.raw",
+        "sha256": "901d6c87dd9bc58ea8efcd78ec9e6faba70745117c24170e9404066f13d1efbd",
+        "bytes": 433485,
+        "finished_utc": "2026-10-08T14:04:32.931793+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0326/source_00.txt",
+        "text_chars": 35633
+      },
+      {
+        "url": "https://www.nature.com/articles/s41592-024-02305-7.pdf",
+        "started_utc": "2026-10-08T14:04:32.936102+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/s41592-024-02305-7?error=cookies_not_supported&code=62e38ebf-4f1f-4c2e-9dac-76c148516b69",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0326/source_01.raw",
+        "sha256": "62155d08f16f06716a3860530ffa3b5d3fbcd8d9300cfd0ac92b0fbb3745242e",
+        "bytes": 433485,
+        "finished_utc": "2026-10-08T14:04:42.877552+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0326/source_01.txt",
+        "text_chars": 35633
+      },
+      {
+        "url": "https://doi.org/10.1038/s41592-024-02305-7",
+        "started_utc": "2026-10-08T14:04:42.891075+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.nature.com/articles/s41592-024-02305-7?error=cookies_not_supported&code=2b148a83-ddb7-466c-8a20-bd99f997a541",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0326/source_02.raw",
+        "sha256": "8a1b31ca6523c2d545f6d4b0d9df114eb41746265ef91500d0b0e48f0b5aeac1",
+        "bytes": 433485,
+        "finished_utc": "2026-10-08T14:04:49.571527+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0326/source_02.txt",
+        "text_chars": 35633
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "October SUP0326 supplement.pdf p4\u20135 Section5, p10 FigS6; Nature abstract/data availability; official biomap-research/scFoundation README; SUP0763 P8,P43,P49\u201359"
+  },
+  {
+    "screen_id": "SCR-0403",
+    "candidate_id": "SUP0403",
+    "title": "BioML-bench: Evaluation of AI Agents for End-to-End Biomedical ML",
+    "doi": "10.1101/2025.09.01.673319",
+    "prior_status": "Unresolved eligibility",
+    "prior_reason": "The report states hidden-test task capsules and includes an OpenProblems domain, but retained body text does not identify the perturbation task output, source assay and task-specific result together. The new repository search did not retrieve a matching capsule.",
+    "retrieval_utc": "2026-10-08T14:04:27.820768+00:00",
+    "attempts": [
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319v1.full",
+        "started_utc": "2026-10-08T14:04:25.911295+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319v1.full",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0403/source_00.raw",
+        "sha256": "42bcc4bb138a5dbe0ab98349e8819b34daafdacfeb04190cb578b80bb1ab1406",
+        "bytes": 178603,
+        "finished_utc": "2026-10-08T14:04:27.818409+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0403/source_00.txt",
+        "text_chars": 33287
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "SUP0403 P10\u201313,P29; October repository search manifest"
+  },
+  {
+    "screen_id": "SCR-0446",
+    "candidate_id": "SUP0446",
+    "title": "TarDis: Achieving Robust and Structured Disentanglement of Multiple Covariates",
+    "doi": "10.1101/2024.06.20.599903",
+    "prior_status": "Unresolved eligibility",
+    "prior_reason": "Counterfactual R2 is reported on infected-hepatocyte covariates and developmental lung covariates. The generative/reconstruction formula leaves the encoder input for the withheld infected condition unresolved; Norman/sci-Plex latent disentanglement alone does not establish forward prediction.",
+    "retrieval_utc": "2026-10-08T14:04:31.980962+00:00",
+    "attempts": [
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2024.06.20.599903v1.full",
+        "started_utc": "2026-10-08T14:04:26.826450+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2024.06.20.599903v1.full",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0446/source_00.raw",
+        "sha256": "8a49347429d6db4532f67a5e460731b1b8344b44a06640072df8a9cc6810588b",
+        "bytes": 497603,
+        "finished_utc": "2026-10-08T14:04:31.974495+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0446/source_00.txt",
+        "text_chars": 112640
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "SUP0446 P24\u201326,P68\u201369,P82\u201384,P128\u2013133"
+  },
+  {
+    "screen_id": "SCR-0504",
+    "candidate_id": "SUP0504",
+    "title": "MultiCPA: Multimodal Compositional Perturbation Autoencoder",
+    "doi": "10.1101/2022.07.08.499049",
+    "prior_status": "Unresolved eligibility",
+    "prior_reason": "Fig4 forward prediction explicitly uses unperturbed cells, resolving the prior encoder-input question. However, roughly5000 models were selected by counterfactual accuracy and train/test/OOD losses inspected; a final test excluded from that selection is not identified.",
+    "retrieval_utc": "2026-10-08T14:04:30.480165+00:00",
+    "attempts": [
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2022.07.08.499049v1.full",
+        "started_utc": "2026-10-08T14:04:26.851034+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2022.07.08.499049v1.full",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0504/source_00.raw",
+        "sha256": "9a94a4dfd9686e7d42c0c6211d1b02844e4ef4e47bd9a9fd51bdf2a836e334bc",
+        "bytes": 167054,
+        "finished_utc": "2026-10-08T14:04:30.477725+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0504/source_00.txt",
+        "text_chars": 28219
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "SUP0504 P12\u201316,P19\u201320; Fig2/4"
+  },
+  {
+    "screen_id": "SCR-0557",
+    "candidate_id": "SUP0557",
+    "title": "scREMOTE: Using multimodal single cell data to predict regulatory gene relationships and to build a computational cell reprogramming model.",
+    "doi": "10.1093/nargab/lqac023",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:33.123507+00:00",
+    "attempts": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8923006/",
+        "started_utc": "2026-10-08T14:04:27.821357+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8923006/",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0557/source_00.raw",
+        "sha256": "7a8c537524884226877d31673fa295019500fad577d4377c96dac42693fc94ce",
+        "bytes": 215901,
+        "finished_utc": "2026-10-08T14:04:30.068280+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0557/source_00.txt",
+        "text_chars": 63804
+      },
+      {
+        "url": "https://academic.oup.com/nargab/article-pdf/4/1/lqac023/42899039/lqac023.pdf",
+        "started_utc": "2026-10-08T14:04:30.070818+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0557/source_01.raw",
+        "sha256": "792608d272d3b0f0d74904fa21721750f63de142d35073708e73795639fa5326",
+        "bytes": 5667,
+        "finished_utc": "2026-10-08T14:04:31.124913+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1093/nargab/lqac023",
+        "started_utc": "2026-10-08T14:04:31.125040+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0557/source_02.raw",
+        "sha256": "d411e16047495148791e8caff8234aca260c1fd733c199a1fa584a54fbc3a91a",
+        "bytes": 5661,
+        "finished_utc": "2026-10-08T14:04:33.123393+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0557/manifest.json; original literature/source_retrieval/sources/SUP0557/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0631",
+    "candidate_id": "SUP0631",
+    "title": "LEARNING GENERAL TRANSFORMATIONS OF DATA FOR OUT-OF-SAMPLE EXTENSIONS.",
+    "doi": "10.1109/mlsp49062.2020.9231660",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, publisher/DOI route (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:38.846396+00:00",
+    "attempts": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8456777/",
+        "started_utc": "2026-10-08T14:04:28.399576+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8456777/",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0631/source_00.raw",
+        "sha256": "a5d477a07682d736c6818cc0724d8e2eeed937ba1ea9b5439d5e49e9f6965004",
+        "bytes": 152079,
+        "finished_utc": "2026-10-08T14:04:31.063228+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0631/source_00.txt",
+        "text_chars": 36340
+      },
+      {
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9231660",
+        "started_utc": "2026-10-08T14:04:31.065368+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/9231660/;jsessionid=934EFA20A22537E093CD0FAA1B26861D",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0631/source_01.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:34.129208+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1109/mlsp49062.2020.9231660",
+        "started_utc": "2026-10-08T14:04:34.129404+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/9231660/",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0631/source_02.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:38.846232+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0631/manifest.json; original literature/source_retrieval/sources/SUP0631/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0897",
+    "candidate_id": "SUP0897",
+    "title": "Single Cell Foundation Models Evaluation (scFME) for In-Silico Perturbation",
+    "doi": "10.1101/2025.09.22.677811",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:33.982013+00:00",
+    "attempts": [
+      {
+        "url": "https://syndication.highwire.org/content/doi/10.1101/2025.09.22.677811",
+        "started_utc": "2026-10-08T14:04:28.685181+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0897/source_00.raw",
+        "sha256": "c0c08444aa38a198f9282e7a6ed992e250e4d2add8f9e2e9d6aa1916395ea69d",
+        "bytes": 120,
+        "finished_utc": "2026-10-08T14:04:30.544066+00:00"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2025.09.22.677811v1.full",
+        "started_utc": "2026-10-08T14:04:30.544188+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2025.09.22.677811v1.full",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0897/source_01.raw",
+        "sha256": "d08a6aabe3cd84e3de4ecf9bdc8a30e4b2a3aa3eb2447bab66449ea4231846f4",
+        "bytes": 228444,
+        "finished_utc": "2026-10-08T14:04:33.979259+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0897/source_01.txt",
+        "text_chars": 66046
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0897/manifest.json; original literature/source_retrieval/sources/SUP0897/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0916",
+    "candidate_id": "SUP0916",
+    "title": "Inference of heterogeneous effects in single-cell genetic perturbation screens",
+    "doi": "10.1101/2024.05.28.596224",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (5 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:36.647504+00:00",
+    "attempts": [
+      {
+        "url": "https://syndication.highwire.org/content/doi/10.1101/2024.05.28.596224",
+        "started_utc": "2026-10-08T14:04:30.265759+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0916/source_00.raw",
+        "sha256": "a11fa9f2652988a0a9d0ea1594b29bb5aad105aacf793a5b5b2cafd01d92cccf",
+        "bytes": 120,
+        "finished_utc": "2026-10-08T14:04:32.602924+00:00"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2024.05.28.596224v1.full",
+        "started_utc": "2026-10-08T14:04:32.603066+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://www.biorxiv.org/content/10.1101/2024.05.28.596224v1.full",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0916/source_01.raw",
+        "sha256": "adc0195e57d43dc4733d4410712a98ca6f00818684f4265241f7c1359993c174",
+        "bytes": 362332,
+        "finished_utc": "2026-10-08T14:04:36.643492+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0916/source_01.txt",
+        "text_chars": 77800
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0916/manifest.json; original literature/source_retrieval/sources/SUP0916/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0946",
+    "candidate_id": "SUP0946",
+    "title": "scCADE: A Superior Tool for Predicting Perturbation Responses in Single-Cell Gene Expression Using Contrastive Learning and Attention Mechanisms",
+    "doi": "10.1109/bibm62325.2024.10822339",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:35.507514+00:00",
+    "attempts": [
+      {
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10822339",
+        "started_utc": "2026-10-08T14:04:30.480641+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/10822339/;jsessionid=3F45013292B048F44167DD428E9691B1",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0946/source_00.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:33.545033+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1109/bibm62325.2024.10822339",
+        "started_utc": "2026-10-08T14:04:33.545205+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/10822339/",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0946/source_01.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:35.507367+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0946/manifest.json; original literature/source_retrieval/sources/SUP0946/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0964",
+    "candidate_id": "SUP0964",
+    "title": "Deep Generative Models for Single-Cell Perturbation Experiments",
+    "doi": "10.7302/6286",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:34.302232+00:00",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.7302/6286",
+        "started_utc": "2026-10-08T14:04:31.482257+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0964/source_00.raw",
+        "sha256": "b9997b3af5e7f5410be49742d2c5bb78e0cf4eab1a563e2eabc718e1ccf96ddc",
+        "bytes": 5561,
+        "finished_utc": "2026-10-08T14:04:34.302105+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0964/manifest.json; original literature/source_retrieval/sources/SUP0964/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0965",
+    "candidate_id": "SUP0965",
+    "title": "Leakage-aware single-cell perturbation benchmark resource",
+    "doi": "10.5281/zenodo.21348706",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:05:15.392640+00:00",
+    "attempts": [
+      {
+        "url": "https://zenodo.org/api/records/21348706",
+        "started_utc": "2026-10-08T14:04:31.981340+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 504,
+        "error": "HTTP Error 504: Gateway Time-out",
+        "path": "evidence/screening/search_records/pending_sources/SUP0965/source_00.raw",
+        "sha256": "bef140a1a96994029153dca8c00b1750b9a5a764fb9db2dc68d7bb40e8a29e8a",
+        "bytes": 92,
+        "finished_utc": "2026-10-08T14:05:15.392292+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0965/manifest.json; original literature/source_retrieval/sources/SUP0965/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0966",
+    "candidate_id": "SUP0966",
+    "title": "Leakage-aware single-cell chemical perturbation benchmark",
+    "doi": "10.5281/zenodo.20961312",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:05:04.089487+00:00",
+    "attempts": [
+      {
+        "url": "https://zenodo.org/api/records/20961312",
+        "started_utc": "2026-10-08T14:04:33.124182+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 504,
+        "error": "HTTP Error 504: Gateway Time-out",
+        "path": "evidence/screening/search_records/pending_sources/SUP0966/source_00.raw",
+        "sha256": "bef140a1a96994029153dca8c00b1750b9a5a764fb9db2dc68d7bb40e8a29e8a",
+        "bytes": 92,
+        "finished_utc": "2026-10-08T14:05:04.088858+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0966/manifest.json; original literature/source_retrieval/sources/SUP0966/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0970",
+    "candidate_id": "SUP0970",
+    "title": "Single-Cell Drug Perturbations Prediction Using Machine Learning",
+    "doi": "10.1007/978-3-031-64067-4_3",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). The Springer preview contains an abstract and references, not Methods/Results. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:52.258415+00:00",
+    "attempts": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-64067-4_3",
+        "started_utc": "2026-10-08T14:04:33.982495+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://link.springer.com/chapter/10.1007/978-3-031-64067-4_3?error=cookies_not_supported&code=aa40e5b7-00af-4175-a3ea-95753289b27e",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0970/source_00.raw",
+        "sha256": "d4c3dab870bb43ab293058869ea82cd8a4b80d221c6cafafc26a3c997658c95d",
+        "bytes": 312748,
+        "finished_utc": "2026-10-08T14:04:44.993063+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0970/source_00.txt",
+        "text_chars": 20650
+      },
+      {
+        "url": "https://doi.org/10.1007/978-3-031-64067-4_3",
+        "started_utc": "2026-10-08T14:04:45.002159+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://link.springer.com/chapter/10.1007/978-3-031-64067-4_3?error=cookies_not_supported&code=77e96031-bcfc-47d8-b4a6-ce88a9a188a5",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0970/source_01.raw",
+        "sha256": "66552782b9c112aa813d327b238a512882da2911ffd6ab9365a35fb501430527",
+        "bytes": 312748,
+        "finished_utc": "2026-10-08T14:04:52.249357+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0970/source_01.txt",
+        "text_chars": 20650
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0970/manifest.json; original literature/source_retrieval/sources/SUP0970/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0972",
+    "candidate_id": "SUP0972",
+    "title": "scExplore: A Comparative Study of Molecular Embeddings for Single-Cell Perturbation Analysis",
+    "doi": "10.1109/iceeng64546.2025.11031337",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:41.954230+00:00",
+    "attempts": [
+      {
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11031337",
+        "started_utc": "2026-10-08T14:04:34.303421+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11031337/;jsessionid=561C28EF2BB230C2C3DC7335CF44A830",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0972/source_00.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:37.562090+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1109/iceeng64546.2025.11031337",
+        "started_utc": "2026-10-08T14:04:37.562311+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11031337/",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0972/source_01.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:41.953511+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0972/manifest.json; original literature/source_retrieval/sources/SUP0972/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0982",
+    "candidate_id": "SUP0982",
+    "title": "CellTarNet: Robust Single-Cell Perturbation Prediction using Transformer Generative Model",
+    "doi": "10.1145/3807503.3819992",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:38.583441+00:00",
+    "attempts": [
+      {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3807503.3819992",
+        "started_utc": "2026-10-08T14:04:35.507963+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0982/source_00.raw",
+        "sha256": "3acbfb69aab50d53553447a79cf2589d57370bd5cf63da6455da2db109b5912e",
+        "bytes": 5579,
+        "finished_utc": "2026-10-08T14:04:36.610316+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1145/3807503.3819992",
+        "started_utc": "2026-10-08T14:04:36.610461+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP0982/source_01.raw",
+        "sha256": "8100e8041a08f63a3634f2e5fd008f9b09c8a1a89b7ecbf1bbb83b983c52c8cd",
+        "bytes": 5567,
+        "finished_utc": "2026-10-08T14:04:38.583291+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0982/manifest.json; original literature/source_retrieval/sources/SUP0982/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0997",
+    "candidate_id": "SUP0997",
+    "title": "Representation Learning for Single-cell Perturbation Modeling: From Task-Specific Models to Foundations",
+    "doi": "10.82419/461",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:52.041022+00:00",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.82419/461",
+        "started_utc": "2026-10-08T14:04:36.647916+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://irep.mbzuai.ac.ae/items/d77c1d36-7a68-49a2-a575-201bd8e6c16c",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0997/source_00.raw",
+        "sha256": "9cce98133bf807860524516725e1d3b773da77a7ee4a754e9550d22a3367410d",
+        "bytes": 753897,
+        "finished_utc": "2026-10-08T14:04:52.034830+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0997/source_00.txt",
+        "text_chars": 3087
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0997/manifest.json; original literature/source_retrieval/sources/SUP0997/manifest.json"
+  },
+  {
+    "screen_id": "SCR-0998",
+    "candidate_id": "SUP0998",
+    "title": "Enhancing perturbation modeling in single-cell data through advanced deep learning approaches",
+    "doi": "10.7490/f1000research.1120418.1",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:41.767384+00:00",
+    "attempts": [
+      {
+        "url": "https://doi.org/10.7490/f1000research.1120418.1",
+        "started_utc": "2026-10-08T14:04:38.584058+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://f1000research.com/posters/14-1350",
+        "content_type": "text/html;charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP0998/source_00.raw",
+        "sha256": "a7e4843fe86a237a5699121df09746853b9a37fad37850f8fd0c71703799342a",
+        "bytes": 182195,
+        "finished_utc": "2026-10-08T14:04:41.761673+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP0998/source_00.txt",
+        "text_chars": 29991
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP0998/manifest.json; original literature/source_retrieval/sources/SUP0998/manifest.json"
+  },
+  {
+    "screen_id": "SCR-1004",
+    "candidate_id": "SUP1004",
+    "title": "A Topology-Aware Graph Attention Network for Predicting Single-Cell Transcriptomic Responses to Genetic Perturbations",
+    "doi": "10.1109/cyber71431.2026.11695529",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:44.116038+00:00",
+    "attempts": [
+      {
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11695529",
+        "started_utc": "2026-10-08T14:04:38.846951+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11695529/;jsessionid=31B0BD6E29A42360E469F86B1A8EA1C1",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP1004/source_00.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:42.085054+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1109/cyber71431.2026.11695529",
+        "started_utc": "2026-10-08T14:04:42.085917+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11695529/",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP1004/source_01.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:44.115492+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP1004/manifest.json; original literature/source_retrieval/sources/SUP1004/manifest.json"
+  },
+  {
+    "screen_id": "SCR-1009",
+    "candidate_id": "SUP1009",
+    "title": "scFlowBox: Potential-guided conditional flow matching for distribution-aware single-cell perturbation modeling",
+    "doi": "10.5281/zenodo.21202697",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex (3 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:52.878191+00:00",
+    "attempts": [
+      {
+        "url": "https://zenodo.org/api/records/21202697",
+        "started_utc": "2026-10-08T14:04:41.768482+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://zenodo.org/api/records/21202698",
+        "content_type": "application/json",
+        "path": "evidence/screening/search_records/pending_sources/SUP1009/source_00.raw",
+        "sha256": "1cafebf5bbff7939ba28f518799a6278569928e252285fc4c7ce218a5e8b7f97",
+        "bytes": 4228,
+        "finished_utc": "2026-10-08T14:04:52.877350+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP1009/source_00.txt",
+        "text_chars": 4228
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP1009/manifest.json; original literature/source_retrieval/sources/SUP1009/manifest.json"
+  },
+  {
+    "screen_id": "SCR-1014",
+    "candidate_id": "SUP1014",
+    "title": "A Deep Learning Approach for Single-Cell Perturbation Prediction Using Small Molecule Chemical Structures",
+    "doi": "10.1007/978-981-97-4399-5_54",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). The Springer preview contains an abstract and references, not Methods/Results. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:59.704742+00:00",
+    "attempts": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/978-981-97-4399-5_54",
+        "started_utc": "2026-10-08T14:04:41.956038+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://link.springer.com/chapter/10.1007/978-981-97-4399-5_54?error=cookies_not_supported&code=48528296-dc59-4d92-b7e6-bda6d1875145",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP1014/source_00.raw",
+        "sha256": "c3344731d67d8d1777af702aaad59c997d5cd2527d1303fc653ccd06d3645452",
+        "bytes": 299609,
+        "finished_utc": "2026-10-08T14:04:51.691162+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP1014/source_00.txt",
+        "text_chars": 19516
+      },
+      {
+        "url": "https://doi.org/10.1007/978-981-97-4399-5_54",
+        "started_utc": "2026-10-08T14:04:51.697935+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 200,
+        "resolved_url": "https://link.springer.com/chapter/10.1007/978-981-97-4399-5_54?error=cookies_not_supported&code=f8fb7f30-186e-4e63-8932-310cc43f09b0",
+        "content_type": "text/html; charset=utf-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP1014/source_01.raw",
+        "sha256": "c4c095b16d49365aed26277ef31dfeda2656eefd8a4fcd22cef82be1b2de3328",
+        "bytes": 299609,
+        "finished_utc": "2026-10-08T14:04:59.696845+00:00",
+        "text_path": "evidence/screening/search_records/pending_sources/SUP1014/source_01.txt",
+        "text_chars": 19516
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP1014/manifest.json; original literature/source_retrieval/sources/SUP1014/manifest.json"
+  },
+  {
+    "screen_id": "SCR-1020",
+    "candidate_id": "SUP1020",
+    "title": "GRN-GEARS: Interpretable Gene Regulatory Modelling for Single-Cell Perturbation Response Prediction in Precision Oncology",
+    "doi": "10.1109/icdh72779.2026.00041",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:49.282215+00:00",
+    "attempts": [
+      {
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11662213",
+        "started_utc": "2026-10-08T14:04:44.117802+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11662213/;jsessionid=40C3714BFDC40E86DDD6468DAD7E1C09",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP1020/source_00.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:47.278731+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1109/icdh72779.2026.00041",
+        "started_utc": "2026-10-08T14:04:47.279749+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 202,
+        "resolved_url": "https://ieeexplore.ieee.org/document/11662213/",
+        "content_type": "text/html; charset=UTF-8",
+        "path": "evidence/screening/search_records/pending_sources/SUP1020/source_01.raw",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "finished_utc": "2026-10-08T14:04:49.281360+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP1020/manifest.json; original literature/source_retrieval/sources/SUP1020/manifest.json"
+  },
+  {
+    "screen_id": "SCR-1073",
+    "candidate_id": "SUP1073",
+    "title": "Abstract 5472: Deep learning reveals hidden pan-cancer drug signatures across the brain-gut axis through latent space modeling of 6.6 million single-cell perturbations.",
+    "doi": "10.1158/1538-7445.am2026-5472",
+    "prior_status": "Awaiting source",
+    "prior_reason": "October1 follow-up used Crossref, Europe PMC, OpenAlex, publisher/DOI route (4 newly recorded requests). No sufficient Methods/Results or equivalent test documentation was obtained. Access limitations are not an exclusion or a negative prediction result.",
+    "retrieval_utc": "2026-10-08T14:04:52.353352+00:00",
+    "attempts": [
+      {
+        "url": "https://aacrjournals.org/cancerres/article/86/7_Supplement/5472/777793/Abstract-5472-Deep-learning-reveals-hidden-pan",
+        "started_utc": "2026-10-08T14:04:49.283959+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP1073/source_00.raw",
+        "sha256": "cbf457e9dfc918e189ea3db5a833712a8721f353300690375d0ce1d4e034534d",
+        "bytes": 5854,
+        "finished_utc": "2026-10-08T14:04:50.342376+00:00"
+      },
+      {
+        "url": "https://doi.org/10.1158/1538-7445.am2026-5472",
+        "started_utc": "2026-10-08T14:04:50.342649+00:00",
+        "eligibility_cutoff": "2026-07-16",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden",
+        "path": "evidence/screening/search_records/pending_sources/SUP1073/source_01.raw",
+        "sha256": "81f08f911b41d2bbeb34e5ccc103ba464cb2c24ce77841f8dbf2338a41b53f9d",
+        "bytes": 5854,
+        "finished_utc": "2026-10-08T14:04:52.352890+00:00"
+      }
+    ],
+    "assessment_status": "Retrieval only; human/AI assessment recorded separately",
+    "prior_source_locator": "evidence/literature/source_followup/sources/SUP1073/manifest.json; original literature/source_retrieval/sources/SUP1073/manifest.json"
+  }
+]

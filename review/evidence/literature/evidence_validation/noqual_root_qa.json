@@ -1,0 +1,370 @@
+{
+  "metadata": {
+    "Expansion_plan": "noqual_expansion_plan.csv",
+    "Actual_completed_utc": "2026-10-08T19:18:22.359001+00:00",
+    "Reader_type": "AI",
+    "Note": "Direct rereading of specified original report sections and named figure pixels; no human duplicate review and no exhaustive supplement claim"
+  },
+  "reviews": [
+    {
+      "Study_ID": "B2",
+      "Status": "Error detected: missed qualifying gene-panel comparison; task added",
+      "Read_scope": "Main Methods and Results4.2/4.3, Figs5–7 captions; complete 9-page original supplementary PDF text and original Supplementary Fig2 pixels",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/B2/publisher_fulltext.txt",
+        "evidence/literature/source_extraction/remaining_analyses_sources/B2/btaa800_supplementary_material.pdf"
+      ],
+      "Source_version": "Published Bioinformatics btaa800,2020; original supplementary file dated12July2020",
+      "Scientific_scope": "Fig7 and SuppFig2 compare non-overlapping specificity-ranked 50-gene bins. The 65%/44% improvements are trVAE-versus-scGen within bins, not across-bin effects. Other plots use squared linregress r; boxplot contains 50genes×8celltypes=400 correlated points per bin, not biological replicates.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/B2/publisher_fulltext.txt": "c2520d82fae886f888c04cd28247cfbebab3a4505acf7625681c81a2aac79930",
+        "evidence/literature/source_extraction/remaining_analyses_sources/B2/btaa800_supplementary_material.pdf": "481260b319ea4a00ce203a13d8758362b2a97c5a1e37baf07d1c9397149cdac8"
+      }
+    },
+    {
+      "Study_ID": "C15",
+      "Status": "Error detected: missed explicit training-exposure comparison; task added",
+      "Read_scope": "Main Methods, Results Figs1–6 and adjacent quantitative discussion; complete original supplementary text (3text+2figure pages)",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/C15/PMC12772209.txt",
+        "evidence/literature/source_extraction/remaining_analyses_sources/C15/pnas.2525268122.sapp.pdf"
+      ],
+      "Source_version": "PNAS2525268122 / PMC12772209 original publication",
+      "Scientific_scope": "Fig5 expressly compares cfDiffusion trained on target perturbations with dbDiffusion using inferred continuous embeddings for unseen perturbations. Model/representation/support change together; not isolated information gain. Fig6 debiasing reuses existing training-cluster information and alone is a method ablation. Target-effect-based topperturbation/gene selection restricts interpretation.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/C15/PMC12772209.txt": "ca56e940534a58dbc37602328e6cd1b932e42c7978dd8e78aa55d6bd349e10dc",
+        "evidence/literature/source_extraction/remaining_analyses_sources/C15/pnas.2525268122.sapp.pdf": "cd08fced2eaf66628b7763ab25dd9e5fdb81dd24807db10471308ffde40abca7"
+      }
+    },
+    {
+      "Study_ID": "RAFT012",
+      "Status": "No qualifying comparison identified in assessed experiment scope; experimental provenance unresolved",
+      "Read_scope": "Original SectionsIII method, all SectionIVevaluation, TablesI–III, Results and conclusion",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT012/primary_0.txt"
+      ],
+      "Source_version": "arXiv2510.13018v1,14Oct2025",
+      "Scientific_scope": "PPO versus TRPO–PPO changes optimization. JointRNA+ATAC versus RNA versus ATAC changes output dimensions and is not a fixedRNA information contrast. OpenAIGym/unnamed experimental RNA/ATAC provenance prevents additional experimental-source inference. Eligibility provenance remains a question, not manufactured confirmation.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT012/primary_0.txt": "e15ae702c843816b91229b74cabacfa0c5d646053c1120a135a0a905cdcd8b82"
+      }
+    },
+    {
+      "Study_ID": "RAFT057",
+      "Status": "No qualifying comparison confirmed in assessed report scope",
+      "Read_scope": "Main Methods and complete Results5, Figs2/3,Table1; AppendixA4/A5preprocessing and A7/Table3 prediction evaluation",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/RAFT057/primary_1.txt"
+      ],
+      "Source_version": "ICLR2024 Machine Learning for Genomics Explorations workshop report",
+      "Scientific_scope": "TianGSE152988 single setup with BIN1 80/20cell split. Topk Table1localizes the perturbed gene from observed distributions rather than matching forecast response identity. Fig3 shows selected9DEGs but no independently scored alternate gene panels. DEG direction accuracy/F1 across57targets has no explicit support, target-exposure or scoring contrast.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/RAFT057/primary_1.txt": "2abfd2b538a2ba6e1ed1d15c20869330a214bf6d17940a2b552d36f585506d97"
+      }
+    },
+    {
+      "Study_ID": "SCOPUS_FT01",
+      "Status": "No qualifying comparison confirmed in assessed perturbation experiment scope",
+      "Read_scope": "Complete main Experiments5.1/5.2,Figs3/4; AppendixD3drug data andE1perturbation modeling, Figs13/14",
+      "Original_sources": [
+        "evidence/verification/targeted_source_checks/sources/SCOPUS_FT01/identified_author_copy.txt"
+      ],
+      "Source_version": "GENOT archived author manuscript",
+      "Scientific_scope": "sciPlex163drugs/3celltypes,50PCs before60/40cell split. Tau/mass regularization is a hyperparameter ablation, not changed measurement information. HSCcrossmodal/geodesic experiments lack external intervention. Full-data PCA is a design restriction, not an additional comparison.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/verification/targeted_source_checks/sources/SCOPUS_FT01/identified_author_copy.txt": "daebd878f3c541f98fa80149c2e0a0a4410eacd7e798373aebb9a1b81b1e70b3"
+      }
+    },
+    {
+      "Study_ID": "SUP0163",
+      "Status": "Error detected: missed qualifying response-construction comparison; task added",
+      "Read_scope": "Methods3.4.3, complete Results4.3 and Fig4caption/pixels; SupplementS2.3 complete protocol",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0163/primary_0.txt",
+        "evidence/literature/source_extraction/remaining_analyses_sources/SUP0163/supplement_v1.txt",
+        "evidence/literature/evidence_validation/root_source_qa/CellTRIP_F4.jpg"
+      ],
+      "Source_version": "bioRxiv2025.11.21.689815v1,24Nov2025",
+      "Scientific_scope": "Fig4a evaluates 48h drug response; 24h withheld interpolation is a separate experiment. Same CellTRIP simulation processed with raw/steady/PCA baseline changes forecast deltas. Measured48h MAP2K1/2 clamp values and treated48h training cells are available. Raw-count trajectory model, maximum-over-time scores and manually selected24h timestep are not blind unmeasured-drug forecasts.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0163/primary_0.txt": "b0bfffeca727d25f6bed689c34e03f3a6a96fc5c17cfecea7232572c729c2e21",
+        "evidence/literature/source_extraction/remaining_analyses_sources/SUP0163/supplement_v1.txt": "3feff095706c73547e3546ba34b8e08d6421ca91308fa5a65b75d57e37b7b971",
+        "evidence/literature/evidence_validation/root_source_qa/CellTRIP_F4.jpg": "a7643af80da14a3e6d8025dd8a2da1000609e2f5f4ff90101b1592e598ddebf0"
+      }
+    },
+    {
+      "Study_ID": "SUP0255",
+      "Status": "No qualifying comparison confirmed in assessed report scope",
+      "Read_scope": "Complete available Results2.1–2.4, Methods4, all main/embedded Supplement1–3 captions",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0255/primary_0.txt"
+      ],
+      "Source_version": "DINOcell archived original primary report",
+      "Scientific_scope": "Transfer holds out70%perturbations in each target context; no matched alternate support arm. Combination additive baseline has all measured singles and same availability. Embedding purity evaluates observed-cell embeddings, not forecast-to-observed identity. Conditional centering improvement is data-not-shown architecture discussion; alternate evaluated gene panels are absent from assessed figures.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0255/primary_0.txt": "55850abfa98e86179313505db38324ccef80d4fb87439299bd0b02e222766577"
+      }
+    },
+    {
+      "Study_ID": "SUP0309",
+      "Status": "No qualifying comparison confirmed in assessed perturbation experiment scope",
+      "Read_scope": "Complete Results, Figs1–7captions; iGEARS and diffusion Methods, training and metrics",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0309/PMC12206099.txt"
+      ],
+      "Source_version": "iGTP / PMC12206099 original publication",
+      "Scientific_scope": "Fig4 infers pathways from already observed RNA; transfer correlations are not future response forecasts. Fig5 iGEARS versus GEARS top20MAPK1response compares architectures; within-versus-outsideTP compares response magnitude, not prediction error. Fig6classifies observed treatment; Fig7conditional generation has no alternate support/score design. Supplement tables concern pathway statistics/hyperparameters and not inspected individually; no whole-report certification.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0309/PMC12206099.txt": "f560878e02d91147dcc2b26a35ee858d6d0a0f573be6f6764acb5aab89142706"
+      }
+    },
+    {
+      "Study_ID": "SUP0380",
+      "Status": "Source insufficient for a potentially relevant supplementary preprocessing comparison",
+      "Read_scope": "Complete available Results, Figs1–6captions, Methods data preprocessing/modeling/comparison; no supplement available in inspected source",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP0380/primary_0.txt"
+      ],
+      "Source_version": "DeepLineage archived bioRxiv original report",
+      "Scientific_scope": "Additional time/lineage information comparisons in Figs3/5 andSuppFig5 evaluate cell-fate classification, outside RNAresponse endpoint. Natural hematopoiesis interpolation lacks intervention; reprogramming RNA prediction is eligible study evidence. MainMethods says preprocessing was varied but links missingSuppFig2/Table1; cannot establish whether reported comparison scores RNAforecast, AE reconstruction or classification. No eligible contrast added without that endpoint.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP0380/primary_0.txt": "6d38084ae35eae4ba1719e04250c10a0a38afeb6bfad7c3be6eb78a9dcdbc90b"
+      }
+    },
+    {
+      "Study_ID": "SUP1006",
+      "Status": "Error detected: missed fine-tuning and scoring-object comparisons; tasks added",
+      "Read_scope": "Methods2.1–2.4,training2.6 and complete Experiments3.1,Tables1/2,Figs2–6; original PDF Fig4 pixels",
+      "Original_sources": [
+        "evidence/literature/source_retrieval/sources/SUP1006/open_alternative_0.txt",
+        "evidence/literature/source_retrieval/sources/SUP1006/open_alternative_0.html"
+      ],
+      "Source_version": "IJCAI2025 proceedings 10.24963/ijcai.2025/1031",
+      "Scientific_scope": "Pretrain→fine-tune n2p R²higher in all five named cellline strata. Identical heldout arrays not demonstrated; LOO selects one of50cell resamplings, so sharedcells possible; preprocessing/ComBat uses integrated experiments. Fig3 compares prediction-to-target against prediction-to-input similarity on two selected K562genes; observation changes, not fixed-observation scoring. p2n reverse mapping excluded from response-forecast contrast.",
+      "Completion": "Named available experiment scope assessed; no whole-report extraction certification",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reader_type": "AI",
+      "Source_SHA256": {
+        "evidence/literature/source_retrieval/sources/SUP1006/open_alternative_0.txt": "b1fece7971ad08d11c7d7aa4ba80e94c60b495dd25c90eda41ede96fffd64b90",
+        "evidence/literature/source_retrieval/sources/SUP1006/open_alternative_0.html": "9d8745682dd0a564f6792d1102d9ead02a4732fd9b7592521a1f24aee0ca0c9b"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "Study_ID": "B2",
+      "Task_key": "GENEBINS",
+      "Question": "Endpoint / gene-set definition",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Reference_arm": "More cell-type-specific gene bins",
+      "Comparison_arm": "Less cell-type-specific gene bins",
+      "Target_set": "Kang IFNβ heldout stimulated responses of eight cell types; each bin50genes×8types",
+      "Available_support": "Same model forecasts; genes ranked by cell-type-specific absolute stimulation difference across top500DEGs",
+      "Model_scope": "trVAE;scGen;MMD-CVAE;CycleGAN;scVI;SAUCIE;CVAE",
+      "Evidence_locator": "MainFig7b/c;SupplementaryFig2 and specificity Methods",
+      "Report_version": "Bioinformatics2020 btaa800",
+      "Source_URL": "https://doi.org/10.1093/bioinformatics/btaa800",
+      "Uncertainty_unit": "Boxplots median,IQR,min/max of400gene×celltype errors/bin; not replicate uncertainty",
+      "Limitations": "Nonoverlapping panels alter target genes. Normalized absolute error |prediction-observed|/max(observed,1); exact paired bin statistics absent. FigS2shows firstfivebins while caption specifies top500; retain this mismatch. Crossmodel65%/44% is not a bin-arm effect.",
+      "Evaluation_experiments": "Kang2018 IFNβ PBMC",
+      "Metrics": [
+        {
+          "key": "error",
+          "label": "Specificity-binned normalized absolute error",
+          "direction": "Unclear",
+          "basis": "Original pixels show generally lower errors in less-specific bins but do not supply a complete within-model paired summary for the declared multi-bin contrast",
+          "higher_is_better": false,
+          "pairs": [],
+          "missing": "Complete paired numeric values not supplied in inspected text/table; figure-derived ordering retained without invented digitization"
+        }
+      ],
+      "Direction": "Unclear",
+      "Target_response_exposure": "See original available-support description",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reviewer_type": "AI",
+      "Review_date": "2026-10-09",
+      "Quality_exclusion_required": "Review source-specific exposure/selection limitations; not isolated measurement gain"
+    },
+    {
+      "Study_ID": "C15",
+      "Task_key": "TARGETEXPOSURE",
+      "Question": "Training exposure and perturbation representation",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Reference_arm": "cfDiffusion one-hot model with target perturbation included in training",
+      "Comparison_arm": "dbDiffusion inferred continuous embedding for unseen perturbation",
+      "Target_set": "Yao14 and Replogle20 largest-effect selected perturbations, separately; 300/1500genes",
+      "Available_support": "Existing other perturbation profiles supply gene/perturbation clusters and bias correction; cfDiffusion also sees target perturbation",
+      "Model_scope": "cfDiffusion versus dbDiffusion",
+      "Evidence_locator": "ResultsFig5,embedding/debiasing Methods",
+      "Report_version": "PNAS2525268122 / PMC12772209",
+      "Source_URL": "https://doi.org/10.1073/pnas.2525268122",
+      "Uncertainty_unit": "Dots are perturbations; CI overlap is an outcome, not uncertainty across independent experiments",
+      "Limitations": "Model,embedding,debiasing and target training exposure change together. No causal benefit of removing targets inferred. Exact paired PCC and CIoverlap arrays unavailable; statement equivalent onYao/betterReplogle cannot determine a uniform direction.",
+      "Evaluation_experiments": "Yao Perturb-seq;Replogle2022 Perturb-seq",
+      "Metrics": [
+        {
+          "key": "PCC",
+          "label": "PCC of control-relative mean effects",
+          "direction": "Unclear",
+          "basis": "Source describes equivalentYao and betterReplogle; complete paired values not recovered",
+          "higher_is_better": true,
+          "pairs": [],
+          "missing": "Complete paired numeric values not supplied in inspected text/table; figure-derived ordering retained without invented digitization"
+        },
+        {
+          "key": "CIoverlap",
+          "label": "Proportion of overlapping predicted/observed confidence intervals",
+          "direction": "Unclear",
+          "basis": "No recoverable complete contrast-specific numeric summary; CIoverlap is not calibrated empiricalcoverage",
+          "higher_is_better": true,
+          "pairs": [],
+          "missing": "Complete paired numeric values not supplied in inspected text/table; figure-derived ordering retained without invented digitization"
+        }
+      ],
+      "Direction": "Unclear",
+      "Target_response_exposure": "cfDiffusion includes target data; test-effect-based target/gene selection in evaluation",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reviewer_type": "AI",
+      "Review_date": "2026-10-09",
+      "Quality_exclusion_required": "Review source-specific exposure/selection limitations; not isolated measurement gain"
+    },
+    {
+      "Study_ID": "SUP0163",
+      "Task_key": "POSTPROCESS",
+      "Question": "Response construction and reference",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Reference_arm": "CellTRIP No Adjustment: finalimputed minus original untreated",
+      "Comparison_arm": "Steady-State Adjustment or PCA512 Adjustment: finalimputed minus imputedinitial or PCA-reconstructed untreated",
+      "Target_set": "Same48h DMSO→trametinib response, allcelllines inMcFarlandbenchmark; not24hinterpolation",
+      "Available_support": "Model trained on untreated/DMSO/trametinib except24h; MAP2K1/2clamped to measured48h treated means",
+      "Model_scope": "CellTRIP",
+      "Evidence_locator": "MainFig4a;Results4.3;SupplementS2.3",
+      "Report_version": "bioRxiv2025.11.21.689815v1,24Nov2025",
+      "Source_URL": "https://doi.org/10.1101/2025.11.21.689815",
+      "Uncertainty_unit": "Point estimates; no uncertainty unit for three postprocessing arms reported",
+      "Limitations": "Forecast deltas change, so not a fixed-prediction/fixed-observation score comparison. PCA arm MSE3.87/PearsonΔ.650; no exact text values for otherarms. Treatment/targetgenevaluesavailable.",
+      "Evaluation_experiments": "McFarland2020 MIX-seq trametinib",
+      "Metrics": [
+        {
+          "key": "MSE",
+          "label": "Mean squared expression error",
+          "direction": "Higher",
+          "basis": "OriginalFig4a both adjustedpoints have lowerMSE thanNoAdjustment; retain qualitativeordering",
+          "higher_is_better": false,
+          "pairs": [],
+          "missing": "Complete paired numeric values not supplied in inspected text/table; figure-derived ordering retained without invented digitization"
+        },
+        {
+          "key": "PDelta",
+          "label": "Pearson correlation of predicted and observed changes",
+          "direction": "Higher",
+          "basis": "OriginalFig4a bothadjustedpoints to right ofNoAdjustment; qualitativewithin-modelordering",
+          "higher_is_better": true,
+          "pairs": [],
+          "missing": "Complete paired numeric values not supplied in inspected text/table; figure-derived ordering retained without invented digitization"
+        }
+      ],
+      "Direction": "Higher",
+      "Target_response_exposure": "Measured48h targets and targetgene clamp values available;24h is separate heldouttask",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reviewer_type": "AI",
+      "Review_date": "2026-10-09",
+      "Quality_exclusion_required": "Review source-specific exposure/selection limitations; not isolated measurement gain"
+    },
+    {
+      "Study_ID": "SUP1006",
+      "Task_key": "FINETUNE",
+      "Question": "Target-context training adaptation",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Reference_arm": "General multicellline pretrained n2p CycSeq",
+      "Comparison_arm": "Target-cellline fine-tuned n2p CycSeq",
+      "Target_set": "K562,LP1,MM1,SUDHL4,NALM6 responseevaluation; exact commoncellidentities not established",
+      "Available_support": "Fine-tuning reuses target-cellline perturbationdata; originalmodelpretraining alsointegrates namedcelllines; optimizer/epochs change",
+      "Model_scope": "CycSeq n2p",
+      "Evidence_locator": "Methods2.2–2.4/2.6;Fig4;Table1",
+      "Report_version": "IJCAI2025 proceedings1031",
+      "Source_URL": "https://doi.org/10.24963/ijcai.2025/1031",
+      "Uncertainty_unit": "Figure error bars present; uncertainty definition not established",
+      "Limitations": "No isolated increaseinmeasurementamount established: cellline data may already pretrain. LOO50resamplings permits repeatedcells; shared preprocessing/ComBat. Exactbefore values not tabulated.",
+      "Evaluation_experiments": "Dufva2023 CROP-seq fivecelllines",
+      "Metrics": [
+        {
+          "key": "R2",
+          "label": "Source-reported R-squared",
+          "direction": "Higher",
+          "basis": "Allfive n2p fine-tuned bars exceed correspondingpretrainbars in originalFig4; aftervalues Table1 .835/.845/.927/.877/.909; retainbeforevaluesmissing",
+          "higher_is_better": true,
+          "pairs": [],
+          "missing": "Complete paired numeric values not supplied in inspected text/table; figure-derived ordering retained without invented digitization"
+        }
+      ],
+      "Direction": "Higher",
+      "Target_response_exposure": "Targetcellline already in integratedpretraining; splitunit is resampledcellset, not independentexperiment",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reviewer_type": "AI",
+      "Review_date": "2026-10-09",
+      "Quality_exclusion_required": "Review source-specific exposure/selection limitations; not isolated measurement gain"
+    },
+    {
+      "Study_ID": "SUP1006",
+      "Task_key": "TARGETREFERENCE",
+      "Question": "Similarity reference and biological endpoint",
+      "Design_class": "Representation, endpoint, gene set or other conditions changed",
+      "Reference_arm": "R-squared between generated output and control/input",
+      "Comparison_arm": "R-squared between same generated output and measured perturbed target",
+      "Target_set": "SelectedMED30 andTTK K562 perturbations; n2p forwardprediction only",
+      "Available_support": "Same modeloutput compared with different observed response vectors",
+      "Model_scope": "CycSeq n2p",
+      "Evidence_locator": "Experiments3.1 triangularvalidation;Fig3",
+      "Report_version": "IJCAI2025 proceedings1031",
+      "Source_URL": "https://doi.org/10.24963/ijcai.2025/1031",
+      "Uncertainty_unit": "No independent-replicate interval established",
+      "Limitations": "Observed scoringobjectchanges, not a pure fixed-observation scoringcomparison. Two selectedcancer genes do not establish generalidentityrecovery. Source reports averageR² .70/.68 but does not unambiguously separate all forward/reversearmnumbers in text.",
+      "Evaluation_experiments": "Replogle2022 K562 MED30/TTK",
+      "Metrics": [
+        {
+          "key": "R2",
+          "label": "Source-reported R-squared to alternative observed response",
+          "direction": "Higher",
+          "basis": "Source explicitly states target-output similarity exceeds input-output similarity for the nameddemonstration; exactpairedforward-only numbers not available",
+          "higher_is_better": true,
+          "pairs": [],
+          "missing": "Complete paired numeric values not supplied in inspected text/table; figure-derived ordering retained without invented digitization"
+        }
+      ],
+      "Direction": "Higher",
+      "Target_response_exposure": "See original available-support description",
+      "Actual_read_utc": "2026-10-08T19:18:22.359001+00:00",
+      "Reviewer_type": "AI",
+      "Review_date": "2026-10-09",
+      "Quality_exclusion_required": "Review source-specific exposure/selection limitations; not isolated measurement gain"
+    }
+  ]
+}

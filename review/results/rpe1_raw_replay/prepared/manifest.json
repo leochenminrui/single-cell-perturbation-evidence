@@ -1,0 +1,14 @@
+{
+  "signature": "609a84abff11f5d9ee56c3de989c4dae9bf177cdd64e3d0e35e17d7d7b8a4260",
+  "freeze_sha256": "30b6a0133c6c79128f055d9c33a25153b48e604e9d75e47a49ef35a403d7822c",
+  "completed_at": "2026-09-29T03:07:53.596303+00:00",
+  "n_eligible": 547,
+  "hashes": {
+    "arrays.npz": "067fabc36dc1525e476610d2f6f2bf48c03e30f692355b1b7fc5fcb5254ccfd6",
+    "keys.json": "ef48af4ae6f3f4ebba168eec982b0deb99d1159be4b37dcdf801d129d949a7ee",
+    "gene_panel.json": "0f1c1eb58ae9ed74daa45b06713f49ec2118165b70ebd5ce57d3f63f2958de99",
+    "eligibility.json": "06862ca4ca796d73685f4e5feab80cc2cdfa5f178743c3ddbaeed6d713734bad",
+    "pilot_selection.json": "87ba7ece242a90ba636c264b80d8fe45fee61123765e4bec60ea04b68473decf"
+  },
+  "effects_computed": false
+}

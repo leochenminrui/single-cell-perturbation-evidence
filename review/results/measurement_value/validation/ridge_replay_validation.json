@@ -1,0 +1,16 @@
+{
+  "independent_implementation": "Centered ridge normal equations via scipy.linalg.solve, no sklearn estimator",
+  "fits": 567,
+  "original_alpha1_refits": 189,
+  "alpha1_prediction_max_absolute_error": 1.1102230246251565e-15,
+  "joint_additive_residual_squared_error_max_difference": 3.469446951953614e-18,
+  "all_arm_identity_counts_and_cell_counts_recomputed": true,
+  "both_one_component_choices_checked": true,
+  "deterministic_unrelated_singleton_selection_checked": true,
+  "populations": {
+    "all_27": 27,
+    "exposure_defined_23": 23
+  },
+  "matching_cell_difference_min": -79,
+  "matching_cell_difference_max": 503
+}

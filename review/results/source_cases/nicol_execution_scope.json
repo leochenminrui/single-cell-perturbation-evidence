@@ -1,0 +1,9 @@
+{
+  "source_notebook_sha256": "6248f870527506bce364f6941ae6761cab62cd758e8dc791095008f0f3954471",
+  "author_function": "cell 2: split_control_rho and rowwise_cosine_similarity",
+  "source_function_unmodified": true,
+  "new_input_target_model_budget_records": 940,
+  "maximum_difference_from_our_cosine_implementation": 3.3306690738754696e-16,
+  "historical_Nicol_experiment_reproduced": false,
+  "scientific_scope": "Function/formula replay on documented newly generated experimental inputs. Authors historical processed splits and prediction matrices were not recovered. This does not reproduce or correct the published 20 aggregate contrasts."
+}

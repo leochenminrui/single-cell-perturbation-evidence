@@ -1,0 +1,67 @@
+{
+  "axes": [
+    "budget",
+    "draw",
+    "test_target",
+    "metric",
+    "model",
+    "combo"
+  ],
+  "models": [
+    "control_mean",
+    "perturbation_mean",
+    "ridge",
+    "knn"
+  ],
+  "metrics": [
+    "pearson",
+    "cosine"
+  ],
+  "combos": [
+    "AA",
+    "BB",
+    "AB",
+    "BA"
+  ],
+  "targets": [
+    "ZC3HAV1_CEBPE",
+    "MAP2K3_ELMSAN1",
+    "ETS2_CNN1",
+    "JUN_CEBPB",
+    "FOXA3_FOXA1",
+    "C3orf72_FOXL2",
+    "SGK1_S1PR2",
+    "BCL2L11_BAK1",
+    "ETS2_MAP7D1",
+    "CDKN1C_CDKN1A",
+    "SET_KLF1",
+    "RHOXF2_SET",
+    "FOXA1_HOXB9",
+    "SAMD1_ZBTB1",
+    "AHR_FEV",
+    "CBL_UBASH3B",
+    "CEBPB_CEBPA",
+    "DUSP9_IGDCC3",
+    "KIF18B_KIF2C",
+    "PTPN12_UBASH3A",
+    "ZBTB10_ELMSAN1",
+    "ETS2_IGDCC3",
+    "SET_CEBPE",
+    "KLF1_FOXA1",
+    "FOXA3_HOXB9",
+    "FOXF1_FOXL2",
+    "TMSB4X_BAK1"
+  ],
+  "budgets": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "reference_sampling": "nested prefixes of disjoint A/B groups; coupled budgets",
+  "source_keys": "keys.json",
+  "completed_utc": "2026-09-29T03:10:00.730584+00:00",
+  "excluded_model": "MLP: failed numerical convergence; details in original fitting.json and optimizer amendment",
+  "family_size_retained": 200
+}

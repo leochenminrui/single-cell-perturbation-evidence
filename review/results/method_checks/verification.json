@@ -1,0 +1,140 @@
+[
+  {
+    "check": "finite_pool_variance",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "disjoint_cross_covariance",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "bilinear_pointwise_identity",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "shared_numerator_expectation",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "nonshared_numerator_expectation",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "bilinear_pointwise_identity",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "shared_numerator_expectation",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "nonshared_numerator_expectation",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "squared_distance_pointwise_identity",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "squared_distance_pointwise_identity",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "bilinear_pointwise_identity",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "shared_numerator_expectation",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "nonshared_numerator_expectation",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "bilinear_pointwise_identity",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "shared_numerator_expectation",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "nonshared_numerator_expectation",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "squared_distance_pointwise_identity",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "squared_distance_pointwise_identity",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "A_B_swap",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "translation_invariance",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "Pearson_gene_constant_invariance",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "A_B_disjoint_and_stratum_membership",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "randomization_reproducibility",
+    "passed": true,
+    "value": null
+  },
+  {
+    "check": "exact_binomial_lower_bound_coverage",
+    "passed": true,
+    "value": {
+      "family": 20,
+      "maximum_noncoverage_on_grid": 0.0024972446606539253,
+      "alpha": 0.0025
+    }
+  },
+  {
+    "check": "exact_binomial_lower_bound_coverage",
+    "passed": true,
+    "value": {
+      "family": 200,
+      "maximum_noncoverage_on_grid": 0.00024990841158186355,
+      "alpha": 0.00025
+    }
+  },
+  {
+    "check": "finite_pool_counterexample_found",
+    "passed": true,
+    "value": null
+  }
+]

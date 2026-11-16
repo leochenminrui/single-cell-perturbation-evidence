@@ -1,0 +1,122 @@
+{
+  "E09-UPD0440": {
+    "reports": 2,
+    "DOIs": [
+      "https://doi.org/10.1016/j.cell.2019.01.006",
+      "https://doi.org/10.1101/191056"
+    ]
+  },
+  "E09-SCR0326": {
+    "reports": 2,
+    "DOIs": [
+      "https://doi.org/10.1038/s41592-024-02305-7",
+      "https://doi.org/10.1101/2023.05.29.542705"
+    ]
+  },
+  "E09-UPD4770": {
+    "reports": 2,
+    "DOIs": [
+      "https://doi.org/10.48550/arxiv.2409.19482",
+      "https://doi.org/10.1093/nar/gkad450"
+    ]
+  },
+  "CMonge_guard": [
+    {
+      "id": "DIR-C05-COVERAGE-RMSE",
+      "direction": "Lower",
+      "basis": "12 of 12 model-by-dataset-by-selection-strategy means worsen and 0 improve at 25% versus 100% support. These use 60 quarter-support and 30 shared full-support fold records; the study has one vote per mechanism. RPE1 FPS quarter/full-support means: TabICL 0.4145/0.3771; TabPFN 0.4361/0.3823. FPS is computed from the measured effect vectors of the complete training pool, so this contrast concerns support supplied to the model, not a prospective reduction in assays. Phenocopy AUROC and Recall@10 compare perturbation neighborhoods; they are not DEG-identity recovery. Shared folds and baseline records are not independent observations."
+    },
+    {
+      "id": "DIR-C05-COVERAGE-COS",
+      "direction": "Mixed",
+      "basis": "10 of 12 model-by-dataset-by-selection-strategy means worsen and 2 improve at 25% versus 100% support. These use 60 quarter-support and 30 shared full-support fold records; the study has one vote per mechanism. RPE1 FPS quarter/full-support means: TabICL 0.6304/0.5827; TabPFN 0.6108/0.5697. FPS is computed from the measured effect vectors of the complete training pool, so this contrast concerns support supplied to the model, not a prospective reduction in assays. Phenocopy AUROC and Recall@10 compare perturbation neighborhoods; they are not DEG-identity recovery. Shared folds and baseline records are not independent observations."
+    },
+    {
+      "id": "DIR-C05-COVERAGE-AUROC",
+      "direction": "Lower",
+      "basis": "12 of 12 model-by-dataset-by-selection-strategy means worsen and 0 improve at 25% versus 100% support. These use 60 quarter-support and 30 shared full-support fold records; the study has one vote per mechanism. RPE1 FPS quarter/full-support means: TabICL 0.8514/0.9045; TabPFN 0.8535/0.9097. FPS is computed from the measured effect vectors of the complete training pool, so this contrast concerns support supplied to the model, not a prospective reduction in assays. Phenocopy AUROC and Recall@10 compare perturbation neighborhoods; they are not DEG-identity recovery. Shared folds and baseline records are not independent observations."
+    },
+    {
+      "id": "DIR-C05-COVERAGE-RECALL",
+      "direction": "Lower",
+      "basis": "12 of 12 model-by-dataset-by-selection-strategy means worsen and 0 improve at 25% versus 100% support. These use 60 quarter-support and 30 shared full-support fold records; the study has one vote per mechanism. RPE1 FPS quarter/full-support means: TabICL 0.3768/0.4597; TabPFN 0.3736/0.4613. FPS is computed from the measured effect vectors of the complete training pool, so this contrast concerns support supplied to the model, not a prospective reduction in assays. Phenocopy AUROC and Recall@10 compare perturbation neighborhoods; they are not DEG-identity recovery. Shared folds and baseline records are not independent observations."
+    },
+    {
+      "id": "REV8-C05-REFERENCEEXPRESSION-RMSE",
+      "direction": "Higher",
+      "basis": "HepG2 TabICL .549 auxiliary-only to .468 with Perturb-seq refs (difference−.081; source calls17% but denominator unspecified). Text reports same direction across datasets/models."
+    },
+    {
+      "id": "REV8-C05-REFERENCEEXPRESSION-COS",
+      "direction": "Unclear",
+      "basis": "Contrast reported across four metrics in Figs6–7; exact paired metric values unavailable."
+    },
+    {
+      "id": "REV8-C05-REFERENCEEXPRESSION-AUROC",
+      "direction": "Unclear",
+      "basis": "Contrast reported across four metrics in Figs6–7; exact paired metric values unavailable."
+    },
+    {
+      "id": "REV8-C05-REFERENCEEXPRESSION-RECALL",
+      "direction": "Unclear",
+      "basis": "Contrast reported across four metrics in Figs6–7; exact paired metric values unavailable."
+    },
+    {
+      "id": "REV8-C05-AUXILIARYMODALITY-RMSE",
+      "direction": "Mixed",
+      "basis": "Figure11/source explicitly reports effects differing by model/dataset with positive and negative changes and most absolute relative changes<1%. No single modality dominates."
+    },
+    {
+      "id": "REV8-C05-CONTEXTCELLS-DPC",
+      "direction": "Unclear",
+      "basis": "Source says OT regressors degrade gracefully and STACK more sensitive as source fraction decreases; native per-metric directions and values not recoverable."
+    },
+    {
+      "id": "REV8-C05-CONTEXTCELLS-DESP",
+      "direction": "Unclear",
+      "basis": "Source says OT regressors degrade gracefully and STACK more sensitive as source fraction decreases; native per-metric directions and values not recoverable."
+    },
+    {
+      "id": "REV8-C05-CONTEXTCELLS-DIR",
+      "direction": "Unclear",
+      "basis": "Source says OT regressors degrade gracefully and STACK more sensitive as source fraction decreases; native per-metric directions and values not recoverable."
+    },
+    {
+      "id": "REV8-C05-CONTEXTCELLS-DE_REC",
+      "direction": "Unclear",
+      "basis": "Source says OT regressors degrade gracefully and STACK more sensitive as source fraction decreases; native per-metric directions and values not recoverable."
+    },
+    {
+      "id": "REV8-C05-CONTEXTCELLS-PDS",
+      "direction": "Unclear",
+      "basis": "Source says OT regressors degrade gracefully and STACK more sensitive as source fraction decreases; native per-metric directions and values not recoverable."
+    },
+    {
+      "id": "REV8-C05-CONTEXTCELLS-ED",
+      "direction": "Unclear",
+      "basis": "Source says OT regressors degrade gracefully and STACK more sensitive as source fraction decreases; native per-metric directions and values not recoverable."
+    },
+    {
+      "id": "REV8-C05-SUPPORTCOMPOSITION-RMSE",
+      "direction": "Higher",
+      "basis": "At25%, all6 model/dataset means lower with FPS; differences−.04783,−.05305,−.06851,−.04638,−.04065,−.08479 (TabICL HepG2/Jurkat/RPE1;TabPFN same). Other fractions retained in CSV. Acrossall3fractions,all18meansimprove."
+    },
+    {
+      "id": "REV8-C05-SUPPORTCOMPOSITION-COS",
+      "direction": "Mixed",
+      "basis": "At25% FPS−random:TabICL HepG2−.015693,Jurkat+.042462,RPE1+.127071;TabPFN HepG2−.003777,Jurkat+.051151,RPE1+.194933. Dataset-specific opposite directions retained."
+    },
+    {
+      "id": "REV8-C05-SUPPORTCOMPOSITION-AUROC",
+      "direction": "Mixed",
+      "basis": "At25%, all6 decrease:−.02717,−.03275,−.00917,−.02505,−.03776,−.00443. Full3fractions inCSV. Across all3fractions,14of18model/dataset/fraction means decrease and4increase; opposing source-defined strata requireMixed."
+    },
+    {
+      "id": "REV8-C05-SUPPORTCOMPOSITION-RECALL",
+      "direction": "Mixed",
+      "basis": "At25%FPS−random: +.002557,−.000222,+.008694,+.004350,−.009359,+.012243; opposing dataset-strata signs retained."
+    }
+  ],
+  "scientific_direction_orientation": "Verified native declared-arm direction reverses only when fixed-target reference supplies more ordered information; all other designs remain not-applicable.",
+  "actual_verified_utc": "2026-10-08T20:35:35.921385+00:00"
+}

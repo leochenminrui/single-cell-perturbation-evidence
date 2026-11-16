@@ -1,0 +1,63 @@
+{
+  "recorded_utc": "2026-10-09T07:52:34.479053+00:00",
+  "reader": "AI",
+  "report_scope": "REFID-C05 pinned author implementation at commit3e04fcfd064f2483539bdea3fae4401d680662e8, 2026-04-29",
+  "qualification": "The top-k panels are source-defined observed DE-gene lists, not significance-filtered gene sets. At pinned commit 3e04fcfd064f2483539bdea3fae4401d680662e8, TabICL calls compute_or_load_presage_degs (tabicl_multiview.py lines 2771-2782): this loads an existing merged DE cache first (presage_degs.py lines 23-28), otherwise ranks Wilcoxon scores with rankby_abs=True (lines 50-68). A separate pseudobulk helper ranks absolute log-expression shifts (lines 76-89 and 132-157). The actual run-specific merged caches were not recovered, so an absolute-expression-change ranking for every released run is not verified.",
+  "source_files": [
+    {
+      "path": "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_presage_degs.py",
+      "sha256": "020c2008fc8d0cb8dff95816a2946c584efa57570d5e46555732d5b8f0c837d8",
+      "url": "https://github.com/royerlab/tfm-perturbation/blob/3e04fcfd064f2483539bdea3fae4401d680662e8/src/ops_multi_modal/evaluation/presage_degs.py",
+      "read_ranges": [
+        [
+          13,
+          73
+        ],
+        [
+          76,
+          164
+        ]
+      ],
+      "exact_line_snapshot": [
+        {
+          "start": 13,
+          "end": 73,
+          "text": "13: def compute_or_load_presage_degs(\n14:     adata: ad.AnnData,\n15:     perturbation_key: str,\n16:     control_label: str,\n17:     cache_dir: str | Path,\n18:     top_n_genes: int = 2000,\n19: ) -> dict[str, list[str]]:\n20:     \"\"\"Compute and cache DEG ranking per perturbation for PRESAGE evaluator.\"\"\"\n21:     cache_path = Path(cache_dir)\n22:     cache_path.mkdir(parents=True, exist_ok=True)\n23:     merged_path = cache_path / \"merged.degs.json\"\n24:     legacy_merged_path = cache_path / \"merged_degs.json\"\n25:     if merged_path.exists():\n26:         return json.loads(merged_path.read_text(encoding=\"utf-8\"))\n27:     if legacy_merged_path.exists():\n28:         return json.loads(legacy_merged_path.read_text(encoding=\"utf-8\"))\n29: \n30:     if perturbation_key not in adata.obs:\n31:         raise KeyError(\n32:             f\"Missing perturbation key '{perturbation_key}' for DEG computation.\"\n33:         )\n34: \n35:     adata_work = adata.copy()\n36:     adata_work.obs[perturbation_key] = adata_work.obs[perturbation_key].astype(str)\n37:     if control_label not in set(adata_work.obs[perturbation_key].tolist()):\n38:         raise ValueError(\n39:             f\"Control label '{control_label}' missing for DEG computation \"\n40:             f\"with key '{perturbation_key}'.\"\n41:         )\n42: \n43:     adata_work.obs[perturbation_key] = adata_work.obs[perturbation_key].astype(\n44:         \"category\"\n45:     )\n46:     n_genes = min(int(top_n_genes), int(adata_work.n_vars))\n47:     if adata_work.X.max() > 1000:\n48:         sc.pp.normalize_total(adata_work, inplace=True)\n49:         sc.pp.log1p(adata_work)\n50:     sc.tl.rank_genes_groups(\n51:         adata_work,\n52:         groupby=perturbation_key,\n53:         reference=control_label,\n54:         method=\"wilcoxon\",\n55:         rankby_abs=True,\n56:         n_genes=n_genes,\n57:     )\n58: \n59:     rank_key = \"rank_genes_groups\"\n60:     names_matrix = adata_work.uns[rank_key][\"names\"]\n61:     groups = [\n62:         g for g in adata_work.obs[perturbation_key].cat.categories if g != control_label\n63:     ]\n64:     degs: dict[str, list[str]] = {}\n65:     for group in groups:\n66:         genes = [str(g) for g in names_matrix[group].tolist() if str(g)]\n67:         if genes:\n68:             degs[str(group)] = genes\n69:             group_path = cache_path / f\"{group}.json\"\n70:             group_path.write_text(json.dumps(genes, indent=2), encoding=\"utf-8\")\n71: \n72:     merged_path.write_text(json.dumps(degs, indent=2), encoding=\"utf-8\")\n73:     return degs"
+        },
+        {
+          "start": 76,
+          "end": 164,
+          "text": "76: def compute_or_load_presage_degs_pseudobulk(\n77:     adata: ad.AnnData,\n78:     perturbation_key: str,\n79:     control_label: str,\n80:     cache_dir: str | Path,\n81:     top_n_genes: int = 2000,\n82:     feature_type_col: str | None = None,\n83:     feature_type_value: str | None = None,\n84: ) -> dict[str, list[str]]:\n85:     \"\"\"Compute and cache perturbation DEGs using pseudobulk profiles.\n86: \n87:     This aggregates counts by perturbation (sum), performs library-size\n88:     normalization + log1p, and ranks genes by absolute log-expression shift\n89:     against the control pseudobulk profile.\n90:     \"\"\"\n91:     cache_path = Path(cache_dir)\n92:     cache_path.mkdir(parents=True, exist_ok=True)\n93:     merged_path = cache_path / \"merged.degs.json\"\n94:     legacy_merged_path = cache_path / \"merged_degs.json\"\n95:     if merged_path.exists():\n96:         return json.loads(merged_path.read_text(encoding=\"utf-8\"))\n97:     if legacy_merged_path.exists():\n98:         return json.loads(legacy_merged_path.read_text(encoding=\"utf-8\"))\n99: \n100:     if perturbation_key not in adata.obs:\n101:         raise KeyError(\n102:             f\"Missing perturbation key '{perturbation_key}' for DEG computation.\"\n103:         )\n104: \n105:     labels = adata.obs[perturbation_key].astype(str).to_numpy()\n106:     if control_label not in set(labels.tolist()):\n107:         raise ValueError(\n108:             f\"Control label '{control_label}' missing for DEG computation \"\n109:             f\"with key '{perturbation_key}'.\"\n110:         )\n111: \n112:     unique_labels = list(dict.fromkeys(labels.tolist()))\n113:     adata_work = adata\n114:     if feature_type_col and feature_type_value:\n115:         if feature_type_col not in adata.var:\n116:             raise KeyError(\n117:                 f\"Missing feature type column '{feature_type_col}' in adata.var.\"\n118:             )\n119:         feature_mask = (\n120:             adata.var[feature_type_col].astype(str) == str(feature_type_value)\n121:         ).to_numpy()\n122:         if not np.any(feature_mask):\n123:             raise ValueError(\n124:                 f\"No features match {feature_type_col}={feature_type_value!r}.\"\n125:             )\n126:         adata_work = adata[:, feature_mask].copy()\n127: \n128:     n_genes_total = int(adata_work.n_vars)\n129:     n_genes_keep = min(int(top_n_genes), n_genes_total)\n130:     var_names = np.asarray(adata_work.var_names.astype(str))\n131: \n132:     pseudobulk: dict[str, np.ndarray] = {}\n133:     for label in unique_labels:\n134:         mask = labels == label\n135:         if not np.any(mask):\n136:             continue\n137:         summed = np.asarray(adata_work.X[mask].sum(axis=0)).ravel().astype(np.float64)\n138:         lib_size = float(summed.sum())\n139:         if lib_size > 0.0:\n140:             summed = (summed / lib_size) * 1e4\n141:         summed = np.log1p(summed)\n142:         pseudobulk[str(label)] = summed\n143: \n144:     if control_label not in pseudobulk:\n145:         raise ValueError(\n146:             f\"Control label '{control_label}' missing after pseudobulk aggregation.\"\n147:         )\n148: \n149:     control_profile = pseudobulk[control_label]\n150:     degs: dict[str, list[str]] = {}\n151:     for label, profile in pseudobulk.items():\n152:         if label == control_label:\n153:             continue\n154:         effect = profile - control_profile\n155:         order = np.argsort(-np.abs(effect))\n156:         top_idx = order[:n_genes_keep]\n157:         genes = [str(g) for g in var_names[top_idx].tolist() if str(g)]\n158:         if genes:\n159:             degs[label] = genes\n160:             group_path = cache_path / f\"{label}.json\"\n161:             group_path.write_text(json.dumps(genes, indent=2), encoding=\"utf-8\")\n162: \n163:     merged_path.write_text(json.dumps(degs, indent=2), encoding=\"utf-8\")\n164:     return degs"
+        }
+      ]
+    },
+    {
+      "path": "evidence/literature_synthesis/source_scope/reference_identity/sources/C05_tabicl_multiview.py",
+      "sha256": "6aa20cd6763b727a02f0f21113da5e6b0feccb034fb59af593750feb5ebafdd0",
+      "url": "https://github.com/royerlab/tfm-perturbation/blob/3e04fcfd064f2483539bdea3fae4401d680662e8/src/ops_multi_modal/models/transcriptomics/tabicl_multiview.py",
+      "read_ranges": [
+        [
+          2769,
+          2783
+        ]
+      ],
+      "exact_line_snapshot": [
+        {
+          "start": 2769,
+          "end": 2783,
+          "text": "2769:         )\n2770: \n2771:         dataset_name = str(getattr(datamodule, \"dataset\", \"presage\"))\n2772:         deg_cache_dir = self.degs_cache_dir or (\n2773:             logs_dir / \"tabicl_multiview_degs\"\n2774:         )\n2775:         degs = compute_or_load_presage_degs(\n2776:             adata=adata,\n2777:             perturbation_key=self.perturbation_key,\n2778:             control_label=self.control_label,\n2779:             cache_dir=deg_cache_dir,\n2780:             top_n_genes=2000,\n2781:         )\n2782:         evaluator, _train_eval_keys, _train_eval_tgts = (\n2783:             _build_presage_evaluator("
+        }
+      ]
+    }
+  ],
+  "changes": "Metric_name_or_level_note on16 new C05 metrics and8 existing record updates; finite scope read description; source proposal producers. Authority CSVs not edited.",
+  "numerical_direction_count_change": false,
+  "all_native_effects_threshold_arrays_tasks_experiment_links_unchanged": true,
+  "remaining_gap": "The actual run-specific merged DE-gene cache and its generation history were not recovered. No assertion that the Wilcoxon fallback generated every published run.",
+  "producers": [
+    "evidence/literature_synthesis/source_scope/reference_identity/build_metric_additions.py",
+    "evidence/literature_synthesis/source_scope/reference_identity/finalize_reference_identity.py"
+  ],
+  "proposal_sha256": "0fbb10bf159f88a0ca50868d73e50c490e12f7d3f744f68dc295a77fdf98792b",
+  "results_sha256": "a9ff7329e535a65c49619400957f950fda3e7010f2282f9c70a7fa5f1f47a969"
+}

@@ -1,0 +1,6 @@
+Method,Reference_budget,Comparison_budget,Reference_value,Comparison_value,Difference,Percent_reduction,Improving_adjacent_steps,Worsening_adjacent_steps,Tied_adjacent_steps,Endpoint_direction,Numeric_scope,Target_match_status
+cf,1,80,17.264954,9.355928,-7.909025999999999,45.80971371253001,6,1,0,Higher,Eight positive-budget aggregate means only,Stable ten-cytokine by twelve-donor within-model target design confirmed in report and saved allocation counts
+m1,1,80,38.858755,33.098846,-5.759909,14.822680242843601,6,1,0,Higher,Eight positive-budget aggregate means only,Nominal ten cytokines and twelve donors match; actual rowwise matching not verified
+m2,1,80,113.314785,113.314785,0.0,0.0,0,0,7,Tie at reported precision,Eight positive-budget aggregate means only,Nominal ten cytokines and twelve donors match; actual rowwise matching not verified
+id,1,80,29.576082,29.576082,0.0,0.0,0,0,7,Tie at reported precision,Eight positive-budget aggregate means only,Mismatch: twelve cytokines; three overlap with ten CellFlow test cytokines
+cl_emb,1,80,63.243105,63.243105,0.0,0.0,0,0,7,Tie at reported precision,Eight positive-budget aggregate means only,Nominal ten cytokines and twelve donors match; actual rowwise matching not verified

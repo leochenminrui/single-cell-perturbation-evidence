@@ -1,0 +1,88 @@
+{
+  "recorded_date": "2026-09-29",
+  "state_before_execution": "Metadata inspected; no external model fits or evaluation scores inspected",
+  "seed": 20260929,
+  "normalization_total": 10000,
+  "minimum_target_cells": 30,
+  "panel_sizes": [
+    1000,
+    2000
+  ],
+  "primary_panel": 2000,
+  "control_fractions": {
+    "training": 0.25,
+    "scoring": 0.5,
+    "held_out_reference": 0.25
+  },
+  "budgets": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "draws": 200,
+  "tolerances": [
+    0,
+    0.01,
+    0.02
+  ],
+  "primary_tolerance": 0.01,
+  "stability_probability": 0.95,
+  "family_error_probability": 0.05,
+  "permutations": 200,
+  "response_components": 20,
+  "gene_feature_components": 20,
+  "ridge_alphas": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "knn_neighbors": [
+    3,
+    5,
+    10
+  ],
+  "mlp_architectures": [
+    [
+      32
+    ],
+    [
+      64,
+      32
+    ]
+  ],
+  "mlp_alphas": [
+    0.01,
+    1.0
+  ],
+  "mlp_max_iterations": 4000,
+  "datasets": {
+    "norman": {
+      "file": "NormanWeissman2019_filtered.h5ad",
+      "stratum": "gemgroup",
+      "task": "held-out double perturbations with training-observed constituents",
+      "split": "all eligible single perturbations train; double perturbations identity-hash ordered, first 60% train, next 20% validation, remainder test",
+      "features": "sum of constituent perturbation one-hot indicators"
+    },
+    "tian": {
+      "file": "TianKampmann2021_CRISPRa.h5ad",
+      "stratum": "batch",
+      "task": "held-out single-gene perturbations",
+      "split": "eligible target identities hash ordered: 60% train, 20% validation, 20% test",
+      "features": "20-component SVD of gene expression across training-target pseudobulks only, plus training-control expression mean"
+    }
+  },
+  "selection": "Minimum validation response MSE; refit selected regressors on training plus validation responses using the unchanged training-selected features and output basis",
+  "prediction": "Predicted perturbation response added to training-control mean mixed with each test target's observed technical-stratum composition; that metadata use is explicit",
+  "additional_checks": "Target-centroid retrieval after subtracting the common test centroid from both fixed predictions and observations, identity permutation, 1000/2000 genes, signal-strength strata; large held-out control mean is a noisy sensitivity reference",
+  "mlp_solver": "adam",
+  "mlp_optimizer_options": {
+    "learning_rate_init": 0.001,
+    "tol": 1e-06,
+    "n_iter_no_change": 50,
+    "early_stopping": false
+  },
+  "amendment": "Optimizer-only repair after v1 outputs and ABNORMAL L-BFGS refit warnings were inspected. Same splits, features, response basis, validation grid, seed, test data, reference draws and scoring rules. Abort on fit warning; no outcome-based acceptance."
+}

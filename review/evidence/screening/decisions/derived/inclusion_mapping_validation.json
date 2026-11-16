@@ -1,0 +1,133 @@
+{
+  "verified_utc": "2026-10-08T20:35:10.704430+00:00",
+  "include_decisions": 31,
+  "mapped_studies": 31,
+  "unmapped": [],
+  "mapping_sha256": "0d512a9bb444c7b52dfda068cb88410e9fe7415e9a0cc3479f9369a0a876c2dd",
+  "links": [
+    {
+      "screen_id": "UPD-0234",
+      "Study_ID": "E09-UPD0234"
+    },
+    {
+      "screen_id": "UPD-0252",
+      "Study_ID": "E09-UPD0252"
+    },
+    {
+      "screen_id": "UPD-0225",
+      "Study_ID": "E09-UPD0225"
+    },
+    {
+      "screen_id": "UPD-3332",
+      "Study_ID": "E09-UPD3332"
+    },
+    {
+      "screen_id": "UPD-2508",
+      "Study_ID": "E09-UPD2508"
+    },
+    {
+      "screen_id": "UPD-2194",
+      "Study_ID": "E09-UPD2194"
+    },
+    {
+      "screen_id": "SCR-0292",
+      "Study_ID": "E09-SCR0292"
+    },
+    {
+      "screen_id": "SCR-0504",
+      "Study_ID": "E09-SCR0504"
+    },
+    {
+      "screen_id": "SCR-0082",
+      "Study_ID": "E09-SCR0082"
+    },
+    {
+      "screen_id": "UPD-0634",
+      "Study_ID": "E09-UPD0634"
+    },
+    {
+      "screen_id": "UPD-0440",
+      "Study_ID": "E09-UPD0440"
+    },
+    {
+      "screen_id": "UPD-1969",
+      "Study_ID": "E09-UPD1969"
+    },
+    {
+      "screen_id": "SCR-0326",
+      "Study_ID": "E09-SCR0326"
+    },
+    {
+      "screen_id": "UPD-0705",
+      "Study_ID": "E09-UPD0705"
+    },
+    {
+      "screen_id": "UPD-0601",
+      "Study_ID": "E09-UPD0601"
+    },
+    {
+      "screen_id": "SCR-0403",
+      "Study_ID": "E09-SCR0403"
+    },
+    {
+      "screen_id": "UPD-0714",
+      "Study_ID": "E09-UPD0714"
+    },
+    {
+      "screen_id": "UPD-7544",
+      "Study_ID": "E09-UPD7544"
+    },
+    {
+      "screen_id": "UPD-4758",
+      "Study_ID": "E09-UPD4758"
+    },
+    {
+      "screen_id": "UPD-4871",
+      "Study_ID": "E09-UPD4871"
+    },
+    {
+      "screen_id": "UPD-4784",
+      "Study_ID": "E09-UPD4784"
+    },
+    {
+      "screen_id": "UPD-7556",
+      "Study_ID": "E09-UPD7556"
+    },
+    {
+      "screen_id": "UPD-4770",
+      "Study_ID": "E09-UPD4770"
+    },
+    {
+      "screen_id": "UPD-7672",
+      "Study_ID": "E09-UPD7672"
+    },
+    {
+      "screen_id": "UPD-4869",
+      "Study_ID": "E09-UPD4869"
+    },
+    {
+      "screen_id": "UPD-7547",
+      "Study_ID": "E09-UPD7547"
+    },
+    {
+      "screen_id": "UPD-0097",
+      "Study_ID": "E09-UPD0097"
+    },
+    {
+      "screen_id": "UPD-0886",
+      "Study_ID": "E09-UPD0886"
+    },
+    {
+      "screen_id": "UPD-0067",
+      "Study_ID": "E09-UPD0067"
+    },
+    {
+      "screen_id": "UPD-0915",
+      "Study_ID": "E09-UPD0915"
+    },
+    {
+      "screen_id": "UPD-0735",
+      "Study_ID": "E09-UPD0735"
+    }
+  ]
+}

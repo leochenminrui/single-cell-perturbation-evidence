@@ -1,0 +1,50 @@
+Study_ID,DOI,Online_year,Author_metadata,Journal,Source_metadata
+SUP0002,10.1038/s41467-026-69102-y,2026,Recovered,Nature communications,evidence/literature/source_retrieval/sources/SUP0002
+SUP0005,10.64898/2025.12.30.692369,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0005
+SUP0034,10.1101/2025.06.03.657578,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0034
+SUP0053,10.64898/2026.07.01.735965,2026,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0053
+SUP0067,10.1093/bioinformatics/btaf218,2025,Recovered,"Bioinformatics (Oxford, England)",evidence/literature/source_retrieval/sources/SUP0067
+SUP0069,10.1186/s12864-026-12975-6,2026,Recovered,BMC genomics,evidence/literature/source_retrieval/sources/SUP0069
+SUP0097,10.1371/journal.pcbi.1012742,2025,Recovered,PLoS computational biology,evidence/literature/source_retrieval/sources/SUP0097
+SUP0010,10.1038/s41467-026-72198-x,2026,Recovered,Nature communications,evidence/literature/source_retrieval/sources/SUP0010
+SUP0126,10.64898/2026.06.18.733286,2026,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0126
+SUP0144,10.64898/2026.03.04.709254,2026,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0144
+SUP0147,10.64898/2026.01.09.698608,2026,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0147
+SUP0149,10.64898/2026.07.08.737248,2026,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0149
+SUP0163,10.1101/2025.11.21.689815,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0163
+SUP0178,10.64898/2026.06.23.734145,2026,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0178
+SUP0186,10.64898/2026.06.16.732192,2026,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0186
+SUP0218,10.1101/2025.01.06.631427,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0218
+SUP0223,10.64898/2026.04.13.718147,2026,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0223
+SUP0226,10.1101/2025.11.07.687322,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0226
+SUP0230,10.1093/nsr/nwaf255,2025,Recovered,National science review,evidence/literature/source_retrieval/sources/SUP0230
+SUP0255,10.64898/2025.12.16.694747,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0255
+SUP0294,10.1101/2025.04.11.648220,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0294
+SUP0309,10.1093/bib/bbaf296,2025,Recovered,Briefings in bioinformatics,evidence/literature/source_retrieval/sources/SUP0309
+SUP0364,10.1101/2025.10.20.683304,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0364
+SUP0372,10.1101/2025.10.03.680360,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0372
+SUP0391,10.1101/2024.12.20.629581,2024,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0391
+SUP0433,10.1101/2025.07.02.662744,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0433
+SUP0528,10.1101/2023.11.29.569320,2023,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0528
+SUP0577,10.3390/bioengineering10090996,2023,Recovered,"Bioengineering (Basel, Switzerland)",evidence/literature/source_retrieval/sources/SUP0577
+SUP0736,10.1101/2025.11.24.685470,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0736
+SUP0753,10.48550/arxiv.2106.08161,2021,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0753
+SUP0757,10.48550/arxiv.2206.14262,2022,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0757
+SUP0760,10.48550/arxiv.2311.02794,2023,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0760
+SUP0763,10.48550/arxiv.2311.15156,2023,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0763
+SUP0775,10.48550/arxiv.2503.01682,2025,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0775
+SUP0800,10.48550/arxiv.2601.20606,2026,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0800
+SUP0817,10.48550/arxiv.2603.28334,2026,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0817
+SUP0988,10.48550/arxiv.2603.01396,2026,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0988
+SUP0936,10.1609/aaai.v39i18.34073,2025,Recovered,Proceedings of the AAAI Conference on Artificial Intelligence,evidence/literature/source_retrieval/sources/SUP0936
+SUP0314,10.1101/2021.09.01.458535,2021,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0314
+SUP0349,10.1101/2025.10.14.682378,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0349
+SUP0380,10.1101/2024.04.25.591126,2024,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0380
+SUP0396,10.1016/j.cell.2026.04.028,2026,Recovered,Cell,evidence/literature/source_retrieval/sources/SUP0396
+SUP0400,10.1101/2025.05.11.653338,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0400
+SUP0408,10.1101/2025.09.19.676870,2025,Recovered,bioRxiv,evidence/literature/source_retrieval/sources/SUP0408
+SUP0765,10.48550/arxiv.2402.15625,2024,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0765
+SUP0828,10.48550/arxiv.2605.15766,2026,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0828
+SUP1006,10.24963/ijcai.2025/1031,2025,Recovered,Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence,evidence/literature/source_retrieval/sources/SUP1006
+SUP0401,10.1038/s41592-024-02201-0,2024,Recovered,Nature methods,evidence/literature/source_retrieval/sources/SUP0401
+SUP0754,10.48550/arxiv.2204.13545,2022,Recovered,arXiv,evidence/literature/source_retrieval/sources/SUP0754

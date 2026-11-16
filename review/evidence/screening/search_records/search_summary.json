@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-10-08T14:18:08.607677+00:00",
+  "eligibility_cutoff": "2026-07-16",
+  "return_count": 9401,
+  "unique_records": 7846,
+  "duplicate_returns": 1555,
+  "source_returns": {
+    "Europe PMC": 4968,
+    "PubMed": 507,
+    "arXiv": 210,
+    "OpenAlex": 3716
+  },
+  "screening_states": {
+    "Linked prior study": 123,
+    "Include": 38,
+    "Exclude": 30,
+    "Exclude at title": 284,
+    "Awaiting source": 20,
+    "Exclude at abstract": 86,
+    "Linked report version": 6,
+    "Eligibility screening pending": 6287,
+    "Unresolved eligibility": 6,
+    "Automated title/abstract exclusion": 954,
+    "Unresolved: source unavailable": 1,
+    "Exclude at full text": 10,
+    "Exclude after full text": 1
+  },
+  "current_studies_returned": 144,
+  "current_studies_with_prior_trace": 174,
+  "sentinels_returned": 12,
+  "sentinel_denominator": 12,
+  "interpretation": "Complete retrieval is not complete screening or proof of complete literature coverage. Exact-match linkage is conservative; nonreturned studies are not excluded.",
+  "finalized_utc": "2026-10-08T17:41:34.148863+00:00",
+  "baseline_study_denominator": 192,
+  "baseline_studies_returned_before_newreportlinkage": 138,
+  "current_study_denominator": 200,
+  "final_reading_summary": "final_screening_summary.json"
+}
