@@ -14,7 +14,7 @@ PYTHON=python3 bash reproduce.sh figures
 | `tables` | Rebuilds the fixed-target measurement synthesis in `review/results/literature_synthesis/measurement_selection/` from `review/results/systematic_review/` and recorded task judgments. The tables cover 79 tasks, 251 metric records and 1,533 native paired differences. The build records its execution time, so use a fresh checkout for another integrity check. |
 | `figures` | Loads saved values from `review/results/` and renders 14 vector PDFs in `review/outputs/figures/`. Authoritative copies are in `review/figures/`. The renderer also records its coordinate and artwork-boundary checks. Figures use Helvetica Neue where installed, with a system sans-serif fallback. |
 
-The two methods PDFs have separate [checksums](../supplementary/methods.sha256). With both PDFs present, run `(cd supplementary && shasum -a 256 -c methods.sha256)`. The journal data archive and the GitHub checkout share the same data manifest.
+The two methods PDFs have separate [checksums](../supplementary/methods.sha256). With both PDFs present, run `(cd supplementary && shasum -a 256 -c methods.sha256)`. The [data manifest](../MANIFEST.json) lists the repository paths, sizes and SHA-256 hashes for the workbooks and core analysis files.
 
 ## Data and analysis scope
 

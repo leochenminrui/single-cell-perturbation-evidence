@@ -11,8 +11,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 3879,
-    "sha256": "d02138e1e86a92b1d902b63f5e8055e97d004c6dedfb656c404a135fbde59edf"
+    "bytes": 3771,
+    "sha256": "555ca4204464b3f4af7f9add8b6f76799eeea37bf5356451cad8ebe7a37030bc"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -21,8 +21,8 @@
   },
   {
     "path": "docs/reproduction.md",
-    "bytes": 3736,
-    "sha256": "2d9b87bc4a2059615808d8424ddeee864eab1b841f91a2b1940dc7a82e939bb1"
+    "bytes": 3791,
+    "sha256": "7bc21b6fbd45eef4f28ffd23c7037da124d268bb3aa7725a14895f8400baf6bc"
   },
   {
     "path": "docs/verification.md",
@@ -3247,7 +3247,7 @@
   {
     "path": "supplementary/methods.sha256",
     "bytes": 216,
-    "sha256": "2ad59c0fbdfeffa3a5285b841e8c25ec956e118ba7b384457ae6e55281460fe7"
+    "sha256": "b2d410aa26841e7354efe9aada307df3e3423ebb7049b04a22d82fc875f36fa7"
   },
   {
     "path": "verify_archive.py",
