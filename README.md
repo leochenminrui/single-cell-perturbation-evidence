@@ -1,6 +1,6 @@
 # Single-cell perturbation evidence
 
-When can a prediction tell an experimentalist which measurement to collect next? This repository links the evidence behind *When can single-cell perturbation models guide experiments? A systematic review* to saved, target-level results. The catalogue covers 230 studies and 246 reports. For 79 tasks in which the prediction target stayed fixed, readers can look up which measurements changed, which outcome was scored and where each comparison was reported.
+When can a prediction tell an experimentalist which measurement to collect next? This repository links the evidence behind *Choosing the next measurement: a systematic review of single-cell perturbation prediction* to saved, target-level results. The catalogue covers 230 studies and 246 reports. For 79 tasks in which the prediction target stayed fixed, readers can look up which measurements changed, which outcome was scored and where each comparison was reported.
 
 The Norman reanalysis illustrates the difference between having a measurement and choosing one. Among 23 represented gene pairs, removing both single-gene responses increased mean squared error by 17.9%. When only one response could be measured, the retrospective selection rule and a coverage rule chose the same gene for 22 of the 23 pairs. The target-level tables show where each choice helped or hurt.
 
