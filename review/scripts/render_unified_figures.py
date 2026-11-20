@@ -58,7 +58,7 @@ def save(fig,name):
                 if not low <= tick.get_loc() <= high:
                     tick.label1.set_visible(False);tick.label2.set_visible(False)
     for item in fig.findobj(Text):
-        if name in {'Review_framework', 'Measurements'}:
+        if name == 'Measurements':
             if item in fig.texts and item.get_fontweight() == 'bold' and item.get_text() in ('a', 'b', 'c', 'd'):
                 item.set_text(item.get_text().upper())
         elif item.get_text() in ('A', 'B', 'C', 'D'):
@@ -70,7 +70,7 @@ def save(fig,name):
             box=item.get_window_extent(renderer)
             if box.width and box.height and (box.x0 < -1 or box.y0 < -1 or box.x1 > fig.bbox.width+1 or box.y1 > fig.bbox.height+1):outside.append(item.get_text())
     if outside: raise RuntimeError(f'{name}: text outside artwork: {outside}')
-    fig.savefig(OUT / f'{name}.pdf', dpi=240)
+    fig.savefig(OUT / f'{name}.pdf', dpi=600 if name == 'Review_framework' else 240)
     QA[name] = {'artboard_inches': list(fig.get_size_inches()), 'text_outside_artboard': outside}
     plt.close(fig);print(name,flush=True)
 
@@ -83,95 +83,11 @@ def ecdf(ax, values, color, label=None, ls='-'):
     return values
 
 def framework():
-    """Illustrate measurement availability and five distinct prediction endpoints."""
-    fig=plt.figure(figsize=(7.15,4.9))
-    rule='#C9CDD2'
-    def head(x,y,letter,title):
-        fig.text(x,y,letter,weight='bold',fontsize=12,va='baseline')
-        fig.text(x+.035,y,title,fontsize=10,va='baseline')
-    def response(ax,x,y,measured=True,target=False,support=False):
-        col=BLUE if target else CLAY if support else GRAPHITE
-        ax.scatter(x,y,s=64,marker='s' if target else 'o',
-                   facecolor='white' if target or not measured else col,
-                   edgecolor=col,lw=1.25,zorder=3)
+    """Display frozen evidence for measurements, selection and endpoints."""
+    from draw_measurement_evidence import draw_figure
+    fig = draw_figure()
+    save(fig, 'Review_framework')
 
-    head(.035,.945,'a','Component responses')
-    a=fig.add_axes([.045,.49,.335,.37]);a.axis('off')
-    a.set(xlim=(-.02,1.02),ylim=(-.10,1.03))
-    for x,label in zip([.53,.73,.96],['$A$','$B$','$A+B$']):
-        a.text(x,.96,label,ha='center',va='center',fontsize=10)
-    for y,label,n in [( .72,'Two responses',2),(.38,'One response',1),(.04,'Zero responses',0)]:
-        a.text(0,y,label,va='center',fontsize=9)
-        for j,x in enumerate([.53,.73]):response(a,x,y,measured=j<n)
-        response(a,.96,y,target=True)
-    a.plot([.845,.845],[-.06,.83],color=rule,lw=.8)
-
-    head(.445,.945,'b','Target-context measurements')
-    b=fig.add_axes([.455,.49,.515,.37]);b.axis('off')
-    b.set(xlim=(-.02,1.02),ylim=(-.10,1.03))
-    xx=[.48,.645,.81,.975]
-    for x,label in zip(xx,['Control','$P_1$','$P_2$','$P_*$']):
-        b.text(x,.96,label,ha='center',va='center',fontsize=9)
-    labels=['Source context 1','Source context 2','No target cells','Untreated target cells','Treated target support']
-    yy=[.76,.58,.36,.18,0]
-    for i,(label,y) in enumerate(zip(labels,yy)):
-        b.text(0,y,label,va='center',fontsize=8.5)
-        for j,x in enumerate(xx):
-            if i<2:response(b,x,y)
-            elif j==3:response(b,x,y,target=True)
-            elif i==4 or (i==3 and j==0):response(b,x,y,support=True)
-            else:b.plot([x-.016,x+.016],[y,y],color=GRAPHITE,lw=1.2)
-    b.plot([0,1.01],[.47,.47],color=rule,lw=.8)
-    b.plot([.895,.895],[-.08,.86],color=rule,lw=.8)
-    fig.legend(handles=[
-        Line2D([],[],marker='o',color='none',markerfacecolor=GRAPHITE,markeredgecolor=GRAPHITE,label='Measured'),
-        Line2D([],[],marker='o',color='none',markerfacecolor='white',markeredgecolor=GRAPHITE,label='Unmeasured'),
-        Line2D([],[],marker='o',color='none',markerfacecolor=CLAY,markeredgecolor=CLAY,label='Target-context support'),
-        Line2D([],[],marker='s',color='none',markerfacecolor='white',markeredgecolor=BLUE,label='Prediction target')],
-        ncol=4,loc='center',bbox_to_anchor=(.51,.425),fontsize=8.3,
-        handletextpad=.4,columnspacing=1.2,frameon=False)
-
-    head(.035,.345,'c','Biological endpoint')
-    fig.legend(handles=[Line2D([],[],color='none',marker='o',markerfacecolor=GRAPHITE,markeredgecolor=GRAPHITE,label='Observed'),
-                        Line2D([],[],color='none',marker='s',markerfacecolor='white',markeredgecolor=BLUE,markeredgewidth=1.2,label='Predicted')],
-               loc='center right',bbox_to_anchor=(.98,.352),ncol=2,
-               fontsize=8.5,handlelength=1.5,handletextpad=.5,columnspacing=1.5,frameon=False)
-    # All values below are illustrative, not experimental observations.
-    for i,label in enumerate(['Expression','Change','Distribution','Identity','Phenotype']):
-        ax=fig.add_axes([.065+.19*i,.105,.14,.17])
-        ax.set_title(label,fontsize=9,pad=9)
-        ax.set(xticks=[],yticks=[]);ax.spines[['top','right']].set_visible(False)
-        ax.tick_params(length=0)
-        if i<2:
-            measured=np.array([.52,.85,.36]) if i==0 else np.array([-.22,.46,.13])
-            predicted=np.array([.47,.72,.43]) if i==0 else np.array([-.17,.34,.19])
-            ax.bar(np.arange(3)-.16,measured,width=.27,color=GRAPHITE)
-            ax.bar(np.arange(3)+.16,predicted,width=.27,facecolor='white',edgecolor=BLUE,lw=1.2)
-            ax.axhline(0,color=INK,lw=.8)
-            ax.set(xlim=(-.6,2.6),ylim=(0,1) if i==0 else (-.32,.6),xlabel='Genes')
-            ax.xaxis.labelpad=6
-            if i==1:ax.text(-.08,0,'0',transform=ax.get_yaxis_transform(),ha='right',va='center',fontsize=8)
-        elif i==2:
-            x=np.linspace(-3,3,160)
-            ax.plot(x,np.exp(-(x+.3)**2),color=GRAPHITE)
-            ax.plot(x,.85*np.exp(-(x-.2)**2/1.4),color=BLUE,ls='--')
-            ax.set(xlim=(-3,3),ylim=(0,1.15),xlabel='Expression')
-            ax.xaxis.labelpad=6
-        elif i==3:
-            ax.scatter([.22,.78,.50],[.72,.72,.18],color=GRAPHITE,s=28)
-            ax.scatter(.28,.53,facecolor='white',edgecolor=BLUE,lw=1.3,s=38,marker='s',zorder=4)
-            for x,y,lab in [(.22,.72,'$A$'),(.78,.72,'$B$'),(.50,.18,'$C$')]:
-                ax.annotate(lab,(x,y),xytext=(0,6),textcoords='offset points',ha='center',fontsize=9)
-            ax.set(xlim=(0,1),ylim=(0,1.12),xlabel='Response space')
-            ax.xaxis.labelpad=6
-        else:
-            x=np.array([.15,.3,.45,.6,.75,.9])
-            ax.plot([0,1],[0,1],color=GRAPHITE,lw=.9,ls=(0,(1,2.5)),zorder=0)
-            ax.set(xlim=(0,1),ylim=(0,1),aspect='equal')
-            ax.scatter(x,[.22,.35,.32,.62,.69,.8],s=20,color=BLUE,zorder=3)
-            ax.set(xlabel='Observed',ylabel='Predicted')
-            ax.xaxis.labelpad=6;ax.yaxis.labelpad=5
-    save(fig,'Review_framework')
 
 def measurements():
     fig=plt.figure(figsize=(7.15,6.2))
@@ -461,5 +377,5 @@ if __name__=='__main__':
         report[args.figure+'_refresh']={'scientific_files_unchanged':len(before),
                                      'other_figures_rerendered':False,
                                      'model_or_inference_rerun':False,
-                                     'geometry':'Schematic; no experimental estimates.' if args.figure=='framework' else 'Recorded search, screening and study-linkage counts.'}
+                                     'geometry':'Frozen source estimates and target-level results; small input illustrations are schematic.' if args.figure=='framework' else 'Recorded search, screening and study-linkage counts.'}
         receipt.write_text(json.dumps(report,indent=2)+'\n')
