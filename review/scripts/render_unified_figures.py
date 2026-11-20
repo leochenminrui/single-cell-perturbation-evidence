@@ -1,6 +1,7 @@
-"""Render the manuscript's complete figure set from frozen numerical outputs.
+"""Render the manuscript figures from saved analyses and biological schematics.
 
-This entrypoint only reads saved analyses. It performs no fitting, policy choice,
+The qualitative overview uses author-drawn vectors without numerical estimates.
+The remaining figures read saved analyses. It performs no fitting, policy choice,
 source adjudication, numerical-data write, or manuscript-text generation. Run it
 last after any table update so all active figure files share the same style.
 """
@@ -58,6 +59,9 @@ def save(fig,name):
                 if not low <= tick.get_loc() <= high:
                     tick.label1.set_visible(False);tick.label2.set_visible(False)
     for item in fig.findobj(Text):
+        if name == 'Review_framework':
+            # Preserve biological labels and the schematic's semantic colours.
+            continue
         if name == 'Measurements':
             if item in fig.texts and item.get_fontweight() == 'bold' and item.get_text() in ('a', 'b', 'c', 'd'):
                 item.set_text(item.get_text().upper())
@@ -83,8 +87,8 @@ def ecdf(ax, values, color, label=None, ls='-'):
     return values
 
 def framework():
-    """Display frozen evidence for measurements, selection and endpoints."""
-    from draw_measurement_evidence import draw_figure
+    """Display a qualitative biological schematic of measurements and endpoints."""
+    from draw_measurement_overview import draw_figure
     fig = draw_figure()
     save(fig, 'Review_framework')
 
@@ -354,7 +358,7 @@ def main():
     after=numeric_snapshot();assert before==after,'Frozen numerical files changed'
     QA['coordinate_checks']=coordinate_checks()
     QA['preservation']={'scientific_files_unchanged':len(before),'source_hashes':before,'source_hashes_scope':'Input bytes at this rendering run; supplied package hashes are recorded in MANIFEST.json.','model_or_inference_rerun':False}
-    QA['style']={'vector_font':STYLE['font.family'],'math_font':'STIX','text':INK,'series':[BLUE,CLAY,GRAPHITE],'forest_plots':False,'numeric_table_panels':False,'explanatory_arrow_schematics':False,'distribution_display':'ECDFs retain all saved technical realizations; uncertainty tables remain in the supplementary results'}
+    QA['style']={'vector_font':STYLE['font.family'],'math_font':'STIX','text':INK,'series':[BLUE,CLAY,GRAPHITE],'forest_plots':False,'numeric_table_panels':False,'qualitative_biological_schematic':'Review_framework; no numerical estimates','distribution_display':'ECDFs retain all saved technical realizations; uncertainty tables remain in the supplementary results'}
     (R/'outputs/unified_figure_verification.json').write_text(json.dumps(QA,indent=2)+'\n')
     print('All 14 active figures rendered; frozen inputs unchanged.',flush=True)
 
@@ -377,5 +381,5 @@ if __name__=='__main__':
         report[args.figure+'_refresh']={'scientific_files_unchanged':len(before),
                                      'other_figures_rerendered':False,
                                      'model_or_inference_rerun':False,
-                                     'geometry':'Frozen source estimates and target-level results; small input illustrations are schematic.' if args.figure=='framework' else 'Recorded search, screening and study-linkage counts.'}
+                                     'geometry':'Qualitative biological schematic; all illustrations are author-drawn vectors and no marks encode numerical estimates.' if args.figure=='framework' else 'Recorded search, screening and study-linkage counts.'}
         receipt.write_text(json.dumps(report,indent=2)+'\n')
