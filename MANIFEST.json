@@ -861,8 +861,8 @@
   },
   {
     "path": "review/figures/Review_framework.pdf",
-    "bytes": 43613,
-    "sha256": "24c619b71dbcaf7112d3548cf50b210a77a3582705670b4000810f3fb0118d27"
+    "bytes": 43783,
+    "sha256": "3ce45a355d47c453b4f2dc61d9ccf5741c0db13301e42494cf02c8f30d11a431"
   },
   {
     "path": "review/figures/batch_matching.pdf",
@@ -3141,8 +3141,8 @@
   },
   {
     "path": "review/scripts/draw_measurement_overview.py",
-    "bytes": 9404,
-    "sha256": "d6f6f440e0d47a9a9422fb9029bd8413fb41ad0f9989dd749668f95a1d379c0f"
+    "bytes": 9516,
+    "sha256": "9c2465aa184cf13888850b33fae58627caf54ed9a0be6cb1dd8b42f8de647a14"
   },
   {
     "path": "review/scripts/external_validation.py",
