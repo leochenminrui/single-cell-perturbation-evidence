@@ -1,6 +1,7 @@
 """Render the manuscript figures from saved analyses and biological schematics.
 
-The qualitative overview uses author-drawn vectors without numerical estimates.
+The qualitative overview combines original Irasutoya illustrations with editable
+vectors; no marks encode numerical estimates.
 The remaining figures read saved analyses. It performs no fitting, policy choice,
 source adjudication, numerical-data write, or manuscript-text generation. Run it
 last after any table update so all active figure files share the same style.
@@ -381,5 +382,5 @@ if __name__=='__main__':
         report[args.figure+'_refresh']={'scientific_files_unchanged':len(before),
                                      'other_figures_rerendered':False,
                                      'model_or_inference_rerun':False,
-                                     'geometry':'Qualitative biological schematic; all illustrations are author-drawn vectors and no marks encode numerical estimates.' if args.figure=='framework' else 'Recorded search, screening and study-linkage counts.'}
+                                     'geometry':'Qualitative biological schematic with original Irasutoya illustrations and editable vectors; no marks encode numerical estimates.' if args.figure=='framework' else 'Recorded search, screening and study-linkage counts.'}
         receipt.write_text(json.dumps(report,indent=2)+'\n')

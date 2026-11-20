@@ -16,8 +16,8 @@
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
-    "bytes": 1066,
-    "sha256": "0d4380bf49ce7d2b93770d541d0d0d44ef3b2578c6d2d31596f02dbb16cb9b56"
+    "bytes": 2047,
+    "sha256": "99df61820b31f9eec491457ee35bb4f1c1e64b4da59ed4a74bae67402bce9ef7"
   },
   {
     "path": "docs/reproduction.md",
@@ -861,8 +861,8 @@
   },
   {
     "path": "review/figures/Review_framework.pdf",
-    "bytes": 43783,
-    "sha256": "3ce45a355d47c453b4f2dc61d9ccf5741c0db13301e42494cf02c8f30d11a431"
+    "bytes": 5064074,
+    "sha256": "e7927f907875d251fee6562c1c6faa42808a2f574054b9a12412c585323788ea"
   },
   {
     "path": "review/figures/batch_matching.pdf",
@@ -3141,8 +3141,8 @@
   },
   {
     "path": "review/scripts/draw_measurement_overview.py",
-    "bytes": 9516,
-    "sha256": "9c2465aa184cf13888850b33fae58627caf54ed9a0be6cb1dd8b42f8de647a14"
+    "bytes": 11967,
+    "sha256": "52886346263e2c084eeb8932126f1f55b97522db8e5c090ffd13ebee4c9e1ced"
   },
   {
     "path": "review/scripts/external_validation.py",
@@ -3176,8 +3176,8 @@
   },
   {
     "path": "review/scripts/render_unified_figures.py",
-    "bytes": 31986,
-    "sha256": "345008f079461f6e3b9ad6e1f62841b488325a432fd6dca4cb95816e6aba8666"
+    "bytes": 32045,
+    "sha256": "06eed7de568a78e8f7d638a639a3e84d6c7d7265d28d3a46ecbb31dc29e0390f"
   },
   {
     "path": "review/scripts/reproduce_rpe1.py",
