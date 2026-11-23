@@ -3141,8 +3141,8 @@
   },
   {
     "path": "review/scripts/draw_measurement_overview.py",
-    "bytes": 11967,
-    "sha256": "52886346263e2c084eeb8932126f1f55b97522db8e5c090ffd13ebee4c9e1ced"
+    "bytes": 12331,
+    "sha256": "97d95c47755168b9b2043169b7028fcfdb6e84d00ec0c91360750a978f5ed3c4"
   },
   {
     "path": "review/scripts/external_validation.py",
@@ -3163,6 +3163,11 @@
     "path": "review/scripts/paired_reference.py",
     "bytes": 5773,
     "sha256": "58c81a1653b82de9e74c1f638b279307e83e62c16ff2fae465adfd11cf868639"
+  },
+  {
+    "path": "review/scripts/prepare_measurement_keynote.py",
+    "bytes": 11060,
+    "sha256": "5e0892e79b8fa243631fcac9b82c3ecf73c9586fbf5f3a407eba6f09f1b0145d"
   },
   {
     "path": "review/scripts/prisma_flow_membership.py",

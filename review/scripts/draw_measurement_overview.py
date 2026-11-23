@@ -85,7 +85,7 @@ def illustration(ax,name,x,y,width):
 
 
 def label(ax, x, y, s, size=9, color=INK, ha="center", weight="normal", **kw):
-    return ax.text(x,y,s,fontsize=size,color=color,ha=ha,va="center",weight=weight,**kw)
+    return ax.text(x,y,s,fontsize=size,color=INK,ha=ha,va="center",weight=weight,**kw)
 
 
 def arrow(ax, start, end, color=GRAPHITE, style="-", lw=1.0, bend=0):
@@ -113,7 +113,7 @@ def cell(ax,x,y,r=.34,color=BLUE,fill=PALE,unknown=False,phase=0,expression=True
 
 
 def badge(ax,x,y,s,color=CLAY):
-    label(ax,x,y,s,size=9,color=color,weight="bold")
+    label(ax,x,y,s,size=9,color=INK)
 
 
 def well(ax,x,y,s,selected=False):
@@ -135,13 +135,13 @@ def draw_figure(art_dir=None):
     ART_DIR=art_dir
     artwork.cache_clear()
     with plt.rc_context(publication_style()):
-        fig=plt.figure(figsize=(7.15,5.70))
-        ax=fig.add_axes([.015,.025,.97,.95]);ax.set(xlim=(0,10),ylim=(-.9,7))
+        fig=plt.figure(figsize=(7.15,6.05))
+        ax=fig.add_axes([.015,.025,.97,.95]);ax.set(xlim=(0,10),ylim=(-1.25,7))
         ax.set_aspect("equal");ax.axis("off")
         label(ax,.10,6.78,"a",12,weight="bold",ha="left")
-        label(ax,.45,6.78,"Measurements define the forecast",10,ha="left")
+        label(ax,.45,6.78,"Define the prediction task",10,ha="left")
         label(ax,6.72,6.78,"b",12,weight="bold",ha="left")
-        label(ax,7.05,6.78,"Read out the biology",10,ha="left")
+        label(ax,7.05,6.78,"Evaluate biological use",10,ha="left")
 
         # Two distinct prediction tasks, each with visibly held-out targets.
         label(ax,1.27,6.25,"Measured components",9.2)
@@ -152,10 +152,10 @@ def draw_figure(art_dir=None):
         arrow(ax,(2.33,5.65),(3.60,5.65),BLUE)
         label(ax,2.98,5.96,"Predict",8.8,color=BLUE)
         cell(ax,4.12,5.65,r=.43,unknown=True,phase=.5)
-        badge(ax,4.12,6.32,r"$A+B$")
+        badge(ax,4.12,6.32,"Pair AB")
         label(ax,4.12,4.91,"Unmeasured\ncombination",8.8)
 
-        label(ax,1.27,4.52,"Target-context measurements",9.2)
+        label(ax,1.27,4.52,"Support in the new context",9.2)
         cell(ax,.80,3.90,r=.34,color=CLAY,fill=WARM,phase=1.6)
         cell(ax,1.77,3.90,r=.34,color=CLAY,fill=WARM,phase=.8)
         label(ax,.80,3.31,"Untreated",8.6)
@@ -163,7 +163,6 @@ def draw_figure(art_dir=None):
         arrow(ax,(2.33,3.90),(3.60,3.90),BLUE)
         label(ax,2.98,4.20,"Predict",8.8,color=BLUE)
         cell(ax,4.12,3.90,r=.43,color=CLAY,unknown=True,phase=1.7)
-        badge(ax,4.12,4.56,r"$P_*$")
         label(ax,4.12,3.20,"Held-out treatment",8.8)
         # Training responses from other contexts enter the transfer task.
         for x,y,r in [(.49,2.84,.115),(.78,2.87,.12),(1.06,2.84,.11)]:
@@ -185,39 +184,46 @@ def draw_figure(art_dir=None):
         rna(ax,8.05,5.98,.7)
         label(ax,8.80,5.98,"Expression\nchange",8.8,ha="left")
         # Candidate perturbation identities remain peers: there is no fake winner.
-        for x,s,ph in [(7.74,r"$A+B$",.3),(8.26,r"$A+C$",1.4),(8.78,r"$B+C$",2.2)]:
+        for x,s,ph in [(7.74,"Pair AB",.3),(8.26,"Pair AC",1.4),(8.78,"Pair BC",2.2)]:
             cell(ax,x,4.90,.17,phase=ph)
-            label(ax,x,4.48,s,size=7.7)
-        label(ax,9.14,4.82,"Identity",8.8,ha="left")
+            label(ax,x,4.48,s.replace("Pair ",""),size=8.3)
+        label(ax,9.14,4.82,"Match\nidentity",8.8,ha="left")
         # A separate downstream predictor precedes a functional readout.
         label(ax,6.89,3.35,"Downstream\nmodel",7.6,color=GRAPHITE)
         cell(ax,8.10,3.48,.23,color=CLAY,fill=WARM,phase=1.6)
         cell(ax,8.53,3.58,.13,color=GRAPHITE,fill=GRAY,phase=.2,expression=False)
-        label(ax,8.95,3.48,"Phenotype",8.8,ha="left")
+        label(ax,8.95,3.48,"Drug\nsensitivity",8.8,ha="left")
         ax.plot([7.65,9.62],[2.96,2.96],color=RULE,lw=.8)
-        label(ax,8.62,2.68,"Compare with held-out observations",7.7,color=GRAPHITE)
+        label(ax,8.62,2.68,"Evaluate against held-out observations",8.0,color=GRAPHITE)
 
-        # Acquisition is explicitly upstream of observing the selected response.
+        # Common candidates feed different rules. The right-hand procedure is
+        # repeated separately for each rule; measurements are never pooled.
         ax.plot([.10,9.83],[2.29,2.29],color=RULE,lw=.75)
         label(ax,.10,1.98,"c",12,weight="bold",ha="left")
-        label(ax,.45,1.98,"Choose before measuring",10,ha="left")
-        # Short step labels share a baseline; explanatory text has its own row.
-        label(ax,1.65,1.50,"Select",9.2)
-        label(ax,5.00,1.50,"Measure",9.2)
-        label(ax,8.25,1.50,"Predict and evaluate",9.2)
-        for x,s,selected in [(.60,"A",True),(1.65,"B",False),(2.70,"…",False)]:
-            well(ax,x,.65,s,selected)
-        pipette(ax,.53,.71)
-        arrow(ax,(3.34,.65),(4.20,.65),GRAPHITE)
-        label(ax,3.77,.16,"Fixed budget",8.5)
-        illustration(ax,"lab",5.00,.65,1.25)
-        arrow(ax,(5.80,.65),(7.63,.65),BLUE)
-        cell(ax,8.25,.65,.35,unknown=True,phase=1.2)
-        badge(ax,8.25,.10,r"$A+B$")
-        label(ax,1.65,-.43,"Use available information\nResponses remain unknown",8.5,color=GRAPHITE)
-        label(ax,5.00,-.43,r"Selected response: $A$",8.5,color=GRAPHITE)
-        label(ax,8.25,-.43,"Same target and\nbiological endpoint",8.5,color=GRAPHITE)
-        fig.text(.5,.016,"Illustrations: © Takashi Mifune / Irasutoya",fontsize=6.4,ha="center",color=GRAPHITE)
+        label(ax,.45,1.98,"Compare selection rules at equal budgets",10,ha="left")
+        label(ax,1.22,1.40,"Candidate responses",9)
+        for x,name in [(.70,"A"),(1.67,"B")]:
+            illustration(ax,"petri",x,.30,.74)
+            label(ax,x,.30,"?",10,zorder=4)
+            label(ax,x,-.13,name,9)
+        # Each branch states a different operation, not a different winner.
+        arrow(ax,(2.16,.30),(2.55,.30),GRAPHITE,lw=.85)
+        ax.plot([2.55,2.55],[-.38,.98],color=GRAPHITE,lw=.85)
+        for yy,rule in [(.98,"Minimize design variance"),(.30,"Fewest prior combinations"),(-.38,"Draw at random")]:
+            arrow(ax,(2.55,yy),(2.94,yy),GRAPHITE,lw=.85)
+            label(ax,4.15,yy,rule,8.4)
+            ax.plot([5.40,5.70],[yy,yy],color=GRAPHITE,lw=.85)
+        ax.plot([5.70,5.70],[-.38,.98],color=GRAPHITE,lw=.85)
+        arrow(ax,(5.70,.30),(6.08,.30),GRAPHITE,lw=.85)
+        label(ax,6.65,1.40,"For each rule",9)
+        illustration(ax,"lab",6.65,.30,1.05)
+        label(ax,6.65,-.48,"Measure one response",8.5)
+        arrow(ax,(7.27,.30),(8.05,.30),BLUE,lw=.85)
+        cell(ax,8.65,.30,.36,unknown=True)
+        label(ax,8.65,1.40,"Predict pair AB",9)
+        label(ax,8.65,-.48,"Same biological\nendpoint",8.5)
+        label(ax,2.78,-.91,"Candidate responses unseen at selection",8.1)
+        label(ax,7.65,-.91,"Evaluate each rule separately",8.1)
         fig.canvas.draw()
         renderer=fig.canvas.get_renderer()
         for item in fig.findobj(Text):
